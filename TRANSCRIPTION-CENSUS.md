@@ -18,7 +18,7 @@ These are handwritten, so they need more checking than the newspapers:
 | 1891 | 30 | Not started |
 | 1911 | 294 | Not started |
 | 1921 | 319 | Not started |
-| 1939 Register | 17 | Not started |
+| 1939 Register | 17 | Draft, all 512 people whose records are open. 82 more entries are officially closed |
 | 1901 | 0 | **No images saved: need to be found** |
 
 ## 1841
@@ -1012,20 +1012,61 @@ Two series: `rg14` and `rg78`. By archive series, `rg14` should be the household
 
 ## 1939 Register
 
-- [ ] `TNA_R39_5979_5979C_002.jpg`
-- [ ] `TNA_R39_5979_5979C_003.jpg`
-- [ ] `TNA_R39_5979_5979C_004.jpg`
-- [ ] `TNA_R39_5979_5979C_005.jpg`
-- [ ] `TNA_R39_5979_5979C_006.jpg`
-- [ ] `TNA_R39_5979_5979C_007.jpg`
-- [ ] `TNA_R39_5979_5979C_008.jpg`
-- [ ] `TNA_R39_5979_5979C_009.jpg`
-- [ ] `TNA_R39_5979_5979C_010 (1).jpg` (possible duplicate)
-- [ ] `TNA_R39_5979_5979C_010.jpg`
-- [ ] `TNA_R39_5979_5979C_011.jpg`
-- [ ] `TNA_R39_5979_5979C_012.jpg`
-- [ ] `TNA_R39_5979_5979C_013.jpg`
-- [ ] `TNA_R39_5979_5979C_014.jpg`
-- [ ] `TNA_R39_5979_5979C_015 (1).jpg` (possible duplicate)
-- [ ] `TNA_R39_5979_5979C_015.jpg`
-- [ ] `TNA_R39_5979_5979C_016.jpg`
+- [x] `TNA_R39_5979_5979C_002.jpg`
+- [x] `TNA_R39_5979_5979C_003.jpg`
+- [x] `TNA_R39_5979_5979C_004.jpg`
+- [x] `TNA_R39_5979_5979C_005.jpg`
+- [x] `TNA_R39_5979_5979C_006.jpg`
+- [x] `TNA_R39_5979_5979C_007.jpg`
+- [x] `TNA_R39_5979_5979C_008.jpg` (blank page)
+- [x] `TNA_R39_5979_5979C_009.jpg`
+- [x] `TNA_R39_5979_5979C_010 (1).jpg` (duplicate, not needed)
+- [x] `TNA_R39_5979_5979C_010.jpg`
+- [x] `TNA_R39_5979_5979C_011.jpg`
+- [x] `TNA_R39_5979_5979C_012.jpg`
+- [x] `TNA_R39_5979_5979C_013.jpg`
+- [x] `TNA_R39_5979_5979C_014.jpg`
+- [x] `TNA_R39_5979_5979C_015 (1).jpg` (duplicate, not needed)
+- [x] `TNA_R39_5979_5979C_015.jpg`
+- [x] `TNA_R39_5979_5979C_016.jpg`
+
+Every page has 44 lines, and all 44 are accounted for on each page used. Image 016 ends with 12 lines that repeat earlier entries.
+
+Readings to check:
+
+- [ ] Schedule 8, Hilda Graves: day of birth could be 27
+- [ ] Schedule 13, Violet Sheila Burton: order of the two later surnames is a guess
+- [ ] Schedule 17, Marjorie Horabin: the rest of the occupation is cut off by the fold ("Electr...")
+- [ ] Schedule 30, Frederick Matchett: year could be 1885
+- [ ] Schedule 32, Ruth Mary Potts: closed on the original line, but open where the entry was copied out again on the last page
+- [ ] Schedule 47, John Samuel Bishop: the "J. S. Bishop" on the site lived here in 1942, but could be the father or the son, so neither is linked
+- [ ] Schedule 47, John Samuel Bishop: the "J. S. Bishop" on the site lived here in 1942, but could be the father or the son, so neither is linked
+- [ ] Schedule 50, Doris May Stapleton: later surname could be Jeffrey
+- [ ] Schedule 56, Eliza Winfield: day and year of birth are faint
+- [ ] Schedule 60, Thomas Bingham Foster: the rest of the occupation is cut off by the fold ("Coal. Br...")
+- [ ] Schedule 61, Ruth White: year of birth has been altered
+- [ ] Schedule 66, Florence Emelie Russell: marital status has been altered
+- [ ] Schedule 66, Joan Bilbie: surname is crossed out, could be Billie
+- [ ] Schedule 66, Olive Bilbie: surname is crossed out, could be Billie
+- [ ] Schedule 69, Tannie May Emmerson: first name could be Fannie
+- [ ] Schedule 89, Joseph Adams: link to Joseph Adams (special constable, 1930) is a guess
+- [ ] Schedule 90, Margaret Wheatley: month and year of birth are hard to read
+- [ ] Schedule 97, Beatrice Emily Riley: crossed through, with a note "See Page 15"
+- [ ] Schedule 103, Eveline Annie Thornley: second forename is partly hidden
+- [ ] Schedule 104, George Frith Brackenbury: marital status has been altered from M in red
+- [ ] Schedule 104, Raymond Frith Brackenbury: link to R. Brackenbury (councillor, 1960s) is a guess
+- [ ] Schedule 107, Charles Craib Middleton: crossed through, with a note "See Page 15"
+- [ ] Schedule 108, Barbara Joy Aldred: later surnames are hard to read
+- [ ] Schedule 109, John Curtis: the end of the occupation is cut off by the fold; year of birth has been altered; link to John Curtis is likely, but his page gives Quarry Hill in 1946
+- [ ] Schedule 114, William Hogarth: day of birth has been altered
+- [ ] Schedule 115, Gladys May Shovelton: later surname is very faint
+- [ ] Schedule 125, Thomas Henry Carter: year of birth has been altered
+- [ ] Schedule 129, Beatrice Alice Riley: later surname could be Egglefield
+- [ ] Schedule 130, Daisy Wilson: crossed through in red
+- [ ] Schedule 131, Winifred Eva Aldred: day of birth could be 27
+- [ ] Schedule 139, John David Sisson: entered as "(Baby)"; the forenames were written in later
+- [ ] Schedule 142, Joseph Henry Pickering: the end of the occupation is cut off by the fold
+- [ ] Schedule 146, Irene Mayfield Chattings: the name has been crossed out and "Chattings" written above
+- [ ] Schedule 159, Jos. Thomas Churchill: "Reservoir" is partly cut off by the fold
+- [ ] Schedule 165, Lewis Blackburn: day of birth has been altered
+- [ ] Schedule 171, James Arthur Hickson: link to James Hickson (special constable, 1930) is a guess
