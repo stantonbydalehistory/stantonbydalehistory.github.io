@@ -10,4 +10,4 @@ built: null
 aliases:
   - "The Stanhope"
 ---
-The Stanhope Arms is a public house in Stanton-by-Dale, owned by Richard Scattergood.
+The Stanhope Arms is a public house on Stanhope Street in Stanton-by-Dale.

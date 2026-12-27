@@ -19,6 +19,10 @@
   {{ if .Params.name }}Name: {{ .Params.name }}<br>{{ end }}
 </p>
 
+{{ if and .Content (not (hasPrefix .Plain "Placeholder")) }}
+{{ .Content }}
+{{ end }}
+
 <hr>
 
 <h2>Institutions in this building</h2>
