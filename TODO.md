@@ -90,6 +90,15 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Mr. J. J. Johnston, retired from Stanton in 1974, and the husband of Mrs. J. D. Johnston of Dale Road, retiring the same summer
 - [ ] Harold Winfield (from Pepper Lane, office boy in 1924) and the earlier Winfields on the site
 
+### Stanhope estate sale, July 1912
+
+Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
+
+- [x] Cover, title page, General Remarks, Lots 1-14, 19 and 20
+- [ ] Photograph and transcribe Lots 15-18 (two pages, including the Sevenoaks Inn)
+- [ ] Photograph and transcribe Lots 21-137 and the conditions of sale
+- [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
+
 ## To look up on Ancestry
 
 Census page images. Save any found into the matching folder in `~/Desktop/Village/Census`.
