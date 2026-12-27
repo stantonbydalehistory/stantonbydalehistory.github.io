@@ -96,9 +96,9 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
 - [x] Cover, title page, General Remarks, Lots 1-137 (including 69a, 110a, 123a and 126a), Summary of Rental, Conditions of Sale and Agreement
 - [ ] Final read-through, then remove `draft: true`
-- [x] Photograph Plans No. 1 (Lots 1-19) and No. 6
-- [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible
-- [ ] Photograph Plans No. 3, 4, 7, 8, 9 and 10, close-ups of No. 5, and the "Plan of the Estate" if this copy has it
+- [x] Photograph Plans No. 1, 3, 4 and 6
+- [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible. Not urgent: Plan No. 4 shows a row at New Stanton that is probably these cottages
+- [ ] Photograph Plans No. 7, 8, 9 and 10, close-ups of No. 5, and the "Plan of the Estate" if this copy has it
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms
 - [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
@@ -116,8 +116,8 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 - [ ] Is Julia Mary Crampton (1939, schedule 148) related to Enos Crampton, occupier of Lot 85 in 1912?
 - [ ] Stanhope Street, on Plans No. 3 and 5: which houses today are Lots 34, 35, 37, 38, 40, 41, 49, 51 and 52?
 - [ ] Sandiacre Road, Main Street and the edge of the village, on Plans No. 3 and 6: which houses today are Lots 27, 28, 31, 32 (The Eyrie), 33 (The Limes), 39, 73, 74 and 76?
-- [ ] Is the Village Hall the Oddfellows' club room (Lot 36), the Stanton Club and Institute (Lot 56), or neither?
-- [ ] Is the Smithy the blacksmith's shop in Lot 41?
+- [ ] Is the Village Hall the Oddfellows' club room (Lot 36), the Stanton Club and Institute (Lot 56), or neither? Plan No. 3 puts Lot 36 on the east side of Stanhope Street, opposite the Cross, between Lots 35 and 37
+- [ ] Is the Smithy the blacksmith's shop in Lot 41? Plan No. 3 puts it (plot 559) on the west side of Stanhope Street, just south of the Rectory drive, at the street end of Lot 41
 - [ ] Transcribe the 1911 and 1921 censuses in schedule order, as they are needed for this
 
 ## To look up on Ancestry
