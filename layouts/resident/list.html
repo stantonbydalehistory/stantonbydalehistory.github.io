@@ -7,30 +7,22 @@
 <div class="content-section">
   {{ $pages := where site.RegularPages "Section" "resident" }}
   
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem;">
+  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem;">
     {{ range $pages.ByTitle }}
-      <div style="background: #f9f7f4; padding: 1.25rem; border-radius: 4px; border-left: 4px solid #8b7355;">
-        <h3 style="margin-top: 0;">
+      <div style="background: #f9f7f4; padding: 0.75rem; border-radius: 3px; border-left: 3px solid #8b7355;">
+        <h3 style="margin: 0 0 0.25rem 0; font-size: 1rem;">
           <a href="{{ .RelPermalink }}" style="border: none;">{{ .Title }}</a>
         </h3>
         
-        {{ if or .Params.birth .Params.death }}
-          <p style="color: #7d6c5a; font-size: 0.9rem; margin: 0.5rem 0;">
-            {{ if .Params.birth }}{{ .Params.birth }}{{ end }}
-            {{ if and .Params.birth .Params.death }} – {{ end }}
-            {{ if .Params.death }}{{ .Params.death }}{{ end }}
-          </p>
-        {{ end }}
-        
         {{ with .Params.roles }}
-          <p style="margin: 0.5rem 0;">
-            <small style="color: #7d6c5a;">💼 {{ delimit . ", " }}</small>
+          <p style="margin: 0; font-size: 0.85rem; color: #7d6c5a;">
+            {{ delimit . ", " }}
           </p>
         {{ end }}
         
-        {{ with .Params.notes }}
-          <p style="font-size: 0.9rem; margin-top: 0.75rem; color: #5a4a3a;">
-            {{ . | truncate 120 }}
+        {{ if or .Params.birth .Params.death }}
+          <p style="color: #999; font-size: 0.8rem; margin: 0.25rem 0 0 0;">
+            {{ if .Params.birth }}{{ .Params.birth }}{{ end }}{{ if and .Params.birth .Params.death }}–{{ end }}{{ if .Params.death }}{{ .Params.death }}{{ end }}
           </p>
         {{ end }}
       </div>
