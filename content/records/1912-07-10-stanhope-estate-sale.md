@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 105.
+draft: true # REVIEW: Every lot and the conditions are transcribed. Needs a final read-through before publishing.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -2144,6 +2144,808 @@ FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
 | 243c | Ditto | George Moon | 0 | 1 | 11 |
 |  |  | **Acres** | **0** | **3** | **20** |
 
-### Lots 106 to 137
+### Lot 106
 
-*[Not yet transcribed.]*
+*(Coloured Orange on Plan No. 8.)*
+
+**An Attractive Small Holding** Situate on Woodpecker Hill, Dale Road, CONSISTING OF **A Comfortable House with Good Outbuildings, Garden, Orchard, and Four Enclosures of Capital Grass Land** the whole **Containing 8 acres and 14 perches or thereabouts,** for many years in the occupation of Mr. William Newton, on a yearly tenancy at the apportioned annual rent of £12.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 244 | Near Common | Grass | 2 | 3 | 27 |
+| 245 | Hill Side | Ditto | 1 | 1 | 23 |
+| 246 | Old Cottage, Garden, &c. |  | 0 | 1 | 6 |
+| 247 | Orchard |  | 0 | 0 | 26 |
+| 248 | Croft | Grass | 2 | 0 | 37 |
+| 249 | House, Garden and Buildings |  | 0 | 0 | 33 |
+| 250 | Croft | Grass | 0 | 3 | 22 |
+|  |  | **Acres** | **8** | **0** | **14** |
+
+### Lot 107
+
+*(Coloured Pink on Plan No. 8.)*
+
+**Three Useful Cottages Brick Built and Tiled** having good frontages to the Main Road near Dale Colliery, WITH THE **OUTBUILDINGS AND GARDENS ADJOINING, Containing 1 rood and 14 perches or thereabouts,** and now in the occupation of Mrs. Elizabeth Stevens and Mr. James Brighouse respectively, on monthly tenancies and of Mr. Caleb Allen Clowes on yearly tenancy at apportioned annual rents amounting to £10 10s. 0d.
+
+| No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 255 | Cottage and Garden | Elizabeth Stevens | 0 | 0 | 12 |
+| Part 255 | Ditto | Caleb Allen Clowes | 0 | 0 | 8 |
+| 256 | Garden | Ditto | 0 | 0 | 12 |
+| 257 | Ditto | James Brighouse | 0 | 0 | 14 |
+|  |  | *Total* | *0* | *1* | *6* |
+| 251 | Cottage and Garden | Ditto | 0 | 0 | 8 |
+|  |  | **Acres** | **0** | **1** | **14** |
+
+### Lot 108
+
+*(Coloured Dark Blue on Plan No. 8.)*
+
+**A BLOCK OF THREE BRICK BUILT AND TILED COTTAGES with Outbuildings and Gardens adjoining,** SITUATE NEAR DALE COLLIERY, **Containing 2 roods, and 26 perches,** and now in the occupation of Messrs. Thomas Hitchman, John James Edwards and Albert Brighouse respectively on monthly tenancies at apportioned annual rents amounting to £21 4s. 0d.
+
+| No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 344 | Cottage and Garden | Thomas Hitchman | 0 | 0 | 16 |
+| Part 344 | Ditto | John James Edwards | 0 | 0 | 13 |
+| Part 344 | Ditto | Albert Brighouse | 0 | 0 | 2 |
+| 253 | Garden | Ditto | 0 | 1 | 0 |
+| 254 | Ditto | Thomas Hitchman | 0 | 0 | 35 |
+|  |  | **Acres** | **0** | **2** | **26** |
+
+### Lot 109
+
+*(Edged Red on Plan No. 8.)*
+
+**A COMPACT SMALL FARM,** KNOWN AS THE "BASSETT FARM" with **Well Built Farm House and Convenient Buildings, Containing 58 acres, 1 rood, and 19 perches, or thereabouts,** and now in the occupation of the Executors of the late Mr. John Cliffe on yearly tenancy at an annual rent of £60.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 318 | Farmhouse, Buildings, Garden, Orchard and Road |  | 1 | 2 | 23 |
+| 341 | Road |  | 0 | 0 | 32 |
+| 321 | Cundy Field | Grass | 1 | 1 | 10 |
+| 323 | Ditto | Ditto | 7 | 0 | 20 |
+| 322 | Willow Bed |  | 0 | 0 | 9 |
+| 317 | House Close | Grass | 4 | 1 | 4 |
+| 319 | Home Close | Ditto | 5 | 0 | 11 |
+| 306 | Near Bassett Close | Arable | 2 | 0 | 34 |
+| 307 | Bank and Waste |  | 10 | 3 | 38 |
+| 308 | Cowshed Close | Arable | 7 | 2 | 3 |
+| 316 | Square Close | Ditto | 3 | 3 | 18 |
+| 315 | Row Field | Grass | 4 | 1 | 9 |
+| 315a | Railway in ditto |  | 0 | 1 | 12 |
+| 309 | Near Wood Nook | Grass | 7 | 3 | 7 |
+| 310a | Spoil Bank, &c. |  | 1 | 2 | 29 |
+|  |  | **Acres** | **58** | **1** | **19** |
+
+This Lot will be sold (1) with the benefit of a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed over Lot 69 to and from the Road from Dale to Stanton, and (2) subject to a right of way for all proper and accustomed purposes as at present enjoyed to and from Lots 110 and 110a.
+
+Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the annual acreage rent (which is paid to the tenant) therein mentioned.
+
+### Lot 110
+
+*(Edged Dark Green on Plan No. 8.)*
+
+**AN EXCELLENT FARM, with Delightful Old Fashioned Thatched Farm House very good Buildings, Orchards and Gardens, Containing 116 acres, 2 roods, and 20 perches, and forming in the whole a very convenient Dairy Farm** as now in the occupation of Mr. John Edward Soresby on yearly tenancy at the apportioned annual rent of £110.
+
+Also part of the Orchard (No. Part 144) containing 1 acre 1 rood 26 perches or thereabouts, now in the occupation of Mr. John Williams as yearly tenant, at the apportioned annual rent of £2.
+
+Also No. Part 261b containing 1 acre 3 roods 9 perches or thereabouts, and in the occupation of the Stanton Ironworks Co., Limited, at the annual rent of £4 10s. 4d. under the provisions of the Mineral Lease.
+
+Also No. 300, containing 1 rood and 1 perch, is in the occupation of Mr. Robert Sisson as yearly tenant, at the apportioned annual rent of 5s. 0d.
+
+Also No. 252 (Garden containing 27 perches) is in the occupation of Mr. James Brighouse on a monthly tenancy at the apportioned annual rent of 8s. 0d.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *JOHN EDWARD SORESBY, Tenant.* |  |  |  |  |
+| Part 179 | Farmhouse, Garden, Farm Buildings & Stackyard |  | 0 | 3 | 37 |
+| 180 | Garden |  | 0 | 0 | 27 |
+| 182 | Rase Croft and Hovel | Grass | 4 | 0 | 23 |
+| 145 | Hills | Arable | 6 | 1 | 32 |
+| 264 | Far Cow Pasture or Bottom 3 poles | Grass | 10 | 1 | 34 |
+| 263 | Road to Coal Pit |  | 0 | 1 | 22 |
+| 258 | Rush Nook Piece | Grass | 5 | 0 | 32 |
+| Part 261b | Part of Coal Pit Bank, &c. |  | 1 | 3 | 6 |
+| 260 | Upper Intake | Arable | 2 | 3 | 28 |
+| 259 | Nether Intake | Ditto | 3 | 0 | 27 |
+| 296 | First Hallam Park | Grass | 7 | 0 | 31 |
+| 297 | Far Hallam Park | Arable | 7 | 1 | 11 |
+| 295 | Ley Close | Grass | 10 | 1 | 2 |
+| 301 | Near Wood | Arable | 7 | 1 | 35 |
+| 300a | Part of Coal Tip and Siding |  | 0 | 1 | 24 |
+| 300b | Ditto |  | 0 | 1 | 37 |
+| 299 | Top Stouple Meadow | Arable | 8 | 2 | 10 |
+| 298 | Ditto | Ditto | 7 | 2 | 17 |
+| 320 | Cundy Field | Grass | 8 | 1 | 32 |
+| 343 | Nether Common | Ditto | 9 | 2 | 22 |
+| 347 | Far Common | Arable | 6 | 1 | 20 |
+| 345 | Fisher's Hill | Ditto | 7 | 0 | 31 |
+|  |  | *Total* | *116* | *2* | *20* |
+|  | *JOHN WILLIAMS, Tenant.* |  |  |  |  |
+| Part 144 | Orchard |  | 1 | 1 | 26 |
+|  | *THE STANTON IRONWORKS Co., Ltd., Tenants.* |  |  |  |  |
+| Part 261b | Part of Coal Pit Bank, &c. |  | 1 | 3 | 9 |
+|  | *ROBERT SISSON, Tenant.* |  |  |  |  |
+| 300 | Part of Coal Tip and Siding |  | 0 | 1 | 1 |
+|  | *JAMES BRIGHOUSE, Tenant.* |  |  |  |  |
+| 252 | Garden |  | 0 | 0 | 27 |
+|  |  | **Acres** | **120** | **1** | **3** |
+
+The Manor or Lordship or reputed Manor or Lordship of Dale (with the rights members and appurtenances thereof, except the advowson of the living of Stanton-cum-Dale) in the County of Derby, will be included in this Lot, and the Lot will be sold (*a*) subject to a right of way for all proper and accustomed purposes as at present enjoyed to and from Lot 110a, and (*b*) with the benefit of a similar right of way over Lot 109 to and from the road from Dale to Stanton.
+
+Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease, at the annual acreage rent (which is paid to the Tenant) therein mentioned.
+
+Land Tax paid by Vendor £3 18s. 10d.
+
+### Lot 110a
+
+*(Coloured Yellow and numbered 342 on Plan No. 8.)*
+
+**ALLOTMENT GARDENS Containing 5 acres and 27 perches, or thereabouts** and let to various tenants on the Estate, partly on monthly tenancies and partly on yearly tenancies, at total apportioned annual rents of £8 5s. 0d.
+
+This Lot will be sold with the benefit of a right of way for all proper and accustomed purposes as at present enjoyed over Lots 69, 109 and 110.
+
+### Lot 111
+
+*(Coloured Purple and numbered 266 on Plan No. 8.)*
+
+**A Brick Built and Tiled Detached Cottage With GARDEN adjoining** situate in the Village of Dale, with good frontage to the road between the School and the "Carpenter's Arms" Inn **Containing 12 perches or thereabouts,** and in the occupation of Mr. John Wm. Bloor on a monthly tenancy at the apportioned annual rent of £6.
+
+### Lot 112
+
+*(Coloured Light Blue on Plan No. 8.)*
+
+**A Well-built and Convenient Old-established Fully-licensed and well-accustomed Inn (with Six Days' License)** KNOWN AS **"The Carpenter's Arms" With the Yard, Buildings, Grass Croft, and Garden** situate in the Village of Dale, **The whole containing 1 acre and 9 perches,** and having every facility for catering for the numerous visitors to the Dale Abbey Ruins and the Hermit's Cave. Now and for many years in the occupation of Mr. Henry Fryer on a yearly tenancy at the apportioned annual rent of £19 1s. 0d.
+
+Included in this Lot is a very useful Close of Grass Land, containing 7 acres and 21 perches or thereabouts, in the occupation of Mr. John Edward Soresby on a yearly tenancy at the apportioned annual rent of £6 14s. 0d.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *HENRY FRYER, Tenant.* |  |  |  |  |
+| 268 | Inn Buildings, Yard and Garden |  | 0 | 0 | 27 |
+| 267 | Garden |  | 0 | 0 | 11 |
+| Part 265 | Near Cow Pasture | Grass | 0 | 3 | 11 |
+|  |  | *Total* | *1* | *0* | *9* |
+|  | *JOHN EDWARD SORESBY, Tenant.* |  |  |  |  |
+| Part 265 | Near Cow Pasture | Grass | 7 | 0 | 21 |
+|  |  | **Acres** | **8** | **0** | **30** |
+
+### Lot 113
+
+*(Edged Yellow on Plan No. 8.)*
+
+**"The ABBEY FARM" A Very Desirable Dairy Farm,** KNOWN AS ABOVE, WITH **Well-built Farmhouse, Yards, Excellent Farm Buildings, Garden and Orchard thereto,** IN THE VILLAGE OF DALE, **The whole containing 112 acres, 2 roods, 28 perches or thereabouts,** and now in the occupation of Mr. Robert Sisson on a yearly tenancy at the apportioned annual rent of £114 15s 0d.
+
+Also No. Pt. 291, containing an area of 22 perches or thereabouts, now in the occupation of Mr. Stephen Shephardson Smedley on a yearly tenancy at the apportioned annual rent of 5s.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 183a | Farmhouse with Garden and Orchard |  | 0 | 3 | 26 |
+| 183 | Farm Buildings and Stackyard |  | 0 | 2 | 30 |
+| Part 188 | Abbey Orchard | Grass | 7 | 1 | 11 |
+| Part 269 | Occupation Road |  | 1 | 0 | 32 |
+| 272 | Little Jenkinson Close | Grass | 1 | 2 | 14 |
+| 275 | Large Jenkinson Close | Ditto | 2 | 2 | 8 |
+| 276 | Strocket Meadow | Ditto | 7 | 2 | 22 |
+| 283 | Upper Two Cotes | Ditto | 3 | 1 | 29 |
+| 284 | Ditto | Arable | 2 | 2 | 3 |
+| 285 | Ditto | Grass | 5 | 2 | 14 |
+| 286 | Upper Oxen Hays | Ditto | 5 | 1 | 33 |
+| 287 | First Oxen Hays | Ditto | 7 | 0 | 20 |
+| 288 | Far ditto | Ditto | 5 | 0 | 26 |
+| 289 | Upper ditto | Ditto | 5 | 0 | 10 |
+| 292 | Acre | Ditto | 1 | 1 | 16 |
+| 262 | Coal Pit Leys | Arable | 4 | 3 | 0 |
+| 261a | Part of Coal Pit, &c. (Dale Colliery) |  | 3 | 0 | 18 |
+| 293 | Upper Hallam Park | Grass | 8 | 1 | 9 |
+| 294 | Bottom ditto | Arable | 6 | 1 | 23 |
+| 302 | Ley Close | Grass | 7 | 1 | 13 |
+| 303 | Near Wood | Ditto | 5 | 1 | 17 |
+| 304 | Far Wood | Ditto | 9 | 0 | 26 |
+| 305 | Bottom Wood | Ditto | 10 | 2 | 28 |
+|  |  | *Total* | *112* | *2* | *28* |
+| Part 291 | Part Nether Coal Pit Close | Grass | 0 | 0 | 22 |
+|  |  | **Acres** | **112** | **3** | **10** |
+
+No. Part 188 will be sold subject to a right of way for all proper and accustomed purposes as at present enjoyed to and from Dale Abbey ruins.
+
+Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease.
+
+This Lot will be sold subject to and with the benefit of an Agreement as to water pipes, dated 2nd July, 1906, and made between the then Earl Stanhope of the one part, and Francis Alexander Newdigate Newdegate, Esquire, of the other part.
+
+### Lot 114
+
+*(Egded [sic] Red on Plan No. 8.)*
+
+**Two Closes of Excellent Grass Land** abutting on the road between Ilkeston and Derby, valuable for accommodation and building purposes, **Containing 5 acres, 3 roods, 1 perch, or thereabouts,** and now in the occupation of Mr. Stephen Shephardson Smedley on a yearly tenancy at the apportioned annual rent of £8.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 290 | Upper Coal Pit Close | Grass | 2 | 2 | 10 |
+| Part 291 | Nether ditto | Grass | 3 | 0 | 31 |
+|  |  | **Acres** | **5** | **3** | **1** |
+
+### Lot 115
+
+*(Coloured Red on Plan No. 8.)*
+
+**A Very Desirable Pair of Brick and Tiled Cottages with Outbuildings and Excellent Gardens** attached thereto, situate in the Village of Dale, **Containing 1 rood, 16 perches, or thereabouts,** and now in the occupation of Messrs. Joseph Wheatley and Reuben Stevens on monthly tenancies at apportioned annual rents of £6 10s. and £6 10s. respectively.
+
+| No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| 270 | Cottage and Garden | Joseph Wheatley | 0 | 0 | 31 |
+| 271 | Ditto | Reuben Stevens | 0 | 0 | 25 |
+|  |  | **Acres** | **0** | **1** | **16** |
+
+### Lot 116
+
+*(Coloured Dark Blue on Plan No. 8.)*
+
+**AN ATTRACTIVE SMALL HOLDING** consisting of **A GOOD DWELLING-HOUSE AND OUTBUILDINGS, WITH GARDEN AND ORCHARD,** situate opposite Arbour Hill, in Dale Village, **Containing 3 roods, 19 perches,** as now in the occupation of Mr. Joseph James Smedley on a yearly tenancy at the apportioned annual rent of £8 12s. 0d.
+
+ALSO **Two Closes of Good Grass Land Containing 4 acres, 1 rood, 26 perches,** and in the occupation of Mrs. Martha Wheatley on a yearly tenancy at the apportioned annual rent of £6 5s. 0d.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 273 | Cottage Garden and Orchard (Joseph James Smedley, Tenant) |  | 0 | 3 | 19 |
+| 274 | Nether Pingle (Martha Wheatley, Tenant) | Grass | 2 | 0 | 21 |
+| 277 | Ditto (ditto ditto) | Grass | 2 | 1 | 5 |
+|  |  | **Acres** | **5** | **1** | **5** |
+
+Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease.
+
+### Lot 117
+
+*(Coloured Pink on Plan No. 8.)*
+
+**Two Closes of Excellent Grass Land** situate opposite Arbour Hill, Dale Abbey, **Containing 4 acres and 1 perch or thereabouts,** and now in the occupation of Mr. Henry Fryer on a yearly tenancy at the apportioned annual rent of £13.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 278 | Middle Pingle | Grass | 1 | 3 | 19 |
+| 279 | Ditto | Ditto | 2 | 0 | 22 |
+|  |  | **Acres** | **4** | **0** | **1** |
+
+### Lot 118
+
+*(Coloured Orange on Plan No. 8.)*
+
+ANOTHER **Attractive Small Holding** CONSISTING OF **A Comfortable Dwelling-house with Outbuildings, Garden, Orchard, and a Close of Choice Grass Land** situate at the Hagg Gate, Dale Abbey, on the main Road from Derby to Ilkeston, **Containing 5 acres and 39 perches,** and now in the occupation of Messrs. John Fletcher (monthly tenancy), and Thomas Jaques (yearly tenancy), at apportioned annual rents of £7 12s. 0d. and £7 respectively.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 281 | Cottage & Garden (John Fletcher, Tenant) |  | 0 | 0 | 21 |
+| 280 | Garden & Orchard (ditto) |  | 0 | 2 | 31 |
+|  |  | *Total* | *0* | *3* | *12* |
+| 282 | Upper Pingle (Thomas Jaques, Tenant) | Grass | 4 | 1 | 27 |
+|  |  | **Acres** | **5** | **0** | **39** |
+
+### Lot 119
+
+*(Edged Dark Blue on Plan No. 9.)*
+
+**The Old-established and Fully-licensed Inn known as "The Stanhope Arms"** (WITH SIX DAYS' LICENSE.) situate at the "Flourish," Dale Abbey, on the main road between Derby and Ilkeston, WITH THE **Farm Buildings, Yard, Garden and Orchard, and a very Useful mixed Farm The whole containing 43 acres, 0 roods and 19 perches, or thereabouts,** and (except Part No. 96) now and for many years in the occupation of Mr. Robert Shelton on a yearly tenancy at the annual rent of £63. Part No. 96 is in the occupation of Mr. Edward Smith on a yearly tenancy at the apportioned annual rent of Five Shillings.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 120 | "Stanhope Arms" Inn, Farm Buildings, Yard, Garden and Orchard |  | 0 | 3 | 8 |
+| 119 | Spring Close | Grass | 4 | 2 | 8 |
+| 118 | Orchard |  | 0 | 0 | 26 |
+| 117 | Domans Close | Arable | 6 | 1 | 27 |
+| 98 | Near Hunger Hill | Grass | 4 | 1 | 35 |
+| 97 | Little Close | Arable | 2 | 3 | 0 |
+| 96a | Part of Occupation Road | Grass | 0 | 1 | 24 |
+| Part 96 | Ditto |  | 0 | 0 | 33 |
+| 95 | Nook and Pit Close | Grass | 6 | 3 | 5 |
+| 94 | White Moor | Ditto | 5 | 3 | 22 |
+| 89 | Ditto | Arable | 5 | 1 | 30 |
+| 88 | Meadow | Ditto | 5 | 1 | 1 |
+|  |  | **Acres** | **43** | **0** | **19** |
+
+This Lot will be sold subject to a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed, past the Inn from and to Lot 122 to and from the Road from Derby to Ilkeston.
+
+### Lot 120
+
+*(Coloured Dark Green on Plan No. 9.)*
+
+**Another Very Desirable Small Holding** CONSISTING OF **Farm Buildings and Five Closes of Good Grass Land** with a long frontage to the Derby Road, situate at "The Flourish," Dale Abbey, **Containing 14 acres, 2 roods, 36 perches,** as now in the occupation of Mr. Robert Frederick Brown (or his undertenant) on a yearly tenancy at the annual rent of £17 15s. 0d.
+
+ALSO **The Substantial Pair of Dwelling-houses with Outbuildings and Gardens** ADJOINING, **Containing 1 rood, 23 perches, or thereabouts,** and let on lease for a term of 99 years expiring on the 25th March, 1985, at a Ground Rent of £1 per annum.
+
+The two Dwelling-houses and Garden are in the occupation of Mr. Edward Keeling and Mrs. Elizabeth Fancourt, and the gross annual assessment to Poor Rate is £20 10s. 0d.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 121 | Home Close with Farm Buildings | Grass | 2 | 1 | 29 |
+| 93 | Middle Close | Ditto | 3 | 1 | 39 |
+| 92 | Nether Close | Ditto | 2 | 3 | 17 |
+| 91 | Ditto | Ditto | 2 | 3 | 10 |
+| 90 | White Moor | Ditto | 3 | 0 | 21 |
+|  |  | *Total* | *14* | *2* | *36* |
+| 122 | Two Dwelling-houses and Gardens |  | 0 | 1 | 23 |
+|  |  | **Acres** | **15** | **0** | **19** |
+
+### Lot 121
+
+*(Coloured Purple on Plan No. 9.)*
+
+**Two Valuable Enclosures of Accommodation Land suitable for Building purposes** situate opposite to the Hagg Gate, Dale Abbey, with a frontage to the Derby and Ilkeston Road, **Containing 2 acres, 2 roods, and 26 perches,** and now in the occupation of Mr. Joseph James Smedley on a yearly tenancy at the apportioned annual rent of £5.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 80 | First Hagg Nook | Grass | 0 | 3 | 30 |
+| 81 | Second ditto | Ditto | 1 | 2 | 36 |
+|  |  | **Acres** | **2** | **2** | **26** |
+
+### Lot 122
+
+*(Edged Yellow on Plan No. 9.)*
+
+**A VERY USEFUL FARM Known as "THE HOLLIES,"** AT DALE ABBEY, adjoining Lot 119, situate on the Western boundary of the Estate, and overlooking the Locko Estate, **Containing 84 acres, 2 roods and 21 perches, or thereabouts,** AND COMPRISING **A Capital Dwelling-house with ample Buildings** for the requirements of the farm, and a **Cottage and Garden called "Cuckoo House"** on the outskirts of the Farm.
+
+The Farm is in the occupation of Mr. Edward Smith on a yearly tenancy at the apportioned annual rent of £84 15s. and the Cottage is in the occupation of Mr. Benjamin Causer on a monthly tenancy at the rent of 2s. per week
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 115 | Farmhouse, Garden, Farm Buildings and Stackyard |  | 0 | 2 | 11 |
+| 116 | Paddock | Grass | 0 | 2 | 14 |
+| 114 | Garden |  | 0 | 1 | 16 |
+| 113 | Spring Close | Grass | 6 | 3 | 9 |
+| 99 | Far Hunger Hill | Ditto | 5 | 0 | 9 |
+| 100 | Brown Close | Ditto | 4 | 2 | 13 |
+| Part 96 | Part of Occupation Road |  | 0 | 0 | 29 |
+| 87, 86 | Further Close and Rapper Close (Now in one) | Arable | 11 | 2 | 24 |
+| 101 | Middle Close | Grass | 3 | 3 | 30 |
+| 102 | Square Close | Ditto | 5 | 1 | 4 |
+| 103 | Vallans | Ditto | 4 | 1 | 19 |
+| 104 | Cuckoo Close | Arable | 4 | 2 | 9 |
+| 105 | Long Close | Ditto | 5 | 0 | 19 |
+| 106 | Wood Close or Barn Croft | Grass | 6 | 1 | 3 |
+| 107 | Cuckoo House and Garden |  | 0 | 1 | 32 |
+| 108 | Far Meadow | Grass | 2 | 3 | 6 |
+| 109 | Barn Close and Road | Ditto | 9 | 3 | 24 |
+| 110 | Plantation Close | Arable | 5 | 1 | 31 |
+| 111 | Spring Close | Ditto | 3 | 3 | 4 |
+| 112 | Sheep Close | Grass | 3 | 3 | 35 |
+|  |  | **Acres** | **84** | **2** | **21** |
+
+*[The areas listed add up to 85 acres, 2 roods and 21 perches, one acre more than the printed total.]*
+
+This Lot will be sold with the benefit of a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed over Lot 119, past the "Stanhope Arms" Inn to and from the Road from Derby to Ilkeston.
+
+### Lot 123
+
+*(Edged Red on Plan No. 9.)*
+
+**A Very Desirable Dairy Farm,** KNOWN AS "THE NETHER HAGG FARM" DALE ABBEY, running up to the North-west corner of the Estate, and within half-a-mile of the West Hallam Station on the Great Northern Railway, **Containing 115 acres, 2 roods, and 1 perch or thereabouts** AND COMPRISING **SUBSTANTIAL FARMHOUSE with Excellent Buildings, Garden, and Orchard,** as now in the occupation (except Nos. 15 and Part 79) of Mr. John Faulkner on a yearly tenancy at the annual rent of £112.
+
+Nos. 15 and Part 79, containing 3 acres 1 rood and 25 perches, are in the occupation of Mr. Joseph Beeston on a yearly tenancy at the apportioned annual rent of £4.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *JOHN FAULKNER, Tenant.* |  |  |  |  |
+| 11 | Farm House Garden, Stackyard and Buildings |  | 1 | 1 | 14 |
+| 85 | Leys | Grass | 12 | 0 | 11 |
+| 10 | Bakers Meadow | Ditto | 2 | 3 | 18 |
+| 13 | Home Field and Shed | Grass | 1 | 2 | 10 |
+| 12 | Orchard |  | 0 | 3 | 31 |
+| 14 | Farmer Croft | Grass | 5 | 3 | 20 |
+| 9 | Wood Close | Ditto | 5 | 1 | 30 |
+| 8 | Ley Close | Ditto | 6 | 1 | 13 |
+| 7 | Near Cow Pasture | Ditto | 5 | 2 | 8 |
+| 6 | Far ditto | Ditto | 4 | 3 | 36 |
+| 5 | Calf Close | Ditto | 5 | 3 | 14 |
+| 4 | Spring Close | Ditto | 7 | 2 | 12 |
+| 3 | Carr | Ditto | 7 | 3 | 2 |
+| 2 | Willow Bed |  | 0 | 2 | 2 |
+| 1 | Ox Close | Arable | 12 | 0 | 26 |
+| 20 | Private Road |  | 1 | 1 | 11 |
+| 25 | Middle Hagg | Grass | 5 | 3 | 16 |
+| 26 | Nether Hill Close | Arable | 7 | 2 | 18 |
+| 24 | Upper ditto | Ditto | 11 | 3 | 2 |
+| 23 | Bunting Close | Ditto | 4 | 3 | 2 |
+|  |  | *Total* | *112* | *0* | *16* |
+|  | *JOSEPH BEESTON, Tenant.* |  |  |  |  |
+| Part 79 | Part Occupation Road |  | 1 | 0 | 23 |
+| 15 | Little Farmer Croft | Grass | 2 | 1 | 2 |
+|  |  | *Total* | *3* | *1* | *25* |
+|  |  | **Acres** | **115** | **2** | **1** |
+
+This Lot will be sold (1) with the benefit of rights of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed over Lots 124 and 137, to and from the Road from Derby to Ilkeston, and the Road to West Hallam Station, and (2) subject to a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed to and from Lot 124 from and to the Road to West Hallam Station.
+
+### Lot 123a
+
+*(Coloured Red on Plan No. 10.)*
+
+**A Piece of the Ladywood or Kilburn Seam of Coal** LYING UNDER PART OF LOT 123 **and containing an area of 26 acres, 0 roods, 31 perches, or thereabouts.**
+
+This Coal with all rights and liberties held therewith, was surrendered to the Vendor by the above mentioned Agreement of the 22nd March, 1911, and is shewn on a separate Plan.
+
+### Lot 124
+
+*(Edged Orange on Plan No. 9.)*
+
+**A Conveniently Situated & Attractive Dairy Farm KNOWN AS "THE UPPER HAGG FARM"** adjoining Lot 123, with a frontage to the Derby and Ilkeston Road, and within easy reach of West Hallam Station (G.N.R.) **containing 69 acres, 3 roods, 33 perches,** AND COMPRISING **A Well Built and Comfortable Farmhouse, WITH CAPITAL BUILDINGS, GARDEN AND ORCHARD** as now in the occupation of Mr. Joseph Beeston on a yearly tenancy at the apportioned annual rent of £90.
+
+**ALSO THE SAND PIT** in No. 78, included in the area of that field, as now let to Mr. Thomas Birch Brown on a yearly tenancy at the annual rent of £6.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 17 | Farmhouse, Garden, Orchard, Stackyard and Farm Buildings |  | 1 | 0 | 33 |
+| Part 79 | Private Road |  | 0 | 2 | 3 |
+| 82 | Great Hagg | Grass | 9 | 0 | 17 |
+| 83 | Little Hagg | Ditto | 6 | 2 | 36 |
+| 84 | Corn Close | Arable | 9 | 0 | 7 |
+| 16 | Private Road |  | 0 | 0 | 28 |
+| 21 | Nether Hill Fall | Grass | 5 | 1 | 21 |
+| 22 | Willow Meadow | Arable | 3 | 1 | 28 |
+| 19 | Upper Hill Fall | Grass | 4 | 2 | 27 |
+| 18 | Croft | Ditto | 2 | 0 | 13 |
+| 75 | Cow Close | Arable | 7 | 3 | 6 |
+| 76 | Riddings (and Old Quarry) | Ditto | 10 | 2 | 14 |
+| 77 | Brown Close | Grass | 3 | 0 | 17 |
+| 78 | Sand Pit Close (Including Sand Pit 1a. 3r. 1p.) | Arable | 6 | 0 | 23 |
+|  |  | **Acres** | **69** | **3** | **33** |
+
+This Lot will be sold (1) subject to a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed to and from Lot 123, from and to the Road from Derby to Ilkeston, and (2) with the benefit of a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed over Lots 123 and 137 to and from the road to West Hallam Station.
+
+### Lot 125
+
+*(Coloured Yellow on Plan No. 9.)*
+
+**A Very Attractive Small Holding** situate at the junction of Derby Road with the Cat and Fiddle Lane, Dale Abbey, and within a mile of West Hallam (G.N.R.) Station, COMPRISING **A FARMHOUSE with Very Good Buildings, Yard, Garden, Orchard, &c. The whole containing 25 acres and 5 perches.**
+
+The House, Garden and Orchard are in the occupation of Messrs. Joseph and William Wright, and are let to them on lease for their lives, and for the life of the survivor at the nominal rent of Two Shillings per annum.
+
+The remainder of the Holding is in the occupation of Mr. Stephen Shephardson Smedley as yearly tenant at the apportioned annual rent of £35 15s. 0d.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 70 | Farmhouse (J. & W. Wright, Tenants) |  | 0 | 0 | 4 |
+| 71 | Garden and Orchard Ditto |  | 0 | 0 | 23 |
+|  |  | *Total* | *0* | *0* | *27* |
+| Part 70 | Farm Buildings, Yard & Stackyard |  | 0 | 0 | 30 |
+| 69 | Home Field | Grass | 1 | 2 | 17 |
+| 56 | Far Car Close | Ditto | 5 | 1 | 35 |
+| 68 | Near ditto | Ditto | 3 | 1 | 24 |
+| 67 | Bottom ditto | Arable | 3 | 2 | 21 |
+| 73 | Clark's Riddings | Ditto | 2 | 2 | 33 |
+| 72 | Hill Close | Ditto | 2 | 3 | 1 |
+| 74 | Far Clarke's Close | Ditto | 5 | 0 | 17 |
+|  |  | **Acres** | **25** | **0** | **5** |
+
+### Lot 126
+
+*(Coloured Pink on Plan No. 9.)*
+
+**Another Very Desirable Small Holding Comprising Dwelling-house, Outbuildings, Garden, Orchard and Windmill** situate on the Hill at the junction of Derby Road with "Cat and Fiddle" Lane, Dale Abbey. **The whole containing 7 acres, 0 rood, and 13 perches,** and now in the occupation of Mr. Stephen Shephardson Smedley, on a yearly tenancy at the apportioned annual rent of £17
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 53 | House, Garden, Windmill, Grass Yard, Buildings and Road | Pt. Grass | 0 | 2 | 14 |
+| 52 | Top Windmill Hill | Pt. Grass | 4 | 1 | 0 |
+| 54 | Far Lacey Close | Arable | 2 | 0 | 39 |
+|  |  | **Acres** | **7** | **0** | **13** |
+
+The Purchaser of this Lot will have the right the *[sic]* use the Well in Lot 127 for all proper and accustomed purposes and as at present enjoyed.
+
+### Lot 126a
+
+*(Coloured Light Green and numbered 55 on Plan No. 9.)*
+
+**ALLOTMENT GARDENS** situate at the junction of Derby Road with Cat and Fiddle Lane, Dale Abbey, **Containing 2 acres, 1 rood, 21 perches or thereabouts,** and occupied by various tenants on the Estate, partly on monthly tenancies and partly on yearly tenancies, at total annual rents of £4 8s.
+
+### Lot 127
+
+*(Coloured Orange on Plan No. 9.)*
+
+**Two Closes of Choice Grass Land** with frontage to Cat and Fiddle Lane, Dale Abbey, TOGETHER WITH **The Well Built Dwelling-house opposite, Outbuildings, Garden, &c., The whole containing 3 acres, 1 rood, and 22 perches,** and now in the occupation of Mrs. Sarah Bacon on a yearly tenancy at the apportioned annual rent of £9.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 58 | Cottage Garden, Yard and Buildings |  | 0 | 0 | 29 |
+| 50 | First Stone Close | Grass | 1 | 1 | 4 |
+| 51 | Far Stone Close | Ditto | 1 | 3 | 29 |
+|  |  | **Acres** | **3** | **1** | **22** |
+
+This Lot will be sold subject to (1) the right of the purchaser of Lot 126 and his tenants to use the Well in this Lot for all proper and accustomed purposes and as at present enjoyed, and (2) as to No 58 to a right of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed from and to No. 64, 65 and 66 in Lot 129 to and from Cat and Fiddle Lane.
+
+### Lot 128
+
+*(Coloured Dark Blue and numbered 57 on Plan No. 9.)*
+
+**A Detached Cottage and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 29 perches or thereabouts,** and now in the occupation of Mr. Stephen Shephardson Smedley (or his under tenant) on a yearly tenancy at an apportioned annual rent of £3.
+
+### Lot 129
+
+*(Edged Dark Green on Plan No. 9.)*
+
+**A Very Attractive Small Holding** situate in Cat and Fiddle Lane, Dale Abbey, COMPRISING **A NEW FARMHOUSE With ample Outbuildings for the requirements of the Land Containing 38 acres and 26 perches or thereabouts,** and now in the occupation of Mrs. Rachel Love and Mr. George Love on a yearly tenancy at the apportioned annual rent of £63.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 42 | House, Farm Buildings, Yard, &c. |  | 0 | 2 | 30 |
+| 43 | First Porters Close | Grass | 3 | 3 | 10 |
+| 45 | Far Porters Close | Ditto | 3 | 1 | 5 |
+| 46 | Croft | Ditto | 3 | 0 | 27 |
+| 47 | Far Windmill Hill | Ditto | 5 | 0 | 30 |
+| 48 | Middle ditto | Arable | 3 | 0 | 39 |
+| 49 | Near ditto | Grass | 4 | 3 | 9 |
+| 64 | Riddings | Arable | 6 | 0 | 35 |
+| 65 | Near Car Close | Ditto | 3 | 2 | 30 |
+| 66 | Far ditto | Ditto | 4 | 0 | 7 |
+| Part 60 | Pond |  | 0 | 0 | 4 |
+|  |  | **Acres** | **38** | **0** | **26** |
+
+This Lot will be sold (1) with the benefit of a right of way for all proper and accustomed purposes as shewn on the Plan, and as at present enjoyed from and to Nos. 64, 65 and 66 over No. 58 in Lot 127 to and from Cat and Fiddle Lane, (2) subject to a right of way for all proper and accustomed purposes as at present enjoyed to and from Lot 134 from and to Cat and Fiddle Lane, and (3) subject to a right of way for all proper and accustomed purposes as shewn on the Plan, and as at present enjoyed to and from a portion of the Newdigate Estate.
+
+### Lot 130
+
+*(Coloured Purple on Plan No. 9.)*
+
+**A Valuable Piece of Building Land** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 3 roods, 5 perches,** of which 1 rood 9 perches or thereabouts are in the occupation of Mrs. Elizabeth Hunt on a monthly tenancy at the apportioned annual rent of 10/-, and the remaining 1 rood 36 perches are in the occupation of Mrs. Rachel Love and Mr. George Love on a yearly tenancy at the apportioned annual rent of £1.
+
+| No. on Plan No. 9 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 59 | Garden | 0 | 1 | 9 |
+| Part 60 | Part Orchard | 0 | 1 | 36 |
+|  | **Acres** | **0** | **3** | **5** |
+
+### Lot 131
+
+*(Coloured Red on Plan No. 9.)*
+
+A WELL BUILT **Cottage with Outbuildings and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 32 perches,** and in the occupation of Mrs. Mary Agnes Bacon on a monthly tenancy at the weekly rental of 2s. 6d.
+
+ALSO **Garden and part of Orchard** ADJOINING, **Containing 1 rood, 22 perches, or thereabouts,** in the occupation of Mrs. Rachel Love and Mr. George Love on a yearly tenancy at the apportioned annual rent of £1.
+
+| No. on Plan No. 9 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 62 | Cottage and Garden (Agnes Bacon, Tenant) | 0 | 0 | 7 |
+| 61 | Garden (Ditto) | 0 | 0 | 25 |
+|  | *Total* | *0* | *0* | *32* |
+| 63 | Garden (Rachel Love and G. Love, Tenants) | 0 | 0 | 30 |
+| Part 60 | Orchard (Ditto) | 0 | 0 | 32 |
+|  | *Total* | *0* | *1* | *22* |
+|  | **Acres** | **0** | **2** | **14** |
+
+### Lot 132
+
+*(Coloured Pink and numbered 40 and 41 on Plan No. 9.)*
+
+A Very Pleasantly Situated **Cottage with Outbuildings and Gardens,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 37 perches** and in the occupation of Mr. William Keeling on a monthly tenancy at the apportioned annual rent of £6 5s.
+
+### Lot 133
+
+*(Coloured Dark Blue and numbered 39 on Plan No. 9.)*
+
+Another Pleasantly Situated **Cottage with Outbuildings and Garden,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 34 perches,** and in the occupation of Mrs. Elizabeth Hunt on a monthly tenancy at the apportioned rent of 2s. 0d. per week.
+
+### Lot 134
+
+*(Coloured Orange on Plan No. 9.)*
+
+**A PAIR OF COTTAGES WITH OUTBUILDINGS, GARDENS AND ORCHARD Containing 2 roods, 29 perches,** Nos. Pt. 38 and 37 are in the occupation of Mr. Henry Bacon on monthly tenancy at the apportioned annual rent of £6, and Nos. Pt. 38 and 44 are let on lease to Mr. Robert Keeling and Hannah Keeling his wife for their lives and the life of the survivor of them at the annual rent of £5.
+
+| No. on Plan No. 9 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| Part 38 | Cottage and Garden | 0 | 0 | 10 |
+| 37 | Garden | 0 | 0 | 8 |
+| Part 38 | Cottage and Garden | 0 | 0 | 36 |
+| 44 | Garden | 0 | 1 | 15 |
+|  | **Acres** | **0** | **2** | **29** |
+
+This Lot will be sold with the benefit of a right of way for all proper and accustomed purposes as at present enjoyed over No. 43 in Lot 129 to and from Cat and Fiddle Lane.
+
+### Lot 135
+
+*(Coloured Yellow on Plan No. 9.)*
+
+**Two Pieces of Garden Ground** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 24 perches,** and now in the occupation of Mr. William Keeling and Mrs. Elizabeth Hunt on monthly tenancies at the apportioned annual rents of 3s. and 3s. respectively.
+
+| No. on Plan No. 9 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 35 | Garden | 0 | 0 | 12 |
+| 36 | Ditto | 0 | 0 | 12 |
+|  | **Acres** | **0** | **0** | **24** |
+
+### Lot 136
+
+*(Coloured Purple on Plan No. 9.)*
+
+**A GOOD COTTAGE AND GARDEN** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 1 rood and 38 perches,** and now in the occupation of Mr. William Purdy on a yearly tenancy.
+
+ALSO A **GARDEN** in the occupation of Mrs. Elizabeth Hunt as monthly tenant.
+
+Apportioned rents £4 10s. 0d. and 3s. 0d. per annum respectively.
+
+| No. on Plan No. 9 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| 34 | Cottage and Garden | Wm. Purdy | 0 | 0 | 39 |
+| 33 | Garden | Elizabeth Hunt | 0 | 0 | 15 |
+| 32 | Garden | Wm. Purdy | 0 | 0 | 24 |
+|  |  | **Acres** | **0** | **1** | **38** |
+
+### Lot 137
+
+*(Coloured Dark Green on Plan No. 9.)*
+
+**A Good Brick and Tiled Dwelling-house** TOGETHER WITH **Two Gardens and Two Closes of Rich Grass Land Containing 3 acres, 2 roods and 22 perches, or thereabouts,** at the bottom of Cat and Fiddle Lane, Dale Abbey, near Baldock Mill, less than half a mile from West Hallam Station, and divided into the following occupations:
+
+Mr. James Stevens (House and Garden, containing 1 rood and 30 perches) on a yearly tenancy at the weekly rent of 2s.
+
+Mr. William Keeling (Garden, containing 13 perches) on a monthly tenancy at the apportioned annual rent of 3s.
+
+Mr. William Purdy (Grass Land, containing 3 acres 0 roods 19 perches) on a yearly tenancy at the apportioned annual rent of £5 10s. 0d.
+
+| No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 30 | House and Garden (James Stevens, Tenant) |  | 0 | 1 | 8 |
+| 29 | Garden (Ditto) |  | 0 | 0 | 22 |
+|  |  | *Total* | *0* | *1* | *30* |
+| 31 | Garden (Wm. Keeling, Tenant) |  | 0 | 0 | 13 |
+|  | *WM. PURDY, Tenant.* |  |  |  |  |
+| 28 | Dirty Bottom | Grass | 1 | 2 | 4 |
+| 27 | Ditto | Ditto | 1 | 2 | 15 |
+|  |  | *Total* | *3* | *0* | *19* |
+|  |  | **Acres** | **3** | **2** | **22** |
+
+This Lot will be sold subject to rights of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed from and to Lots 123 and 124 to and from the Road to West Hallam Station.
+
+## Summary of Rental
+
+| | £ | s. | d. |
+|---|---|---|---|
+| Gross Rental of Estate | 4,481 | 17 | 10 |
+| Tithe Rent Charge paid by Lessees | 3 | 1 | 9 |
+| | *4,484* | *19* | *7* |
+| Total Tithe Rent Charge paid by Vendor for 1911 (£199 19s. 7d.), Land Tax (£53 7s. 3d.) and Rates (£4 8s. 11d.) paid by Vendor (£57 16s. 2d.) | 257 | 15 | 9 |
+| **Nett Rental** | **4,227** | **3** | **10** |
+
+## Conditions of Sale
+
+### Special Conditions
+
+**1.** These Special Conditions shall be deemed to incorporate the annexed Common Form Conditions of the Derby Law Society, and if there is any variance or inconsistency between the Special and Common Form Conditions, the Special Conditions shall prevail.
+
+**2.** The General Remarks and the Stipulations and Conditions contained in the Particulars shall have effect as if inserted in these Special Conditions.
+
+**3.** The property is offered subject to a reserve price.
+
+**4.** The Auctioneers are Messrs. Walker, Walton & Hanson, Exchange Walk, Nottingham.
+
+**5.** The Vendor's Solicitors are Messrs. Freeth, Rawson & Cartwright.
+
+**6.** Each Lot is sold subject to all tenancies, tenant-rights, chief quit, manorial and other rents, land tax, tithe commutations, rights of way, water, light and other easements affecting the same, and to any subsisting liability under enclosure award or otherwise to repair the fences or roads, and without any obligation on the part of the Vendor to define the same. The Vendor shall not be under any obligation to procure the apportionment of any land tax or tithe rent charge or to identify or distinguish the several parts of the property severally subject to the several sums payable for land tax, the total of which is stated in the General Remarks.
+
+**7.** The deposit shall be at the rate of £10 per cent. upon the purchase money, and if the property shall be sold as a whole the purchase shall be completed on the 11th day of November, 1912, or at the option of the Purchaser, and on payment by him of an additional deposit at the rate of £10 per cent. upon the purchase-money by or before the 30th day of September, 1912, on the 25th day of March, 1913, but if the property shall be sold in Lots the purchase shall be completed on the 11th day of November, 1912; in either case at the office of the Vendor's Solicitors, situate at No. 13 Low Pavement, Nottingham.
+
+**8.** The Vendor shall deliver or send by post to the Purchaser or his Solicitor an Abstract of his Title to the property.
+
+**9.** Objections to and requisitions on the Title shall be sent to the Vendor's Solicitors within 10 days from the delivery of the Abstract and all further objections and requisitions arising out of the replies to any former requisitions shall be sent within 5 days from the delivery of such replies to the Purchaser or his Solicitor.
+
+**10.** The draft assurance shall be sent to the Vendor's Solicitors 21 days and the engrossment thereof 7 days before the day named for completion. Upon receipt of the engrossment of the Conveyance to the Purchaser the Vendor will take the necessary proceedings for procuring it to be stamped with the appropriate stamp (where requisite) in respect of increment value duty; but if the conveyance shall not be so stamped by the day on which the Vendor shall (except for the absence of such stamp) be entitled to require the purchase to be completed, the purchase shall nevertheless be completed without waiting for the conveyance to be so stamped, and the purchaser shall allow the conveyance to remain with the Vendor until it shall have been so stamped.
+
+**11.** The Title shall commence AS TO the greater part of the property with an Indenture dated the 1st March, 1869, being a settlement of the Stanhope Estates made previously to the marriage of the late Earl Stanhope, by virtue of which and of a Disentailing Assurance dated the 30th day of April, 1912, the Vendor has become and is now tenant in fee simple in possession. AS TO further part with an Indenture dated the 26th February, 1877, being a conveyance on a sale AS TO further part with an indenture dated the 4th December, 1878, being a Conveyance on a sale AS TO further part with an Indenture dated the 22nd February, 1892, being a Conveyance on a sale and AS TO further part with an Indenture dated the 15th September, 1902, being a Conveyance on a sale. The properties comprised in the said Indentures of the 4th December, 1878 and 22nd February, 1892 were conveyed to the uses of the said settlement and the purchaser shall not make any requisition or objection in respect of the title to such properties prior to the dates of such conveyances thereof or require such prior title to be deduced.
+
+**12.** Each purchaser shall assume that the property now offered for sale formed part of the hereditaments which were comprised in or which became subject to the uses of the said Settlement and shall not be entitled to call for any information whatever as to any prior limitations and incumbrances or to make any objection or requisition in reference thereto or as to whether the property has been released from or has ceased to be subject to such prior incumbrances or any of them respectively. In particular each purchaser shall assume that an annuity of £30 to one Elizabeth Tilling mentioned in the said Settlement has so ceased and that all duty (if any) payable on the cesser thereof has been paid.
+
+Each Purchaser shall assume, without requiring any evidence of the fact, that a power to raise a sum of £5,000 which by the said Settlement was reserved to the late Earl Stanhope and his father and to the late Earl as the survivor of them, was never exercised.
+
+Under the said settlement a jointure rent charge issuing out of the property comprised therein was limited to the widow of the late Earl Stanhope, such jointure rent charge being also secured by a term limited to Trustees for that purpose. By an Indenture dated the 1st day of May, 1912, the said widow of the late Earl Stanhope released the property now offered for sale from the said jointure rent charge, but the Trustees of the term were not parties to the said Indenture for the purpose of releasing or surrendering the term for securing the said rent charge. Notwithstanding the Trustees not being parties to such release and not having expressly released or surrendered the said term each Purchaser shall assume that the said term, so far as the property now offered for sale is concerned, has become a satisfied term and has ceased and become extinguished, and that the Trustees of such term have no charge whatever in reference to the same which can affect the property.
+
+Where the purchase-money shall not exceed £250 the Vendor shall have the option instead of delivering a full Abstract of Title in the ordinary way of delivering an abridged Abstract of the said Settlement and of the subsequent Deeds (if any) so far as is necessary to shew the Vendor's right or title to convey.
+
+No purchaser, except the Purchaser of Lot 20, shall be entitled to an Abstract or copy of the Mineral Lease or of any of the documents by which the same was varied.
+
+**13.** The Vendor shall not be required to show the boundaries, extent, nature or constituants *[sic]* of the Manors or to give any evidence or information in relation thereto or to the customs thereof other than may appear from such Muniments as are in the Vendor's possession which may be inspected at the Office of the Vendor's Solicitors on any day during business hours, and no objection shall be taken on account of any such Muniments being lost, missing, illegible or defective.
+
+**14.** Such of the Lots as are within the said Manors or either of them will be sold subject to all manorial rights except such as are expressly included in the sale.
+
+**15.** The Vendor will discharge all claims for duty (if any) which may become payable on the death of Evelyn Henrietta Countess Stanhope in respect of the rent charge mentioned in Special Condition No. 12 and the Purchaser shall accept this provision and shall not make any requisition or objection grounded upon the liability (if any) of the property now offered for sale to such duty or require the Vendor to execute or sign any covenant or agreement in this respect.
+
+**16.** Every purchaser shall be satisfied with such roads and rights of way to the property as at present exist without requiring any evidence of the grant or right of user thereof.
+
+**17.** No requisition or objection shall be made on account of any strips of land included in the sale which may have been enclosed from the road or the roadside waste. No title to such strips shall be required and the Vendor sells only such interest (if any) as he has therein.
+
+**18.** No objection or requisition shall be made as to the right of the Vendor or his immediate predecessor in title to grant any of the Leases of the property nor as to any surrender or other dealing with the property mentioned in any lease, and no abstract shall be required of any such surrender or other instrument referred to in such leases.
+
+**19.** The counterpart leases with the conveyances, Agreements, Act of Parliament and other documents mentioned in the Particulars or these Conditions or duplicates or copies thereof respectively are deposited with the Vendor's Solicitors and may be inspected at their Offices on any day during business hours and will also be produced at the sale, and each Purchaser, whether he inspects or examines the same or not, shall be deemed to have bought with full notice and knowledge of the contents thereof and of all covenants, conditions and provisions therein contained.
+
+**20.** Every Lot will be sold subject to and with the benefit of the subsisting Lease or Leases thereof (if any). The Conveyance to the Purchaser of each of such Lots shall contain a declaration to the effect that the term created by the Lease or Leases thereof shall not be merged or extinguished in the reversion expectant on the expiration or determination thereof, and the Purchaser shall enter into a covenant (to run with the land) with the Vendor that the Purchaser will during the residue of the term perform and observe all the covenants by the Lessee and conditions contained in the Lease so far as the same are for the protection or benefit of any other hereditaments now belonging to the Vendor, or of the owner or occupier for the time being of such other hereditaments.
+
+**21.** Where any buildings on the property are insured against fire by the Vendor the Purchaser shall pay to the Vendor a proportionate part as from the date of the sale of the Premium on any subsisting Policy of Fire Insurance, and shall be entitled so far as the Policy or consent by the Insurance Company permits to the benefit of such Insurance as from the date of the sale, but the Vendor shall not be bound to keep on foot any such Insurance nor to give to the Purchaser notice of any premium being or becoming due. The Vendor will, if required by the Purchaser, consent to the name of the Purchaser being endorsed on the Policy, or entered in the Books of any Insurance Company with whom the property may be insured as being interested therein. But if the Contract for Sale is rescinded the Vendor may in the name and on behalf of the Purchaser or otherwise require any such endorsement or entry to be struck out or withdrawn.
+
+**22.** In the principal documents of title detailed descriptions of the property are not given, and in many cases the property is described by reference to the names of former tenants and to the areas of their holdings, whilst in other cases no description at all is given. The Vendor's Land Agent to the best of his knowledge and information will point out the parcels which are comprised in the various descriptions, and purchasers shall be satisfied therewith, but where parcels cannot be identified at all, it shall be assumed that these latter parcels passed under the general descriptions mentioned or referred to in the documents of title, and no requisition or objection shall be made on that account.
+
+**23.** The property is believed and shall be taken to be correctly described as to quantity, buildings, accommodation, easements and otherwise, and no compensation shall be given or allowed on either side in the event of any error, omission, misstatement or misdescription whatever being found in the Plans, Particulars or Conditions, nor shall the sale be annulled.
+
+**24.** The several Lots are sold subject to all existing tenancies and to the rights and claims of Tenants by agreement, statute, custom or otherwise.
+
+**25.** Each conveyance shall expressly exclude the purchaser and the persons deriving title under him from any right of light or air or otherwise which might prejudice the free use of any adjoining or neighbouring property of the Vendor for building or other purposes and shall express that any enjoyment of such right had by the purchaser shall be deemed to be had by consent of the Vendor revocable in writing.
+
+**26.** AS TO LOT 10. A small portion of this Lot, containing 14 perches, was conveyed by the above-mentioned Indenture of the 15th September, 1902, to the Late Earl Stanhope, and he by his Will gave all the residue of his real and personal Estate to the Vendor absolutely. The purchaser shall assume that such portion passed under the said residuary gift and that the Vendor is possessed thereof, and has power to convey in fee simple in possession free from incumbrances.
+
+**27.** AS TO LOTS 11, 12 and 13. These Lots will be offered in one Lot and there will be included the Vendor's interest in (1) the minerals lying under or (as the case may be) lying below a depth of twenty yards under land sold by the Vendor and his predecessors in title to the Midland Railway Company for the purposes and as part of their main line to the North, and (2) subject to the Mineral Lease as varied as above mentioned and except as mentioned in the description of Lot 20 the minerals lying under lands containing an area of 35 acres 3 roods 16 perches or thereabouts sold by the Vendor to The Stanton Ironworks Company, Limited and marked on Plan No. 1 "The Stanton Ironworks Company, Limited." The Vendor shall not be required to deduce or shew any title to the above mentioned minerals or to give any particulars thereof or any information relating thereto, and he only sells such interest (if any) as he has therein.
+
+**28.** Subject to the last preceding Condition where a railway of the Midland Railway Company or the Great Northern Railway Company intersects or adjoins a Lot, there will be included in such Lot the Vendor's interest subject to the Mineral Lease as varied as above mentioned, and except as mentioned in the description of Lot 20 in the minerals lying under or (as the case may be) below a depth of twenty yards under the railway, and where such railway intersects two Lots there shall be included in each Lot the Vendor's interest as above in a moiety in width of the minerals under the Railway. The Vendor shall not be required to deduce or shew any title to the above mentioned minerals or to give any particulars thereof or any information relating thereto, and he only sells such interest (if any) as he has therein.
+
+**29.** AS TO LOT 20. The above-mentioned Agreement of the 19th December, 1910, is an Agreement for the exchange of minerals under certain lands forming part of the Stanhope Settled Estates in the Parish of Dale Abbey for minerals under certain lands belonging to Francis Alexander Newdigate Newdegate, Esquire in the Parish of Kirk Hallam.
+
+Such exchange has never been legally carried into effect by the completion of Conveyances, Surrenders, Leases or other assurances and the purchaser shall stand in the place of the Vendor so far as regards the completion of such exchange.
+
+In the said Settlement of the 1st March, 1869, the interest of the Vendor's immediate predecessors in title in the Nutbrook Canal is described as follows:
+
+| Quantity | Tenant | | Rent |
+|---|---|---|---|
+| 11 2 13 | Nutbrook Canal Company | Dale Abbey | 14 2 0 |
+
+The situation of the Canal is incorrectly described as being in the Parish of Dale Abbey instead of being described as in the Parish of Stanton-by-Dale.
+
+No rent has been paid by the Company and the Tithe Rent Charge has been paid by the Vendor and his immediate predecessor in title for many years.
+
+**30.** AS TO LOT 87. The above mentioned Indenture of Conveyance of the 22nd February, 1892, comprised 44 acres 1 rood 12 perches or thereabouts—a portion of this Lot—and in such Conveyance the Minerals under such portion were reserved. Such Minerals had by an Indenture dated the 1st October, 1788 (mentioned in the said Conveyance) been conveyed in fee simple to a predecessor in title of the Vendor, and although they are not identified or specifically mentioned in the said Indenture of Settlement of the 1st March, 1869, it shall be assumed without proof, investigation or inquiry that such reserved minerals were included in the said Settlement by the general descriptions therein contained or referred to.
+
+**31.** In any case in which the Vendor shall so require, the purchaser at his own expense shall execute a duplicate conveyance to be prepared by and at the expense of the Vendor.
+
+**32.** Proper covenants, clauses and provisions for the carrying out and observance by the purchasers of the several obligations, restrictions, stipulations and conditions mentioned in the Particulars and these Special Conditions shall be inserted in the Conveyances to the purchasers.
+
+**33.** The Statements made in the plans, particulars and these conditions are believed by the Vendor to be correct, but he shall not be required to adduce any proof thereof.
+
+### Common Form Conditions of Sale of the Derby Law Society
+
+*The headings printed in the margin are given in italics at the start of each condition.*
+
+**1.** *Definitions.* The expression "the Vendor" and "the Purchaser" shall apply as well to one person (including a Corporation) as to several persons, and when any property is offered for sale in lots these Conditions shall apply to each lot. The expressions "the Auctioneer" and "the Vendor's Solicitor" shall mean the persons or firms named in the Special Conditions as respectively filling those offices, and the expression "the Particulars" shall mean the Particulars of Sale annexed to these Conditions, or written thereon, and shall include the Sale Plan (if any) annexed thereto or endorsed thereon.
+
+**2.** *Vendor's Rights Reserved.* The Vendor reserves to himself the following rights, viz.:—(1) A right to bid by himself or a single Agent.—(2) A right to withdraw the Property from sale, either in the event of a disputed bidding, or without or after offering the same for competition, or without declaring the reserve price (if any).—(3) A right to arrange the Property in other lots than those shown in the Particulars, and to consolidate two or more lots into one.
+
+**3.** *Biddings.* The amount of each bidding shall from time to time be regulated by the Auctioneer, and no bidding shall be retracted. Subject to the rights hereinbefore reserved to the Vendor, and to the reserve price (if any), the highest bidder shall be the Purchaser; and if any dispute arise concerning a bidding, the Auctioneer (whose decision shall be final) may determine the same, or may put the property up again at the last undisputed bidding.
+
+**4.** *Deposit.* The Purchaser shall, immediately after the sale, pay to the Vendor's Solicitor (in the character of a stakeholder for both parties) the deposit named in the Special Conditions, and also sign the subjoined Agreement.
+
+**5.** *Interest on Purchase Money. Appropriation of Purchase Money.* The purchase shall be completed at the time and place named in the Special Conditions; and subject as hereinafter expressed if, from any cause whatever, other than the wilful default of the Vendor or, his capricious refusal to deduce a title to or to assure the property, the purchase shall not be completed at such time and place, the Purchaser shall pay to the Vendor interest on the balance of the purchase money, and also on the value of any timber and fixtures upon the Property purchased by him, if by the Special Conditions such timber and fixtures are to be taken at a separate price, after the rate of £5 per centum per annum, from that time until the actual completion of the purchase. If the delay in completion arise from the default of the Vendor (not being wilful on his part, or a capricious refusal by him to deduce a Title to or to assure the Property), the said interest shall not be payable if and so long as the property is wholly in the occupation of the Vendor or wholly void, or, as to part thereof in the occupation of the Vendor, and as to the remainder thereof void, but shall otherwise be payable until the Purchaser shall place the balance of the purchase money at interest on a deposit account at any Bank in the County of Derby (the same being so placed at his own risk), and shall give notice in writing thereof to the Vendor or his Solicitor, in which case the Vendor shall, from the time of receiving such notice, be entitled to such interest only as shall be actually produced thereby; but this stipulation shall not affect the provisions of the 20th Condition.
+
+**6.** *Assurances. Extra Assurances.* Upon completion of the purchase, the Vendor and all other necessary parties (if any) shall, by a proper Assurance to be prepared by and at the expense of the Purchaser, assure the property to the Purchaser, the draft of such Assurance being submitted to the Vendor's Solicitor for perusal and approval, and the engrossment sent to him for execution, on or before the respective days mentioned in that behalf in the Special Conditions. The Purchaser at a sale by Public Auction of two or more lots held under the same title, shall, if he so elect, be entitled to several Assurances of such lots on paying to the Vendor's Solicitor one guinea towards the expense caused by each extra Assurance.
+
+**7.** *Rents to Time for Completion.* The rents or possession will be received or retained, and the outgoings discharged, by the Vendor up to the time appointed for completion, all current rents and outgoings up to that date being for the purposes of this stipulation apportioned between the Vendor and Purchaser (such apportionment in case of dispute being made by the Auctioneer, whose decision shall be final), and paid or allowed on the completion of the purchase. As from the time appointed for completion the rents or possession shall belong to the Purchaser, but (unless otherwise provided by the Special Conditions) the Purchaser shall not be let into the actual possession or receipt of the rents until the completion of the Purchase.
+
+**8.** *Apportioned Rents.* Where in the Particulars or Special Conditions any lots are stated to be held by tenants at apportioned rents, the apportionments shall be conclusive, and the Purchaser shall not require the assent of any tenant thereto, nor require such rents to be otherwise legally apportioned.
+
+**9.** *Notice to Quit. Sanitary Notices.* The Vendor shall upon the written request and at the expense of the Purchaser, and on his indemnifying the Vendor from all claims by the tenants arising therefrom give notice to quit to the tenants. If before the completion of the purchase the Vendor shall have expended any money in complying with any requirement enforceable against him and of which he shall not have received any notice prior to the sale, such requirement being made by the Local Authority of the borough or district within which the property described in the Particulars is situate, in respect of such property, or in paving or flagging the roads, streets, footways, or passages adjoining the same, the Purchaser shall, on the completion of the purchase, repay to the Vendor the amount so expended by him, and in case any such requirement shall not have been complied with before the completion of the purchase, the Purchaser shall indemnify the Vendor in respect thereof, but the Vendor shall, upon receiving notice of any such requirement, inform the Purchaser or his Solicitor thereof, and give to him the option of complying therewith in lieu of the Vendor doing so, and shall not expend any money for the purpose aforesaid unless the Purchaser shall refuse or neglect to comply with such requirement.
+
+**10.** *Insurance.* The benefit of any policy of insurance of the property against fire subsisting at the time of sale and belonging to the Vendor shall, so far as the terms of the policy or the law allows, be deemed to be included in the sale, and the Purchaser shall pay to the Vendor on his delivering the policy as hereinafter provided a proportionate part of the premium from the day of sale. The Vendor shall be under no obligation to keep up any insurance after the day of sale. The Purchaser shall be entitled to inspect the policy at any time after he has signed the contract, and to have endorsed thereon by the Company a memorandum of his interest, and on completion of the purchase to delivery of such policy, or of a new policy for the unexpired period of the existing policy for a proportionate part of the amount covered by such existing policy.
+
+**11.** *Limited Covenants for Title.* A Trustee, Incumbrancer, or other person who sells or concurs in any Assurance merely in a fiduciary capacity shall only be required to enter into a covenant against incumbrances either expressly or by statutory implication to the effect contained in Section 7, Sub-section (1), Clause F, of the Conveyancing and Law of Property Act, 1881.
+
+**12.** *Unstamped Documents.* The Purchaser shall bear the expense of stamping or re-stamping any unstamped or insufficiently stamped document dated before the 17th day of May, 1888, which he may require to be stamped or re-stamped, and no objection or requisition shall be made on that account.
+
+**13.** *Acknowledgment for Production of Documents. Joining Incumbrances. Outstanding Estates. Deeds in Mortgagees custody.* No objection shall be made by the Purchaser on the ground of any existing covenant or acknowledgment for the production of documents of Title not running with the land, or being, in cases of Trustees or Incumbrancers covenanting personally, binding upon them and their representatives so long only as they have the actual custody of the documents of Title covenanted to be produced. Where the property sold is subject to any incumbrance, the Vendor shall not be obliged to procure a release thereof by a separate instrument, nor to make any allowance to the Purchaser on account of his Assurance being increased in length or rendered complicated by the Incumbrancer joining therein. The expense of tracing and getting in any bare outstanding legal estate shall be borne by the Purchaser. Documents in the possession of a Mortgagee shall, for the purpose of Section 3, sub-section 6, of the Conveyancing and Law of Property Act, 1881, be deemed to be in the Vendor's possession.
+
+**14.** *Identity of Property. Declaration.* No further or other evidence is to be required of the identity of the Property described in the Particulars with the property to which title is shown by the Abstract, besides such evidence (if any) as may be gathered from the descriptions in the documents abstracted; but the Purchaser is to be furnished at his own expense if he so require, with a Statutory Declaration by the Vendor or some other competent person, that the property has been held and enjoyed in accordance with the title shewn thereto for 12 years, or from the time fixed for the commencement of the title if less than 12 years prior to the day of sale.
+
+**15.** *Derivative Lease. Apportioned Rents of Leasehold. Production of Lease.* Where the property is of leasehold tenure, and the holding under the lease has been severed, or the Property is held under a derivative lease, no objection shall be made on the ground that the original lease included other Property than that offered for sale, nor shall the Purchaser be entitled to enquire as to the Covenants of such original lease, or make any objection by reason of any variance between the Covenants in the derivative lease and those in the original lease, and no indemnity shall be required against the rent reserved by and the Covenant contained in such original lease. Where the Property is held with other Property under a lease at a rent which is stated to have been apportioned, such rent shall be assumed to have been duly apportioned at the amount named in the Particulars, so far as concerns the Property on sale, and no objection shall be made in respect thereof, or any indemnity required in respect of the residue of the rent by such lease reserved or the Covenants therein contained, so far as the same concern the other premises comprised in such lease. The lease or derivative lease under which the Vendor claims, or a copy thereof, will be produced and may be examined at the office of the Vendor's Solicitor, at any time between the hours of 10 a.m. and 1 p.m. on the three working days immediately preceding the day of the sale, and will also be produced at the time of sale; and the Purchaser, whether he examines the same or not, shall be taken to have bought with full notice of all the Covenants and Conditions therein contained.
+
+**16.** *Documents of Title Retained. Documents of Title handed over. Acknowledgment.* If any of the documents of Title relate as well to the Property sold as to other property of the Vendor, the same shall on the completion of the purchase be retained by him, he giving to the Purchaser, if so required, the proper Statutory Acknowledgment of his right to the production and to the delivery of copies thereof, and also (unless the sale be made by the Vendor as Mortgagee or Trustee) the proper Statutory undertaking for safe custody of the same. Such of the documents of Title as relate exclusively to any one lot shall be delivered to the Purchaser of that lot, and such as relate exclusively to any two or more lots shall on completion of all the purchases to which the same relate be delivered to the purchaser of the largest part in value, if he purchase at the present sale, or within six weeks afterwards, he giving to the other Purchaser, if so required, the before mentioned Statutory Acknowledgment and undertaking. In case all the lots to which the same relate shall not be sold at the present sale, or within six weeks afterwards, the Vendor shall give to the other Purchaser, on completion of his purchase, the before mentioned Acknowledgment and also (unless the sale be made by the Vendor as Mortgagee or Trustee) the before mentioned undertaking. Every acknowledgment and undertaking given under this condition shall be prepared by and at the expense of the person to whom the same is given, but the expense of perusal and execution shall be borne by the person giving the same.
+
+**17.** *Requisitions. Rescission of Contract. Rights on Rescission.* Within the time limited by the Special Conditions, the purchaser shall send to the Vendor's Solicitor a statement in writing specifying the objections and requisitions (if any) to or in respect of the Title or the evidence thereof, which the Purchaser may be entitled to make consistently with these and the Special Conditions; and in default of such requisitions or objections (if none), and subject only to such (if any), shall be deemed to have accepted the Title, and time shall in this respect be considered as of the essence of the contract; and for the purpose of any objection or requisition an abstract shall be deemed to be perfect if it supply the information suggesting the same, although otherwise defective. And if the Purchaser shall insist on any objection or requisition (not being a claim for compensation falling within the 13th of these Conditions) which the Vendor shall consider himself unable, or, on the ground of the expense, shall decline to remove or comply with, the Vendor shall, notwithstanding any intermediate or pending negotiation or litigation in respect of such objection or requisition, or any attempt to remove or comply with the same, be at liberty, by notice in writing, signed by him or his Solicitor, and delivered to the Purchaser or his Solicitor, to rescind the contract with such Purchaser, unless within seven days after the delivery of such notice the Purchaser shall, by notice in writing, signed by him or his Solicitor withdraw such objection or requisition; and upon such rescission the Purchaser shall be entitled to receive back his deposit, but without interest, costs of and incident to the investigation of the Title, or other compensation or payment whatsoever, except costs of suit allowed by the Court in any litigation, and the Purchaser shall return forthwith the abstract and other papers furnished to him.
+
+**18.** *Description of Property. Compensation. Public Sewers.* The Property is believed and shall be taken as correctly described; but if any error, misstatement, or omission in the Particulars be discovered and pointed out before the completion of the purchase, but not otherwise, the same shall not annul the sale, but compensation shall be allowed by the Vendor or Purchaser, as the case may require, the amount of such compensation to be settled in case of dispute (regard being had to the purchase money) by the Auctioneer, whose decision shall be final. No objection shall be raised or compensation claimed by reason of any sewer, draining the property sold either alone or together with other property being vested in any Local Authority.
+
+**19.** *Duplicate Agreement.* On a sale by public auction the Purchaser shall be furnished with a duplicate of the Conditions of Sale and agreement, and shall on completion of the Purchase, pay therefor the sum of 10/6 if the Purchase money does not exceed £500, the sum of 15/- if it exceeds £500 and is under £1000, and the sum of one guinea in all other cases.
+
+**20.** *Section 3 of C.A. 1881 incorporated. Forfeiture of Deposit Re-Sale.* Subject to the terms of these and the Special Conditions, and as far as a contrary intention is not expressed therein, such of the provisions of Section 3 of the Conveyancing and Law of Property Act, 1881, as are applicable shall be deemed to be incorporated in these Conditions, but should the Purchaser neglect or fail to comply with any of these or the Special Conditions, his deposit shall be forfeited to the Vendor, who, without being obliged previously to tender an Assurance to the Purchaser, shall be at liberty to resell the property bought by him, either by public or private sale, and with or without any special or other conditions, and at such time and generally in such manner as the Vendor may think fit; and the deficiency (if any) on such second sale, together with all charges attending the same, shall be made good by the defaulter to the Vendor, and shall be recoverable from him by the Vendor as and for liquidated damages.
+
+## Agreement
+
+*[A blank form. The gaps left to be filled in are shown as lines.]*
+
+The undersigned as Agent for The Right Honourable James Richard Earl Stanhope the Vendor hereby acknowledge that the undersigned ______ of ______ the highest bidder for and purchaser of the Property described in the annexed particulars as Lot ______ at the price of ______ subject to the foregoing Special and Common Form Conditions of Sale and that the Purchaser ha___ paid the sum of ______ by way of deposit.
+
+And the above-named Purchaser hereby acknowledge that he ______ such Purchaser at the price aforesaid and agree___ to fulfil such Conditions of Sale on the Purchasers part.
+
+The Abstract of Title to be sent to ______
+
+Dated this ______ day of ______ 19___
+
+Purchase Money, Deposit, Balance, Contract Fee, Balance to be paid *[each followed by a blank for £ s. d.]*
