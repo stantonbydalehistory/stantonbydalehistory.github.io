@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 476 of 669 (11 awaiting review)
+Transcribed: 534 of 669 (18 awaiting review)
 
 ## 1730s
 
@@ -537,79 +537,79 @@ Transcribed: 476 of 669 (11 awaiting review)
 - [x] 1950-12-23 staplefordsandiacrenews → `1950-12-23-ernest-charles-brown-inquest` (**draft, needs review**)
 - [x] 1951-12-15 staplefordsandiacrenews → `1951-12-15-scrap-metal-theft-ironworks` (**draft, needs review**)
 - [x] 1952-06-07 nottinghameveningpost → `1952-06-07-malcolm-savage-cycling-home`
-- [ ] 1952-07-23 derbydailytelegraph
-- [ ] 1952-09-17 derbydailytelegraph
+- [x] 1952-07-23 derbydailytelegraph → `1952-07-23-west-hallam-no-mergers`
+- [x] 1952-09-17 derbydailytelegraph → `1952-09-17-abbey-ruins-play-stage`
 - [x] 1952-11-22 longeatonadvertiser → `1952-11-22-heifer-impaled-trap-gate`
 - [x] 1952-12-20 southnottsecho → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
 - [x] 1952-12-20 staplefordsandiacrenews → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
 - [x] 1953-01-03 staplefordsandiacrenews → `1953-01-03-w-daykin-co-op-fifty-years`
 - [x] 1953-05-09 southnottsecho → `1953-05-09-robert-lacey-power-house`
-- [ ] 1953-06-25 derbydailytelegraph
-- [ ] 1953-07-25 derbydailytelegraph
-- [ ] 1953-10-27 derbydailytelegraph
+- [x] 1953-06-25 derbydailytelegraph → `1953-06-25-dale-abbey-pilgrimage-photographs`
+- [x] 1953-07-25 derbydailytelegraph → `1953-07-25-marlo-gervastri-naturalisation`
+- [x] 1953-10-27 derbydailytelegraph → `1953-10-27-w-daykin-co-op-53-years`
 - [x] 1954-11-20 staplefordsandiacrenews → `1954-11-20-furnace-explosion-riley-harris`
 - [x] 1954-11-27 longeatonadvertiser → `1954-11-27-lorry-stopped-lane-stanton` (**draft, needs review**)
 - [x] 1955-01-15 staplefordsandiacrenews → `1955-01-15-lassie-co-op-dale-road-branch`
 - [x] 1955-02-26 staplefordsandiacrenews (2 clippings) → `1955-02-26-forty-four-coke-ovens`
 - [x] 1955-04-09 southnottsecho → `1955-04-09-sewage-works-opened-draycott`
 - [x] 1955-04-23 longeatonadvertiser → `1955-04-23-sandiacre-sewage-works-stanton-pipes`
-- [ ] 1956-11-23 derbydailytelegraph
-- [ ] 1957-01-11 belpernews
-- [ ] 1957-10-25 staplefordsandiacrenews
-- [ ] 1957-11-29 nottinghameveningpost
-- [ ] 1957-11-29 nottinghameveningpostmusic
-- [ ] 1958-03-28 staplefordsandiacrenews
-- [ ] 1958-04-11 southnottsecho
-- [ ] 1958-09-05 ?bl
-- [ ] 1958-12-05 staplefordsandiacrenews
-- [ ] 1959-04-30 derbydailytelegraph
-- [ ] 1959-05-14 derbydailytelegraph
+- [x] 1956-11-23 derbydailytelegraph → `1956-11-23-temporary-cook-the-hall`
+- [x] 1957-01-11 belpernews → `1957-01-11-inquest-ernest-benson-flower-pot`
+- [x] 1957-10-25 staplefordsandiacrenews → `1957-10-25-footpath-diversion-order`
+- [x] 1957-11-29 nottinghameveningpost → `1957-11-29-housekeeper-primrose-bank`
+- [x] 1957-11-29 nottinghameveningpostmusic → `1957-11-29-cornet-trombone-players-wanted`
+- [x] 1958-03-28 staplefordsandiacrenews → `1958-03-28-joseph-clarke-killed-stanton-gate`
+- [x] 1958-04-11 southnottsecho → `1958-03-28-joseph-clarke-killed-stanton-gate`
+- [x] 1958-09-05 ?bl → `1938-07-16-canal-rescue-vickers`
+- [x] 1958-12-05 staplefordsandiacrenews → `1958-12-05-albert-henry-fisher-dies-at-work`
+- [x] 1959-04-30 derbydailytelegraph → `1959-04-30-handbell-ringers-ann-broughton`
+- [x] 1959-05-14 derbydailytelegraph → `1959-05-14-maytime-school-concert`
 
 ## 1960s
 
-- [ ] 1960-10-21 derbydailytelegraph
-- [ ] 1961-04-21 staplefordandsandiacre
-- [ ] 1961-12-15 staplefordsandiacrenews
-- [ ] 1962-06-08 staplefordandsandiacre
-- [ ] 1962-07-11 nottinghameveningpost
-- [ ] 1962-10-12 longeatonadvertiser
-- [ ] 1963-05-10 staplefordandsandiacre
-- [ ] 1963-05-23 nottinghameveningpost
-- [ ] 1963-06-28 longeatonadvertiser
-- [ ] 1963-06-28 staplefordsandiacrenews
-- [ ] 1963-11-01 staplefordsandiacrenews
-- [ ] 1963-12-13 longeatonadvertiser
-- [ ] 1964-03-26 nottinghamguardian (2 clippings)
-- [ ] 1964-04-03 staplefordsandiacrenews
-- [ ] 1964-04-24 staplefordsandiacrenews
-- [ ] 1964-07-03 lichfieldmercury
-- [ ] 1964-10-16 eastwoodkimberleyadvertiser
-- [ ] 1964-11-06 staplefordsandiacrenews
-- [ ] 1965-06-11 staplefordsandiacrenews
-- [ ] 1965-06-24 derbydailytelegraph
-- [ ] 1965-07-23 staplefordsandiacrenews
-- [ ] 1965-12-10 longeatonadvertiser
-- [ ] 1965-12-10 staplefordsandiacrenews
-- [ ] 1966-06-24 staplefordsandiacrenews
-- [ ] 1966-07-15 staplefordsandiacrenews
-- [ ] 1966-10-20 derbydailytelegraph
-- [ ] 1967-02-18 derbydailytelegraph
-- [ ] 1967-06-08 derbydailytelegraph
-- [ ] 1967-11-10 staplefordandsandiacre
-- [ ] 1968-02-29 nottinghameveningpost
-- [ ] 1968-03-08 staplefordsandiacrenews
-- [ ] 1968-04-19 staplefordsandiacrenews (2 clippings)
-- [ ] 1968-07-26 staplefordandsandiacre (3 clippings)
-- [ ] 1968-08-23 derbydailytelegraph
-- [ ] 1968-11-16 nottinghameveningpost
-- [ ] 1969-02-24 derbydailytelegraph
-- [ ] 1969-05-07 nottinghameveningpost
-- [ ] 1969-06-19 derbydailytelegraph
-- [ ] 1969-09-19 staplefordsandiacrenews
-- [ ] 1969-10-14 derbydailytelegraph (4 clippings)
-- [ ] 1969-10-14 nottinghamguardian
-- [ ] 1969-10-17 staplefordsandiacrenews
-- [ ] 1969-11-05 nottinghameveningpost
+- [x] 1960-10-21 derbydailytelegraph → `1960-10-21-radioactive-waste-rolls-royce-stanton`
+- [x] 1961-04-21 staplefordandsandiacre → `1961-04-21-frederick-tansley-dies`
+- [x] 1961-12-15 staplefordsandiacrenews → `1961-12-15-thomas-hazle-smith-moped-inquest`
+- [x] 1962-06-08 staplefordandsandiacre → `1962-06-08-broughton-bury-wedding`
+- [x] 1962-07-11 nottinghameveningpost → `1962-07-11-vg-service-grocer-creasey`
+- [x] 1962-10-12 longeatonadvertiser → `1962-10-12-edward-breen-erewash-foundry`
+- [x] 1963-05-10 staplefordandsandiacre → `1963-05-10-parish-council-election-lots`
+- [x] 1963-05-23 nottinghameveningpost → `1963-05-23-ivan-sanders-bus-door`
+- [x] 1963-06-28 longeatonadvertiser → `1963-06-28-mabel-churchill-estate`
+- [x] 1963-06-28 staplefordsandiacrenews → `1963-06-28-mabel-churchill-estate`
+- [x] 1963-11-01 staplefordsandiacrenews → `1963-11-01-henry-thornley-chequers-dies`
+- [x] 1963-12-13 longeatonadvertiser → `1963-12-13-stanton-gate-railway-crash`
+- [x] 1964-03-26 nottinghamguardian (2 clippings) → `1964-03-26-stephen-pickering-bubble-car-inquest`, `1964-03-26-ivan-akinin-reversing-wagons`
+- [ ] 1964-04-03 staplefordsandiacrenews (**needs review**: golden wedding of Robert and Alice Mee of Bridge Street, Sandiacre; no mention of Stanton found)
+- [x] 1964-04-24 staplefordsandiacrenews → `1964-04-24-stanton-first-aiders-dinner`
+- [x] 1964-07-03 lichfieldmercury → `1964-07-03-frederick-scopes-bus-collision` (**draft, needs review**)
+- [x] 1964-10-16 eastwoodkimberleyadvertiser → `1964-10-16-awsworth-man-case-struck-off` (**draft, needs review**)
+- [x] 1964-11-06 staplefordsandiacrenews → `1964-11-06-john-butterworth-scaffolding-inquest`
+- [x] 1965-06-11 staplefordsandiacrenews → `1965-06-11-bernard-adkin-quarry-hill`
+- [x] 1965-06-24 derbydailytelegraph → `1965-06-24-sidney-bryan-bowls-player-dies`
+- [x] 1965-07-23 staplefordsandiacrenews → `1965-07-23-geoffrey-leviers-motorcycle-crash`
+- [x] 1965-12-10 longeatonadvertiser → `1965-12-10-michael-sallis-ore-preparation-plant`
+- [x] 1965-12-10 staplefordsandiacrenews → `1965-12-10-michael-sallis-ore-preparation-plant`
+- [x] 1966-06-24 staplefordsandiacrenews → `1966-06-24-james-hogg-crane-fall`
+- [x] 1966-07-15 staplefordsandiacrenews → `1966-07-15-inquest-boy-drowned-erewash-canal` (**draft, needs review**)
+- [x] 1966-10-20 derbydailytelegraph → `1966-10-20-colouring-competition-rita-sanders`
+- [x] 1967-02-18 derbydailytelegraph → `1967-02-18-birth-of-darren-ash` (**draft, needs review**)
+- [x] 1967-06-08 derbydailytelegraph → `1967-06-08-death-of-hilda-barkes`
+- [x] 1967-11-10 staplefordandsandiacre → `1967-11-10-school-road-works-waste-of-money`
+- [x] 1968-02-29 nottinghameveningpost → `1968-02-29-motorcycle-for-sale-dale-road`
+- [x] 1968-03-08 staplefordsandiacrenews → `1968-03-08-roman-maczugowski-lows-lane`
+- [x] 1968-04-19 staplefordsandiacrenews (2 clippings) → `1968-03-08-roman-maczugowski-lows-lane`, `1968-04-19-stanton-by-dale-100-years-ago`
+- [x] 1968-07-26 staplefordandsandiacre (3 clippings) → `1968-07-26-no-pavement-outside-village-school`, `1968-07-26-parents-see-school-work`
+- [x] 1968-08-23 derbydailytelegraph → `1968-08-23-jack-russell-puppies`
+- [x] 1968-11-16 nottinghameveningpost → `1968-11-16-sidney-west-gasket-letter`
+- [x] 1969-02-24 derbydailytelegraph → `1969-02-24-death-of-florence-pickering`
+- [x] 1969-05-07 nottinghameveningpost → `1969-05-08-ernest-palmer-dies`
+- [x] 1969-06-19 derbydailytelegraph → `1969-06-19-stanton-pipes-esso-northumbria`
+- [x] 1969-09-19 staplefordsandiacrenews → `1969-09-19-rev-colin-lee-priest-in-charge`
+- [x] 1969-10-14 derbydailytelegraph (4 clippings) → `1969-10-14-inquest-stanton-by-dale-clerk` (**draft, needs review**)
+- [x] 1969-10-14 nottinghamguardian → `1969-10-14-inquest-stanton-by-dale-clerk` (**draft, needs review**)
+- [x] 1969-10-17 staplefordsandiacrenews → `1969-10-14-inquest-stanton-by-dale-clerk` (**draft, needs review**)
+- [x] 1969-11-05 nottinghameveningpost → `1969-11-05-van-driver-freed-dale-road`
 
 ## 1970s
 

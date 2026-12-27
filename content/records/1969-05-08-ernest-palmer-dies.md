@@ -31,7 +31,10 @@ sources:
     title: null
     date: 1969-05-08
     page: null
-
+  - type: "newspaper"
+    title: "Nottingham Evening Post"
+    date: 1969-05-07
+    page: 9
 ---
 **LICENSEE DIES MONTH AFTER RETIREMENT**
 
@@ -46,3 +49,7 @@ Mr. Palmer's wife, Violet, formerly lived at Uttoxeter, where her parents and gr
 Mr. and Mrs. Palmer had lived at Rose Cottage, Dale Road, Stanton-by-Dale, since their retirement.
 
 The funeral service tomorrow at St. Michael's Church, Stanton-by-Dale will be followed by cremation.
+
+**Death notice, 7 May 1969**
+
+PALMER.—On May 5th, 1969, suddenly, Ernest, beloved husband of Violet, lately of The Stanhope Arms, Stanton-by-Dale. Service at the Church of Saint Michael and All Angels, Stanton-by-Dale, on Friday, May 9th, at 11 a.m., followed by private cremation. Present address, Rose Cottage, Dale Road, Stanton-by-Dale, Ilkeston.

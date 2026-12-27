@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 476 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 534 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -43,6 +43,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] When was the Rev. E. H. Samwell curate at Stanton-by-Dale? Named as a former curate in a report of 19 May 1938.
 - [ ] Marlo Gervastri of Brickyard Cottage, Stanton Gate (naturalisation notice, July 1953): the first name may be a misprint for Mario. Check the London Gazette naturalisation lists.
 - [ ] Where were the old Stanton-by-Dale sewage disposal works, abandoned by April 1955?
+- [ ] 1963-12-13 Stanton Gate railway crash: find page ten of the Long Eaton Advertiser, where the report continues
+- [ ] 1857 directory names (1968-04-19 article): compare with White's Directory and the residents already on the site (Thomas Mee, George Holmes, the Winfields, Meakin, Baguley, Hickson)
 
 ### Same name, different person?
 
@@ -73,6 +75,10 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] "J. J. Smith" of The Spinney (May 1947) is treated as a misprint for John T. Smith of The Spinney (January 1949): check.
 - [ ] Was Mrs. K. Scopes, works entertainment officer at Stanton Ironworks in 1944, the same person as Mrs. F. V. Scopes of Stanton-by-Dale (1949)? Not linked.
 - [ ] N. Stevens of Hall Farm (1952): how related to Mrs. V. Stevens, who already has a page? Not linked.
+- [ ] Frederick Scopes of 13 Dale Road (July 1964 court case) and Sir Frederick Scopes of the Ironworks
+- [ ] Ann Broughton's address is 6 The Spinney in 1959 and 17 The Spinney in 1962. Did the family move, or is one a misprint?
+- [ ] Rev. Thos. Eversfield, curate (1857 directory) and Rev. S. Eversfield, already on the site
+- [ ] J. W. Scattergood, F. W. Scattergood (parish councillors, 1960s) and the earlier Scattergoods of the Stanhope Arms
 
 ## Unfinished pages
 
