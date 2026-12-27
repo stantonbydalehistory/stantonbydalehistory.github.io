@@ -172,8 +172,8 @@ Readings to check:
 - [ ] Page 16, schedule 53, Catherine Mee: birthplace uncertain
 - [ ] Page 16, schedule 53, Robert Charles Ransome: note above the occupation is small and hard to read
 - [ ] Page 16, schedule 60, Sarah Brown: age could be 79
-- [ ] Page 16, schedule 63, Charles Mevins: surname uncertain
-- [ ] Page 16, schedule 63, Hannah Mevins: birthplace uncertain
+- [ ] Page 16, schedule 63, Charles Plevins: surname reads "Plevins"
+- [ ] Page 16, schedule 63, Hannah Plevins: birthplace uncertain
 - [ ] Page 18, schedule 67, Matthew Hancock: age could be 54
 - [ ] Page 19, schedule 70, Robert Chilvers: surname uncertain
 - [ ] Page 19, schedule 70, Rachael Chilvers: surname uncertain
