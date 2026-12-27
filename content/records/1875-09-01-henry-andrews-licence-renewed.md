@@ -2,7 +2,7 @@
 title: "Henry Andrews's Licence Renewed with a Warning"
 date: 1875-09-01
 dateAdded: 2026-12-27
-themes: ["court", "public house", "drunkenness"]
+themes: ["court", "pub life", "drunkenness"]
 buildings:
   - building/dale-road/chequers-inn
 institutions:

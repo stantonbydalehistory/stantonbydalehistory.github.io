@@ -2,7 +2,7 @@
 title: "Dick Richard Scattergood Fined for Permitting Drunkenness"
 date: 1904-09-16
 dateAdded: 2026-12-27
-themes: ["court", "public house", "drunkenness", "police", "family"]
+themes: ["court", "pub life", "drunkenness", "police", "family"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

@@ -2,7 +2,7 @@
 title: "Presentation to Thomas Towle"
 date: 1887-02-12
 dateAdded: 2026-01-10
-themes: ["community", "religious", "music"]
+themes: ["community", "religion", "music"]
 residents:
   - resident/thomas-mee
 institutions:

@@ -2,7 +2,7 @@
 title: "Rev. J. D. Wawn to Preach at Radford"
 date: 1818-09-18
 dateAdded: 2026-12-27
-themes: ["religious", "fundraising", "education"]
+themes: ["religion", "fundraising", "education"]
 institutions:
   - institution/st-michaels
 residents:

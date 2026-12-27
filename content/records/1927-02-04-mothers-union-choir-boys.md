@@ -2,7 +2,7 @@
 title: "Mothers' Union and Choir Boys' Supper"
 date: 1927-02-04
 dateAdded: 2026-01-04
-themes: ["community", "religious", "social"]
+themes: ["community", "religion", "social"]
 institutions:
   - institution/st-michaels
 residents:

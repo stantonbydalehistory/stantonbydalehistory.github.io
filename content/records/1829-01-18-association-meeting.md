@@ -26,7 +26,7 @@ person_institution_links:
 sources:
   - type: "newspaper"
     title: "Derby and Chesterfield Reporter"
-    date: 1929-01-18
+    date: 1829-01-18
     page: null
 
 ---

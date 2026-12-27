@@ -2,7 +2,7 @@
 title: "Rev. J. D. Wawn Appointed Chaplain to Earl Stanhope"
 date: 1824-06-16
 dateAdded: 2026-12-27
-themes: ["religious", "clergy", "appointments"]
+themes: ["religion", "clergy", "appointment"]
 institutions:
   - institution/st-michaels
 residents:

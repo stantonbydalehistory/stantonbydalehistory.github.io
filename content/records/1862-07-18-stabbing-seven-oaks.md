@@ -2,7 +2,7 @@
 title: "Stabbing at the Seven Oaks"
 date: 1862-07-18
 dateAdded: 2026-12-27
-themes: ["crime", "assault", "court", "public house"]
+themes: ["crime", "assault", "court", "pub life"]
 buildings:
   - building/lows-lane/seven-oaks-inn
 institutions:

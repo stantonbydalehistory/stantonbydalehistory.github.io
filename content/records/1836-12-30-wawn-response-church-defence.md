@@ -2,7 +2,7 @@
 title: "The Church - Response to Bigotry Charges"
 date: 1836-12-30
 dateAdded: 2026-01-03
-themes: ["religious", "controversy"]
+themes: ["religion", "controversy"]
 institutions:
   - institution/st-michaels
 residents:

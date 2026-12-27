@@ -36,17 +36,17 @@ residents:
   - resident/g-f-morrel
   - resident/mrs-g-f-morrel
   - resident/dela-bond
-  - resident/rector-1969
+  - resident/rev-h-e-kewley
 
 person_institution_links:
-  resident/rector-1969:
+  resident/rev-h-e-kewley:
     - institution/st-michaels
   resident/g-f-morrel:
     - institution/cricket-club
 
 sources:
   - type: "newspaper"
-    title: "Stapleford & Sandiacre News"
+    title: "Stapleford and Sandiacre News"
     date: 1969-01-24
     page: null
     notes: "Feature article on Stanton-by-Dale, reflecting on changes over the previous 50 years."

@@ -2,7 +2,7 @@
 title: "Public House Licences Renewed, 1878"
 date: 1878-08-30
 dateAdded: 2026-12-27
-themes: ["public house", "court"]
+themes: ["pub life", "court"]
 sources:
   - type: "newspaper"
     title: "Derby and Chesterfield Reporter"

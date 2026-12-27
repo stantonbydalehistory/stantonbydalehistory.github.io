@@ -2,7 +2,7 @@
 title: "Church Dedication Festival"
 date: 1880-09-26
 dateAdded: 2026-01-04
-themes: ["religious", "community", "celebration"]
+themes: ["religion", "community", "celebration"]
 buildings:
   - building/stanhope-street/st-michaels
 institutions:

@@ -2,7 +2,7 @@
 title: "Would-be Preacher Accused of Stealing from Joseph Cresswell"
 date: 1868-09-02
 dateAdded: 2026-12-27
-themes: ["crime", "theft", "court", "religious"]
+themes: ["crime", "theft", "court", "religion"]
 sources:
   - type: "newspaper"
     title: "Derby Mercury"

@@ -2,7 +2,7 @@
 title: "Church of England Bigotry"
 date: 1836-12-16
 dateAdded: 2026-01-03
-themes: ["religious", "controversy"]
+themes: ["religion", "controversy"]
 institutions:
   - institution/st-michaels
 residents:

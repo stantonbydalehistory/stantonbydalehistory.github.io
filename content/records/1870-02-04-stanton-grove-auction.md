@@ -3,10 +3,16 @@ title: "Stanton Grove Auction: Estate of Late Mrs. Webster"
 date: 1870-02-04
 dateAdded: 2025-12-30
 themes: ["death", "business", "property"]
-buildings: []
+buildings:
+  - building/dale-road/grove-farm
 institutions: []
-residents: []
+residents:
+  - resident/mr-hollingworth
 sources:
+  - type: "newspaper"
+    title: "Derby Mercury"
+    date: 1870-02-02
+    page: 1
   - type: "newspaper"
     title: "Derby and Chesterfield Reporter"
     date: 1870-02-04

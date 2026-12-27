@@ -12,7 +12,7 @@ record_type: "announcement"
 announcement_type: "death"
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1965-06-24
     page: 18
 ---

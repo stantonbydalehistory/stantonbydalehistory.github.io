@@ -2,7 +2,7 @@
 title: "P.c. Parfitt and the \"No Treating\" Order at Alfreton"
 date: 1917-11-02
 dateAdded: 2026-12-27
-themes: ["police", "court", "public house", "war"]
+themes: ["police", "court", "pub life", "war"]
 institutions:
   - institution/derbyshire-constabulary
 residents:

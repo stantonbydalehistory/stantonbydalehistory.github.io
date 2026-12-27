@@ -9,7 +9,7 @@ record_type: "announcement"
 announcement_type: "birth"
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1967-02-18
     page: 18
 ---

@@ -11,21 +11,12 @@ buildings:
 institutions:
   - institution/stanhope-arms
 
-residents:
-  - resident/richard-scattergood
-
-person_building_links:
-  resident/richard-scattergood:
-    - building/stanhope-street/stanhope-arms
-
-person_institution_links:
-  resident/richard-scattergood:
-    - institution/stanhope-arms
+residents: []
 
 sources:
   - type: "newspaper"
     title: "Derby Daily Telegraph"
-    date: 1889-08-30"
+    date: 1889-08-30
     page: null
 
 ---

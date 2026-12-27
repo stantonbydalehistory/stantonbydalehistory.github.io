@@ -3,7 +3,7 @@ title: "Stanton-by-Dale Victory Fund Fete and Gala"
 date: 1945-07-21
 dateAdded: 2025-12-30
 
-themes: ["community", "celebration", "fundraising", "world-war-two", "wwii", "ww2"]
+themes: ["community", "celebration", "fundraising", "WWII"]
 
 buildings:
   - building/main-street/hall-farm

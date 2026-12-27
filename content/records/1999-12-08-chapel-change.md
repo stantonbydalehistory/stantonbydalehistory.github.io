@@ -15,7 +15,7 @@ residents: []
 
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1999-12-08
     page: null
 

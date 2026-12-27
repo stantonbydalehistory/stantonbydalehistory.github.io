@@ -7,11 +7,11 @@ draft: true
 themes: ["death", "cricket"]
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1969-10-14
     page: null
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1969-10-14
     page: 12
   - type: "newspaper"

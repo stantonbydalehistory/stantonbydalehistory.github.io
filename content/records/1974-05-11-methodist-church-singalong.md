@@ -15,7 +15,7 @@ residents: []
 
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1974-05-11
     page: null
 

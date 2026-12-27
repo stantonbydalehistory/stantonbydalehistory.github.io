@@ -2,7 +2,7 @@
 title: "Meeting on the Lord's Day at Stanton-by-Dale"
 date: 1856-02-01
 dateAdded: 2026-12-27
-themes: ["religious", "community", "politics"]
+themes: ["religion", "community", "politics"]
 institutions:
   - institution/st-michaels
 residents:

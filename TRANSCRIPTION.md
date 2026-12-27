@@ -168,7 +168,7 @@ Transcribed: 586 of 669 (23 awaiting review)
 ## 1870s
 
 - [x] 1870-01-08 glossoptimes → `1870-01-08-lynx-eyed-policeman-joseph-smith`
-- [x] 1870-02-02 derbymercury → `1870-02-02-auction-stanton-grove-mrs-webster`
+- [x] 1870-02-02 derbymercury → `1870-02-04-stanton-grove-auction`
 - [x] 1870-08-17 derbymercury → `1870-08-17-inquest-boy-mee-drowned-nutbrook-canal`
 - [x] 1870-10-08 glossoptimes → `1870-10-08-voters-registration-court-ilkeston`
 - [ ] 1871-02-17 derbyshireadvertiserandjour (**needs review**: Shardlow Board of Guardians report, Stanton not named; Stanton belonged to this poor law union)
@@ -246,7 +246,7 @@ Transcribed: 586 of 669 (23 awaiting review)
 - [x] 1877-11-21 derbymercury → `1877-11-21-luther-story-and-entertainment-club-room`
 - [x] 1877-11-30 derbyshireadvertiserandjour → `1877-11-30-cart-accident-hollingworth-carter`
 - [x] 1878-01-09 derbymercury → `1878-01-09-choir-tea-and-trowell-coal-train-accident`
-- [x] 1878-01-12 derbyshiretimes → `1878-01-12-stanton-ironworks-new-company-formed`
+- [x] 1878-01-12 derbyshiretimes → `1878-01-18-new-derbyshire-iron-coal-company`
 - [x] 1878-01-30 derbymercury → `1878-01-30-west-hallam-railway-collision-inquest`
 - [x] 1878-01-30 sheffielddailytelegraph → `1878-01-30-west-hallam-railway-collision-inquest`
 - [x] 1878-02-27 derbymercury → `1878-02-27-crompton-evans-bank-shareholders-stanton`

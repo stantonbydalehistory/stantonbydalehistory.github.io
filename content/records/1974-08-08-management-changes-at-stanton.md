@@ -7,7 +7,7 @@ institutions:
   - institution/stanton-ironworks
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1974-08-08
     page: 6
 ---

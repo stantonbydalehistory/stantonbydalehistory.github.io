@@ -2,7 +2,7 @@
 title: "Notice of Re-opening of Stanton-by-Dale Church"
 date: 1860-06-13
 dateAdded: 2026-12-27
-themes: ["church", "religious", "restoration"]
+themes: ["church", "religion", "restoration"]
 buildings:
   - building/stanhope-street/st-michaels
 institutions:

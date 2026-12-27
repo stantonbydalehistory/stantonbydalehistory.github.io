@@ -2,7 +2,7 @@
 title: "Forthcoming Induction of the Vicar"
 date: 1904-08-19
 dateAdded: 2026-01-04
-themes: ["religious"]
+themes: ["religion"]
 institutions:
   - institution/st-michaels
 residents:

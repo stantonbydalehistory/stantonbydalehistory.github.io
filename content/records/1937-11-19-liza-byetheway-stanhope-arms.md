@@ -2,7 +2,7 @@
 title: "Liza Byetheway of the Stanhope Arms Hurt in a Collision"
 date: 1937-11-19
 dateAdded: 2026-12-27
-themes: ["accident", "transport", "pub", "roads"]
+themes: ["accident", "transport", "pub life", "roads"]
 buildings:
   - building/stanhope-street/stanhope-arms
   - building/stanhope-street/stanhope-arms

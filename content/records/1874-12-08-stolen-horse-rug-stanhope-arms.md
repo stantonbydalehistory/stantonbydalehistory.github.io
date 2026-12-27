@@ -2,7 +2,7 @@
 title: "Horse Rug Stolen from the Stanhope Arms"
 date: 1874-12-08
 dateAdded: 2026-12-27
-themes: ["crime", "theft", "court", "public house"]
+themes: ["crime", "theft", "court", "pub life"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

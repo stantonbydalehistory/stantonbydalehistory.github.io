@@ -24,7 +24,7 @@ person_institution_links:
     - institution/stanton-institute
 sources:
   - type: "newspaper"
-    title: "The Stapleford and Sandiacre News"
+    title: "Stapleford and Sandiacre News"
     date: 1920-08-27
     page: null
 ---

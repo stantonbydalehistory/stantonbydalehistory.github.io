@@ -2,7 +2,7 @@
 title: "Preferments and Appointments"
 date: 1863-01-16
 dateAdded: 2026-01-04
-themes: ["clergy", "appointments"]
+themes: ["clergy", "appointment"]
 institutions:
   - institution/st-michaels
 residents:

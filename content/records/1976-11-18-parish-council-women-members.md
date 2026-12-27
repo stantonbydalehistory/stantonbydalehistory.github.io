@@ -12,7 +12,7 @@ residents:
   - resident/r-a-carter
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1976-11-18
     page: 22
 ---

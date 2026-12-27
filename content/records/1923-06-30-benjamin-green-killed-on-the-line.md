@@ -46,4 +46,4 @@ The Coroner expressed his sympathy with the relatives of the deceased and said t
 
 Mr. Rees on behalf of the Stanton Company also expressed sympathy with the relatives and said deceased was one of their most conscientious workmen and they were sorry to lose him.
 
-*[Some of the answers to the factory inspector are not transcribed. The Stapleford & Sandiacre News of the same date carried a shorter report, "Stanton Fatality".]*
+*[Some of the answers to the factory inspector are not transcribed. The Stapleford and Sandiacre News of the same date carried a shorter report, "Stanton Fatality".]*

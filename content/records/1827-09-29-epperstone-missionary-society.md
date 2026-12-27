@@ -2,7 +2,7 @@
 title: "Epperstone Church Missionary Society Anniversary"
 date: 1827-09-29
 dateAdded: 2026-12-27
-themes: ["religious", "clergy"]
+themes: ["religion", "clergy"]
 institutions:
   - institution/st-michaels
 residents:

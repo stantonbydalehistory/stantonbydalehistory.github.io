@@ -2,7 +2,7 @@
 title: "The Rev. H. E. Kewley"
 date: 1926-08-27
 dateAdded: 2026-01-04
-themes: ["religious", "community"]
+themes: ["religion", "community"]
 institutions:
   - institution/st-michaels
 residents:

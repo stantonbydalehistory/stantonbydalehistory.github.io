@@ -2,7 +2,7 @@
 title: "Jonathan Botham's Coat Stolen While He Danced"
 date: 1874-10-06
 dateAdded: 2026-12-27
-themes: ["crime", "theft", "court", "public house", "dancing"]
+themes: ["crime", "theft", "court", "pub life", "dancing"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

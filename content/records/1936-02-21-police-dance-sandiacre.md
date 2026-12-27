@@ -3,7 +3,7 @@ title: "Police as Hosts: Five Hundred Dancers at Sandiacre Event"
 date: 1936-02-21
 dateAdded: 2025-12-30
 
-themes: ["community", "charity", "police", "dance"]
+themes: ["community", "charity", "police", "dancing"]
 
 buildings: []
 

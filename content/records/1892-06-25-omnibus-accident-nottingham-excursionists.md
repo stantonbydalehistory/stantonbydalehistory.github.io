@@ -6,7 +6,7 @@ tags: ["accident", "omnibus", "Dale Abbey", "Ilkeston", "Nottingham"]
 categories: ["accidents"]
 source: "Nottinghamshire Guardian"
 
-themes: ["accidents", "transport"]
+themes: ["accident", "transport"]
 ---
 
 ## ACCIDENT TO NOTTINGHAM EXCURSIONISTS.

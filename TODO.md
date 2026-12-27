@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 576 of the 668 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -15,7 +15,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1813-02-19-clergy-petition-catholic-claims`: nobody from the village named
 - [ ] Derby Mercury, 21 June 1792: full front page, no mention of Stanton found
 - [ ] Robert Smedley: resident page says he died around 1833, but the 1835 and 1837 death notices suggest 1837
-- [ ] `1829-01-18-association-meeting`: source date still says 1929
+- [ ] `1829-01-18-association-meeting`: 18 January 1829 was a Sunday, so check the date of the newspaper
 - [ ] Rev. Pugh: named J. B. Pugh in the 1840s notices but J. H. Pugh on the 1860 record and resident page. Linked as the same man; check the initials
 - [ ] Rev. J. D. Wawn: add his death (2 April 1840, aged 48) to the resident page and clergy table
 - [ ] `1848-11-03-auction-grocery-business`: source says Derby Mercury, 3 November, but that clipping is dated 1 November and spells the name "Sesson"
@@ -48,6 +48,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Harold Waller's book on Stanton-by-Dale cricket (mentioned August 1970): is there a surviving copy?
 - [ ] 1975 beer guide list says "Jolly Potter, Nags Head and Lamb, Stanton-by-Dale". None of these is a known village pub; probably a printing error or a missing place name
 - [ ] Hedley Horsfield took over the Stanhope Arms about 1976 (November 1979 article: "just over three years ago"), but the 1986 article says about 11 years, i.e. 1975. When did Peter Richards leave?
+- [ ] `1889-08-30` public-house row: which Mr. Scattergood kept the Stanhope Arms in 1889? Richard would have been about 86, and Dick Richard about 30. Not linked to either for now
+- [ ] Dale Abbey items that do not mention the village (1892 shrine adverts, 1896, 1939 and 1953 pilgrimages, 1926 Smedley bull, 1972 hermit's cave): decide whether they belong on the site
 
 ### Same name, different person?
 

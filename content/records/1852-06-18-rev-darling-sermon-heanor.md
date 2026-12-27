@@ -2,7 +2,7 @@
 title: "Curate of Stanton Preaches for Heanor Schools"
 date: 1852-06-18
 dateAdded: 2026-12-27
-themes: ["religious", "clergy", "education", "fundraising"]
+themes: ["religion", "clergy", "education", "fundraising"]
 institutions:
   - institution/st-michaels
 residents:

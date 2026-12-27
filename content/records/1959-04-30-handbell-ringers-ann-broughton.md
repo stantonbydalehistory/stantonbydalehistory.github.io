@@ -12,7 +12,7 @@ residents:
   - resident/rev-clement-fox
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1959-04-30
     page: null
 ---

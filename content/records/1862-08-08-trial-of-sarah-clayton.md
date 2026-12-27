@@ -2,7 +2,7 @@
 title: "Trial of Sarah Clayton for Stabbing at the Seven Oaks"
 date: 1862-08-08
 dateAdded: 2026-12-27
-themes: ["crime", "assault", "court", "public house"]
+themes: ["crime", "assault", "court", "pub life"]
 buildings:
   - building/lows-lane/seven-oaks-inn
 institutions:

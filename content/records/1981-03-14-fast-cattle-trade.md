@@ -11,7 +11,7 @@ residents: []
 
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1981-03-14
     page: null
 

@@ -7,7 +7,7 @@ buildings:
   - building/main-street/stanton-hall
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1956-11-23
     page: 30
 ---

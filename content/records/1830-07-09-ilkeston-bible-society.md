@@ -2,7 +2,7 @@
 title: "Ilkeston Bible Society Anniversary"
 date: 1830-07-09
 dateAdded: 2026-12-27
-themes: ["religious", "clergy", "fundraising"]
+themes: ["religion", "clergy", "fundraising"]
 institutions:
   - institution/st-michaels
 residents:

@@ -2,7 +2,7 @@
 title: "Navvy Obtains Ale from the Stanhope Arms by False Pretences"
 date: 1871-02-22
 dateAdded: 2026-12-27
-themes: ["crime", "court", "public house", "industry"]
+themes: ["crime", "court", "pub life", "industry"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

@@ -2,7 +2,7 @@
 title: "St. Michael's Church Renovation and Re-opening"
 date: 1873-10-03
 dateAdded: 2026-01-04
-themes: ["religious", "community", "fundraising"]
+themes: ["religion", "community", "fundraising"]
 institutions:
   - institution/st-michaels
 residents:

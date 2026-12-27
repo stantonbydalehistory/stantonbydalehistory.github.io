@@ -2,7 +2,7 @@
 title: "Barber Brothers Fined for Assault at Scattergood's"
 date: 1867-05-01
 dateAdded: 2026-12-27
-themes: ["crime", "assault", "court", "industry", "public house"]
+themes: ["crime", "assault", "court", "industry", "pub life"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

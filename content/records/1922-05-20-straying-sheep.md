@@ -18,7 +18,7 @@ person_institution_links:
     - institution/derbyshire-constabulary
 sources:
   - type: "newspaper"
-    title: "The Stapleford and Sandiacre News"
+    title: "Stapleford and Sandiacre News"
     date: 1922-05-20
     page: null
 ---

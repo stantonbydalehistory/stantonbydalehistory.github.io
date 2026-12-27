@@ -22,7 +22,7 @@ sources:
 
 [...] The third case is that of a furnaceman William Thomas Durose (49), of New Stanton-by-Dale, who also died at the hospital. He injured a hand, and septic pneumonia followed. [...]
 
-**Stapleford & Sandiacre News, 7 October 1921**
+**Stapleford and Sandiacre News, 7 October 1921**
 
 **FURNACEMAN'S DEATH.**
 

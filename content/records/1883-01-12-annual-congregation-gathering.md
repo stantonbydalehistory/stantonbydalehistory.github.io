@@ -2,7 +2,7 @@
 title: "Annual Gathering of the Congregation"
 date: 1883-01-12
 dateAdded: 2026-01-04
-themes: ["community", "religious", "social"]
+themes: ["community", "religion", "social"]
 institutions:
   - institution/st-michaels
 residents:

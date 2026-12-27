@@ -2,7 +2,7 @@
 title: "Young Servant Found Unconscious at the Stanhope Arms"
 date: 1923-03-03
 dateAdded: 2026-12-27
-themes: ["court", "health", "public house"]
+themes: ["court", "health", "pub life"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:
@@ -26,7 +26,7 @@ Grace Dunmore, domestic servant, Stanton-by-Dale, was charged with attempted sui
 
 Defendant was discharged, her mother and father undertaking to look after her. They were ordered to pay the doctor's fee of £1 11s. 6d.
 
-**Stapleford & Sandiacre News, 3 March 1923**
+**Stapleford and Sandiacre News, 3 March 1923**
 
 **GIRL'S RASH ACT.**
 

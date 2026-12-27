@@ -7,7 +7,7 @@ record_type: "announcement"
 announcement_type: "death"
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1969-02-24
     page: null
 ---

@@ -2,7 +2,7 @@
 title: "Parish Church Easter Services"
 date: 1882-04-14
 dateAdded: 2026-01-04
-themes: ["religious", "community"]
+themes: ["religion", "community"]
 institutions:
   - institution/st-michaels
 residents:

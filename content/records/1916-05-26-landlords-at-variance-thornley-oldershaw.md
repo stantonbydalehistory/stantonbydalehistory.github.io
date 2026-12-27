@@ -2,7 +2,7 @@
 title: "Landlords at Variance: Thornley and Oldershaw"
 date: 1916-05-26
 dateAdded: 2026-12-27
-themes: ["court", "public house", "crime"]
+themes: ["court", "pub life", "crime"]
 buildings:
   - building/dale-road/chequers-inn
   - building/stanhope-street/stanhope-arms

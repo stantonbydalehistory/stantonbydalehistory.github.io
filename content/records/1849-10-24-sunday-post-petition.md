@@ -2,7 +2,7 @@
 title: "Stanton Petitions Against Sunday Post"
 date: 1849-10-24
 dateAdded: 2026-12-27
-themes: ["religious", "community", "public notice"]
+themes: ["religion", "community", "public notice"]
 sources:
   - type: "newspaper"
     title: "Derby Mercury"

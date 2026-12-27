@@ -2,7 +2,7 @@
 title: "The Restoration of Stanton Church"
 date: 1860-07-20
 dateAdded: 2026-01-04
-themes: ["religious", "community", "fundraising"]
+themes: ["religion", "community", "fundraising"]
 institutions:
   - institution/st-michaels
 residents:

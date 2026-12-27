@@ -2,7 +2,7 @@
 title: "Fred Bools Thrown Out of the Stanhope Arms"
 date: 1911-08-04
 dateAdded: 2026-12-27
-themes: ["court", "public house", "crime"]
+themes: ["court", "pub life", "crime"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

@@ -4,7 +4,7 @@ date: 1813-02-19
 dateAdded: 2026-12-27
 draft: true
 # REVIEW: Neither Stanton nor anyone from the village is named. The vicar at the time, James Eyton, may have attended, but the article does not say so.
-themes: ["religious", "politics"]
+themes: ["religion", "politics"]
 sources:
   - type: "newspaper"
     title: "Nottingham Review"

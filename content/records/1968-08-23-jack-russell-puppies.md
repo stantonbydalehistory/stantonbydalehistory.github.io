@@ -5,7 +5,7 @@ dateAdded: 2026-12-27
 themes: ["commerce"]
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1968-08-23
     page: 34
 ---

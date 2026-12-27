@@ -2,7 +2,7 @@
 title: "Political Meeting at the Stanhope Arms"
 date: 1892-02-19
 dateAdded: 2026-12-27
-themes: ["politics", "community", "public house"]
+themes: ["politics", "community", "pub life"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

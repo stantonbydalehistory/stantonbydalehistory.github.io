@@ -2,7 +2,7 @@
 title: "The Stanhope Arms for Sale"
 date: 1919-09-06
 dateAdded: 2026-12-27
-themes: ["auction", "property", "public house", "advertisement"]
+themes: ["auction", "property", "pub life", "advertisement"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

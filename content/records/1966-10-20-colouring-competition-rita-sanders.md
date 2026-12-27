@@ -5,7 +5,7 @@ dateAdded: 2026-12-27
 themes: ["community"]
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1966-10-20
     page: 18
 ---

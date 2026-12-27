@@ -19,7 +19,7 @@ person_institution_links:
 
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1959-04-15
     page: 12
 

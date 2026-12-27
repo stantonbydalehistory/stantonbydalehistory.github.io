@@ -12,7 +12,7 @@ residents: []
 
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1978-09-08
     page: null
 

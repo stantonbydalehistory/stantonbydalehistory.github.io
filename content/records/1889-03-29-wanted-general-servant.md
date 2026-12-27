@@ -1,6 +1,6 @@
 ---
 title: "Wanted: General Servant at Stanhope Arms"
-date: 1889-03-02
+date: 1889-03-29
 dateAdded: 2025-12-27
 
 themes: ["employment", "domestic service"]
@@ -25,7 +25,7 @@ person_institution_links:
 sources:
   - type: "newspaper"
     title: "Ilkeston Pioneer"
-    date: 1889-03-02
+    date: 1889-03-29
     page: null
 
 ---

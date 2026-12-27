@@ -2,7 +2,7 @@
 title: "Bookbinders Dine at the Stanhope Arms"
 date: 1865-07-14
 dateAdded: 2026-12-27
-themes: ["community", "celebration", "public house"]
+themes: ["community", "celebration", "pub life"]
 buildings:
   - building/stanhope-street/stanhope-arms
 institutions:

@@ -2,7 +2,7 @@
 title: "Institution of Rev. W. Fox as Vicar"
 date: 1873-10-31
 dateAdded: 2026-01-04
-themes: ["religious"]
+themes: ["religion"]
 institutions:
   - institution/st-michaels
 residents:

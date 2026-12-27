@@ -2,7 +2,7 @@
 title: "Ralph Oakley, the Great Eater of 1777"
 date: 1877-06-08
 dateAdded: 2026-12-27
-themes: ["community", "food", "public house", "local history"]
+themes: ["community", "food", "pub life", "local history"]
 sources:
   - type: "newspaper"
     title: "Derbyshire Advertiser and Journal"

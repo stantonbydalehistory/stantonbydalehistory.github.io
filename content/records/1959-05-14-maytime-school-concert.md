@@ -10,7 +10,7 @@ institutions:
   - institution/stanton-ironworks
 sources:
   - type: "newspaper"
-    title: "Derby Daily Telegraph"
+    title: "Derby Evening Telegraph"
     date: 1959-05-14
     page: 3
 ---

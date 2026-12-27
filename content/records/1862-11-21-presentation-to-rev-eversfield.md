@@ -2,7 +2,7 @@
 title: "Presentation to a Clergyman"
 date: 1862-11-21
 dateAdded: 2026-01-04
-themes: ["community", "religious"]
+themes: ["community", "religion"]
 institutions:
   - institution/st-michaels
 residents:

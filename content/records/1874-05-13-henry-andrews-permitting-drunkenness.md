@@ -2,7 +2,7 @@
 title: "Beerhouse Keeper Henry Andrews Fined"
 date: 1874-05-13
 dateAdded: 2026-12-27
-themes: ["court", "public house", "drunkenness", "police"]
+themes: ["court", "pub life", "drunkenness", "police"]
 buildings:
   - building/dale-road/chequers-inn
 institutions:

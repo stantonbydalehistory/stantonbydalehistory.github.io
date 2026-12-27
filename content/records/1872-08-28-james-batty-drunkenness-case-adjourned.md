@@ -2,7 +2,7 @@
 title: "Case Against Publican James Batty Adjourned"
 date: 1872-08-28
 dateAdded: 2026-12-27
-themes: ["court", "public house", "drunkenness", "gambling"]
+themes: ["court", "pub life", "drunkenness", "gambling"]
 residents:
   - resident/james-batty
 sources:

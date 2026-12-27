@@ -2,7 +2,7 @@
 title: "Jonathan Bottom Refuses to Leave the Seven Oaks Inn"
 date: 1875-12-01
 dateAdded: 2026-12-27
-themes: ["court", "public house", "crime"]
+themes: ["court", "pub life", "crime"]
 buildings:
   - building/lows-lane/seven-oaks-inn
 institutions:

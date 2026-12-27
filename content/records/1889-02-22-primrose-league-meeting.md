@@ -2,7 +2,7 @@
 title: "Primrose League Meeting"
 date: 1889-02-22
 dateAdded: 2026-01-04
-themes: ["community", "political", "social"]
+themes: ["community", "politics", "social"]
 institutions:
   - institution/st-michaels
 residents:
