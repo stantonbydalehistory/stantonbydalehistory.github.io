@@ -94,8 +94,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 
 Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
-- [x] Cover, title page, General Remarks, Lots 1-76 (including 69a)
-- [ ] Photograph and transcribe Lots 77-137 and the conditions of sale
+- [x] Cover, title page, General Remarks, Lots 1-81 (including 69a)
+- [ ] Photograph and transcribe Lots 82-137 and the conditions of sale
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms
 - [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
@@ -105,7 +105,7 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 For each house: match it to a 1912 sale lot, then follow the household order through the 1911, 1921 and 1939 lists. Say on the page when a house is identified by deduction.
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
-- [ ] Dale Road, on Plan No. 5: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66 and 67?
+- [ ] Dale Road, on Plans No. 5 and 6: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66, 67, 77, 78, 79 (the Co-op shop) and 80?
 - [ ] Stanhope Street, on Plans No. 3 and 5: which houses today are Lots 34, 35, 37, 38, 40, 41, 49, 51 and 52?
 - [ ] Sandiacre Road, Main Street and the edge of the village, on Plans No. 3 and 6: which houses today are Lots 27, 28, 31, 32 (The Eyrie), 33 (The Limes), 39, 73, 74 and 76?
 - [ ] Is the Village Hall the Oddfellows' club room (Lot 36), the Stanton Club and Institute (Lot 56), or neither?

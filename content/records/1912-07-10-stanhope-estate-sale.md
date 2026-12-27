@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 76.
+draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 81.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -1614,6 +1614,108 @@ No. 628 will be sold subject to a right of way for all proper and accustomed pur
 
 Tithe Rent Charge £19 18s. 2d.
 
-### Lots 77 to 137
+### Lot 77
+
+*(Coloured Yellow and numbered Pt. 598 on Plan No. 6.)*
+
+**A Charming Villa Residence,** Situate on the Dale Road, in Stanton Village, Containing 1 rood and 5 perches, and let on lease for a term of 99 years expiring on the 25th March, 1987, at a Ground Rent of £1 per annum, the Lessee paying Tithe Rent Charge.
+
+This Lot is in the occupation of Mr. John Arthur Salt, and the gross annual assessment for Poor Rate is £19.
+
+### Lot 78
+
+*(Coloured Dark Blue on Plan No. 6.)*
+
+**THREE WELL BUILT COTTAGES, With Outbuildings, Gardens and Grass Yard,** FACING DALE ROAD, Containing 1 rood and 10 perches or thereabouts, and now in the occupation of Messrs. Thomas Bower, Joseph Hanson and William Churchill on monthly tenancies at apportioned annual rents amounting to £25 14s. 0d.
+
+| No. on Plan No. 6 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 599 | Cottage and Grass Yard | Mr. Jos. Hanson | | | |
+| Part 599 | Cottage and Garden | Mr. W. Churchill | | | |
+| Part 599 | Cottage | Mr. T. Bower | | | |
+| | | **Acres** *(the three together)* | **0** | **1** | **10** |
+
+Tithe Rent Charge 1s. 7d.
+
+This Lot will be sold subject to a right of way for all proper and accustomed purposes as at present enjoyed from and to Lot 79 to and from the Road to Stanton Gate.
+
+### Lot 79
+
+*(Coloured Purple and numbered Pts. 599 and 600 on Plan No. 6.)*
+
+**A Well Built Block of Four Cottages, With SALESHOP AND GARDENS,** Containing 1 rood and 34 perches, or thereabouts, and let on lease for a term of 99 years expiring on the 25th March, 1988, at a Ground Rent of 10s. per annum, the Lessee paying Tithe Rent Charge.
+
+This Lot is in the occupation of the Stapleford and Sandiacre Co-operative Society, Limited and Mr. Thomas Carter and others, and the gross assessment for Poor Rate is £38 5s. 0d.
+
+**ALSO GARDEN AND YARD,** No. Pt. 599 on Plan, containing 21 perches or thereabouts, in the occupation of the Co-operative Society on yearly tenancy at 2s. per annum.
+
+This Lot will be sold with the benefit of a right of way for all proper and accustomed purposes as at present enjoyed over Lot 78 from and to the Road to Stanton Gate.
+
+Tithe Rent Charge 1s.
+
+### Lot 80
+
+*(Coloured Dark Green and Orange on Plan No. 6.)*
+
+**A Convenient Residence with Grass Land and Two Gardens,** admirably adapted for building purposes, situate on the Dale Road, on the outskirts of Stanton Village, and Containing an area of 1 acre and 32 perches.
+
+The Grass Land, No. part 604, and the Garden, No. 602, are in the occupation of Mr. Joseph Pickering on yearly tenancy at the apportioned annual rent of £1; and the Garden No. 603 is let to Mr. Arthur Herbert Barber on yearly tenancy at the net annual rent of 5s.
+
+Tithe Rent Charge 5s. 6d.
+
+The residence, which stands very well in its own grounds, is in the occupation of Mr. Arthur Herbert Barber, and is let on lease for a term of 99 years expiring on the 25th March, 1987, at a Ground Rent of £2 per annum, the Lessee paying Tithe Rent Charge.
+
+The gross assessment of the Residence for Poor Rate is £18.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 604 | Part Croft | Grass | 0 | 2 | 23 |
+| 602 | Garden |  | 0 | 0 | 16 |
+| 603 | Ditto |  | 0 | 0 | 14 |
+| Part 604 | House Buildings and Garden |  | 0 | 1 | 19 |
+|  |  | **Acres** | **1** | **0** | **32** |
+
+### Lot 81
+
+*(Edged Yellow on Plan No. 6.)*
+
+**The Lodge Farm** WITH **WELL BUILT FARM HOUSE, Commodious Buildings in good repair, Garden, Orchard and Stackyard,** situate on the hill West of Stanton Village, and abutting on No Man's Lane, about 400 feet above sea level Containing an area of 124 acres and 36 perches or thereabouts, and now in the occupation of Mr. Joseph Pickering on yearly tenancy at the apportioned annual rent of £144
+
+ALSO **COTTAGE AND GARDEN,** Containing 39 perches, and now occupied by Mr. Samuel Vickers (or his under tenant) on yearly tenancy at an apportioned annual rent of £5
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 621 | House, Farm Buildings, Stackyard and Garden |  | 0 | 3 | 34 |
+| 622 | Yard Close | Grass | 5 | 0 | 18 |
+| 389 | Briggs Moor Hill | Ditto | 2 | 1 | 10 |
+| 607 | Upper Cliff | Ditto | 3 | 1 | 1 |
+| 608 | Marl Pit | Ditto | 10 | 2 | 31 |
+| 609 | Nether Cliff | Ditto | 4 | 2 | 1 |
+| 610 | Old Gardens Close | Ditto | 7 | 0 | 24 |
+| 611 | Great Cliff | Ditto | 7 | 3 | 0 |
+| 613 | Barn Meadow | Ditto | 11 | 0 | 7 |
+| 614 | Wheat Hills or Dingle | Arable | 6 | 0 | 9 |
+| 615 | Middle Wheat Hills | Ditto | 8 | 2 | 5 |
+| 616 | Top ditto | Ditto | 6 | 2 | 29 |
+| 617 | Slough Meadow | Arable | 6 | 3 | 0 |
+| 618 | Slough in Wheat Fields | Ditto | 5 | 2 | 28 |
+| 619 | Square Close | Ditto | 5 | 3 | 8 |
+| 618a | Part Slough |  | 0 | 0 | 18 |
+| 618b | Ditto |  | 0 | 0 | 24 |
+| 620 | Dingle and House Close | Grass | 9 | 0 | 11 |
+| 624 | Upper Wheat Hills | Arable | 6 | 2 | 32 |
+| 625 | Sewing Close | Ditto | 8 | 1 | 7 |
+| 627 | Mow Close (in Sandiacre Parish) | Ditto | 7 | 2 | 19 |
+|  | *Mr. SAMUEL VICKERS, Tenant.* |  |  |  |  |
+| 612 | Cottage and Garden |  | 0 | 0 | 39 |
+|  |  | **Acres** | **124** | **1** | **35** |
+
+Tithe Rent Charge £27 16s. 0d.
+
+Land Tax paid by Vendor 6s. 3d.
+
+Parts of Nos. 610, 611 and 613 are occupied by the Stanton Ironworks Co., Ltd. under the provisions of the Mineral Lease, at the annual rent per acre (which is paid to the tenant) therein mentioned
+
+### Lots 82 to 137
 
 *[Not yet transcribed.]*
