@@ -160,3 +160,11 @@ Births, marriages and deaths. Civil registration began in July 1837, so use pari
 
 - [ ] Check the pages for people named in the 1912 sale book. They are published. Matches to other censuses use name, age and birthplace, and weaker ones are marked "resident_possible"
 - [ ] Thomas Doar: the 1891 census gives his age as 36, but he should have been about 40.
+
+## Dale Road cottage pages to check
+
+These are published, and their claims come from newspaper property features.
+
+- [ ] Lilock Cottage (6 Dale Road): check the Lilock Road name against old maps, and the cottage against the 1841 census
+- [ ] Bird Watchers Cottage (64 Dale Road): check the 1780 date and the three separate homes against maps and the census
+- [ ] Manor Cottage (3 Dale Road): was it part of the Manor Farm conversion allowed on appeal in November 1982? The 1989 article does not say so
