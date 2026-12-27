@@ -21,7 +21,7 @@
       <div id="schedule-{{ $entry.schedule }}" style="margin-bottom: 3rem; padding: 1.5rem; background: #f9f7f4; border-radius: 8px; border-left: 4px solid #8b7355;">
         
         <h3 style="margin-top: 0; color: #5d4e37; border-bottom: 2px solid #d4c4b0; padding-bottom: 0.5rem;">
-          Schedule {{ $entry.schedule }}
+          {{ $.Params.entry_label | default "Schedule" }} {{ $entry.schedule }}
           {{ if $entry.street }} - {{ $entry.street }}{{ end }}
           {{ if $entry.address }} ({{ $entry.address }}){{ end }}
         </h3>

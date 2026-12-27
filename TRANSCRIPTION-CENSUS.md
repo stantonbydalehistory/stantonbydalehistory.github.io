@@ -10,7 +10,7 @@ These are handwritten, so they need more checking than the newspapers:
 
 | Census | Images | Status |
 |---|---|---|
-| 1841 | 11 | Not started |
+| 1841 | 11 | Draft, 441 of 480 people: one image too blurred to read fully |
 | 1851 | 34 | Not started |
 | 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
 | 1871 | 22 | Not started |
@@ -23,17 +23,89 @@ These are handwritten, so they need more checking than the newspapers:
 
 ## 1841
 
-- [ ] `gbc_1841_0190_0289.jpg`
-- [ ] `gbc_1841_0190_0290.jpg`
-- [ ] `gbc_1841_0190_0291.jpg`
-- [ ] `gbc_1841_0190_0297.jpg`
-- [ ] `gbc_1841_0190_0298.jpg`
-- [ ] `gbc_1841_0190_0299.jpg`
-- [ ] `gbc_1841_0190_0300.jpg`
-- [ ] `gbc_1841_0190_0301.jpg`
-- [ ] `gbc_1841_0190_0302.jpg`
-- [ ] `gbc_1841_0190_0303.jpg`
-- [ ] `gbc_1841_0190_0304.jpg`
+- [x] `gbc_1841_0190_0289.jpg`
+- [x] `gbc_1841_0190_0290.jpg`
+- [x] `gbc_1841_0190_0291.jpg`
+- [ ] `gbc_1841_0190_0297.jpg` (badly blurred: 11 of 50 people read)
+- [x] `gbc_1841_0190_0298.jpg`
+- [x] `gbc_1841_0190_0299.jpg`
+- [x] `gbc_1841_0190_0300.jpg`
+- [x] `gbc_1841_0190_0301.jpg`
+- [x] `gbc_1841_0190_0302.jpg`
+- [x] `gbc_1841_0190_0303.jpg`
+- [x] `gbc_1841_0190_0304.jpg`
+
+Readings to check:
+
+- [ ] Book 1 page 1, house 3, Isaac Cordon: written "Cardon"
+- [ ] Book 1 page 2, house 8, Samuel Straw: occupation could be read another way (lock keeper?)
+- [ ] Book 1 page 2, house 8, Julia Straw: age could be 6
+- [ ] Book 1 page 2, house 9, Hannah Chadwick: age could be 2
+- [ ] Book 1 page 3, house 9, Mary Hood: surname could be Dood; the county column is blank
+- [ ] Book 1 page 3, house 10, Samuel Hallam: occupation reads "Berlin M. J.", perhaps a journeyman maker of Berlin (wool or gloves)
+- [ ] Book 1 page 3, house 11, Henry Barber: "Lace M. J." is probably a journeyman lace maker
+- [ ] Book 1 page 3, house 11, Betsy Barber: age could be 5
+- [ ] Book 1 page 3, house 12, Mary Barber: age is written in the male column, and the page total counts this person as male
+- [ ] Book 1 page 4, house 15, Jessey Mills: first name could be Jeffrey
+- [ ] Book 1 page 4, house 18, John Hickson: probably the farmer and parish surveyor of the 1870s; check
+- [ ] Book 2 page 2, house 22, William Blunston: blurred page; age could be 40
+- [ ] Book 2 page 2, house 22, Mary Blunston: blurred page; age uncertain
+- [ ] Book 2 page 2, house 22, Ann Blunston: blurred page; age uncertain
+- [ ] Book 2 page 2, house 22, William (surname unread): blurred page; surname perhaps Lacey or Hunter
+- [ ] Book 2 page 2, house 22, Sarah (surname unread): blurred page; surname perhaps Burbank or Barber, age unread
+- [ ] Book 2 page 2, house 22, Moses Holmes: blurred page
+- [ ] Book 2 page 2, house 23, Ann Thraves: blurred page; age and occupation unread
+- [ ] Book 2 page 2, house 23, Ann Thraves: blurred page; age uncertain
+- [ ] Book 2 page 2, house 23, Cornelius Thraves: blurred page; age uncertain
+- [ ] Book 2 page 2, house 24, Ann Abbott: blurred page; age uncertain, occupation unread
+- [ ] Book 2 page 2, house 25, William Winfield: blurred page; age uncertain, occupation unread
+- [ ] Book 2 page 3, house 26, Mary Smith: age could be 14
+- [ ] Book 2 page 3, house 26, Ann Smith: first name is smudged
+- [ ] Book 2 page 3, house 26, Edward Smith: name is smudged, could be Richard
+- [ ] Book 2 page 3, house 26, Richard Smith: first name reads "Rehoza"
+- [ ] Book 2 page 3, house 30, Thomas Holmes: surname could be Hobson
+- [ ] Book 2 page 4, house 34, Samuel Coleman: surname could be Coldwell or Caldwell
+- [ ] Book 2 page 4, house 35, Francis Phillips: age could be 30
+- [ ] Book 2 page 4, house 36, John Barson: surname could be Pearson or Parson
+- [ ] Book 2 page 4, house 36, Mary Barson: occupation is faint
+- [ ] Book 2 page 5, house 40, George Riley: occupation is faint
+- [ ] Book 2 page 5, house 40, Betty Riley: first name could be Lotty or Kitty
+- [ ] Book 2 page 6, house 41, Samuel Smedley: aged 9 here and 29 in 1861, so born about 1832, not November 1833 as on the resident page
+- [ ] Book 2 page 6, house 42, William Smedley: age uncertain
+- [ ] Book 2 page 6, house 43, William Handford: age could be 15
+- [ ] Book 2 page 6, house 43, Mary Handford: age is blotted
+- [ ] Book 2 page 6, house 45, Robert Grundy: age uncertain
+- [ ] Book 2 page 7, house 45, Matilda Grundy: first name uncertain
+- [ ] Book 2 page 7, house 47, John Pritchett: surname could be Birchet or Buckit
+- [ ] Book 2 page 7, house 49, Ann Hamson: surname could be Harrison
+- [ ] Book 2 page 8, house 50, Sarah Grace: surname could be Grale
+- [ ] Book 2 page 9, house 57, Eli Winfield: probably the gamekeeper of the 1850s; check
+- [ ] Book 2 page 9, house 58, William Holmes: age uncertain, as the next child is 13
+- [ ] Book 2 page 9, house 58, Joseph Holmes: age uncertain
+- [ ] Book 2 page 10, house 61, Thomas Waters: surname could be Watson
+- [ ] Book 2 page 10, house 64, Thomas Starbuck: surname could be Harbuck
+- [ ] Book 2 page 10, house 65, Edward Stafford: age uncertain
+- [ ] Book 2 page 10, house 66, Hannah Lees: surname uncertain
+- [ ] Book 2 page 10, house 67, Judith Barber: first name and age uncertain
+- [ ] Book 2 page 11, house 68, Joseph Jarram: surname uncertain
+- [ ] Book 2 page 11, house 68, Thomas Cockayne: surname reads "Cockane"
+- [ ] Book 2 page 11, house 70, Catherine Fetherston: surname uncertain
+- [ ] Book 2 page 11, house 71, Thomas Gillott: surname uncertain
+- [ ] Book 2 page 12, house 73, John Mee: occupation is "do" (ditto) under Lace Mender
+- [ ] Book 2 page 12, house 73, George Mee: age uncertain
+- [ ] Book 2 page 12, house 76, William Bowler: surname could be Bacon; occupation is faint
+- [ ] Book 2 page 13, house 80, Thomas Hollingworth: first word could be "Living"
+- [ ] Book 2 page 13, house 81, William Baguley: another word is written above the occupation
+- [ ] Book 2 page 13, house 82, William Bednal: surname uncertain
+- [ ] Book 2 page 13, house 83, William Hamson: surname could be Harrison, see also 1861
+- [ ] Book 2 page 13, house 83, William Hamson: age could be 8
+- [ ] Book 2 page 13, house 85, Abigail Riley: age uncertain
+- [ ] Book 2 page 14, house 86, Henry Hall: aged 6 here but 28 in 1861
+- [ ] Book 2 page 14, house 87, Edward Baguley: age seems to be 40, but an Edward Baguley was 67 in 1861
+- [ ] Book 2 page 14, house 87, Mary Sanders: surname could be Landers
+- [ ] Book 2 page 14, house 89, John Warner: written "Wawner"
+- [ ] Book 2 page 14, house 90, Nathaniel Pheasant: age uncertain
+- [ ] Book 2 page 15, house 90, Richard Shay: another word is written above the occupation
 
 ## 1851
 
@@ -99,7 +171,7 @@ Readings to check by eye (each also has a `# REVIEW:` comment in `content/census
 - [ ] Page 9, schedule 47, Betsy Bramley: age reads 66, which is old for a niece of Edward (67) and Ruth (69); could be 46 miscopied
 - [ ] Page 10, schedule 56, William Harrison: surname looks like Harrison or Hamson
 - [ ] Page 10, schedule Barn, Unnamed man: entered at the foot of page 10 as "One Male" with no schedule number; the age 40 is written over another figure
-- [ ] Page 11, schedule 57, Samuel Holmes: first name could be Samuel or Lemuel
+- [x] Page 11, schedule 57, Lemuel Holmes: settled, the 1841 census also has Lemuel
 - [ ] Page 11, schedule 61, John Worner: surname could be Worner or Warner
 - [ ] Page 11, schedule 62, K. Mary Smith: first name reads "K May" or "K Mary"; could be Kitty
 - [ ] Page 11, schedule 64, George Wainwright: written Weinright

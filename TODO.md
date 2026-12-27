@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 done: 453 of 499 people (2 pages have no image). Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -26,7 +26,9 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1867-12-07-miners-lock-out-south-derbyshire` (draft): probably the Stanton next to Newhall, near Burton
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
-- [ ] 1861 census: 30 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
+- [ ] 1861 census: 29 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
+- [ ] 1841 census: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
+- [ ] 1841 census image `gbc_1841_0190_0297.jpg` is too blurred to read (39 people missing, enhancement tried). See whether another website has a clearer scan of the same page
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
 - [ ] Rev. J. M. Freshfield is said to have become rector in 1862 (1872 report) but his resident page says 1863
@@ -54,7 +56,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 ### Same name, different person?
 
 - [ ] Landlord of the Stanhope Arms before about 1833-43: in 1873 Richard Scattergood (born about 1803) said he had kept it 30 to 40 years. `1829-01-18-association-meeting` is linked to him but does not name him, and `1831-06-03-marriage-scattergood-smedley` only says "Mr. Scattergood" (now unlinked). Could be him or an earlier Scattergood
-- [ ] Richard Scattergood's wives: Eliza was 38 in 1861, so if he is the man who married Miss Smedley in 1831, Eliza was a second wife
+- [ ] Richard Scattergood's wives: the 1841 census has him with Martha (35), the 1861 census with Eliza (38), so Eliza was a second wife. Was Martha the Miss Smedley married in 1831? Their son John was 9 in 1841, which fits
+- [ ] Samuel Smedley: his page says born 29 November 1833, but he was 9 in June 1841 and 29 in 1861, which suggests about 1832
 - [ ] `1889-08-30-fight-stanhope`: "Mr. Scattergood" is linked to Richard, who would have been about 86. More likely a son, perhaps Dick Richard (about 30)
 - [ ] Mrs. Scattergood (1889): Richard's widow Eliza, or a son's wife?
 - [ ] Thomas Mee: aged 81 in 1861, so he would have been about 107 in the 1887 record linked to him. Probably a younger Thomas Mee needing his own page

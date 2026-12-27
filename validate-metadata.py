@@ -75,7 +75,7 @@ EXPECTED_RESIDENT_FIELDS = {
 }
 
 EXPECTED_CENSUS_FIELDS = {
-    'title', 'date', 'census_year', 'census_date', 'fields', 'entries',
+    'title', 'date', 'census_year', 'census_date', 'fields', 'entry_label', 'entries',
     'draft', 'summary'
 }
 
