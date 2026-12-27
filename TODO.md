@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. 1851 in draft: all 667 people. 1939 Register in draft: all 512 open records. Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. 1851 in draft: all 667 people. 1871 in draft: 512 people (3 pages have no image). 1939 Register in draft: all 512 open records. Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -27,7 +27,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
 - [ ] 1861 census: 22 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
-- [ ] 1841, 1851 and 1939: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
+- [ ] 1841, 1851, 1871 and 1939: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
 - [ ] 1841 census image `gbc_1841_0190_0297.jpg` is too blurred to read (39 people missing, enhancement tried). See whether another website has a clearer scan of the same page
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
@@ -96,16 +96,16 @@ Census page images. Save any found into the matching folder in `~/Desktop/Villag
 
 - [ ] 1841, two blurred pages (39 people): search William Blunston, or Cornelius Thraves (about 8), Stanton by Dale. Reference HO 107/190/10. Ancestry may have the same blurred film
 - [ ] 1861, pages 13 and 14 (schedules 70 to 79, 46 people): William Stafford, 47, is just before the gap, and Ann Wright, 77, born at Matlock, is just after. Reference RG 9/2491
-- [ ] 1871, images `0120` to `0122` are missing from the folder: check whether they are Stanton pages. Reference RG 10/3555
+- [ ] 1871, pages 17 to 19 (schedules 99 to 117), images `0120` to `0122`: George Matchet, lodger, is just before the gap, and Thomas Chadwick, 50, farmer, Lowes Lane, is just after. Reference RG 10/3555
 - [ ] 1901, the whole village: no images yet
 
 Births, marriages and deaths. Civil registration began in July 1837, so use parish registers before that. The registration district should be Shardlow.
 
 - [ ] Samuel Smedley: baptism, 1831 to 1834, father Robert. His page says born 29 November 1833, but the censuses suggest about 1832
 - [ ] Richard Scattergood: marriage to a Miss Smedley, 1831 (was she Martha?), Martha's death after June 1841, and his marriage to Eliza before 1851
-- [ ] Thomas Mee the younger, shoemaker: born about 1814, death after 1887. Is he the "aged church member" in the 1887 record?
+- [ ] Thomas Mee the younger, shoemaker: born about 1814, death after 1887. He was still a shoemaker in Stanton in 1871, aged 56. Is he the "aged church member" in the 1887 record?
 - [ ] John Carter: death, March 1862. Is he the framework knitter who was 62 in 1851, so about 73?
-- [ ] "Emeleth" Doar (1861, schedule 39): birth, about 1853 to 1854. What is the real first name?
+- [x] "Emeleth" Doar (1861, schedule 39): the 1871 census has the same name, so the spelling stands
 - [ ] Joseph "Tuxton" (1851, schedule 103): marriage to Rosanna before about 1841, Ilkeston area. What is the correct surname?
 - [ ] William "Glaxwin", perhaps Gladwin (1851, schedule 100): birth of son Godfrey, about 1848 to 1849, at Stanton
 - [ ] Other doubtful names in `TRANSCRIPTION-CENSUS.md`: compare with Ancestry's index of the same census page, as a second opinion

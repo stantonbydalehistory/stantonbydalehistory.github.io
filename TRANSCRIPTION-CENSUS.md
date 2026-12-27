@@ -13,7 +13,7 @@ These are handwritten, so they need more checking than the newspapers:
 | 1841 | 11 | Draft, 441 of 480 people: one image too blurred to read fully |
 | 1851 | 34 | Draft, all 667 people |
 | 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
-| 1871 | 22 | Not started |
+| 1871 | 22 | Draft, 512 people: pages 17 to 19 (schedules 99 to 117) have no images |
 | 1881 | 29 | Not started |
 | 1891 | 30 | Not started |
 | 1911 | 294 | Not started |
@@ -249,7 +249,7 @@ Readings to check by eye (each also has a `# REVIEW:` comment in `content/census
 - [ ] Page 6, schedule 35, Sarah Linekar Featherstone Eversfield: middle name could be Linekar, Linskar or Lunkar
 - [x] Page 6, schedule 36, Elizabeth Stafford, born at Denby: settled by the 1851 census
 - [x] Page 7, schedule 39, William Doar: settled by the 1851 census. Number of boys could still be 3 or 5
-- [ ] Page 7, schedule 39, Emeleth Doar: first name reads Emeleth; could be a form of Emily or Emma Elizabeth
+- [x] Page 7, schedule 39, Emeleth Doar: the same name is in the 1871 census
 - [ ] Page 7, schedule 40, Cross Quare: street reads "Cross Quare", perhaps Cross Square
 - [ ] Page 9, schedule 47, Betsy Bramley: age reads 66, which is old for a niece of Edward (67) and Ruth (69); could be 46 miscopied
 - [x] Page 10, schedule 56, William Hampson: settled by the 1851 census
@@ -301,28 +301,115 @@ Images:
 
 ## 1871
 
-- [ ] `gbc_1871_3555_0104.jpg`
-- [ ] `gbc_1871_3555_0105.jpg`
-- [ ] `gbc_1871_3555_0106.jpg`
-- [ ] `gbc_1871_3555_0107.jpg`
-- [ ] `gbc_1871_3555_0108.jpg`
-- [ ] `gbc_1871_3555_0109.jpg`
-- [ ] `gbc_1871_3555_0110.jpg`
-- [ ] `gbc_1871_3555_0111.jpg`
-- [ ] `gbc_1871_3555_0112.jpg`
-- [ ] `gbc_1871_3555_0113.jpg`
-- [ ] `gbc_1871_3555_0114.jpg`
-- [ ] `gbc_1871_3555_0115.jpg`
-- [ ] `gbc_1871_3555_0116.jpg`
-- [ ] `gbc_1871_3555_0117.jpg`
-- [ ] `gbc_1871_3555_0118.jpg`
-- [ ] `gbc_1871_3555_0119.jpg`
-- [ ] `gbc_1871_3555_0123.jpg`
-- [ ] `gbc_1871_3555_0124.jpg`
-- [ ] `gbc_1871_3555_0125.jpg`
-- [ ] `gbc_1871_3555_0126.jpg`
-- [ ] `gbc_1871_3555_0127.jpg`
-- [ ] `gbc_1871_3555_0128.jpg`
+- [x] `gbc_1871_3555_0104.jpg`
+- [x] `gbc_1871_3555_0105.jpg`
+- [x] `gbc_1871_3555_0106.jpg`
+- [x] `gbc_1871_3555_0107.jpg`
+- [x] `gbc_1871_3555_0108.jpg`
+- [x] `gbc_1871_3555_0109.jpg`
+- [x] `gbc_1871_3555_0110.jpg`
+- [x] `gbc_1871_3555_0111.jpg`
+- [x] `gbc_1871_3555_0112.jpg`
+- [x] `gbc_1871_3555_0113.jpg`
+- [x] `gbc_1871_3555_0114.jpg`
+- [x] `gbc_1871_3555_0115.jpg`
+- [x] `gbc_1871_3555_0116.jpg`
+- [x] `gbc_1871_3555_0117.jpg`
+- [x] `gbc_1871_3555_0118.jpg`
+- [x] `gbc_1871_3555_0119.jpg`
+- [x] `gbc_1871_3555_0123.jpg`
+- [x] `gbc_1871_3555_0124.jpg`
+- [x] `gbc_1871_3555_0125.jpg`
+- [x] `gbc_1871_3555_0126.jpg`
+- [x] `gbc_1871_3555_0127.jpg`
+- [x] `gbc_1871_3555_0128.jpg`
+
+Every page matches the enumerator's totals, apart from Mary Riley, added to page 5 after the total was written.
+
+Readings to check:
+
+- [ ] Page 1, schedule 2, Elizabeth Baguley: acreage uncertain
+- [ ] Page 1, schedule 2, Emeleth Doar: age uncertain, could be 15 (she was 7 in 1861)
+- [ ] Page 1, schedule 2, Ellen Whiteley: surname uncertain
+- [ ] Page 1, schedule 3, William Hollingworth: age and acreage uncertain
+- [ ] Page 1, schedule 3, Hannah Hutchinson: age could be 26
+- [ ] Page 1, schedule 3, Jacob Holmes: age uncertain
+- [ ] Page 1, schedule 5, John Buzwell: surname uncertain
+- [ ] Page 1, schedule 5, Mary Jane Buzwell: surname uncertain
+- [ ] Page 2, schedule 6, Fredk. Newton Barber: age uncertain
+- [ ] Page 2, schedule 7, Penelope Moorley: birthplace uncertain
+- [ ] Page 2, schedule 11, Mary Carter: age uncertain
+- [ ] Page 3, schedule 12, Hannah Winfield: age has been altered
+- [ ] Page 3, schedule 13, Thomas Barber: age uncertain
+- [ ] Page 3, schedule 14, Thomas Palmer: birthplace is faint
+- [ ] Page 3, schedule 15, John Worner: birthplace is faint; acreage uncertain
+- [ ] Page 4, schedule 22, Jonathan Botham: age uncertain
+- [ ] Page 4, schedule 23, Eliza Mousley: birthplace uncertain
+- [ ] Page 4, schedule 24, Elizabeth Grundy: age uncertain
+- [ ] Page 5, schedule 26, William Seals: age uncertain
+- [ ] Page 5, schedule 29, Mary Riley: added at the foot of the page, and not counted in the enumerator's total
+- [ ] Page 6, schedule 30, Joseph Cresswell: acreage and number employed uncertain
+- [ ] Page 6, schedule 30, Sarah Cresswell: birthplace uncertain
+- [ ] Page 6, schedule 31, Ruth Baguley: age uncertain
+- [ ] Page 6, schedule 31, Mary Doar: age uncertain
+- [ ] Page 6, schedule 32, William Dalby: surname uncertain
+- [ ] Page 6, schedule 33, George Cook: birthplace uncertain
+- [ ] Page 6, schedule 34, Elias Winfield: link to eli-winfield is likely but not certain
+- [ ] Page 6, schedule 34, Sabina Winfield: first name uncertain
+- [ ] Page 6, schedule 35, Henry Adams: birthplace uncertain
+- [ ] Page 7, schedule 41, Charlotte Pearson: birthplace uncertain
+- [ ] Page 8, schedule 42, Elizabeth Lee: birthplace uncertain
+- [ ] Page 8, schedule 42, William Mears: surname uncertain
+- [ ] Page 8, schedule 46, John Edmd. Marshall: second name could be Edwd.
+- [ ] Page 10, schedule 52, Euphemia Freda Freshfield: second name uncertain
+- [ ] Page 10, schedule 52, Barbara Julia Lillingston: surname uncertain
+- [ ] Page 10, schedule 52, Martha Scott: age uncertain
+- [ ] Page 10, schedule 52, Libella Mee: first name uncertain
+- [ ] Page 10, schedule 55, Mary Severn: age uncertain
+- [ ] Page 10, schedule 55, Daniel Parker: surname could be Parkin
+- [ ] Page 10, schedule 55, Sarah Jane Bass: surname and age uncertain
+- [ ] Page 11, schedule 57, Henry Hall: county as written; Long Eaton is in Derbyshire
+- [ ] Page 11, schedule 60, Elizabeth Newton: age uncertain
+- [ ] Page 12, schedule 63, Walter Barber: age is in weeks, and the number is unclear
+- [ ] Page 12, schedule 67, George Winfield: age could be 27
+- [ ] Page 13, schedule 68, Emily Fletcher: first name uncertain
+- [ ] Page 13, schedule 70, John Winfield: age uncertain
+- [ ] Page 13, schedule 73, Sabina Riley: birthplace uncertain
+- [ ] Page 13, schedule 74, Robert Winfield: link to robert-winfield is likely but not certain
+- [ ] Page 13, schedule 75, Mary Riley: perhaps the same person as Mary Riley, 79, added to schedule 29
+- [ ] Page 14, schedule 79, Betsey Stubbins: birthplace is queried on the page itself
+- [ ] Page 14, schedule 80, William Fox: link to rev-w-fox is likely but not certain
+- [ ] Page 15, schedule 86, Joseph Doar: age uncertain
+- [ ] Page 15, schedule 86, Thomas Doar: age uncertain, could be 10
+- [ ] Page 15, schedule 86, Ruth Doar: age uncertain
+- [ ] Page 15, schedule 86, Ann Doar: relation or age uncertain, as William is 52
+- [ ] Page 15, schedule 86, Foster Lesson: surname uncertain
+- [ ] Page 15, schedule 86, Alfred Whiteley: surname and age uncertain
+- [ ] Page 15, schedule 87, Sarah Cooper: birthplace uncertain
+- [ ] Page 16, schedule 88, Sarah Elson: surname uncertain
+- [ ] Page 16, schedule 90, Thomas Clifton: surname and age uncertain
+- [ ] Page 16, schedule 91, Elizabeth Waddle: end of the surname is unclear, could be Wardle
+- [ ] Page 16, schedule 95, John Salt: acreage uncertain
+- [ ] Page 16, schedule 95, William Bloor: surname uncertain
+- [ ] Page 16, schedule 98, George Matchet: age is hard to read
+- [ ] Page 20, schedule 118, George Pickett: surname uncertain
+- [ ] Page 20, schedule 118, William Simon: surname and age uncertain
+- [ ] Page 20, schedule 119, George Augustus Repton: birthplace could be Derby
+- [ ] Page 20, schedule 119, Sarah Wooldridge: age uncertain
+- [ ] Page 21, schedule 121, Eliz. Margaret Clarke: age and birthplace uncertain
+- [ ] Page 21, schedule 122, Matilda Batty: age uncertain
+- [ ] Page 22, schedule 129, Rebecca Adams: age could be 52
+- [ ] Page 22, schedule 129, Susana Vallantson: surname is a guess
+- [ ] Page 23, schedule 130, William Doughty: age uncertain
+- [ ] Page 23, schedule 131, William Kimmup: surname uncertain
+- [ ] Page 23, schedule 131, Daniel Norman: age uncertain
+- [ ] Page 23, schedule 133, Hannah Attenborough: birthplace uncertain
+- [ ] Page 23, schedule 134, Joseph Thompson Smith: age is hard to read
+- [ ] Page 23, schedule 135, Joseph Blackwall: birthplace altered from Stapleford
+- [ ] Page 23, schedule 136, John Harrison: age uncertain
+- [ ] Page 23, schedule 136, Elizabeth Harrison: birthplace uncertain
+- [ ] Page 23, schedule 136, Albert Wroughton: surname and age uncertain
+- [ ] Page 24, schedule 138, James Arthur Hickson: link to james-hickson is likely but not certain
 
 ## 1881
 
