@@ -15,7 +15,7 @@ These are handwritten, so they need more checking than the newspapers:
 | 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
 | 1871 | 22 | Draft, 512 people: pages 17 to 19 (schedules 99 to 117) have no images |
 | 1881 | 29 | Not started |
-| 1891 | 30 | Not started |
+| 1891 | 30 | Draft, all 649 people |
 | 1911 | 294 | Draft, all 661 people |
 | 1921 | 319 | Not started |
 | 1939 Register | 17 | Draft, all 512 people whose records are open. 82 more entries are officially closed |
@@ -445,36 +445,203 @@ Readings to check:
 
 ## 1891
 
-- [ ] `gbc_1891_2725_0113.jpg`
-- [ ] `gbc_1891_2725_0114.jpg`
-- [ ] `gbc_1891_2725_0115.jpg`
-- [ ] `gbc_1891_2725_0116.jpg`
-- [ ] `gbc_1891_2725_0117.jpg`
-- [ ] `gbc_1891_2725_0118.jpg`
-- [ ] `gbc_1891_2725_0119.jpg`
-- [ ] `gbc_1891_2725_0120.jpg`
-- [ ] `gbc_1891_2725_0121.jpg`
-- [ ] `gbc_1891_2725_0122.jpg`
-- [ ] `gbc_1891_2725_0123.jpg`
-- [ ] `gbc_1891_2725_0124.jpg`
-- [ ] `gbc_1891_2725_0125.jpg`
-- [ ] `gbc_1891_2725_0126.jpg`
-- [ ] `gbc_1891_2725_0127.jpg`
-- [ ] `gbc_1891_2725_0128.jpg`
-- [ ] `gbc_1891_2725_0129.jpg`
-- [ ] `gbc_1891_2725_0130.jpg`
-- [ ] `gbc_1891_2725_0131.jpg`
-- [ ] `gbc_1891_2725_0132.jpg`
-- [ ] `gbc_1891_2725_0133.jpg`
-- [ ] `gbc_1891_2725_0134.jpg`
-- [ ] `gbc_1891_2725_0135.jpg`
-- [ ] `gbc_1891_2725_0136.jpg`
-- [ ] `gbc_1891_2725_0137.jpg`
-- [ ] `gbc_1891_2725_0138.jpg`
-- [ ] `gbc_1891_2725_0139.jpg`
-- [ ] `gbc_1891_2725_0140.jpg`
-- [ ] `gbc_1891_2725_0141.jpg`
-- [ ] `gbc_1891_2725_0142.jpg`
+- [x] `gbc_1891_2725_0113.jpg`
+- [x] `gbc_1891_2725_0114.jpg`
+- [x] `gbc_1891_2725_0115.jpg`
+- [x] `gbc_1891_2725_0116.jpg`
+- [x] `gbc_1891_2725_0117.jpg`
+- [x] `gbc_1891_2725_0118.jpg`
+- [x] `gbc_1891_2725_0119.jpg`
+- [x] `gbc_1891_2725_0120.jpg`
+- [x] `gbc_1891_2725_0121.jpg`
+- [x] `gbc_1891_2725_0122.jpg`
+- [x] `gbc_1891_2725_0123.jpg`
+- [x] `gbc_1891_2725_0124.jpg`
+- [x] `gbc_1891_2725_0125.jpg`
+- [x] `gbc_1891_2725_0126.jpg`
+- [x] `gbc_1891_2725_0127.jpg`
+- [x] `gbc_1891_2725_0128.jpg`
+- [x] `gbc_1891_2725_0129.jpg`
+- [x] `gbc_1891_2725_0130.jpg`
+- [x] `gbc_1891_2725_0131.jpg`
+- [x] `gbc_1891_2725_0132.jpg`
+- [x] `gbc_1891_2725_0133.jpg`
+- [x] `gbc_1891_2725_0134.jpg`
+- [x] `gbc_1891_2725_0135.jpg`
+- [x] `gbc_1891_2725_0136.jpg`
+- [x] `gbc_1891_2725_0137.jpg`
+- [x] `gbc_1891_2725_0138.jpg`
+- [x] `gbc_1891_2725_0139.jpg`
+- [x] `gbc_1891_2725_0140.jpg`
+- [x] `gbc_1891_2725_0141.jpg`
+- [x] `gbc_1891_2725_0142.jpg`
+
+### 1891 readings to check
+
+- [ ] Page 1, schedule 1, George Crompton: age is crossed through: 67 or 64
+- [ ] Page 1, schedule 1, Mary Elizabeth Jackson: age is crossed through; birthplace could be Hatton or Halton
+- [ ] Page 1, schedule 1, Anne Elizabeth Clarke: age corrected on the page to 32
+- [ ] Page 1, schedule 1, Sarah Anne Bartle: age is crossed through: 20, 26 or 28
+- [ ] Page 1, schedule 1, Henry Simpkis: surname could be Simpkin
+- [ ] Page 1, schedule 2, Percy Brown: age is crossed through: 5 or 6
+- [ ] Page 1, schedule 2, Joseph Dawson: surname is faint
+- [ ] Page 1, schedule 3, Percy John Salt: age is blotted out; second name is faint
+- [ ] Page 2, schedule 4, Fredrick Barber: age is crossed through: 39 or 29
+- [ ] Page 2, schedule 4, Edwin Barber: age is crossed through: 1 or 2
+- [ ] Page 2, schedule 6, William Winfield: age is crossed through
+- [ ] Page 2, schedule 6, Emma Winfield: age is crossed through: 24 or 34
+- [ ] Page 2, schedule 7, William Seals: age is written over
+- [ ] Page 3, schedule 10, Kate Hannah Cooper: age is crossed through
+- [ ] Page 3, schedule 11, Sarah Elizabeth Stevenson: age is crossed through
+- [ ] Page 3, schedule 11, Margaret E. Stevenson: initial is unclear
+- [ ] Page 3, schedule 13, William Hancock: age is crossed through: 40 or 70
+- [ ] Page 3, schedule 13, Ellen Hancock: the link to a resident page is a possible match only
+- [ ] Page 3, schedule 15, Joseph Smith: age is crossed through: 25 or 26
+- [ ] Page 4, schedule 17, Hannah Noel Holmes: second name could be Noel or Noah
+- [ ] Page 4, schedule 18, John Corbett: birthplace as written
+- [ ] Page 4, schedule 18, Dora Ethel Corbett: birthplace is unclear
+- [ ] Page 4, schedule 18, Annie Corbett: birthplace is unclear
+- [ ] Page 4, schedule 18, Infant Corbett: called a son, but the age is in the female column; birthplace is unclear
+- [ ] Page 4, schedule 19, Elizabeth Winfield: age is crossed through
+- [ ] Page 4, schedule 20, Hannah Mary Slater: age is written over
+- [ ] Page 4, schedule 20, Joe Henson Slater: second name is faint
+- [ ] Page 4, schedule 21, Eleanor M. Shimwell: initial is unclear
+- [ ] Page 5, schedule 22, Mary Barber: age is crossed through
+- [ ] Page 5, schedule 22, Emma Fellows Barber: second name could be Fellows
+- [ ] Page 5, schedule 22, Eva Jane Smith: age is crossed through
+- [ ] Page 5, schedule 22, Joseph Hy. Taylor: first name is written over
+- [ ] Page 5, schedule 23, Thomas Barber: age is crossed through
+- [ ] Page 5, schedule 23, George Wm. Barber: age is crossed through: 1 or 2
+- [ ] Page 5, schedule 24, William Waller: age is crossed through
+- [ ] Page 5, schedule 26, Frederick A. Barber: age is crossed through: 2 or 3
+- [ ] Page 5, schedule 26, Eliza Fletcher: age is crossed through
+- [ ] Page 6, schedule 27, James Carter: age is crossed through: 32 or 30
+- [ ] Page 6, schedule 27, Elizabeth Carter: age is crossed through
+- [ ] Page 6, schedule 28, Mary Anne Barber: age is written over
+- [ ] Page 6, schedule 29, Mary Stafford: age is crossed through: 73 or 78
+- [ ] Page 6, schedule 30, Henry Moorley: age is crossed through
+- [ ] Page 6, schedule 30, Hannah Mary Moorley: age is crossed through
+- [ ] Page 6, schedule 30, Leonard Charles Greenough: second name and surname are unclear
+- [ ] Page 6, schedule 31, Eliza Winfield: age is crossed through
+- [ ] Page 6, schedule 32, John Buzwell: age is written over
+- [ ] Page 7, schedule 33, Arthur Tolhill: surname is unclear
+- [ ] Page 7, schedule 33, Mary Elizabeth Berridge: surname is unclear
+- [ ] Page 7, schedule 34, Thomas Carter: age is crossed through: 36 or 26
+- [ ] Page 7, schedule 35, Abraham Simpson: birthplace is written Werneath
+- [ ] Page 7, schedule 36, Annie Hollingworth: age is crossed through
+- [ ] Page 7, schedule 37, Elizabeth Hickson: age is crossed through
+- [ ] Page 7, schedule 37, James Arthur Hickson: the link to a resident page is a possible match only
+- [ ] Page 8, schedule 39, Salome Carter: age corrected on the page to 48
+- [ ] Page 8, schedule 39, Ann Thrutchley: surname is unclear
+- [ ] Page 8, schedule 40, Margarett Pheasant: age is faint
+- [ ] Page 8, schedule 41, Edwin Carter: age is crossed through: 34 or 24
+- [ ] Page 8, schedule 42, Thomas Barber: age is crossed through: 71 or 76
+- [ ] Page 8, schedule 43, Thomas Mee: the link to a resident page is a possible match only
+- [ ] Page 9, schedule 44, John Pearson: age is crossed through: 33 or 38
+- [ ] Page 9, schedule 45, George Winfield: age is crossed through
+- [ ] Page 9, schedule 45, Mary Winfield: age is crossed through: 29 or 22
+- [ ] Page 9, schedule 46, William Bower: age is crossed through
+- [ ] Page 9, schedule 46, Thomas Bower: age is crossed through: 31 or 21
+- [ ] Page 9, schedule 47, Eli Winfield: first name is written Eli or El.
+- [ ] Page 9, schedule 48, Anne Grundy: age is crossed through
+- [ ] Page 9, schedule 48, John Dally: age is crossed through: 20 or 30
+- [ ] Page 9, schedule 49, William Dally: age is crossed through
+- [ ] Page 9, schedule 49, Katherine Dally: age is crossed through
+- [ ] Page 10, schedule 50, James Bull: age is crossed through
+- [ ] Page 10, schedule 50, Alice Bull: age is crossed through
+- [ ] Page 10, schedule 50, James Alf. Marding: surname could be Marding or Masding
+- [ ] Page 10, schedule 51, William Saville: birthplace is probably Wimbish
+- [ ] Page 10, schedule 52, Sarah Bloor: age is crossed through
+- [ ] Page 10, schedule 53, Charles Arbon: birthplace is written Graw ley
+- [ ] Page 10, schedule 53, George Henry Arbon: age is crossed through
+- [ ] Page 10, schedule 54, Arthur Scattergood: age is 35 or 25
+- [ ] Page 10, schedule 54, Ada Scattergood: age is written over
+- [ ] Page 11, schedule 57, Mary Adams: the clerk's ditto marks give her "Furnace labourer", struck through
+- [ ] Page 11, schedule 57, Joseph Adams: the link to a resident page is a possible match only
+- [ ] Page 11, schedule 57, Jesse Adams: age is crossed through
+- [ ] Page 12, schedule 58, Sarah Towle: age is crossed through
+- [ ] Page 12, schedule 60, Joseph Blake: birthplace is partly unclear
+- [ ] Page 12, schedule 63, Alice Ellen Coe: age is crossed through
+- [ ] Page 13, schedule 64, Jessie Martin M. Colquhoune: age is crossed through; second name could be Martin
+- [ ] Page 13, schedule 65, Edmund Jno. Fox: second name could be Jno. or Ino.
+- [ ] Page 13, schedule 65, Alice Olderenshaw: surname could be Olderenshaw or Alderenshaw
+- [ ] Page 13, schedule 66, Lewis Sisson: age is crossed through: 32 or 36
+- [ ] Page 13, schedule 68, Ruth Barkes: birthplace is faint, with a ditto mark for the place
+- [ ] Page 13, schedule 68, Harold Barkes: the place is a ditto mark
+- [ ] Page 13, schedule 68, John George Barkes: the place is a ditto mark
+- [ ] Page 13, schedule 68, Henry Barkes: age could be 9 or 2 months; the place is a ditto mark
+- [ ] Page 13, schedule 69, Sarah Richardson: the place is a ditto mark
+- [ ] Page 13, schedule 70, Mary Tilford: surname could be Tilford or Silford
+- [ ] Page 13, schedule 72, Harriett Mountford: age is crossed through
+- [ ] Page 13, schedule 73, Richard Winfield: age is crossed through
+- [ ] Page 13, schedule 74, Elizabeth Horton: age is crossed through
+- [ ] Page 14, schedule 76, John Kirkland Hazledine: surname is unclear
+- [ ] Page 14, schedule 77, Richard Doar: age is crossed through
+- [ ] Page 14, schedule 77, Thomas Doar: age is crossed through: 36 or 38
+- [ ] Page 14, schedule 77, Edith Doar: age is crossed through; birthplace is faint
+- [ ] Page 14, schedule 77, Charlotte Cooper Doar: second name is unclear
+- [ ] Page 14, schedule 77, John Horan: surname is unclear
+- [ ] Page 14, schedule 78, Henry Stevens: squeezed in later and faint: surname and occupation are unclear
+- [ ] Page 14, schedule 79, John Winfield: birthplace is a ditto mark after a squeezed-in line
+- [ ] Page 14, schedule 80, Albert Ed. Brigazzi: age is crossed through
+- [ ] Page 15, schedule 81, John Smith: age is crossed through
+- [ ] Page 15, schedule 81, Mary Anne Smith: age is crossed through: 22 or 29
+- [ ] Page 15, schedule 83, Sarah Annie Morrall: second name is faint
+- [ ] Page 15, schedule 85, Ann Mee: age is crossed through
+- [ ] Page 15, schedule 86, Annie Raven: surname could be Raven or Rawen
+- [ ] Page 16, schedule 90, Hannah Smith: age is faint
+- [ ] Page 17, schedule 93, Thomas David Hanson: second name is faint; no occupation is given
+- [ ] Page 17, schedule 93, Elizabeth Hanson: age reads 17
+- [ ] Page 17, schedule 94, Lilly Fenyen Lucas Wood: second name is unclear
+- [ ] Page 17, schedule 95, Joseph Walter Lowe: second name is unclear
+- [ ] Page 17, schedule 96, Martha Thompson: age reads 29, the same as Joseph
+- [ ] Page 18, schedule 97, Henry Hurt: age is crossed through
+- [ ] Page 18, schedule 97, Harry Bellamy Hurt: first name could be Harry or Henry
+- [ ] Page 18, schedule 98, Jabez Hopewell: first name is unclear
+- [ ] Page 18, schedule 100, Joseph Thompson Smith: birthplace is unclear
+- [ ] Page 18, schedule 101, William Hawkins: birthplace is unclear
+- [ ] Page 18, schedule 103, Mary Alice Severn: age is crossed through
+- [ ] Page 18, schedule 104, Hanna M. Neap: age is crossed through
+- [ ] Page 18, schedule 104, Flora Neap: age is written over
+- [ ] Page 19, schedule 106, Sarah Susan Harper: surname could be Harper or Harpur
+- [ ] Page 19, schedule 106, Walter Charles G. Meynell: initial and surname are unclear
+- [ ] Page 19, schedule 107, James Wm. Hay: surname could be Hay or Hey
+- [ ] Page 19, schedule 107, Mary Elizabeth Hay: second name is faint
+- [ ] Page 19, schedule 108, William Jackson: first written as Thomas, then corrected to William
+- [ ] Page 19, schedule 108, Susan Jackson: birthplace is faint
+- [ ] Page 19, schedule 108, Walter Jackson: birthplace is too faint to read
+- [ ] Page 19, schedule 108, Clement Jackson: birthplace is a ditto mark for the line above, which is too faint to read
+- [ ] Page 19, schedule 109, James Batty: age is crossed through
+- [ ] Page 19, schedule 109, Annie Mary Comber: surname could be Comber or Coomber
+- [ ] Page 19, schedule 110, William Smith: the schedule number is written 100 in place of 110
+- [ ] Page 19, schedule 110, Alfred James Smith: age is crossed through: 3 or 2
+- [ ] Page 19, schedule 111, Isaac Frost: age is crossed through: 25 or 26
+- [ ] Page 20, schedule 112, George Thomas Winnaird: second name and surname are unclear
+- [ ] Page 20, schedule 113, Sarah Val. Francis: second name is unclear
+- [ ] Page 20, schedule 113, Ellen Fox: age could be 6 or 8
+- [ ] Page 20, schedule 114, Reginald Riley: no occupation is given
+- [ ] Page 20, schedule 115, Annie Robinson: age is crossed through; birthplace is unclear
+- [ ] Page 21, schedule 116, William Matchatt: birthplace is written Remson
+- [ ] Page 21, schedule 116, William T. Matchatt: initial is unclear
+- [ ] Page 21, schedule 117, Emma Thompson: age is crossed through
+- [ ] Page 21, schedule 117, Fanny Thompson: age is written over
+- [ ] Page 21, schedule 118, James Bush: birthplace is written Bimbish
+- [ ] Page 21, schedule 118, Mary Lillah Bush: second name could be Lillah
+- [ ] Page 21, schedule 118, George Bush: birthplace is faint
+- [ ] Page 21, schedule 118, George Wm. Stokes: age is crossed through; surname could be Stokes or Starkes
+- [ ] Page 22, schedule 120, Walter White: age could be 29 or 39
+- [ ] Page 22, schedule 120, Alfred Taylor: age is crossed through: 16 or 18
+- [ ] Page 22, schedule 121, Betsey Matchett: age is crossed through
+- [ ] Page 22, schedule 121, Richard R. Matchett: first name and initial are unclear
+- [ ] Page 22, schedule 122, Eliza Ankers: age is faint
+- [ ] Page 22, schedule 122, Annie Mary Ankers: age is faint: 4 or 2
+- [ ] Page 22, schedule 123, Levi Slater: age is crossed through
+- [ ] Page 23, schedule 124, Arthur F. Edwards: age is crossed through: 22 or 29
+- [ ] Page 23, schedule 125, Hannah Barber: age is crossed through
+- [ ] Page 23, schedule 125, Hurbert Barber: age is crossed through
+- [ ] Page 23, schedule 125, Sarah Jane Barber: age is crossed through
+- [ ] Page 23, schedule 125, Hannah M. Barber: initial is faint
+- [ ] Page 23, schedule 126, William Taylor: called the head's father, but his surname is the wife's family or a stepfather's
 
 ## 1911
 
