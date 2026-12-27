@@ -13,6 +13,7 @@ institutions:
 
 residents:
   - resident/pc-vickers
+  - resident/a-t-davey
 
 person_institution_links:
   resident/pc-vickers:
@@ -23,7 +24,10 @@ sources:
     title: "West Bridgford Times"
     date: 1936-02-21
     page: null
-
+  - type: "newspaper"
+    title: "Derby Daily Telegraph"
+    date: 1936-02-15
+    page: 8
 ---
 **POLICE AS HOSTS**
 
@@ -40,3 +44,17 @@ The duties of stewards were carried out by Police-Sergeant W. H. Land and Police
 Music was provided by the Belmont Dance Orchestra.
 
 It is expected that the dance will result in the addition of £40 to the funds.
+
+**POLICE DANCE**
+
+**SANDIACRE AID FOR WIDOWS' AND ORPHANS' FUND**
+
+There were 500 guests at the annual dance arranged by the Sandiacre Police last night at the Stanton Canteen, in aid of the Derbyshire Constabulary Widows' and Orphans' Fund.
+
+Among those present were Superintendent and Mrs. S. Richardson (Ilkeston), Superintendent and Mrs. Bailey (Derby), Superintendent Campbell (Alfreton), Inspector and Mrs. Bramhill (Dronfield), and Inspector and Mrs. Clarke (Ilkeston).
+
+The stewards were Police-sergeant W. H. Land, Police-constables Carter, Warton, Vickers, McClymont, Jess, and Wallis.
+
+Prize-winners were: Mr. George, Mr. Palmer, Mr. Richardson, Mrs. Bostock, Mr. and Mrs. Thorpe, Miss Crook, Mr. V. Hallam, Miss Halford, Mr. and Mrs. Watson, Mrs. Fletcher, Mr. Wells, Mr. and Mrs. Trueman, Mrs. Heath, and Mr. Cooney.
+
+Mrs. Richardson presented the prizes. Mr. A. T. Davey (Stanton-by-Dale) was the M.C.

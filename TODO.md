@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 349 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 427 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -35,6 +35,12 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1889-03-22-dancing-in-lent-sisson`: is the Mr. Sisson who ran the Ilkeston dance class one of the Stanton Sissons? If not, this record may not belong
 - [ ] John Salt's age at death in December 1889 (`1890-01-04-death-john-salt`) is blurred: 67 or 57
 - [ ] Stanhope Arms: Dick Richard Scattergood gave way to the Widdowsons some time between the September 1919 sale and February 1923. Date not known
+- [ ] The photograph in the British Legion first annual dinner clipping (Derby Daily Telegraph, 17 February 1930) could be added to the site, and people in it identified.
+- [ ] The photograph in the school Christmas party clipping (Derby Daily Telegraph, 19 December 1930) could be added to the site, and the children identified.
+- [ ] The Nottingham Evening Post page of 28 May 1934 filed with the Stanton Gate drowning also has a hearing about the Dale Abbey bus service, naming a landlord of the Stanhope Arms, "Dale Abbey". Not transcribed: worth reading for the pub's history.
+- [ ] Frederick Chambers (Stanton Ironworks director, of Holme Lea, Sandiacre, died March 1936 aged 79) was buried in a family grave in Stanton churchyard: check the gravestone and burial register.
+- [ ] Who kept the Stanhope Arms in November 1937? Liza Byetheway (perhaps Bytheway), aged 78, lived there. Find out whether she survived the accident, and how she was connected to the landlord.
+- [ ] When was the Rev. E. H. Samwell curate at Stanton-by-Dale? Named as a former curate in a report of 19 May 1938.
 
 ### Same name, different person?
 
@@ -60,6 +66,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Playing-cards case of 1903: Henry Hall would be about 70 if he is the gardener born 1833. Not linked
 - [ ] J. A. (John Arthur) Salt, on the bank list in 1878 and in the 1894 parish council election, is not the John Salt who died in 1889. A son?
 - [ ] Master Ronald Cox, who sang solos at Christmas 1926: son of the organist S. P. Cox?
+- [ ] D. R. Scattergood, entertainer at the British Legion dinner (February 1933) and Stanton member of the Shardlow Old-age Pensions Sub-committee (August 1934): the former Stanhope Arms landlord Dick Richard Scattergood (born about 1859, so about 74), or a younger relative? Not linked.
+- [ ] "Mr. and Mrs. H. Vickers" and Misses Betty and Jean Vickers, mourners for Sarah Ann Marriott (December 1937), who had moved to Stanton: is this the village policeman, PC Harry Vickers, and was Mrs. Vickers her daughter? Not linked.
 
 ## Unfinished pages
 

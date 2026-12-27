@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 349 of 669 (5 awaiting review)
+Transcribed: 427 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -414,84 +414,84 @@ Transcribed: 349 of 669 (5 awaiting review)
 
 ## 1930s
 
-- [ ] 1930-01-18 nottinghameveningpost
-- [ ] 1930-02-17 derbydailytelegraph
-- [ ] 1930-03-07 derbydailytelegraph
-- [ ] 1930-04-03 alfretonjournal (2 clippings)
-- [ ] 1930-04-05 staplefordsandiacrenews
-- [ ] 1930-05-22 derbydailytelegraph
-- [ ] 1930-11-29 countrylife
-- [ ] 1930-12-19 derbydailytelegraph
-- [ ] 1930-12-27 derbydailytelegraph
-- [ ] 1931-01-02 derbydailytelegraph
-- [ ] 1931-01-09 derbydailytelegraph
-- [ ] 1931-01-10 nottinghameveningpost
-- [ ] 1931-01-10 nottinghamjournal
-- [ ] 1931-02-12 nottinghamjournal
-- [ ] 1931-03-17 derbydailytelegraph
-- [ ] 1931-03-21 nottinghamadvertiser
-- [ ] 1931-04-08 derbydailytelegraph
-- [ ] 1931-05-09 nottinghamadvertiser
-- [ ] 1931-06-06 derbydailytelegraph
-- [ ] 1931-06-13 nottinghamadvertiser
-- [ ] 1931-06-13 southnottsecho
-- [ ] 1931-06-13 staplefordsandiacrenews
-- [ ] 1931-08-08 nottinghamadvertiser
-- [ ] 1931-09-01 derbydailytelegraph
-- [ ] 1931-11-23 derbydailytelegraph
-- [ ] 1932-01-08 derbydailytelegraph
-- [ ] 1932-10-11 derbydailytelegraph
-- [ ] 1932-10-11 nottinghameveningpost
-- [ ] 1932-12-31 nottinghamjournal
-- [ ] 1933-01-02 derbydailytelegraph
-- [ ] 1933-01-17 derbydailytelegraph
-- [ ] 1933-02-25 derbydailytelegraph
-- [ ] 1933-03-11 staplefordsandiacrenews
-- [ ] 1933-08-22 nottinghamjournal
-- [ ] 1933-11-25 nottinghamjournal
-- [ ] 1934-01-24 nottinghameveningpost
-- [ ] 1934-05-26 nottinghamjournal
-- [ ] 1934-05-28 derbydailytelegraph (2 clippings)
-- [ ] 1934-05-28 nottinghameveningpost
-- [ ] 1934-05-29 nottinghamjournal
-- [ ] 1934-06-07 derbydailytelegraph
-- [ ] 1934-07-28 staplefordsandiacrenews
-- [ ] 1934-08-17 derbydailytelegraph
-- [ ] 1934-08-25 staplefordsandiacrenews
-- [ ] 1934-11-26 nottinghameveningpost
-- [ ] 1935-03-29 nottinghamjournal
-- [ ] 1935-07-27 staplefordsandiacrenews
-- [ ] 1935-08-31 southnottsecho
-- [ ] 1936-01-11 nottinghamadvertiser
-- [ ] 1936-02-15 derbydailytelegraph
-- [ ] 1936-02-19 nottinghameveningpost
-- [ ] 1936-03-27 derbyshiretimes
-- [ ] 1936-03-28 nottinghamadvertiser
-- [ ] 1936-09-16 nottinghameveningpost
-- [ ] 1936-09-25 southnottsecho
-- [ ] 1937-02-19 longeatonadvertiser
-- [ ] 1937-08-14 staplefordandsandiacre
-- [ ] 1937-09-24 longeatonadvertiser
-- [ ] 1937-11-13 derbydailytelegraph
-- [ ] 1937-11-19 longeatonadvertiser
-- [ ] 1937-12-31 derbyshiretimes
-- [ ] 1938-05-19 derbydailytelegraph
-- [ ] 1938-06-11 nottinghamjournal
-- [ ] 1938-06-17 longeatonadvertiser
-- [ ] 1938-06-18 staplefordsandiacrenews
-- [ ] 1938-07-05 derbydailytelegraph
-- [ ] 1939-02-17 longeatonadvertiser
-- [ ] 1939-04-13 derbydailytelegraph
-- [ ] 1939-06-24 staplefordsandiacrenews
-- [ ] 1939-06-27 nottinghameveningpost
-- [ ] 1939-07-01 staplefordsandiacrenews
-- [ ] 1939-07-15 derbydailytelegraph
-- [ ] 1939-07-15 nottinghamjournal
-- [ ] 1939-08-21 nottinghamjournal
-- [ ] 1939-11-10 longeatonadvertiser
-- [ ] 1939-11-10 southnottsecho
-- [ ] 1939-11-11 staplefordsandiacrenews
-- [ ] 1939-11-25 derbydailytelegraph
+- [x] 1930-01-18 nottinghameveningpost → `1930-01-18-spun-plant-sick-club-money`
+- [x] 1930-02-17 derbydailytelegraph → `1930-02-17-british-legion-first-annual-dinner`
+- [x] 1930-03-07 derbydailytelegraph → `1930-03-07-reuben-stevens-cat-and-fiddle-hill`
+- [x] 1930-04-03 alfretonjournal (2 clippings) → `1930-04-03-martha-stafford-dale-road`
+- [x] 1930-04-05 staplefordsandiacrenews → `1930-04-03-martha-stafford-dale-road`
+- [x] 1930-05-22 derbydailytelegraph → `1930-05-22-albert-powers-lamp-explosion`
+- [x] 1930-11-29 countrylife → `1930-11-29-country-life-derbyshire-abbey`
+- [x] 1930-12-19 derbydailytelegraph → `1930-12-19-school-christmas-party-miss-banks`
+- [x] 1930-12-27 derbydailytelegraph → `1930-12-27-john-stanton-retired-moulder`
+- [x] 1931-01-02 derbydailytelegraph → `1931-01-02-john-william-gregory-riddings`
+- [x] 1931-01-09 derbydailytelegraph → `1931-01-09-william-hannibal-wrong-switch`
+- [x] 1931-01-10 nottinghameveningpost → `1931-01-09-william-hannibal-wrong-switch`
+- [x] 1931-01-10 nottinghamjournal → `1931-01-09-william-hannibal-wrong-switch`
+- [x] 1931-02-12 nottinghamjournal → `1931-02-12-william-parker-one-leg-motorcycle`
+- [x] 1931-03-17 derbydailytelegraph → `1931-03-17-robert-newton-gas-main`
+- [x] 1931-03-21 nottinghamadvertiser → `1931-03-17-robert-newton-gas-main`
+- [x] 1931-04-08 derbydailytelegraph → `1931-04-08-john-butters-stanton-junction`
+- [x] 1931-05-09 nottinghamadvertiser → `1931-05-09-william-hemsley-theft-of-wood`
+- [x] 1931-06-06 derbydailytelegraph → `1931-06-06-john-charles-branson-transfer-car`
+- [x] 1931-06-13 nottinghamadvertiser → `1931-06-06-john-charles-branson-transfer-car`
+- [x] 1931-06-13 southnottsecho → `1931-06-06-john-charles-branson-transfer-car`
+- [x] 1931-06-13 staplefordsandiacrenews → `1931-06-06-john-charles-branson-transfer-car`
+- [x] 1931-08-08 nottinghamadvertiser → `1931-08-08-golf-steward-robert-horsley`
+- [x] 1931-09-01 derbydailytelegraph → `1931-09-01-charles-edwin-jeffs-inquest`
+- [x] 1931-11-23 derbydailytelegraph → `1931-11-23-british-legion-dinner-oddfellows-hall`
+- [x] 1932-01-08 derbydailytelegraph → `1932-01-08-supt-charles-walker-retires`
+- [x] 1932-10-11 derbydailytelegraph → `1932-10-11-william-chamberlain-engine-driver`
+- [x] 1932-10-11 nottinghameveningpost → `1932-10-11-william-chamberlain-engine-driver`
+- [x] 1932-12-31 nottinghamjournal → `1932-12-31-samuel-smith-canal-pastures-lock`
+- [x] 1933-01-02 derbydailytelegraph → `1932-12-31-samuel-smith-canal-pastures-lock`
+- [x] 1933-01-17 derbydailytelegraph → `1933-01-17-stephen-cadman-canal`
+- [x] 1933-02-25 derbydailytelegraph → `1933-02-25-british-legion-dinner-prince-of-wales`
+- [x] 1933-03-11 staplefordsandiacrenews → `1933-03-11-earl-of-harringtons-hounds-stanton-gorse`
+- [x] 1933-08-22 nottinghamjournal → `1933-08-22-john-thomas-barker-the-arches`
+- [x] 1933-11-25 nottinghamjournal → `1933-11-25-stanton-lorry-collision-sawley`
+- [x] 1934-01-24 nottinghameveningpost → `1934-01-24-dale-abbey-arch-appeal`
+- [x] 1934-05-26 nottinghamjournal → `1934-05-26-erewash-canal-tragedy-stanton-gate`
+- [x] 1934-05-28 derbydailytelegraph (2 clippings) → `1934-05-26-erewash-canal-tragedy-stanton-gate`
+- [x] 1934-05-28 nottinghameveningpost → `1934-05-26-erewash-canal-tragedy-stanton-gate`
+- [x] 1934-05-29 nottinghamjournal → `1934-05-26-erewash-canal-tragedy-stanton-gate`
+- [x] 1934-06-07 derbydailytelegraph → `1934-06-07-henry-stevenson-playing-cards`
+- [x] 1934-07-28 staplefordsandiacrenews → `1934-07-28-british-legion-drumhead-service-stanton-hall`
+- [x] 1934-08-17 derbydailytelegraph → `1934-08-17-old-age-pensions-sub-committee`
+- [x] 1934-08-25 staplefordsandiacrenews → `1934-08-25-henry-john-southwood-cupola-foreman`
+- [x] 1934-11-26 nottinghameveningpost → `1934-11-26-lily-kinney-nutbrook-canal`
+- [x] 1935-03-29 nottinghamjournal → `1935-03-29-jubilee-gift-2000-workers`
+- [x] 1935-07-27 staplefordsandiacrenews → `1935-07-27-drumhead-service-field-by-church`
+- [x] 1935-08-31 southnottsecho → `1935-08-31-stanton-bowls-fine-green`
+- [x] 1936-01-11 nottinghamadvertiser → `1936-01-11-albert-baker-former-stanton-employee`
+- [x] 1936-02-15 derbydailytelegraph → `1936-02-21-police-dance-sandiacre`
+- [x] 1936-02-19 nottinghameveningpost → `1936-02-19-john-robert-pollard-trolley-stanton-junction`
+- [x] 1936-03-27 derbyshiretimes → `1936-03-27-frederick-chambers-funeral`
+- [x] 1936-03-28 nottinghamadvertiser → `1936-03-27-frederick-chambers-funeral`
+- [x] 1936-09-16 nottinghameveningpost → `1936-09-16-frederick-barlow-waggon-and-buffer`
+- [x] 1936-09-25 southnottsecho → `1936-09-25-john-keeling-stanton-gate-platform`
+- [x] 1937-02-19 longeatonadvertiser → `1937-02-19-job-white-stanton-gate-signalman`
+- [x] 1937-08-14 staplefordandsandiacre → `1937-08-14-constable-william-tansley-wedding`
+- [x] 1937-09-24 longeatonadvertiser → `1937-09-24-wilne-harvest-rev-roberts`
+- [x] 1937-11-13 derbydailytelegraph → `1937-11-13-wilfred-cecil-syson-lowes-lane`
+- [x] 1937-11-19 longeatonadvertiser → `1937-11-19-liza-byetheway-stanhope-arms`
+- [x] 1937-12-31 derbyshiretimes → `1937-12-31-sarah-ann-marriott-staveley`
+- [x] 1938-05-19 derbydailytelegraph → `1938-05-19-hugh-peter-samwell-german-bride`
+- [x] 1938-06-11 nottinghamjournal → `1938-06-11-william-carter-top-of-furnace`
+- [x] 1938-06-17 longeatonadvertiser → `1938-06-11-william-carter-top-of-furnace`
+- [x] 1938-06-18 staplefordsandiacrenews → `1938-06-11-william-carter-top-of-furnace`
+- [x] 1938-07-05 derbydailytelegraph → `1938-07-05-scavenging-tenders-shardlow`
+- [x] 1939-02-17 longeatonadvertiser → `1939-02-17-fox-goes-to-ground-stanton-gorse`
+- [x] 1939-04-13 derbydailytelegraph → `1939-04-13-kenneth-linley-tyler-cyclist`
+- [x] 1939-06-24 staplefordsandiacrenews → `1939-06-24-frederick-percy-brudenell-points-error`
+- [x] 1939-06-27 nottinghameveningpost → `1939-06-24-frederick-percy-brudenell-points-error`
+- [x] 1939-07-01 staplefordsandiacrenews → `1939-06-24-frederick-percy-brudenell-points-error`
+- [x] 1939-07-15 derbydailytelegraph → `1939-07-15-hugh-francis-canning-coke-oven`
+- [x] 1939-07-15 nottinghamjournal → `1939-07-15-hugh-francis-canning-coke-oven`
+- [x] 1939-08-21 nottinghamjournal → `1939-08-21-pilgrimage-ruins-dale-abbey`
+- [x] 1939-11-10 longeatonadvertiser → `1939-11-10-benjamin-frost-fell-at-work`
+- [x] 1939-11-10 southnottsecho → `1939-11-10-benjamin-frost-fell-at-work`
+- [x] 1939-11-11 staplefordsandiacrenews → `1939-11-10-benjamin-frost-fell-at-work`
+- [x] 1939-11-25 derbydailytelegraph → `1939-11-25-richard-william-dixon-boiler-fall`
 
 ## 1940s
 
