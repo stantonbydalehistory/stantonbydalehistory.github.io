@@ -11,7 +11,7 @@ These are handwritten, so they need more checking than the newspapers:
 | Census | Images | Status |
 |---|---|---|
 | 1841 | 11 | Draft, 441 of 480 people: one image too blurred to read fully |
-| 1851 | 34 | Not started |
+| 1851 | 34 | Draft, all 667 people |
 | 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
 | 1871 | 22 | Not started |
 | 1881 | 29 | Not started |
@@ -70,38 +70,31 @@ Readings to check:
 - [ ] Book 2 page 4, house 36, Mary Barson: occupation is faint
 - [ ] Book 2 page 5, house 40, George Riley: occupation is faint
 - [ ] Book 2 page 5, house 40, Betty Riley: first name could be Lotty or Kitty
-- [ ] Book 2 page 6, house 41, Samuel Smedley: aged 9 here and 29 in 1861, so born about 1832, not November 1833 as on the resident page
+- [ ] Book 2 page 6, house 41, Samuel Smedley: aged 9 here, 18 in 1851 and 29 in 1861, so born about 1832, not November 1833 as on the resident page
 - [ ] Book 2 page 6, house 42, William Smedley: age uncertain
 - [ ] Book 2 page 6, house 43, William Handford: age could be 15
 - [ ] Book 2 page 6, house 43, Mary Handford: age is blotted
 - [ ] Book 2 page 6, house 45, Robert Grundy: age uncertain
 - [ ] Book 2 page 7, house 45, Matilda Grundy: first name uncertain
 - [ ] Book 2 page 7, house 47, John Pritchett: surname could be Birchet or Buckit
-- [ ] Book 2 page 7, house 49, Ann Hamson: surname could be Harrison
+- [ ] Book 2 page 7, house 49, Ann Hampson: written "Hamson"
 - [ ] Book 2 page 8, house 50, Sarah Grace: surname could be Grale
 - [ ] Book 2 page 9, house 57, Eli Winfield: probably the gamekeeper of the 1850s; check
 - [ ] Book 2 page 9, house 58, William Holmes: age uncertain, as the next child is 13
 - [ ] Book 2 page 9, house 58, Joseph Holmes: age uncertain
-- [ ] Book 2 page 10, house 61, Thomas Waters: surname could be Watson
-- [ ] Book 2 page 10, house 64, Thomas Starbuck: surname could be Harbuck
 - [ ] Book 2 page 10, house 65, Edward Stafford: age uncertain
 - [ ] Book 2 page 10, house 66, Hannah Lees: surname uncertain
-- [ ] Book 2 page 10, house 67, Judith Barber: first name and age uncertain
-- [ ] Book 2 page 11, house 68, Joseph Jarram: surname uncertain
-- [ ] Book 2 page 11, house 68, Thomas Cockayne: surname reads "Cockane"
+- [ ] Book 2 page 10, house 67, Judith Barber: age uncertain; she was 46 in 1851
 - [ ] Book 2 page 11, house 70, Catherine Fetherston: surname uncertain
-- [ ] Book 2 page 11, house 71, Thomas Gillott: surname uncertain
 - [ ] Book 2 page 12, house 73, John Mee: occupation is "do" (ditto) under Lace Mender
 - [ ] Book 2 page 12, house 73, George Mee: age uncertain
 - [ ] Book 2 page 12, house 76, William Bowler: surname could be Bacon; occupation is faint
 - [ ] Book 2 page 13, house 80, Thomas Hollingworth: first word could be "Living"
 - [ ] Book 2 page 13, house 81, William Baguley: another word is written above the occupation
-- [ ] Book 2 page 13, house 82, William Bednal: surname uncertain
-- [ ] Book 2 page 13, house 83, William Hamson: surname could be Harrison, see also 1861
-- [ ] Book 2 page 13, house 83, William Hamson: age could be 8
+- [ ] Book 2 page 13, house 83, William Hampson: written "Hamson"; the 1851 census has Hampson
 - [ ] Book 2 page 13, house 85, Abigail Riley: age uncertain
-- [ ] Book 2 page 14, house 86, Henry Hall: aged 6 here but 28 in 1861
-- [ ] Book 2 page 14, house 87, Edward Baguley: age seems to be 40, but an Edward Baguley was 67 in 1861
+- [ ] Book 2 page 14, house 86, Henry Hall: age reads 6, but he was 18 in 1851 and 28 in 1861
+- [ ] Book 2 page 14, house 87, Edward Baguley: age reads 40, but he was 57 in 1851
 - [ ] Book 2 page 14, house 87, Mary Sanders: surname could be Landers
 - [ ] Book 2 page 14, house 89, John Warner: written "Wawner"
 - [ ] Book 2 page 14, house 90, Nathaniel Pheasant: age uncertain
@@ -109,40 +102,130 @@ Readings to check:
 
 ## 1851
 
-- [ ] `gbc_1851_4297778_00476.jpg`
-- [ ] `gbc_1851_4297778_00477.jpg`
-- [ ] `gbc_1851_4297778_00478.jpg`
-- [ ] `gbc_1851_4297778_00479.jpg`
-- [ ] `gbc_1851_4297778_00480.jpg`
-- [ ] `gbc_1851_4297778_00481.jpg`
-- [ ] `gbc_1851_4297778_00482.jpg`
-- [ ] `gbc_1851_4297778_00483.jpg`
-- [ ] `gbc_1851_4297778_00484.jpg`
-- [ ] `gbc_1851_4297778_00485.jpg`
-- [ ] `gbc_1851_4297778_00486.jpg`
-- [ ] `gbc_1851_4297778_00487.jpg`
-- [ ] `gbc_1851_4297778_00488.jpg`
-- [ ] `gbc_1851_4297778_00489.jpg`
-- [ ] `gbc_1851_4297778_00490.jpg`
-- [ ] `gbc_1851_4297778_00491.jpg`
-- [ ] `gbc_1851_4297778_00492.jpg`
-- [ ] `gbc_1851_4297778_00493.jpg`
-- [ ] `gbc_1851_4297778_00494.jpg`
-- [ ] `gbc_1851_4297778_00495.jpg`
-- [ ] `gbc_1851_4297778_00496.jpg`
-- [ ] `gbc_1851_4297778_00497.jpg`
-- [ ] `gbc_1851_4297778_00498.jpg`
-- [ ] `gbc_1851_4297778_00499.jpg`
-- [ ] `gbc_1851_4297778_00500.jpg`
-- [ ] `gbc_1851_4297778_00501.jpg`
-- [ ] `gbc_1851_4297778_00502.jpg`
-- [ ] `gbc_1851_4297778_00503.jpg`
-- [ ] `gbc_1851_4297778_00504.jpg`
-- [ ] `gbc_1851_4297778_00505.jpg`
-- [ ] `gbc_1851_4297778_00506.jpg`
-- [ ] `gbc_1851_4297778_00507.jpg`
-- [ ] `gbc_1851_4297778_00508.jpg`
-- [ ] `gbc_1851_4297778_00509.jpg`
+- [x] `gbc_1851_4297778_00476.jpg`
+- [x] `gbc_1851_4297778_00477.jpg`
+- [x] `gbc_1851_4297778_00478.jpg`
+- [x] `gbc_1851_4297778_00479.jpg`
+- [x] `gbc_1851_4297778_00480.jpg`
+- [x] `gbc_1851_4297778_00481.jpg`
+- [x] `gbc_1851_4297778_00482.jpg`
+- [x] `gbc_1851_4297778_00483.jpg`
+- [x] `gbc_1851_4297778_00484.jpg`
+- [x] `gbc_1851_4297778_00485.jpg`
+- [x] `gbc_1851_4297778_00486.jpg`
+- [x] `gbc_1851_4297778_00487.jpg`
+- [x] `gbc_1851_4297778_00488.jpg`
+- [x] `gbc_1851_4297778_00489.jpg`
+- [x] `gbc_1851_4297778_00490.jpg`
+- [x] `gbc_1851_4297778_00491.jpg`
+- [x] `gbc_1851_4297778_00492.jpg`
+- [x] `gbc_1851_4297778_00493.jpg`
+- [x] `gbc_1851_4297778_00494.jpg`
+- [x] `gbc_1851_4297778_00495.jpg`
+- [x] `gbc_1851_4297778_00496.jpg`
+- [x] `gbc_1851_4297778_00497.jpg`
+- [x] `gbc_1851_4297778_00498.jpg`
+- [x] `gbc_1851_4297778_00499.jpg`
+- [x] `gbc_1851_4297778_00500.jpg`
+- [x] `gbc_1851_4297778_00501.jpg`
+- [x] `gbc_1851_4297778_00502.jpg`
+- [x] `gbc_1851_4297778_00503.jpg`
+- [x] `gbc_1851_4297778_00504.jpg`
+- [x] `gbc_1851_4297778_00505.jpg`
+- [x] `gbc_1851_4297778_00506.jpg`
+- [x] `gbc_1851_4297778_00507.jpg`
+- [x] `gbc_1851_4297778_00508.jpg`
+- [x] `gbc_1851_4297778_00509.jpg`
+
+Readings to check:
+
+- [ ] Page 1, schedule 3, Thomas Starbuck: birthplace is hard to read
+- [ ] Page 1, schedule 4, Sarah Tilford: surname could be Telford; birthplace is blank
+- [ ] Page 2, schedule 7, Hannah Hood: age could be 57
+- [ ] Page 4, schedule 15, Sarah Meakin: surname reads "Meaken" or "Meaker"
+- [ ] Page 4, schedule 15, John Meakin: the page says Staffordshire, but Repton is in Derbyshire
+- [ ] Page 4, schedule 17, Eli Winfield: probably the gamekeeper of 1859; check
+- [ ] Page 5, schedule 18, Martha Radford: age could be 72
+- [ ] Page 5, schedule 19, William Greaves: surname uncertain
+- [ ] Page 7, schedule 24, John Seals: age could be 19
+- [ ] Page 7, schedule 24, William Ablewhite: surname uncertain
+- [ ] Page 7, schedule 25, Edward Jervis: occupation is faint
+- [ ] Page 8, schedule 28, Jeffery Thompson: first name uncertain
+- [ ] Page 8, schedule 29, Elias Winfield: first name uncertain
+- [ ] Page 9, schedule 30, Mary Sisson: age could be 52 or 59
+- [ ] Page 9, schedule 30, Ebenezer Serjeant: surname reads "Serpant"
+- [ ] Page 9, schedule 30, Philip Cupis: surname could be Cupit
+- [ ] Page 9, schedule 30, William Durrant: birthplace reads "Oldham"
+- [ ] Page 10, schedule 33, Mary Mee: birthplace uncertain
+- [ ] Page 10, schedule 35, Walter Durrant: birthplace uncertain
+- [ ] Page 12, schedule 41, Elizabeth Holmes: the page says Suffolk, but Edwalton is in Nottinghamshire
+- [ ] Page 12, schedule 41, Ann Barsby: surname uncertain
+- [ ] Page 12, schedule 42, Christiana Jane Howard: birthplace uncertain; age could be 29
+- [ ] Page 12, schedule 42, Mary Gorham: birthplace is hard to read
+- [ ] Page 14, schedule 45, Rev. Robert Wildig: surname could be Wilding
+- [ ] Page 14, schedule 45, Ann Walvin: surname uncertain
+- [ ] Page 15, schedule 50, George Wagstaff: age could be 24
+- [ ] Page 15, schedule 50, William Waterass: surname uncertain
+- [ ] Page 15, schedule 51, William Winfield: birthplace is "do" (ditto) under Staveley, but probably Stanton is meant
+- [ ] Page 15, schedule 51, Mary Winfield: birthplace is "do" (ditto) under Staveley, but probably Stanton is meant
+- [ ] Page 15, schedule 53, Fanny Bacon: birthplace uncertain
+- [ ] Page 16, schedule 53, Catherine Mee: birthplace uncertain
+- [ ] Page 16, schedule 53, Robert Charles Ransome: note above the occupation is small and hard to read
+- [ ] Page 16, schedule 60, Sarah Brown: age could be 79
+- [ ] Page 16, schedule 63, Charles Mevins: surname uncertain
+- [ ] Page 16, schedule 63, Hannah Mevins: birthplace uncertain
+- [ ] Page 18, schedule 67, Matthew Hancock: age could be 54
+- [ ] Page 19, schedule 70, Robert Chilvers: surname uncertain
+- [ ] Page 19, schedule 70, Rachael Chilvers: surname uncertain
+- [ ] Page 19, schedule 71, Fredrick Read: occupation is hard to read
+- [ ] Page 19, schedule 71, Joseph Sewell: surname uncertain
+- [ ] Page 20, schedule 74, John Chadwick: occupation is hard to read
+- [ ] Page 20, schedule 77, Elizabeth Sharman: age could be 30
+- [ ] Page 21, schedule 78, William Pyke: age could be 14
+- [ ] Page 21, schedule 78, William Hazell: age could be 14
+- [ ] Page 21, schedule 79, Hannah Barsby: surname uncertain
+- [ ] Page 22, schedule 81, Thomas Chadwick: number of acres is hard to read
+- [ ] Page 22, schedule 81, Ann Hunt: birthplace uncertain
+- [ ] Page 22, schedule 81, Lavina Flint: age could be 16
+- [ ] Page 23, schedule 86, Eliza Botham: first name is faint; an Eliza, 6 days old, was in the 1841 census
+- [ ] Page 23, schedule 86, John Corden: age could be 20
+- [ ] Page 24, schedule 89, Thomas James Riley: second name is hard to read
+- [ ] Page 24, schedule 90, Samuel Kirkley: surname uncertain
+- [ ] Page 25, schedule 90, Ruth Horton: surname could be Hoxton
+- [ ] Page 25, schedule 91, Philip Sharman: birthplace reads "Sproten"
+- [ ] Page 25, schedule 91, William Betts: birthplace uncertain
+- [ ] Page 25, schedule 91, William Farewell: surname uncertain; age could be 34
+- [ ] Page 25, schedule 92, Frederick Thompson: birthplace is hard to read
+- [ ] Page 25, schedule 92, John Taylor: birthplace uncertain
+- [ ] Page 25, schedule 92, James Huley: surname and birthplace uncertain
+- [ ] Page 25, schedule 93, William Steen: birthplace is hard to read
+- [ ] Page 26, schedule 93, Charlotte Kenney: surname uncertain
+- [ ] Page 26, schedule 94, Thomas Bamforth: surname could be Bamford
+- [ ] Page 26, schedule 94, Matthew Bamforth: birthplace uncertain
+- [ ] Page 26, schedule 95, Thomas Brereton: surname uncertain
+- [ ] Page 28, schedule 98, William Missit: surname uncertain
+- [ ] Page 28, schedule 100, William Glaxwin: surname uncertain, perhaps Gladwin; age could be 36
+- [ ] Page 29, schedule 101, Albert Abe: surname is written "Abe", probably McAbe
+- [ ] Page 29, schedule 103, Joseph Tuxton: surname uncertain
+- [ ] Page 29, schedule 103, Ellin Barber: surname could be Barker
+- [ ] Page 30, schedule 105, Felecia Hall: relation is written "Head" by mistake
+- [ ] Page 30, schedule 107, Joseph Bains: birthplace is hard to read
+- [ ] Page 30, schedule 107, Margaret Bains: birthplace is hard to read
+- [ ] Page 30, schedule 107, John Bains: birthplace is hard to read
+- [ ] Page 30, schedule 107, Hannah Radgers: surname could be Rodgers
+- [ ] Page 30, schedule 107, James Doharty: birthplace uncertain
+- [ ] Page 30, schedule 107, Thomas Leck: surname could be Lock
+- [ ] Page 31, schedule 108, Jesse Barker: birthplace is hard to read
+- [ ] Page 32, schedule 111, Joseph Chadwick: age could be 16
+- [ ] Page 32, schedule 111, Martha Crich: surname uncertain
+- [ ] Page 32, schedule 112, William Wright: birthplace is "do" (ditto) under Durham, but Matlock is in Derbyshire; number of acres is hard to read
+- [ ] Page 32, schedule 113, John K. Harrledine: surname uncertain, perhaps Hazeldine
+- [ ] Page 32, schedule 113, Mary Harrledine: age could be 3 months
+- [ ] Page 33, schedule 115, William Brighouse: surname uncertain
+- [ ] Page 33, schedule 115, Large Mombry: name uncertain
+- [ ] Page 33, schedule 116, Stephen Hickson: birthplace uncertain
+- [ ] Page 33, schedule 118, John Carter: probably the John Carter who died in March 1862, "in his 7[?]th year"; check
+- [ ] Page 33, schedule 119, John Salt: number of acres is hard to read
 
 ## 1861
 
@@ -164,16 +247,16 @@ Readings to check by eye (each also has a `# REVIEW:` comment in `content/census
 - [ ] Page 6, schedule 35, Fanny Eversfield: birthplace could be Padley or Pudley
 - [ ] Page 6, schedule 35, Sarah Linekar Eversfield: middle name could be Linekar, Linskar or Lunkar
 - [ ] Page 6, schedule 35, Sarah Linekar Featherstone Eversfield: middle name could be Linekar, Linskar or Lunkar
-- [ ] Page 6, schedule 36, Elizabeth Stafford: birthplace could be Denby or Derby
-- [ ] Page 7, schedule 39, William Doar: surname looks like Dear or Doar; Doar matches the newspapers. Number of boys could be 3 or 5
+- [x] Page 6, schedule 36, Elizabeth Stafford, born at Denby: settled by the 1851 census
+- [x] Page 7, schedule 39, William Doar: settled by the 1851 census. Number of boys could still be 3 or 5
 - [ ] Page 7, schedule 39, Emeleth Doar: first name reads Emeleth; could be a form of Emily or Emma Elizabeth
 - [ ] Page 7, schedule 40, Cross Quare: street reads "Cross Quare", perhaps Cross Square
 - [ ] Page 9, schedule 47, Betsy Bramley: age reads 66, which is old for a niece of Edward (67) and Ruth (69); could be 46 miscopied
-- [ ] Page 10, schedule 56, William Harrison: surname looks like Harrison or Hamson
+- [x] Page 10, schedule 56, William Hampson: settled by the 1851 census
 - [ ] Page 10, schedule Barn, Unnamed man: entered at the foot of page 10 as "One Male" with no schedule number; the age 40 is written over another figure
 - [x] Page 11, schedule 57, Lemuel Holmes: settled, the 1841 census also has Lemuel
-- [ ] Page 11, schedule 61, John Worner: surname could be Worner or Warner
-- [ ] Page 11, schedule 62, K. Mary Smith: first name reads "K May" or "K Mary"; could be Kitty
+- [x] Page 11, schedule 61, John Worner: settled by the 1851 census
+- [x] Page 11, schedule 62, Letty Smith: settled by the 1851 census (aged 9 then, with the same grandparents)
 - [ ] Page 11, schedule 64, George Wainwright: written Weinright
 - [ ] Page 15, schedule 83, William Hall: occupation reads "Cinder Bed Braker"
 - [ ] Page 16, schedule 87, Ellen Wabe: surname reads Wabe; could be Wale or Wade
@@ -181,13 +264,13 @@ Readings to check by eye (each also has a `# REVIEW:` comment in `content/census
 - [ ] Page 17, schedule 95, Justinian T. Clark: first name reads Justinian or Justinion
 - [ ] Page 17, schedule 95, George Sam Clark: middle name could be Sam or Lam
 - [ ] Page 18, schedule 96, Amy Chadwick: first name could be Amy or Ann
-- [ ] Page 18, schedule 99, Paul Wellbeon: surname reads Welbeon or Wellbeon; could be Wilbraham or Welborn
+- [x] Page 18, schedule 99, Paul Willbourn: settled by the 1851 census (same age and birthplace)
 - [ ] Page 18, schedule 100, Thomas Heaton: surname could be Heaton or Keaton
 - [ ] Page 19, schedule 108, Ruth Mat. Adams: middle name is shortened: "Mat" or "Mal", perhaps Matilda. Age reads 1, but the next child is 10 months
 - [ ] Page 20, schedule 109, Ann Matil. Houghton: middle name reads "Matie" or "Matil", perhaps Matilda
-- [ ] Page 20, schedule 111, Ann Doar: surname looks like Dear or Doar, as in schedule 39
+- [x] Page 20, schedule 111, Ann Doar: settled by the 1851 census
 - [ ] Page 20, schedule 113, William Heyne: surname could be Heyne, Hayne or Hague
-- [ ] Page 20, schedule 114, William Winfield: age reads 98
+- [ ] Page 20, schedule 114, William Winfield: age reads 98, but he was 82 in 1851
 
 Images:
 

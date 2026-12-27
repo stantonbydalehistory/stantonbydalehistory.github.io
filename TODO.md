@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. 1851 in draft: all 667 people. Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -26,8 +26,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1867-12-07-miners-lock-out-south-derbyshire` (draft): probably the Stanton next to Newhall, near Burton
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
-- [ ] 1861 census: 29 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
-- [ ] 1841 census: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
+- [ ] 1861 census: 22 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
+- [ ] 1841 and 1851 census: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
 - [ ] 1841 census image `gbc_1841_0190_0297.jpg` is too blurred to read (39 people missing, enhancement tried). See whether another website has a clearer scan of the same page
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
@@ -60,7 +60,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Samuel Smedley: his page says born 29 November 1833, but he was 9 in June 1841 and 29 in 1861, which suggests about 1832
 - [ ] `1889-08-30-fight-stanhope`: "Mr. Scattergood" is linked to Richard, who would have been about 86. More likely a son, perhaps Dick Richard (about 30)
 - [ ] Mrs. Scattergood (1889): Richard's widow Eliza, or a son's wife?
-- [ ] Thomas Mee: aged 81 in 1861, so he would have been about 107 in the 1887 record linked to him. Probably a younger Thomas Mee needing his own page
+- [ ] Thomas Mee: aged 81 in 1861, so he would have been about 107 in the 1887 record linked to him. Probably the younger Thomas Mee, shoemaker, aged 37 in the 1851 census (about 73 in 1887), who needs his own page
 - [ ] Eli Whinfield and Wm. Scattergood (`1833-10-23-duck-theft-whinfield-scattergood`): is this the Eli Winfield who was a gamekeeper in 1859? Not linked
 - [ ] "Mr. Blunstone" on the 1859 West Hallam show committee (`1859-07-13-west-hallam-horticultural-exhibition`): John Blunston of Stanton? Not linked
 - [ ] William Doar: a father and son shared the name (the 1861 Risley inquiry lists "W. Doar, jun."). Which one was fined in 1864? Not linked, no page yet
