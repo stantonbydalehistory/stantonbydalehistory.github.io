@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 534 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 576 of the 668 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -45,6 +45,9 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Where were the old Stanton-by-Dale sewage disposal works, abandoned by April 1955?
 - [ ] 1963-12-13 Stanton Gate railway crash: find page ten of the Long Eaton Advertiser, where the report continues
 - [ ] 1857 directory names (1968-04-19 article): compare with White's Directory and the residents already on the site (Thomas Mee, George Holmes, the Winfields, Meakin, Baguley, Hickson)
+- [ ] Harold Waller's book on Stanton-by-Dale cricket (mentioned August 1970): is there a surviving copy?
+- [ ] 1975 beer guide list says "Jolly Potter, Nags Head and Lamb, Stanton-by-Dale". None of these is a known village pub; probably a printing error or a missing place name
+- [ ] Hedley Horsfield took over the Stanhope Arms about 1976 (November 1979 article: "just over three years ago"), but the 1986 article says about 11 years, i.e. 1975. When did Peter Richards leave?
 
 ### Same name, different person?
 
@@ -79,6 +82,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Ann Broughton's address is 6 The Spinney in 1959 and 17 The Spinney in 1962. Did the family move, or is one a misprint?
 - [ ] Rev. Thos. Eversfield, curate (1857 directory) and Rev. S. Eversfield, already on the site
 - [ ] J. W. Scattergood, F. W. Scattergood (parish councillors, 1960s) and the earlier Scattergoods of the Stanhope Arms
+- [ ] Mr. J. J. Johnston, retired from Stanton in 1974, and the husband of Mrs. J. D. Johnston of Dale Road, retiring the same summer
+- [ ] Harold Winfield (from Pepper Lane, office boy in 1924) and the earlier Winfields on the site
 
 ## Unfinished pages
 

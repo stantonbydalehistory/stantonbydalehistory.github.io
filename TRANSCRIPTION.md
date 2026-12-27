@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 534 of 669 (18 awaiting review)
+Transcribed: 586 of 669 (23 awaiting review)
 
 ## 1730s
 
@@ -613,142 +613,141 @@ Transcribed: 534 of 669 (18 awaiting review)
 
 ## 1970s
 
-- [ ] 1970-04-03 staplefordsandiacrenews
-- [ ] 1970-05-22 longeatonadvertiser
-- [ ] 1970-08-25 nottinghamguardian
-- [ ] 1970-10-09 staplefordsandiacrenews
-- [ ] 1970-11-20 staplefordsandiacrenews
-- [ ] 1971-03-27 nottinghameveningpost
-- [ ] 1971-05-08 nottinghameveningpost
-- [ ] 1971-05-14 longeatonadvertiser
-- [ ] 1971-09-03 nottinghamguardian
-- [ ] 1971-10-23 footballpostnottingham
-- [ ] 1971-10-29 staplefordsandiacrenews
-- [ ] 1971-11-16 nottinghameveningpost
-- [ ] 1972-01-13 countrylife
-- [ ] 1972-04-21 staplefordsandiacrenews
-- [ ] 1972-07-18 nottinghameveningpost
-- [ ] 1972-08-18 longeatonadvertiser
-- [ ] 1972-12-08 staplefordsandiacrenews
-- [ ] 1973-01-26 longeatonadvertiser
-- [ ] 1973-01-31 nottinghameveningpost
-- [ ] 1973-02-02 staplefordsandiacrenews
-- [ ] 1973-04-20 staplefordandsandiacre
-- [ ] 1973-04-20 staplefordsandiacrenews
-- [ ] 1973-08-17 staplefordsandiacrenews
-- [ ] 1973-11-23 staplefordsandiacrenews
-- [ ] 1973-12-14 staplefordsandiacrenews
-- [ ] 1974-02-21 nottinghameveningpost
-- [ ] 1974-02-26 derbydailytelegraph
-- [ ] 1974-04-19 staplefordsandiacrenews
-- [ ] 1974-06-28 nottinghameveningpost
-- [ ] 1974-08-08 derbydailytelegraph
-- [ ] 1975-04-04 staplefordsandiacrenews
-- [ ] 1975-05-02 staplefordsandiacrenews
-- [ ] 1975-05-09 staplefordsandiacrenews
-- [ ] 1975-10-16 staplefordsandiacrenews
-- [ ] 1975-12-02 ?bl
-- [ ] 1975-12-11 staplefordsandiacrenews
-- [ ] 1976-02-19 longeatonadvertiser
-- [ ] 1976-06-18 ripleyandheanornewsandilk
-- [ ] 1976-11-18 derbydailytelegraph
-- [ ] 1977-05-12 staplefordsandiacrenews
-- [ ] 1978-01-26 staplefordsandiacrenews
-- [ ] 1978-04-22 grimsbydailytelegraph
-- [ ] 1978-08-10 staplefordsandiacrenews
-- [ ] 1978-08-31 staplefordsandiacrenews
-- [ ] 1978-12-21 staplefordsandiacrenews
-- [ ] 1979-01-04 staplefordsandiacrenews
-- [ ] 1979-02-01 longeatonadvertiser
-- [ ] 1979-02-22 longeatonadvertiser
-- [ ] 1979-04-14 nottinghameveningpost
-- [ ] 1979-07-19 staplefordsandiacrenews
-- [ ] 1979-11-22 staplefordsandiacrenews
-- [ ] 1979-11-29 staplefordsandiacrenews
+- [x] 1970-04-03 staplefordsandiacrenews → `1970-04-03-wheelbarrow-egg-spoon-races`
+- [x] 1970-05-22 longeatonadvertiser → `1970-05-22-school-meals-supervisor-vacancy`
+- [x] 1970-08-25 nottinghamguardian → `1970-08-25-villagers-flit-between-two-worlds`
+- [x] 1970-10-09 staplefordsandiacrenews → `1970-10-09-stanhope-arms-more-than-just-a-local`
+- [ ] 1970-11-20 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1971-03-27 nottinghameveningpost → `1971-03-27-sidney-west-clutches-letter`
+- [x] 1971-05-08 nottinghameveningpost → `1971-05-08-death-of-frank-william-scattergood`
+- [x] 1971-05-14 longeatonadvertiser → `1971-05-14-school-clerical-assistant-vacancy`
+- [x] 1971-09-03 nottinghamguardian → `1971-09-03-liz-laurie-competition-win`
+- [x] 1971-10-23 footballpostnottingham → `1971-10-23-spot-the-ball-t-a-roper`
+- [ ] 1971-10-29 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1971-11-16 nottinghameveningpost → `1971-11-16-lovatt-gallagher-wedding`
+- [x] 1972-01-13 countrylife → `1972-01-13-dale-abbey-hermits-cave-country-life`
+- [ ] 1972-04-21 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1972-07-18 nottinghameveningpost → `1972-07-18-vernon-henry-greenhough-will`
+- [ ] 1972-08-18 longeatonadvertiser (left out on purpose, do not transcribe)
+- [x] 1972-12-08 staplefordsandiacrenews → `1972-12-08-rector-no-excuse-for-ill-will`
+- [x] 1973-01-26 longeatonadvertiser → `1973-01-26-death-of-margaret-sisson`
+- [x] 1973-01-31 nottinghameveningpost → `1973-01-31-loco-fitters-suggestion-award`
+- [x] 1973-02-02 staplefordsandiacrenews → `1973-01-26-death-of-margaret-sisson`
+- [x] 1973-04-20 staplefordandsandiacre → `1973-04-20-street-lighting-hold-ups`
+- [x] 1973-04-20 staplefordsandiacrenews → `1973-04-20-bungalow-planning-refusal`
+- [ ] 1973-08-17 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1973-11-23 staplefordsandiacrenews → `1973-11-23-heavy-vehicle-ban-welcomed`
+- [x] 1973-12-14 staplefordsandiacrenews → `1973-12-14-dale-lane-improvement`
+- [x] 1974-02-21 nottinghameveningpost → `1974-02-21-wallet-stolen-dale-road`
+- [ ] 1974-02-26 derbydailytelegraph (left out on purpose, do not transcribe)
+- [x] 1974-04-19 staplefordsandiacrenews → `1974-04-19-easter-monday-fun-and-sport`
+- [x] 1974-06-28 nottinghameveningpost → `1974-06-28-mrs-johnston-find-the-ball`
+- [x] 1974-08-08 derbydailytelegraph → `1974-08-08-management-changes-at-stanton`
+- [x] 1975-04-04 staplefordsandiacrenews → `1975-04-04-camra-old-style-beer`
+- [x] 1975-05-02 staplefordsandiacrenews → `1975-05-02-village-road-like-a-ploughed-field`
+- [x] 1975-05-09 staplefordsandiacrenews → `1975-05-09-bowling-close-sign`
+- [ ] 1975-10-16 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1975-12-02 ?bl → `1975-12-02-erewash-election-candidates`
+- [x] 1975-12-11 staplefordsandiacrenews → `1975-12-11-sing-sankey-snowball`
+- [ ] 1976-02-19 longeatonadvertiser (left out on purpose, do not transcribe)
+- [x] 1976-06-18 ripleyandheanornewsandilk → `1976-06-18-anderson-major-wedding`
+- [x] 1976-11-18 derbydailytelegraph → `1976-11-18-parish-council-women-members`
+- [x] 1977-05-12 staplefordsandiacrenews → `1977-05-12-dale-road-house-planning-application`
+- [x] 1978-01-26 staplefordsandiacrenews → `1978-01-26-burst-pipe-closes-dale-abbey-road`
+- [x] 1978-04-22 grimsbydailytelegraph → `1978-04-22-engagement-hicks-pickering`
+- [x] 1978-08-10 staplefordsandiacrenews → `1978-08-10-unsmirched-village-no-pipe-dream`
+- [ ] 1978-08-31 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1978-12-21 staplefordsandiacrenews → `1978-12-21-stanhope-arms-christmas-greeting`
+- [ ] 1979-01-04 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [x] 1979-02-01 longeatonadvertiser → `1979-02-01-stanton-cage-bird-society-show`
+- [x] 1979-02-22 longeatonadvertiser → `1979-02-22-cars-abandoned-in-snow`
+- [x] 1979-04-14 nottinghameveningpost → `1979-04-14-sidney-west-busby-letter`
+- [x] 1979-07-19 staplefordsandiacrenews → `1979-07-19-harold-winfield-golden-wedding`
+- [x] 1979-11-22 staplefordsandiacrenews → `1979-11-22-street-lights-out-six-weeks`
+- [x] 1979-11-29 staplefordsandiacrenews → `1979-11-29-paint-a-pub-sign-stanhope-arms`
 
 ## 1980s
 
-- [ ] 1980-04-24 staplefordsandiacrenews
-- [ ] 1980-06-19 staplefordsandiacrenews
-- [ ] 1980-07-10 staplefordsandiacrenews
-- [ ] 1980-09-25 staplefordsandiacrenews
-- [ ] 1981-01-15 longeatonadvertiser
-- [ ] 1981-02-26 staplefordsandiacrenews
-- [ ] 1981-05-07 longeatonadvertiser
-- [ ] 1981-05-28 staplefordsandiacrenews
-- [ ] 1981-06-11 staplefordsandiacrenews
-- [ ] 1981-07-09 staplefordsandiacrenews
-- [ ] 1981-09-10 staplefordsandiacrenews
-- [ ] 1981-10-15 staplefordandsandiacre
-- [ ] 1981-11-19 longeatonadvertiser
-- [ ] 1981-12-17 staplefordsandiacrenews
-- [ ] 1981-12-24 staplefordsandiacrenews
-- [ ] 1982-03-11 longeatonadvertiser
-- [ ] 1982-03-25 staplefordsandiacrenews
-- [ ] 1982-04-29 staplefordsandiacrenews
-- [ ] 1982-08-26 derbydailytelegraph
-- [ ] 1982-11-11 staplefordsandiacrenews (2 clippings)
-- [ ] 1983-03-04 hucknalldispatch
-- [ ] 1983-06-14 derbydailytelegraph
-- [ ] 1983-08-11 staplefordsandiacrenews
-- [ ] 1983-09-29 staplefordsandiacrenews
-- [ ] 1984-03-08 staplefordsandiacrenews
-- [ ] 1984-04-12 longeatonadvertiser
-- [ ] 1984-04-19 staplefordsandiacrenews
-- [ ] 1984-05-24 staplefordsandiacrenews
-- [ ] 1984-12-13 staplefordsandiacrenews
-- [ ] 1986-02-27 nottinghameveningpost
-- [ ] 1986-04-18 derbyshiretimes
-- [ ] 1986-06-12 nottinghameveningpost
-- [ ] 1986-09-12 longeatonadvertiser
-- [ ] 1986-09-12 nottinghameveningpost
-- [ ] 1986-09-13 derbydailytelegraph
-- [ ] 1986-09-19 nottinghameveningpost
-- [ ] 1987-09-04 longeatonadvertiser
-- [ ] 1987-11-11 nottinghameveningpost
-- [ ] 1988-03-10 belpernews
-- [ ] 1988-04-15 staplefordsandiacrenews
-- [ ] 1988-08-19 staplefordsandiacrenews
-- [ ] 1989-02-03 staplefordsandiacrenews
-- [ ] 1989-03-31 staplefordsandiacrenews
-- [ ] 1989-04-05 nottinghameveningpost
-- [ ] 1989-10-06 longeatonadvertiser
+- [ ] 1980-04-24 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1980-06-19 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1980-07-10 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1980-09-25 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-01-15 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1981-02-26 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-05-07 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1981-05-28 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-06-11 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-07-09 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-09-10 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-10-15 staplefordandsandiacre (left out on purpose, do not transcribe)
+- [ ] 1981-11-19 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1981-12-17 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1981-12-24 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1982-03-11 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1982-03-25 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1982-04-29 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1982-08-26 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1982-11-11 staplefordsandiacrenews (2 clippings) (left out on purpose, do not transcribe)
+- [ ] 1983-03-04 hucknalldispatch (left out on purpose, do not transcribe)
+- [ ] 1983-06-14 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1983-08-11 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1983-09-29 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1984-03-08 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1984-04-12 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1984-04-19 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1984-05-24 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1984-12-13 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1986-02-27 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1986-04-18 derbyshiretimes (left out on purpose, do not transcribe)
+- [ ] 1986-06-12 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1986-09-12 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1986-09-12 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1986-09-13 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1986-09-19 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1987-09-04 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1987-11-11 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1988-03-10 belpernews (left out on purpose, do not transcribe)
+- [ ] 1988-04-15 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1988-08-19 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1989-02-03 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1989-03-31 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1989-04-05 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1989-10-06 longeatonadvertiser (left out on purpose, do not transcribe)
 
 ## 1990s
 
-- [ ] 1990-01-18 ilkestonexpress
-- [ ] 1990-02-23 longeatonadvertiser
-- [ ] 1991-02-04 derbydailytelegraph
-- [ ] 1991-10-25 derbydailytelegraph
-- [ ] 1992-11-19 derbydailytelegraph
-- [ ] 1993-02-25 ?bl
-- [ ] 1993-03-04 nottinghameveningpost
-- [ ] 1993-08-03 derbydailytelegraph
-- [ ] 1993-10-15 derbydailytelegraph
-- [ ] 1993-10-15 nottinghameveningpost
-- [ ] 1993-10-21 ilkestonexpress
-- [ ] 1994-01-17 derbydailytelegraph
-- [ ] 1994-01-20 ilkestonexpress
-- [ ] 1994-05-20 longeatonadvertiser
-- [ ] 1994-08-06 nottinghameveningpost
-- [ ] 1994-12-06 derbydailytelegraph
-- [ ] 1995-03-10 nottinghameveningpost (2 clippings)
-- [ ] 1995-03-18 nottinghameveningpost
-- [ ] 1995-03-20 derbydailytelegraph
-- [ ] 1995-04-10 derbydailytelegraph
-- [ ] 1995-04-10 nottinghameveningpost
-- [ ] 1996-08-20 nottinghameveningpost
-- [ ] 1997-04-15 derbydailytelegraph
-- [ ] 1997-04-15 nottinghameveningpost
-- [ ] 1997-12-10 derbydailytelegraph
-- [ ] 1998-05-14 staplefordsandiacrenews
-- [ ] 1998-06-19 derbydailytelegraph
+- [ ] 1990-01-18 ilkestonexpress (left out on purpose, do not transcribe)
+- [ ] 1990-02-23 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1991-02-04 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1991-10-25 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1992-11-19 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1993-02-25 ?bl (left out on purpose, do not transcribe)
+- [ ] 1993-03-04 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1993-08-03 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1993-10-15 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1993-10-15 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1993-10-21 ilkestonexpress (left out on purpose, do not transcribe)
+- [ ] 1994-01-17 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1994-01-20 ilkestonexpress (left out on purpose, do not transcribe)
+- [ ] 1994-05-20 longeatonadvertiser (left out on purpose, do not transcribe)
+- [ ] 1994-08-06 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1994-12-06 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1995-03-10 nottinghameveningpost (2 clippings) (left out on purpose, do not transcribe)
+- [ ] 1995-03-18 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1995-03-20 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1995-04-10 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1995-04-10 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1996-08-20 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1997-04-15 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1997-04-15 nottinghameveningpost (left out on purpose, do not transcribe)
+- [ ] 1997-12-10 derbydailytelegraph (left out on purpose, do not transcribe)
+- [ ] 1998-05-14 staplefordsandiacrenews (left out on purpose, do not transcribe)
+- [ ] 1998-06-19 derbydailytelegraph (left out on purpose, do not transcribe)
 
 ## 2000s
 
-- [ ] 2001-01-04 ripleyandheanornewsandilk
-- [ ] 2003-10-23 ripleyandheanornewsandilk
+- [ ] 2001-01-04 ripleyandheanornewsandilk (left out on purpose, do not transcribe)
+- [ ] 2003-10-23 ripleyandheanornewsandilk (left out on purpose, do not transcribe)
 
 ## 2020s
 
-- [ ] 2026-05-17 scan
