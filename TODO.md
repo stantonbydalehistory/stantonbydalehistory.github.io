@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). Other years not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -26,7 +26,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1867-12-07-miners-lock-out-south-derbyshire` (draft): probably the Stanton next to Newhall, near Burton
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
-- [ ] 1861 census: "Morrel" is probably Morrall. William Morrall was a parish constable in 1864
+- [ ] 1861 census: 30 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
 - [ ] Rev. J. M. Freshfield is said to have become rector in 1862 (1872 report) but his resident page says 1863

@@ -12,7 +12,7 @@ These are handwritten, so they need more checking than the newspapers:
 |---|---|---|
 | 1841 | 11 | Not started |
 | 1851 | 34 | Not started |
-| 1861 | 24 | 75 of 499 people (17 of 122 schedules) |
+| 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
 | 1871 | 22 | Not started |
 | 1881 | 29 | Not started |
 | 1891 | 30 | Not started |
@@ -74,15 +74,50 @@ These are handwritten, so they need more checking than the newspapers:
 
 ## 1861
 
-The enumerator's summary (image 306) gives 21 pages, 122 schedules and 499 people. Schedules 1–17 are done, so **continue at schedule 18 on page 4**.
+The enumerator's summary (image 306) gives 21 pages, 122 schedules and 499 people. Every page with an image is done, and each page's males and females match the totals at its foot.
 
 - [ ] **Find the missing images for pages 13 and 14** (46 people if 23 on each)
-- [ ] Check spelling, schedule 3: site has "Hurst", the page looks like "Hurt"
-- [ ] Check spelling, schedule 7: site has "Morrel", the page looks like "Morral"
-- [ ] Add the person missed in schedule 4: Samuel Higgott, son, 13, scholar (after John Higgott)
-- [ ] Check name, schedule 13: site has "John Pleasant", the page looks like "John Plumb"
-- [ ] Check name, schedule 15: site has "Tammy Hall", the page looks like "Fanney Hall"
-- [ ] Fill in the street for schedule 7: blank on the site, "Stanhope St" on the page
+- [x] Check spelling, schedule 3: site has "Hurst", the page looks like "Hurt"
+- [x] Check spelling, schedule 7: site has "Morrel", the page looks like "Morral"
+- [x] Add the person missed in schedule 4: Samuel Higgott, son, 13, scholar (after John Higgott)
+- [x] Check name, schedule 13: site has "John Pleasant", the page looks like "John Plumb"
+- [x] Check name, schedule 15: site has "Tammy Hall", the page looks like "Fanney Hall"
+- [x] Fill in the street for schedule 7: blank on the site, "Stanhope St" on the page
+
+Readings to check by eye (each also has a `# REVIEW:` comment in `content/census/1861.md`):
+
+- [ ] Page 4, schedule 18, William Hollingwork: surname may be Hollingworth
+- [ ] Page 6, schedule 32, Samuel Smedley: age reads 29; the resident page has him born 29 November 1833, which makes him 27
+- [ ] Page 6, schedule 32, George Dewley: surname could be Duley or Dewley
+- [ ] Page 6, schedule 35, Fanny Eversfield: birthplace could be Padley or Pudley
+- [ ] Page 6, schedule 35, Sarah Linekar Eversfield: middle name could be Linekar, Linskar or Lunkar
+- [ ] Page 6, schedule 35, Sarah Linekar Featherstone Eversfield: middle name could be Linekar, Linskar or Lunkar
+- [ ] Page 6, schedule 36, Elizabeth Stafford: birthplace could be Denby or Derby
+- [ ] Page 7, schedule 39, William Doar: surname looks like Dear or Doar; Doar matches the newspapers. Number of boys could be 3 or 5
+- [ ] Page 7, schedule 39, Emeleth Doar: first name reads Emeleth; could be a form of Emily or Emma Elizabeth
+- [ ] Page 7, schedule 40, Cross Quare: street reads "Cross Quare", perhaps Cross Square
+- [ ] Page 9, schedule 47, Betsy Bramley: age reads 66, which is old for a niece of Edward (67) and Ruth (69); could be 46 miscopied
+- [ ] Page 10, schedule 56, William Harrison: surname looks like Harrison or Hamson
+- [ ] Page 10, schedule Barn, Unnamed man: entered at the foot of page 10 as "One Male" with no schedule number; the age 40 is written over another figure
+- [ ] Page 11, schedule 57, Samuel Holmes: first name could be Samuel or Lemuel
+- [ ] Page 11, schedule 61, John Worner: surname could be Worner or Warner
+- [ ] Page 11, schedule 62, K. Mary Smith: first name reads "K May" or "K Mary"; could be Kitty
+- [ ] Page 11, schedule 64, George Wainwright: written Weinright
+- [ ] Page 15, schedule 83, William Hall: occupation reads "Cinder Bed Braker"
+- [ ] Page 16, schedule 87, Ellen Wabe: surname reads Wabe; could be Wale or Wade
+- [ ] Page 16, schedule 90, Levi Slater: age is overwritten; could be 42 or 43
+- [ ] Page 17, schedule 95, Justinian T. Clark: first name reads Justinian or Justinion
+- [ ] Page 17, schedule 95, George Sam Clark: middle name could be Sam or Lam
+- [ ] Page 18, schedule 96, Amy Chadwick: first name could be Amy or Ann
+- [ ] Page 18, schedule 99, Paul Wellbeon: surname reads Welbeon or Wellbeon; could be Wilbraham or Welborn
+- [ ] Page 18, schedule 100, Thomas Heaton: surname could be Heaton or Keaton
+- [ ] Page 19, schedule 108, Ruth Mat. Adams: middle name is shortened: "Mat" or "Mal", perhaps Matilda. Age reads 1, but the next child is 10 months
+- [ ] Page 20, schedule 109, Ann Matil. Houghton: middle name reads "Matie" or "Matil", perhaps Matilda
+- [ ] Page 20, schedule 111, Ann Doar: surname looks like Dear or Doar, as in schedule 39
+- [ ] Page 20, schedule 113, William Heyne: surname could be Heyne, Hayne or Hague
+- [ ] Page 20, schedule 114, William Winfield: age reads 98
+
+Images:
 
 - [x] `gbc_1861_2491_00304a.jpg` not needed: district description
 - [x] `gbc_1861_2491_00305a.jpg` not needed: summary (folio iv)
@@ -91,22 +126,22 @@ The enumerator's summary (image 306) gives 21 pages, 122 schedules and 499 peopl
 - [x] `gbc_1861_2491_00308a.jpg` page 1, 24 people
 - [x] `gbc_1861_2491_00309a.jpg` page 2, 26 people
 - [x] `gbc_1861_2491_00310a.jpg` page 3, 23 people
-- [ ] `gbc_1861_2491_00311a.jpg` page 4, 25 people (schedule 17 done; start at 18)
-- [ ] `gbc_1861_2491_00312a.jpg` page 5, 26 people
-- [ ] `gbc_1861_2491_00313a.jpg` page 6, 25 people
-- [ ] `gbc_1861_2491_00314a.jpg` page 7, 25 people
-- [ ] `gbc_1861_2491_00315a.jpg` page 8, 25 people
-- [ ] `gbc_1861_2491_00316a.jpg` page 9, 25 people
-- [ ] `gbc_1861_2491_00317a.jpg` page 10, 24 people
-- [ ] `gbc_1861_2491_00318a.jpg` page 11, 24 people
-- [ ] `gbc_1861_2491_00319a.jpg` page 12, 25 people
-- [ ] `gbc_1861_2491_00320a.jpg` page 15, 24 people
-- [ ] `gbc_1861_2491_00321a.jpg` page 16, 24 people
-- [ ] `gbc_1861_2491_00322a.jpg` page 17, 24 people
-- [ ] `gbc_1861_2491_00323a.jpg` page 18, 25 people
-- [ ] `gbc_1861_2491_00324a.jpg` page 19, 25 people
-- [ ] `gbc_1861_2491_00325a.jpg` page 20, 25 people
-- [ ] `gbc_1861_2491_00326a.jpg` page 21, 9 people
+- [x] `gbc_1861_2491_00311a.jpg` page 4, 25 people
+- [x] `gbc_1861_2491_00312a.jpg` page 5, 26 people
+- [x] `gbc_1861_2491_00313a.jpg` page 6, 25 people
+- [x] `gbc_1861_2491_00314a.jpg` page 7, 25 people
+- [x] `gbc_1861_2491_00315a.jpg` page 8, 25 people
+- [x] `gbc_1861_2491_00316a.jpg` page 9, 25 people
+- [x] `gbc_1861_2491_00317a.jpg` page 10, 24 people
+- [x] `gbc_1861_2491_00318a.jpg` page 11, 24 people
+- [x] `gbc_1861_2491_00319a.jpg` page 12, 25 people
+- [x] `gbc_1861_2491_00320a.jpg` page 15, 24 people
+- [x] `gbc_1861_2491_00321a.jpg` page 16, 24 people
+- [x] `gbc_1861_2491_00322a.jpg` page 17, 24 people
+- [x] `gbc_1861_2491_00323a.jpg` page 18, 25 people
+- [x] `gbc_1861_2491_00324a.jpg` page 19, 25 people
+- [x] `gbc_1861_2491_00325a.jpg` page 20, 25 people
+- [x] `gbc_1861_2491_00326a.jpg` page 21, 9 people
 - [x] `gbc_1861_2491_00327a.jpg` not needed: Dale Abbey district begins
 
 ## 1871
