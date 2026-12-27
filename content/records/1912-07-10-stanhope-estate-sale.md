@@ -6,7 +6,14 @@ draft: true # REVIEW: In progress. Still to be photographed: Lots 15-18, 49, 70,
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
-buildings: []
+buildings:
+  - building/dale-road/rose-cottage
+  - building/dale-road/42-dale-road
+  - building/dale-road/chequers-inn
+  - building/dale-road/wesleyan-chapel
+  - building/dale-road/grove-farm
+  - building/stanhope-street/stanhope-arms
+  - building/main-street/stanton-hall
 
 institutions:
   - institution/stanton-ironworks
@@ -14,6 +21,8 @@ institutions:
 
 residents:
   - resident/james-richard-stanhope-7th-earl
+  - resident/c-r-crompton
+  - resident/rev-h-e-kewley
 
 sources:
   - type: "book"
