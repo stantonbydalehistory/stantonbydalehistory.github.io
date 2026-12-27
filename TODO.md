@@ -96,6 +96,9 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
 - [x] Cover, title page, General Remarks, Lots 1-137 (including 69a, 110a, 123a and 126a), Summary of Rental, Conditions of Sale and Agreement
 - [ ] Final read-through, then remove `draft: true`
+- [ ] Find a 1912 report of the result. The whole estate is said to have gone to the Stanton Ironworks Company (local knowledge); articles of 1978 and 1979 say "a majority of the village" and "the village". Look for July 1912 reports in the Nottingham and Derby papers, and the company's records
+- [ ] Who was selling the Stanhope Arms in September 1919: the Stanton Ironworks Company?
+- [ ] Did the Stanton Ironworks Company build 36-42 Dale Road? Look for building plans or company housing records, 1912 to 1921
 - [x] Photograph Plans No. 1, 3, 4 and 6
 - [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible. Not urgent: Plan No. 4 shows a row at New Stanton that is probably these cottages
 - [ ] Photograph Plans No. 7, 8, 9 and 10, close-ups of No. 5, and the "Plan of the Estate" if this copy has it

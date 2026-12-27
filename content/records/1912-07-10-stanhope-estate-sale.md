@@ -34,7 +34,7 @@ sources:
     date: 1912
 ---
 
-*[Transcribed from a privately owned copy of the printed sale particulars. Areas are in acres, roods and perches: 40 perches make a rood and 4 roods make an acre. The plans are not reproduced.]*
+*[Transcribed from a privately owned copy of the printed sale particulars. Areas are in acres, roods and perches: 40 perches make a rood and 4 roods make an acre. The plans are not reproduced. These particulars show what was offered for sale, not who bought it. A [1978 newspaper article](/records/1978-08-10-unsmirched-village-no-pipe-dream/) says the Earl sold most of the village to the Stanton Ironworks Company in 1912.]*
 
 ## Cover
 
