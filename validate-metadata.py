@@ -566,7 +566,7 @@ def validate_marriages(file_path, content_dir, errors, warnings):
             for key in ('resident', 'resident_possible', 'father_resident', 'father_resident_possible'):
                 if person.get(key) and not file_exists(content_dir, person[key]):
                     errors.append(f"{where}: {key} not found: {person[key]}")
-            for ref in person.get('census') or []:
+            for ref in [r for key in ('census', 'census_possible', 'father_census', 'father_census_possible') for r in person.get(key) or []]:
                 year = ref['year']
                 if year not in census:
                     page = extract_frontmatter(content_dir / 'census' / f'{year}.md') or {}

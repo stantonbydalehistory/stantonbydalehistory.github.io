@@ -176,6 +176,8 @@ Each census household can have `home_lot` (the sale book or the house name settl
 
 Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`).
 
+- [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
+- [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
 - [ ] Pages 1 to 153 (entries 1 to 306, 1850s to 1911) are still to be added. No images yet
 - [ ] Find the archive reference for the register, to add to the source line
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
