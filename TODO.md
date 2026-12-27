@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 124 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 174 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -27,6 +27,9 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
 - [ ] 1861 census: "Morrel" is probably Morrall. William Morrall was a parish constable in 1864
+- [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
+- [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
+- [ ] Rev. J. M. Freshfield is said to have become rector in 1862 (1872 report) but his resident page says 1863
 
 ### Same name, different person?
 
@@ -41,6 +44,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] George Holmes, butcher of Sandiacre (`1866-05-30-calves-moved-without-pass`): the Stanton butcher who went bankrupt in 1862? Not linked
 - [ ] Joseph Cresswell (1868) and Mr Cresswell the farmer (`1866-11-22-case-dismissed-joseph-hutchinson`): same person? Not linked
 - [ ] John Bloor of Dale Abbey (1868): another John Bloor was killed at the ironworks in 1851, so this is not him. Perhaps a son
+- [ ] George Holmes in the 1873 pigs case: the Stanton butcher who went bankrupt in 1862? Not linked
+- [ ] Mr. Hollingworth of Grove Farm (1877 fire) and William Hollingworth jun. of Stanton Grove (1870 auction): linked as the same man; confirm
 
 ## Unfinished pages
 

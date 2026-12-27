@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 124 of 669 (5 awaiting review)
+Transcribed: 174 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -167,57 +167,57 @@ Transcribed: 124 of 669 (5 awaiting review)
 
 ## 1870s
 
-- [ ] 1870-01-08 glossoptimes
-- [ ] 1870-02-02 derbymercury
-- [ ] 1870-08-17 derbymercury
-- [ ] 1870-10-08 glossoptimes
-- [ ] 1871-02-17 derbyshireadvertiserandjour
-- [ ] 1871-02-22 derbymercury
-- [ ] 1871-02-24 derbyshireadvertiserandjour
-- [ ] 1871-03-15 derbymercury
-- [ ] 1871-05-03 derbymercury
-- [ ] 1871-06-02 derbyshireadvertiserandjour
-- [ ] 1871-06-07 derbymercury
-- [ ] 1871-11-09 derbyshireadvertiserandjour
-- [ ] 1871-11-18 derbyshiretimes
-- [ ] 1871-12-20 derbymercury
-- [ ] 1872-01-31 derbymercury
-- [ ] 1872-04-17 derbymercury
-- [ ] 1872-04-24 derbymercury
-- [ ] 1872-05-17 derbyshireadvertiserandjour
-- [ ] 1872-06-08 derbyshirecourier
-- [ ] 1872-06-21 derbyshireadvertiserandjour
-- [ ] 1872-08-17 glossoptimes
-- [ ] 1872-08-28 derbymercury
-- [ ] 1872-11-20 derbymercury
-- [ ] 1872-11-20 derbyshiretimes
-- [ ] 1872-11-22 derbyandchesterfieldreporte
-- [ ] 1872-11-29 derbyandchesterfieldreporte
-- [ ] 1873-02-26 derbyshiretimes (2 clippings)
-- [ ] 1873-03-10 leicesterdailypost
-- [ ] 1873-03-14 derbyandchesterfieldreporte
-- [ ] 1873-04-09 derbymercury
-- [ ] 1873-04-11 derbyandchesterfieldreporte
-- [ ] 1873-04-23 derbymercury
-- [ ] 1873-05-21 derbymercury
-- [ ] 1873-05-23 derbyshireadvertiserandjour (2 clippings)
-- [ ] 1873-05-28 derbyshiretimes
-- [ ] 1873-07-16 derbymercury
-- [ ] 1873-09-26 derbyandchesterfieldreporte (2 clippings)
-- [ ] 1873-10-01 derbymercury
-- [ ] 1873-10-04 ripleyadvertiser
-- [ ] 1873-12-03 derbymercury
-- [ ] 1873-12-19 derbyandchesterfieldreporte
-- [ ] 1874-05-13 derbymercury
-- [ ] 1874-06-05 alfretonjournal
-- [ ] 1874-06-06 derbyshirecourier
-- [ ] 1874-10-06 sheffielddailytelegraph
-- [ ] 1874-10-07 derbymercury
-- [ ] 1874-10-09 derbyandchesterfieldreporte
-- [ ] 1874-10-16 derbyandchesterfieldreporte
-- [ ] 1874-11-13 derbyandchesterfieldreporte
-- [ ] 1874-11-20 derbyandchesterfieldreporte
-- [ ] 1874-12-08 sheffielddailytelegraph
+- [x] 1870-01-08 glossoptimes → `1870-01-08-lynx-eyed-policeman-joseph-smith`
+- [x] 1870-02-02 derbymercury → `1870-02-02-auction-stanton-grove-mrs-webster`
+- [x] 1870-08-17 derbymercury → `1870-08-17-inquest-boy-mee-drowned-nutbrook-canal`
+- [x] 1870-10-08 glossoptimes → `1870-10-08-voters-registration-court-ilkeston`
+- [ ] 1871-02-17 derbyshireadvertiserandjour (**needs review**: Shardlow Board of Guardians report, Stanton not named; Stanton belonged to this poor law union)
+- [x] 1871-02-22 derbymercury → `1871-02-22-false-pretences-stanhope-arms-walter`
+- [x] 1871-02-24 derbyshireadvertiserandjour → `1871-02-22-false-pretences-stanhope-arms-walter`
+- [x] 1871-03-15 derbymercury → `1871-03-15-incorrect-scale-george-thornley`
+- [x] 1871-05-03 derbymercury → `1871-05-03-auction-land-draycotts-sallarys-dale-abbey`
+- [x] 1871-06-02 derbyshireadvertiserandjour → `1871-06-02-assault-bradley-brothers`
+- [x] 1871-06-07 derbymercury → `1871-06-07-mad-dog-sandiacre-stanton`
+- [x] 1871-11-09 derbyshireadvertiserandjour → `1871-11-09-shardlow-guardians-poor-rate-orders`
+- [x] 1871-11-18 derbyshiretimes → `1871-11-18-stackyard-fire-william-haywood`
+- [x] 1871-12-20 derbymercury → `1871-12-20-bread-contract-j-grundy-shardlow-union`
+- [x] 1872-01-31 derbymercury → `1872-01-31-assault-william-dudley-ironworks-rule`
+- [x] 1872-04-17 derbymercury → `1872-04-17-parish-officers`
+- [x] 1872-04-24 derbymercury → `1872-04-24-market-day-railway-tickets-stanton-gate`
+- [x] 1872-05-17 derbyshireadvertiserandjour → `1872-05-17-john-hickson-manure-agent`
+- [x] 1872-06-08 derbyshirecourier → `1872-06-08-leaving-moving-train-william-glazebrook`
+- [x] 1872-06-21 derbyshireadvertiserandjour → `1872-06-21-auction-land-sandiacre-stanton-road`
+- [x] 1872-08-17 glossoptimes → `1872-08-17-cattle-disease-stanton`
+- [x] 1872-08-28 derbymercury → `1872-08-28-james-batty-drunkenness-case-adjourned`
+- [x] 1872-11-20 derbymercury → `1872-11-20-shardlow-guardians-poor-rate-orders`
+- [x] 1872-11-20 derbyshiretimes → `1872-11-20-winfield-v-hollingworth`
+- [x] 1872-11-22 derbyandchesterfieldreporte → `1872-11-20-shardlow-guardians-poor-rate-orders`
+- [x] 1872-11-29 derbyandchesterfieldreporte → `1872-11-29-rev-freshfield-nominated-all-souls`
+- [x] 1873-02-26 derbyshiretimes (2 clippings) → `1873-02-26-farewell-presentation-rev-freshfield`, `1873-02-26-pig-theft-george-holmes-committed`
+- [x] 1873-03-10 leicesterdailypost → `1873-03-10-pig-theft-case-adjourned-holmes`
+- [x] 1873-03-14 derbyandchesterfieldreporte → `1873-03-10-pig-theft-case-adjourned-holmes`
+- [x] 1873-04-09 derbymercury → `1873-04-09-daykin-brothers-mother-maintenance`
+- [x] 1873-04-11 derbyandchesterfieldreporte → `1873-04-11-pig-theft-george-holmes-discharged`
+- [x] 1873-04-23 derbymercury → `1873-04-23-game-trespass-duro-severn`
+- [x] 1873-05-21 derbymercury → `1873-05-21-winfield-v-grundy-injured-cow`
+- [x] 1873-05-23 derbyshireadvertiserandjour (2 clippings) → `1873-05-21-winfield-v-grundy-injured-cow`, `1873-05-23-shardlow-guardians-poor-rate-orders`
+- [x] 1873-05-28 derbyshiretimes → `1873-05-28-frank-peel-drowned-canal-stanton-gate`
+- [x] 1873-07-16 derbymercury → `1873-07-16-waggoner-george-roper-no-control-horses`
+- [x] 1873-09-26 derbyandchesterfieldreporte (2 clippings) → `1873-09-26-assault-james-daykin-charles-jeffries`, `1873-09-26-brutal-assault-dale-abbey-thomas-walker`
+- [x] 1873-10-01 derbymercury → `1873-10-01-church-reopening-rev-fox-installed`
+- [x] 1873-10-04 ripleyadvertiser → `1873-10-04-stolen-shirt-thomas-bexon`
+- [x] 1873-12-03 derbymercury → `1873-12-03-sanitary-condition-report`
+- [x] 1873-12-19 derbyandchesterfieldreporte → `1873-12-19-petty-sessions-miller-barber-bottom`
+- [x] 1874-05-13 derbymercury → `1874-05-13-henry-andrews-permitting-drunkenness`
+- [x] 1874-06-05 alfretonjournal → `1874-06-05-drunk-and-disorderly-william-cork`
+- [x] 1874-06-06 derbyshirecourier → `1874-06-05-drunk-and-disorderly-william-cork`
+- [x] 1874-10-06 sheffielddailytelegraph → `1874-10-06-stolen-coat-jonathan-botham-stanhope-arms`
+- [x] 1874-10-07 derbymercury → `1874-10-06-stolen-coat-jonathan-botham-stanhope-arms`
+- [x] 1874-10-09 derbyandchesterfieldreporte → `1874-10-06-stolen-coat-jonathan-botham-stanhope-arms`
+- [x] 1874-10-16 derbyandchesterfieldreporte → `1874-10-16-drunkenness-carter-botham`
+- [x] 1874-11-13 derbyandchesterfieldreporte → `1874-11-13-adcock-brothers-attack-policeman`
+- [x] 1874-11-20 derbyandchesterfieldreporte → `1874-11-20-bread-sold-without-weighing`
+- [x] 1874-12-08 sheffielddailytelegraph → `1874-12-08-stolen-horse-rug-stanhope-arms`
 - [ ] 1875-04-07 derbymercury
 - [ ] 1875-05-21 derbyandchesterfieldreporte
 - [ ] 1875-06-30 derbymercury
