@@ -13,6 +13,8 @@ buildings:
   - building/dale-road/wesleyan-chapel
   - building/dale-road/grove-farm
   - building/stanhope-street/stanhope-arms
+  - building/stanhope-street/smithy
+  - building/stanhope-street/village-hall
   - building/main-street/stanton-hall
   - building/lows-lane/seven-oaks-inn
 

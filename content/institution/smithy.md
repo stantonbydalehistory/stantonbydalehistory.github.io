@@ -3,7 +3,7 @@ title: "Smithy"
 institution_type: "business"
 
 buildings:
-  - building/stanton-by-dale/smithy
+  - building/stanhope-street/smithy
 
 residents: []
 notes: "Historic smithy formerly on Stanhope Street, Stanton-by-Dale."

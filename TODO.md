@@ -116,8 +116,9 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 - [ ] Is Julia Mary Crampton (1939, schedule 148) related to Enos Crampton, occupier of Lot 85 in 1912?
 - [ ] Stanhope Street, on Plans No. 3 and 5: which houses today are Lots 34, 35, 37, 38, 40, 41, 49, 51 and 52?
 - [ ] Sandiacre Road, Main Street and the edge of the village, on Plans No. 3 and 6: which houses today are Lots 27, 28, 31, 32 (The Eyrie), 33 (The Limes), 39, 73, 74 and 76?
-- [ ] Is the Village Hall the Oddfellows' club room (Lot 36), the Stanton Club and Institute (Lot 56), or neither? Plan No. 3 puts Lot 36 on the east side of Stanhope Street, opposite the Cross, between Lots 35 and 37
-- [ ] Is the Smithy the blacksmith's shop in Lot 41? Plan No. 3 puts it (plot 559) on the west side of Stanhope Street, just south of the Rectory drive, at the street end of Lot 41
+- [x] The Village Hall is the Oddfellows' club room (Lot 36), opposite the Cross
+- [x] The Smithy is the blacksmith's shop in Lot 41 (plot 559), between the church drive and the Stanhope Arms
+- [ ] George Toplis, blacksmith in 1912: find him in the 1911 census. The George Toplis in the 1939 Register was born in 1902, so is a different man
 - [ ] Transcribe the 1911 and 1921 censuses in schedule order, as they are needed for this
 
 ## To look up on Ancestry
