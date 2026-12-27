@@ -1,0 +1,754 @@
+# Newspaper transcription checklist
+
+Clippings that had no matching record on 27 December 2026, oldest first, listed by paper and date.
+Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper names are as in the filenames.
+
+- Unsure about a clipping? Transcribe it with `draft: true` and a `# REVIEW:` comment in the frontmatter. Drafts are not published.
+- A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
+- A clipping may be relevant because of the people in it, even if Stanton is not named.
+
+Transcribed: 20 of 669 (4 awaiting review)
+
+## 1730s
+
+- [x] 1734-12-05 derbymercury → `1734-12-05-thornhill-cook-marriage` (**draft, needs review**)
+
+## 1770s
+
+- [x] 1774-12-09 derbymercury → `1774-12-09-death-frances-clerke` (**draft, needs review**)
+
+## 1790s
+
+- [ ] 1792-06-21 derbymercury (**needs review**: full front page, no mention of Stanton found; which item was it saved for?)
+- [x] 1793-09-19 derbymercury → `1793-09-19-goose-theft-henry-taft`
+
+## 1800s
+
+- [x] 1804-09-20 derbymercury → `1804-09-20-game-notice-manors`
+
+## 1810s
+
+- [x] 1811-11-07 derbymercury → `1811-11-07-colliery-auction-stanton-heath` (**draft, needs review**)
+- [x] 1812-01-30 derbymercury → `1812-01-30-stanton-dale-abbey-association`
+- [x] 1813-02-19 nottinghamreview → `1813-02-19-clergy-petition-catholic-claims` (**draft, needs review**)
+- [x] 1818-09-18 nottinghamreview → `1818-09-18-wawn-sermons-radford`
+
+## 1820s
+
+- [x] 1824-06-16 derbymercury → `1824-06-16-wawn-chaplain-earl-stanhope`
+- [x] 1827-09-29 nottinghamjournal → `1827-09-29-epperstone-missionary-society`
+
+## 1830s
+
+- [x] 1830-07-09 nottinghamreview → `1830-07-09-ilkeston-bible-society`
+- [x] 1831-01-22 nottinghamandnewarkmercury → `1831-01-22-risley-schools-letter`
+- [x] 1831-06-03 nottinghamreview → `1831-06-03-marriage-scattergood-smedley`
+- [x] 1833-10-23 derbymercury → `1833-10-23-duck-theft-whinfield-scattergood`
+- [x] 1835-03-27 nottinghamreview → `1835-03-27-death-mary-smedley`
+- [x] 1836-04-08 nottinghamjournal → `1836-04-08-death-elizabeth-blunston`
+- [x] 1837-04-13 derbyandchesterfieldreporte → `1837-04-13-john-hocking-temperance-lectures`
+- [x] 1837-08-23 derbymercury → `1837-08-23-committed-derby-county-gaol`
+- [x] 1838-04-20 nottinghamreview → `1838-04-20-teetotal-tea-party`
+- [x] 1839-06-27 derbyandchesterfieldreporte → `1839-06-27-cow-attack-james-meakin`
+
+## 1840s
+
+- [ ] 1840-03-04 derbymercury
+- [ ] 1840-04-09 derbyandchesterfieldreporte
+- [ ] 1841-12-10 nottinghamandnewarkmercury
+- [ ] 1842-01-08 derbyshirecourier
+- [ ] 1842-02-09 derbymercury
+- [ ] 1842-12-14 derbymercury (2 clippings)
+- [ ] 1843-11-10 derbyandchesterfieldreporte
+- [ ] 1844-07-10 derbymercury
+- [ ] 1845-03-21 derbyandchesterfieldreporte
+- [ ] 1845-10-22 derbymercury
+- [ ] 1846-10-16 derbyandchesterfieldreporte
+- [ ] 1847-01-08 derbyandchesterfieldreporte
+- [ ] 1847-08-06 derbyandchesterfieldreporte
+- [ ] 1847-10-22 derbyandchesterfieldreporte
+- [ ] 1847-11-12 derbyshireadvertiserandjour
+- [ ] 1847-11-26 derbyandchesterfieldreporte
+- [ ] 1847-12-10 nottinghamandnewarkmercury
+- [ ] 1848-01-08 derbyshirecourier
+- [ ] 1848-03-17 derbyandchesterfieldreporte
+- [ ] 1848-03-17 derbyshireadvertiserandjour
+- [ ] 1848-03-18 derbyshirecourier (2 clippings)
+- [ ] 1848-03-22 derbymercury (2 clippings)
+- [ ] 1848-03-24 derbyshireadvertiserandjour
+- [ ] 1848-05-26 derbyandchesterfieldreporte
+- [ ] 1848-09-01 nottinghamreview
+- [ ] 1848-11-01 derbymercury
+- [ ] 1848-11-10 nottinghamreview
+- [ ] 1849-03-02 nottinghamandnewarkmercury
+- [ ] 1849-09-05 derbymercury
+- [ ] 1849-10-24 derbymercury
+- [ ] 1849-11-29 morningpost
+
+## 1850s
+
+- [ ] 1850-01-05 derbyshirecourier
+- [ ] 1850-02-08 derbyandchesterfieldreporte
+- [ ] 1850-03-29 derbyshireadvertiserandjour
+- [ ] 1850-03-30 derbyshirecourier
+- [ ] 1850-04-13 derbyshirecourier
+- [ ] 1850-04-24 derbymercury
+- [ ] 1850-06-05 derbymercury
+- [ ] 1850-06-07 derbyandchesterfieldreporte
+- [ ] 1850-12-20 derbyshireadvertiserandjour
+- [ ] 1851-07-18 derbyshireadvertiserandjour
+- [ ] 1851-08-29 derbyshireadvertiserandjour
+- [ ] 1851-08-30 derbyshirecourier
+- [ ] 1851-09-17 derbymercury
+- [ ] 1851-12-24 derbymercury
+- [ ] 1851-12-26 derbyshireadvertiserandjour
+- [ ] 1852-06-18 derbyandchesterfieldreporte
+- [ ] 1852-09-22 derbymercury
+- [ ] 1853-01-12 derbymercury
+- [ ] 1853-02-04 nottinghamjournal
+- [ ] 1853-06-23 nottinghamshireguardian
+- [ ] 1853-10-26 derbymercury
+- [ ] 1854-03-17 derbyshireadvertiserandjour
+- [ ] 1854-06-30 derbyshireadvertiserandjour
+- [ ] 1854-07-06 nottinghamshireguardian
+- [ ] 1855-03-21 derbymercury
+- [ ] 1855-10-26 derbyandchesterfieldreporte
+- [ ] 1856-02-01 derbyandchesterfield
+- [ ] 1856-07-04 derbyshireadvertiserandjour
+- [ ] 1857-04-10 derbyandchesterfieldreporte
+- [ ] 1857-08-05 derbymercury
+- [ ] 1857-09-25 nottinghamjournal
+- [ ] 1859-03-02 derbymercury
+- [ ] 1859-07-13 derbymercury
+
+## 1860s
+
+- [ ] 1860-06-13 derbymercury
+- [ ] 1861-04-03 derbymercury (2 clippings)
+- [ ] 1862-03-08 codnorparkandironvilletele
+- [ ] 1862-07-18 derbyshireadvertiserandjour
+- [ ] 1862-07-25 derbyandchesterfieldreporte
+- [ ] 1862-08-08 derbyshireadvertiserandjour
+- [ ] 1862-11-05 derbymercury (2 clippings)
+- [ ] 1863-03-13 derbyshireadvertiserandjour
+- [ ] 1863-04-15 derbymercury
+- [ ] 1863-06-17 derbymercury
+- [ ] 1863-09-25 derbyshireadvertiserandjour
+- [ ] 1864-04-20 derbymercury
+- [ ] 1864-05-06 derbyshireadvertiserandjour
+- [ ] 1864-07-08 derbyshireadvertiserandjour
+- [ ] 1864-08-19 derbyshireadvertiserandjour
+- [ ] 1864-09-02 derbyshireadvertiserandjour
+- [ ] 1864-10-28 derbyshireadvertiserandjour
+- [ ] 1864-11-30 derbyshireadvertiserandjour
+- [ ] 1864-12-28 derbymercury
+- [ ] 1865-06-23 derbyshireadvertiserandjour (2 clippings)
+- [ ] 1865-07-14 derbyshireadvertiserandjour
+- [ ] 1866-01-18 ilkestonpioneer
+- [ ] 1866-05-30 derbymercury
+- [ ] 1866-11-22 ilkestonpioneer
+- [ ] 1867-02-13 derbymercury
+- [ ] 1867-05-01 derbymercury
+- [ ] 1867-07-13 derbyshirecourier
+- [ ] 1867-08-30 derbyshireadvertiserandjour
+- [ ] 1867-11-20 derbymercury (2 clippings)
+- [ ] 1867-12-07 derbyshiretimes
+- [ ] 1868-05-27 derbymercury
+- [ ] 1868-07-01 derbymercury
+- [ ] 1868-08-21 derbyshireadvertiserandjour
+- [ ] 1868-09-02 derbymercury
+- [ ] 1868-09-04 derbyshireadvertiserandjour
+- [ ] 1868-10-16 derbyshireadvertiserandjour
+- [ ] 1869-02-03 derbymercury
+- [ ] 1869-04-13 derbyshiretimes
+- [ ] 1869-05-05 derbymercury
+- [ ] 1869-05-07 derbyshireadvertiserandjour
+- [ ] 1869-06-02 derbymercury
+
+## 1870s
+
+- [ ] 1870-01-08 glossoptimes
+- [ ] 1870-02-02 derbymercury
+- [ ] 1870-08-17 derbymercury
+- [ ] 1870-10-08 glossoptimes
+- [ ] 1871-02-17 derbyshireadvertiserandjour
+- [ ] 1871-02-22 derbymercury
+- [ ] 1871-02-24 derbyshireadvertiserandjour
+- [ ] 1871-03-15 derbymercury
+- [ ] 1871-05-03 derbymercury
+- [ ] 1871-06-02 derbyshireadvertiserandjour
+- [ ] 1871-06-07 derbymercury
+- [ ] 1871-11-09 derbyshireadvertiserandjour
+- [ ] 1871-11-18 derbyshiretimes
+- [ ] 1871-12-20 derbymercury
+- [ ] 1872-01-31 derbymercury
+- [ ] 1872-04-17 derbymercury
+- [ ] 1872-04-24 derbymercury
+- [ ] 1872-05-17 derbyshireadvertiserandjour
+- [ ] 1872-06-08 derbyshirecourier
+- [ ] 1872-06-21 derbyshireadvertiserandjour
+- [ ] 1872-08-17 glossoptimes
+- [ ] 1872-08-28 derbymercury
+- [ ] 1872-11-20 derbymercury
+- [ ] 1872-11-20 derbyshiretimes
+- [ ] 1872-11-22 derbyandchesterfieldreporte
+- [ ] 1872-11-29 derbyandchesterfieldreporte
+- [ ] 1873-02-26 derbyshiretimes (2 clippings)
+- [ ] 1873-03-10 leicesterdailypost
+- [ ] 1873-03-14 derbyandchesterfieldreporte
+- [ ] 1873-04-09 derbymercury
+- [ ] 1873-04-11 derbyandchesterfieldreporte
+- [ ] 1873-04-23 derbymercury
+- [ ] 1873-05-21 derbymercury
+- [ ] 1873-05-23 derbyshireadvertiserandjour (2 clippings)
+- [ ] 1873-05-28 derbyshiretimes
+- [ ] 1873-07-16 derbymercury
+- [ ] 1873-09-26 derbyandchesterfieldreporte (2 clippings)
+- [ ] 1873-10-01 derbymercury
+- [ ] 1873-10-04 ripleyadvertiser
+- [ ] 1873-12-03 derbymercury
+- [ ] 1873-12-19 derbyandchesterfieldreporte
+- [ ] 1874-05-13 derbymercury
+- [ ] 1874-06-05 alfretonjournal
+- [ ] 1874-06-06 derbyshirecourier
+- [ ] 1874-10-06 sheffielddailytelegraph
+- [ ] 1874-10-07 derbymercury
+- [ ] 1874-10-09 derbyandchesterfieldreporte
+- [ ] 1874-10-16 derbyandchesterfieldreporte
+- [ ] 1874-11-13 derbyandchesterfieldreporte
+- [ ] 1874-11-20 derbyandchesterfieldreporte
+- [ ] 1874-12-08 sheffielddailytelegraph
+- [ ] 1875-04-07 derbymercury
+- [ ] 1875-05-21 derbyandchesterfieldreporte
+- [ ] 1875-06-30 derbymercury
+- [ ] 1875-07-02 derbyshireadvertiserandjour
+- [ ] 1875-09-01 derbyshiretimes
+- [ ] 1875-09-17 derbyandchesterfieldreporte
+- [ ] 1875-11-26 derbyshireadvertiserandjour
+- [ ] 1875-12-01 derbymercury
+- [ ] 1876-04-01 derbyshiretimes
+- [ ] 1876-05-31 derbymercury
+- [ ] 1876-06-02 alfretonjournal
+- [ ] 1876-06-07 derbymercury
+- [ ] 1876-08-18 derbyshireadvertiserandjour
+- [ ] 1876-08-23 derbymercury
+- [ ] 1876-09-08 derbyshireadvertiserandjour
+- [ ] 1876-09-09 derbyshirecourier
+- [ ] 1876-09-20 derbymercury
+- [ ] 1877-02-02 derbyshireadvertiserandjour
+- [ ] 1877-04-04 derbymercury
+- [ ] 1877-04-25 derbymercury
+- [ ] 1877-06-01 derbyshireadvertiserandjour
+- [ ] 1877-06-08 derbyshireadvertiserandjour
+- [ ] 1877-06-15 derbyshireadvertiserandjour
+- [ ] 1877-08-17 derbyshireadvertiserandjour
+- [ ] 1877-10-26 derbyshireadvertiserandjour
+- [ ] 1877-11-21 derbymercury
+- [ ] 1877-11-30 derbyshireadvertiserandjour
+- [ ] 1878-01-09 derbymercury
+- [ ] 1878-01-12 derbyshiretimes
+- [ ] 1878-01-30 derbymercury
+- [ ] 1878-01-30 sheffielddailytelegraph
+- [ ] 1878-02-27 derbymercury
+- [ ] 1878-04-10 derbymercury (2 clippings)
+- [ ] 1878-04-12 derbyandchesterfieldreporte (2 clippings)
+- [ ] 1878-07-03 derbymercury
+- [ ] 1878-07-10 derbymercury
+- [ ] 1878-08-07 derbymercury
+- [ ] 1878-08-30 derbyandchesterfieldreporte
+- [ ] 1878-10-02 derbymercury
+- [ ] 1878-10-23 derbymercury (2 clippings)
+- [ ] 1878-10-25 derbyandchesterfieldreporte
+- [ ] 1878-10-30 derbymercury
+- [ ] 1878-11-30 glossoptimes
+- [ ] 1879-04-12 derbyshirecourier
+- [ ] 1879-05-09 derbyshireadvertiserandjour
+- [ ] 1879-09-06 derbyshirecourier
+- [ ] 1879-10-15 derbydailytelegraph
+- [ ] 1879-10-17 derbyandchesterfieldreporte
+- [ ] 1879-11-14 derbyshireadvertiserandjour (2 clippings)
+- [ ] 1879-12-20 derbyshiretimes
+
+## 1880s
+
+- [ ] 1880-06-25 derbydailytelegraph
+- [ ] 1880-08-27 derbyshireadvertiserandjour
+- [ ] 1880-09-04 derbyshiretimes
+- [ ] 1880-10-01 derbyshireadvertiserandjour
+- [ ] 1881-01-12 derbymercury
+- [ ] 1881-03-30 derbymercury
+- [ ] 1881-06-22 derbymercury
+- [ ] 1881-06-24 derbyshireadvertiserandjour
+- [ ] 1881-06-29 derbymercury
+- [ ] 1881-07-27 derbymercury
+- [ ] 1881-07-29 derbyandchesterfieldreporte
+- [ ] 1881-09-07 derbymercury
+- [ ] 1882-02-08 derbymercury
+- [ ] 1882-03-08 derbymercury
+- [ ] 1882-04-22 glossoptimes
+- [ ] 1882-05-24 derbydailytelegraph
+- [ ] 1882-05-31 derbymercury
+- [ ] 1882-06-03 glossoptimes
+- [ ] 1882-06-10 ripleyadvertiser
+- [ ] 1882-06-21 derbymercury
+- [ ] 1882-06-28 derbymercury
+- [ ] 1882-07-01 derbyshirecourier
+- [ ] 1882-07-01 derbyshiretimes
+- [ ] 1882-08-09 derbymercury
+- [ ] 1882-08-25 derbyshireadvertiserandjour
+- [ ] 1882-08-25 nottinghamshireguardian
+- [ ] 1882-10-14 derbyshirecourier
+- [ ] 1883-01-20 derbyshiretimes
+- [ ] 1883-02-17 longeatonadvertiser
+- [ ] 1883-03-09 derbyshireadvertiserandjour
+- [ ] 1883-03-31 longeatonadvertiser
+- [ ] 1883-04-07 derbyshirecourier
+- [ ] 1883-04-11 derbymercury
+- [ ] 1883-09-27 sheffieldindependent
+- [ ] 1884-07-11 blandfordandwimbornetelegra
+- [ ] 1888-10-05 derbyshireadvertiserandjour
+- [ ] 1888-12-29 longeatonadvertiser
+- [ ] 1889-03-22 ilkestonpioneer
+- [ ] 1889-04-09 nottinghamguardian
+- [ ] 1889-06-14 derbyshireadvertiserandjour
+- [ ] 1889-07-06 longeatonadvertiser
+- [ ] 1889-10-11 ilkestonpioneer
+
+## 1890s
+
+- [ ] 1890-01-04 nottinghamshireguardian
+- [ ] 1890-08-08 nottinghamshireweeklyexpress
+- [ ] 1891-09-19 longeatonadvertiser
+- [ ] 1892-02-19 derbyshireadvertiserandjour
+- [ ] 1892-05-30 corkdailyherald
+- [ ] 1892-09-30 corkdailyherald
+- [ ] 1892-10-07 irishnewsandbelfastmorning
+- [ ] 1893-10-21 longeatonadvertiser (2 clippings)
+- [ ] 1894-12-07 derbyandchesterfieldreporte
+- [ ] 1896-05-30 longeatonadvertiser
+- [ ] 1897-03-20 derbyshireadvertiserandjour
+
+## 1900s
+
+- [ ] 1900-04-18 derbymercury
+- [ ] 1902-02-21 nottinghamshireweeklyexpress
+- [ ] 1902-03-15 nottinghamshireguardian
+- [ ] 1903-02-07 witneygazetteandwes
+- [ ] 1903-10-08 derbydailytelegraph
+- [ ] 1904-09-16 sheffielddailytelegraph
+- [ ] 1904-12-16 nottinghameveningpost
+- [ ] 1906-04-05 nottinghameveningpost
+- [ ] 1906-04-19 nottinghameveningpost
+- [ ] 1907-03-07 derbydailytelegraph
+- [ ] 1907-06-15 derbyshiretimes
+
+## 1910s
+
+- [ ] 1910-04-16 derbyshiretimes
+- [ ] 1911-08-04 derbyandchesterfieldreporte
+- [ ] 1912-10-18 alfretonjournal
+- [ ] 1914-08-28 derbyshireadvertiserandjour
+- [ ] 1915-03-05 derbyshireadvertiserandjour
+- [ ] 1916-04-17 dailymirror
+- [ ] 1916-05-26 derbydailytelegraph
+- [ ] 1917-11-02 alfretonjournal
+- [ ] 1919-03-28 derbyandchesterfieldreporte
+- [ ] 1919-05-30 derbyshireadvertiserandjour
+- [ ] 1919-09-06 derbyshireadvertiserandjour
+
+## 1920s
+
+- [ ] 1920-01-23 alfretonjournal
+- [ ] 1920-09-17 ?bl
+- [ ] 1920-10-01 staplefordsandiacrenews
+- [ ] 1920-12-22 nottinghamjournal
+- [ ] 1921-01-22 derbydailytelegraph
+- [ ] 1921-01-28 alfretonjournal
+- [ ] 1921-10-04 nottinghamjournal
+- [ ] 1921-10-07 staplefordsandiacrenews (2 clippings)
+- [ ] 1921-10-14 ?bl
+- [ ] 1922-05-13 staplefordsandiacrenews
+- [ ] 1922-06-30 nottinghamjournal
+- [ ] 1922-12-13 derbydailytelegraph
+- [ ] 1922-12-15 derbyandchesterfieldreporte
+- [ ] 1923-01-06 nottinghameveningpost
+- [ ] 1923-02-02 nottinghameveningpost
+- [ ] 1923-03-03 nottinghamadvertiser
+- [ ] 1923-03-03 staplefordsandiacrenews
+- [ ] 1923-04-07 southnottsecho
+- [ ] 1923-06-30 southnottsecho
+- [ ] 1923-06-30 staplefordsandiacrenews
+- [ ] 1923-10-20 staplefordsandiacrenews
+- [ ] 1923-10-27 nottinghamadvertiser
+- [ ] 1923-10-27 southnottsecho
+- [ ] 1923-10-27 staplefordsandiacrenews
+- [ ] 1924-02-21 derbydailytelegraph
+- [ ] 1925-03-21 staplefordsandiacrenews
+- [ ] 1925-04-29 nottinghamjournal
+- [ ] 1925-05-09 staplefordsandiacrenews
+- [ ] 1925-05-23 staplefordsandiacrenews
+- [ ] 1925-05-25 nottinghamjournal
+- [ ] 1925-10-31 staplefordsandiacrenews
+- [ ] 1926-02-05 staplefordsandiacrenews
+- [ ] 1926-05-07 derbyshireadvertiserandjour
+- [ ] 1926-06-25 nottinghamjournal
+- [ ] 1926-07-02 derbyshireadvertiserandjour
+- [ ] 1926-07-09 ashbournetelegraph
+- [ ] 1926-12-24 derbyshireadvertiserandjour
+- [ ] 1926-12-31 derbyshireadvertiserandjour
+- [ ] 1927-01-14 staplefordsandiacrenews
+- [ ] 1927-02-11 derbyshireadvertiserandjour
+- [ ] 1927-04-22 derbyshireadvertiserandjour
+- [ ] 1928-05-25 derbyshireadvertiserandjour
+- [ ] 1928-09-14 derbydailytelegraph
+- [ ] 1928-12-05 sheffielddailytelegraph
+- [ ] 1928-12-07 derbyshireadvertiserandjour
+- [ ] 1929-03-23 staplefordsandiacrenews
+- [ ] 1929-05-03 nottinghamjournal
+- [ ] 1929-06-22 nottinghamadvertiser
+- [ ] 1929-06-26 nottinghamjournal
+- [ ] 1929-11-09 staplefordsandiacrenews
+- [ ] 1929-11-16 nottinghamadvertiser
+- [ ] 1929-11-19 derbydailytelegraph
+- [ ] 1929-12-21 nottinghameveningpost
+
+## 1930s
+
+- [ ] 1930-01-18 nottinghameveningpost
+- [ ] 1930-02-17 derbydailytelegraph
+- [ ] 1930-03-07 derbydailytelegraph
+- [ ] 1930-04-03 alfretonjournal (2 clippings)
+- [ ] 1930-04-05 staplefordsandiacrenews
+- [ ] 1930-05-22 derbydailytelegraph
+- [ ] 1930-11-29 countrylife
+- [ ] 1930-12-19 derbydailytelegraph
+- [ ] 1930-12-27 derbydailytelegraph
+- [ ] 1931-01-02 derbydailytelegraph
+- [ ] 1931-01-09 derbydailytelegraph
+- [ ] 1931-01-10 nottinghameveningpost
+- [ ] 1931-01-10 nottinghamjournal
+- [ ] 1931-02-12 nottinghamjournal
+- [ ] 1931-03-17 derbydailytelegraph
+- [ ] 1931-03-21 nottinghamadvertiser
+- [ ] 1931-04-08 derbydailytelegraph
+- [ ] 1931-05-09 nottinghamadvertiser
+- [ ] 1931-06-06 derbydailytelegraph
+- [ ] 1931-06-13 nottinghamadvertiser
+- [ ] 1931-06-13 southnottsecho
+- [ ] 1931-06-13 staplefordsandiacrenews
+- [ ] 1931-08-08 nottinghamadvertiser
+- [ ] 1931-09-01 derbydailytelegraph
+- [ ] 1931-11-23 derbydailytelegraph
+- [ ] 1932-01-08 derbydailytelegraph
+- [ ] 1932-10-11 derbydailytelegraph
+- [ ] 1932-10-11 nottinghameveningpost
+- [ ] 1932-12-31 nottinghamjournal
+- [ ] 1933-01-02 derbydailytelegraph
+- [ ] 1933-01-17 derbydailytelegraph
+- [ ] 1933-02-25 derbydailytelegraph
+- [ ] 1933-03-11 staplefordsandiacrenews
+- [ ] 1933-08-22 nottinghamjournal
+- [ ] 1933-11-25 nottinghamjournal
+- [ ] 1934-01-24 nottinghameveningpost
+- [ ] 1934-05-26 nottinghamjournal
+- [ ] 1934-05-28 derbydailytelegraph (2 clippings)
+- [ ] 1934-05-28 nottinghameveningpost
+- [ ] 1934-05-29 nottinghamjournal
+- [ ] 1934-06-07 derbydailytelegraph
+- [ ] 1934-07-28 staplefordsandiacrenews
+- [ ] 1934-08-17 derbydailytelegraph
+- [ ] 1934-08-25 staplefordsandiacrenews
+- [ ] 1934-11-26 nottinghameveningpost
+- [ ] 1935-03-29 nottinghamjournal
+- [ ] 1935-07-27 staplefordsandiacrenews
+- [ ] 1935-08-31 southnottsecho
+- [ ] 1936-01-11 nottinghamadvertiser
+- [ ] 1936-02-15 derbydailytelegraph
+- [ ] 1936-02-19 nottinghameveningpost
+- [ ] 1936-03-27 derbyshiretimes
+- [ ] 1936-03-28 nottinghamadvertiser
+- [ ] 1936-09-16 nottinghameveningpost
+- [ ] 1936-09-25 southnottsecho
+- [ ] 1937-02-19 longeatonadvertiser
+- [ ] 1937-08-14 staplefordandsandiacre
+- [ ] 1937-09-24 longeatonadvertiser
+- [ ] 1937-11-13 derbydailytelegraph
+- [ ] 1937-11-19 longeatonadvertiser
+- [ ] 1937-12-31 derbyshiretimes
+- [ ] 1938-05-19 derbydailytelegraph
+- [ ] 1938-06-11 nottinghamjournal
+- [ ] 1938-06-17 longeatonadvertiser
+- [ ] 1938-06-18 staplefordsandiacrenews
+- [ ] 1938-07-05 derbydailytelegraph
+- [ ] 1939-02-17 longeatonadvertiser
+- [ ] 1939-04-13 derbydailytelegraph
+- [ ] 1939-06-24 staplefordsandiacrenews
+- [ ] 1939-06-27 nottinghameveningpost
+- [ ] 1939-07-01 staplefordsandiacrenews
+- [ ] 1939-07-15 derbydailytelegraph
+- [ ] 1939-07-15 nottinghamjournal
+- [ ] 1939-08-21 nottinghamjournal
+- [ ] 1939-11-10 longeatonadvertiser
+- [ ] 1939-11-10 southnottsecho
+- [ ] 1939-11-11 staplefordsandiacrenews
+- [ ] 1939-11-25 derbydailytelegraph
+
+## 1940s
+
+- [ ] 1940-01-02 nottinghamjournal
+- [ ] 1940-02-24 nottinghamjournal
+- [ ] 1940-03-23 nottinghamadvertiser
+- [ ] 1940-12-31 nottinghameveningpost
+- [ ] 1941-03-22 staplefordsandiacrenews
+- [ ] 1941-07-19 staplefordsandiacrenews
+- [ ] 1941-07-26 longeatonadvertiser (2 clippings)
+- [ ] 1941-07-26 staplefordsandiacrenews
+- [ ] 1941-07-31 nottinghamjournal
+- [ ] 1941-08-02 staplefordsandiacrenews (2 clippings)
+- [ ] 1942-03-10 derbydailytelegraph
+- [ ] 1942-03-14 longeatonadvertiser
+- [ ] 1942-04-18 longeatonadvertiser (2 clippings)
+- [ ] 1942-05-19 derbydailytelegraph
+- [ ] 1942-07-15 derbydailytelegraph
+- [ ] 1942-07-25 staplefordsandiacrenews
+- [ ] 1942-11-05 nottinghamjournal
+- [ ] 1943-06-17 nottinghamjournal
+- [ ] 1943-07-24 longeatonadvertiser
+- [ ] 1943-08-07 staplefordsandiacrenews
+- [ ] 1943-08-21 staplefordsandiacrenews
+- [ ] 1944-09-02 staplefordsandiacrenews
+- [ ] 1944-12-15 derbydailytelegraph
+- [ ] 1945-06-16 staplefordsandiacrenews
+- [ ] 1945-08-04 longeatonadvertiser
+- [ ] 1946-08-24 southnottsecho
+- [ ] 1947-05-17 staplefordandsandiacre
+- [ ] 1948-11-06 staplefordsandiacrenews
+- [ ] 1949-01-22 ?bl
+- [ ] 1949-04-30 longeatonadvertiser
+- [ ] 1949-09-03 longeatonadvertiser
+- [ ] 1949-12-10 staplefordsandiacrenews
+
+## 1950s
+
+- [ ] 1950-01-28 southnottsecho
+- [ ] 1950-05-23 nottinghamjournal
+- [ ] 1950-08-05 longeatonadvertiser
+- [ ] 1950-11-01 nottinghameveningpost
+- [ ] 1950-12-23 staplefordsandiacrenews
+- [ ] 1951-12-15 staplefordsandiacrenews
+- [ ] 1952-06-07 nottinghameveningpost
+- [ ] 1952-07-23 derbydailytelegraph
+- [ ] 1952-09-17 derbydailytelegraph
+- [ ] 1952-11-22 longeatonadvertiser
+- [ ] 1952-12-20 southnottsecho
+- [ ] 1952-12-20 staplefordsandiacrenews
+- [ ] 1953-01-03 staplefordsandiacrenews
+- [ ] 1953-05-09 southnottsecho
+- [ ] 1953-06-25 derbydailytelegraph
+- [ ] 1953-07-25 derbydailytelegraph
+- [ ] 1953-10-27 derbydailytelegraph
+- [ ] 1954-11-20 staplefordsandiacrenews
+- [ ] 1954-11-27 longeatonadvertiser
+- [ ] 1955-01-15 staplefordsandiacrenews
+- [ ] 1955-02-26 staplefordsandiacrenews (2 clippings)
+- [ ] 1955-04-09 southnottsecho
+- [ ] 1955-04-23 longeatonadvertiser
+- [ ] 1956-11-23 derbydailytelegraph
+- [ ] 1957-01-11 belpernews
+- [ ] 1957-10-25 staplefordsandiacrenews
+- [ ] 1957-11-29 nottinghameveningpost
+- [ ] 1957-11-29 nottinghameveningpostmusic
+- [ ] 1958-03-28 staplefordsandiacrenews
+- [ ] 1958-04-11 southnottsecho
+- [ ] 1958-09-05 ?bl
+- [ ] 1958-12-05 staplefordsandiacrenews
+- [ ] 1959-04-30 derbydailytelegraph
+- [ ] 1959-05-14 derbydailytelegraph
+
+## 1960s
+
+- [ ] 1960-10-21 derbydailytelegraph
+- [ ] 1961-04-21 staplefordandsandiacre
+- [ ] 1961-12-15 staplefordsandiacrenews
+- [ ] 1962-06-08 staplefordandsandiacre
+- [ ] 1962-07-11 nottinghameveningpost
+- [ ] 1962-10-12 longeatonadvertiser
+- [ ] 1963-05-10 staplefordandsandiacre
+- [ ] 1963-05-23 nottinghameveningpost
+- [ ] 1963-06-28 longeatonadvertiser
+- [ ] 1963-06-28 staplefordsandiacrenews
+- [ ] 1963-11-01 staplefordsandiacrenews
+- [ ] 1963-12-13 longeatonadvertiser
+- [ ] 1964-03-26 nottinghamguardian (2 clippings)
+- [ ] 1964-04-03 staplefordsandiacrenews
+- [ ] 1964-04-24 staplefordsandiacrenews
+- [ ] 1964-07-03 lichfieldmercury
+- [ ] 1964-10-16 eastwoodkimberleyadvertiser
+- [ ] 1964-11-06 staplefordsandiacrenews
+- [ ] 1965-06-11 staplefordsandiacrenews
+- [ ] 1965-06-24 derbydailytelegraph
+- [ ] 1965-07-23 staplefordsandiacrenews
+- [ ] 1965-12-10 longeatonadvertiser
+- [ ] 1965-12-10 staplefordsandiacrenews
+- [ ] 1966-06-24 staplefordsandiacrenews
+- [ ] 1966-07-15 staplefordsandiacrenews
+- [ ] 1966-10-20 derbydailytelegraph
+- [ ] 1967-02-18 derbydailytelegraph
+- [ ] 1967-06-08 derbydailytelegraph
+- [ ] 1967-11-10 staplefordandsandiacre
+- [ ] 1968-02-29 nottinghameveningpost
+- [ ] 1968-03-08 staplefordsandiacrenews
+- [ ] 1968-04-19 staplefordsandiacrenews (2 clippings)
+- [ ] 1968-07-26 staplefordandsandiacre (3 clippings)
+- [ ] 1968-08-23 derbydailytelegraph
+- [ ] 1968-11-16 nottinghameveningpost
+- [ ] 1969-02-24 derbydailytelegraph
+- [ ] 1969-05-07 nottinghameveningpost
+- [ ] 1969-06-19 derbydailytelegraph
+- [ ] 1969-09-19 staplefordsandiacrenews
+- [ ] 1969-10-14 derbydailytelegraph (4 clippings)
+- [ ] 1969-10-14 nottinghamguardian
+- [ ] 1969-10-17 staplefordsandiacrenews
+- [ ] 1969-11-05 nottinghameveningpost
+
+## 1970s
+
+- [ ] 1970-04-03 staplefordsandiacrenews
+- [ ] 1970-05-22 longeatonadvertiser
+- [ ] 1970-08-25 nottinghamguardian
+- [ ] 1970-10-09 staplefordsandiacrenews
+- [ ] 1970-11-20 staplefordsandiacrenews
+- [ ] 1971-03-27 nottinghameveningpost
+- [ ] 1971-05-08 nottinghameveningpost
+- [ ] 1971-05-14 longeatonadvertiser
+- [ ] 1971-09-03 nottinghamguardian
+- [ ] 1971-10-23 footballpostnottingham
+- [ ] 1971-10-29 staplefordsandiacrenews
+- [ ] 1971-11-16 nottinghameveningpost
+- [ ] 1972-01-13 countrylife
+- [ ] 1972-04-21 staplefordsandiacrenews
+- [ ] 1972-07-18 nottinghameveningpost
+- [ ] 1972-08-18 longeatonadvertiser
+- [ ] 1972-12-08 staplefordsandiacrenews
+- [ ] 1973-01-26 longeatonadvertiser
+- [ ] 1973-01-31 nottinghameveningpost
+- [ ] 1973-02-02 staplefordsandiacrenews
+- [ ] 1973-04-20 staplefordandsandiacre
+- [ ] 1973-04-20 staplefordsandiacrenews
+- [ ] 1973-08-17 staplefordsandiacrenews
+- [ ] 1973-11-23 staplefordsandiacrenews
+- [ ] 1973-12-14 staplefordsandiacrenews
+- [ ] 1974-02-21 nottinghameveningpost
+- [ ] 1974-02-26 derbydailytelegraph
+- [ ] 1974-04-19 staplefordsandiacrenews
+- [ ] 1974-06-28 nottinghameveningpost
+- [ ] 1974-08-08 derbydailytelegraph
+- [ ] 1975-04-04 staplefordsandiacrenews
+- [ ] 1975-05-02 staplefordsandiacrenews
+- [ ] 1975-05-09 staplefordsandiacrenews
+- [ ] 1975-10-16 staplefordsandiacrenews
+- [ ] 1975-12-02 ?bl
+- [ ] 1975-12-11 staplefordsandiacrenews
+- [ ] 1976-02-19 longeatonadvertiser
+- [ ] 1976-06-18 ripleyandheanornewsandilk
+- [ ] 1976-11-18 derbydailytelegraph
+- [ ] 1977-05-12 staplefordsandiacrenews
+- [ ] 1978-01-26 staplefordsandiacrenews
+- [ ] 1978-04-22 grimsbydailytelegraph
+- [ ] 1978-08-10 staplefordsandiacrenews
+- [ ] 1978-08-31 staplefordsandiacrenews
+- [ ] 1978-12-21 staplefordsandiacrenews
+- [ ] 1979-01-04 staplefordsandiacrenews
+- [ ] 1979-02-01 longeatonadvertiser
+- [ ] 1979-02-22 longeatonadvertiser
+- [ ] 1979-04-14 nottinghameveningpost
+- [ ] 1979-07-19 staplefordsandiacrenews
+- [ ] 1979-11-22 staplefordsandiacrenews
+- [ ] 1979-11-29 staplefordsandiacrenews
+
+## 1980s
+
+- [ ] 1980-04-24 staplefordsandiacrenews
+- [ ] 1980-06-19 staplefordsandiacrenews
+- [ ] 1980-07-10 staplefordsandiacrenews
+- [ ] 1980-09-25 staplefordsandiacrenews
+- [ ] 1981-01-15 longeatonadvertiser
+- [ ] 1981-02-26 staplefordsandiacrenews
+- [ ] 1981-05-07 longeatonadvertiser
+- [ ] 1981-05-28 staplefordsandiacrenews
+- [ ] 1981-06-11 staplefordsandiacrenews
+- [ ] 1981-07-09 staplefordsandiacrenews
+- [ ] 1981-09-10 staplefordsandiacrenews
+- [ ] 1981-10-15 staplefordandsandiacre
+- [ ] 1981-11-19 longeatonadvertiser
+- [ ] 1981-12-17 staplefordsandiacrenews
+- [ ] 1981-12-24 staplefordsandiacrenews
+- [ ] 1982-03-11 longeatonadvertiser
+- [ ] 1982-03-25 staplefordsandiacrenews
+- [ ] 1982-04-29 staplefordsandiacrenews
+- [ ] 1982-08-26 derbydailytelegraph
+- [ ] 1982-11-11 staplefordsandiacrenews (2 clippings)
+- [ ] 1983-03-04 hucknalldispatch
+- [ ] 1983-06-14 derbydailytelegraph
+- [ ] 1983-08-11 staplefordsandiacrenews
+- [ ] 1983-09-29 staplefordsandiacrenews
+- [ ] 1984-03-08 staplefordsandiacrenews
+- [ ] 1984-04-12 longeatonadvertiser
+- [ ] 1984-04-19 staplefordsandiacrenews
+- [ ] 1984-05-24 staplefordsandiacrenews
+- [ ] 1984-12-13 staplefordsandiacrenews
+- [ ] 1986-02-27 nottinghameveningpost
+- [ ] 1986-04-18 derbyshiretimes
+- [ ] 1986-06-12 nottinghameveningpost
+- [ ] 1986-09-12 longeatonadvertiser
+- [ ] 1986-09-12 nottinghameveningpost
+- [ ] 1986-09-13 derbydailytelegraph
+- [ ] 1986-09-19 nottinghameveningpost
+- [ ] 1987-09-04 longeatonadvertiser
+- [ ] 1987-11-11 nottinghameveningpost
+- [ ] 1988-03-10 belpernews
+- [ ] 1988-04-15 staplefordsandiacrenews
+- [ ] 1988-08-19 staplefordsandiacrenews
+- [ ] 1989-02-03 staplefordsandiacrenews
+- [ ] 1989-03-31 staplefordsandiacrenews
+- [ ] 1989-04-05 nottinghameveningpost
+- [ ] 1989-10-06 longeatonadvertiser
+
+## 1990s
+
+- [ ] 1990-01-18 ilkestonexpress
+- [ ] 1990-02-23 longeatonadvertiser
+- [ ] 1991-02-04 derbydailytelegraph
+- [ ] 1991-10-25 derbydailytelegraph
+- [ ] 1992-11-19 derbydailytelegraph
+- [ ] 1993-02-25 ?bl
+- [ ] 1993-03-04 nottinghameveningpost
+- [ ] 1993-08-03 derbydailytelegraph
+- [ ] 1993-10-15 derbydailytelegraph
+- [ ] 1993-10-15 nottinghameveningpost
+- [ ] 1993-10-21 ilkestonexpress
+- [ ] 1994-01-17 derbydailytelegraph
+- [ ] 1994-01-20 ilkestonexpress
+- [ ] 1994-05-20 longeatonadvertiser
+- [ ] 1994-08-06 nottinghameveningpost
+- [ ] 1994-12-06 derbydailytelegraph
+- [ ] 1995-03-10 nottinghameveningpost (2 clippings)
+- [ ] 1995-03-18 nottinghameveningpost
+- [ ] 1995-03-20 derbydailytelegraph
+- [ ] 1995-04-10 derbydailytelegraph
+- [ ] 1995-04-10 nottinghameveningpost
+- [ ] 1996-08-20 nottinghameveningpost
+- [ ] 1997-04-15 derbydailytelegraph
+- [ ] 1997-04-15 nottinghameveningpost
+- [ ] 1997-12-10 derbydailytelegraph
+- [ ] 1998-05-14 staplefordsandiacrenews
+- [ ] 1998-06-19 derbydailytelegraph
+
+## 2000s
+
+- [ ] 2001-01-04 ripleyandheanornewsandilk
+- [ ] 2003-10-23 ripleyandheanornewsandilk
+
+## 2020s
+
+- [ ] 2026-05-17 scan
