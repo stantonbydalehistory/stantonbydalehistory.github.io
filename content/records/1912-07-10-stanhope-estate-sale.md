@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Lots 1-14, 19 and 20 done; Lots 15-18 and everything after Lot 20 still to be photographed.
+draft: true # REVIEW: In progress. Still to be photographed: Lots 15-18, 49, 70, 71 and everything after Lot 76.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -373,6 +373,1083 @@ The Vendor and his immediate predecessor in Title have for many years paid the T
 
 Portions of this Lot are sold with the benefit of and subject to certain rights of way and other rights granted by Deeds of Conveyance and dated (1) 30th June, 1874, and made between James Banks Stanhope of the first part, the Right Honourable Philip Henry Fifth Earl Stanhope of the second part, Sir Edward Clarence Kerrison and the said James Banks Stanhope of the third part, Charles Kaye Freshfield, Henry Ray Freshfield and Arthur Kekewich of the fourth part, and John Gilbert Crompton, George Crompton, Charles Edward Newton and John Thomas Barker of the fifth part, and (2) 4th December, 1907, and made between the Vendor of the first part, the Right Honourable Philip James Lord Weardale, the Honourable Richard Philip Stanhope and the Right Honourable William Earl Beauchamp of the second part, and the Stanton Ironworks Co., Ltd. of the third part.
 
-### Lots 21 to 137
+### Lot 21
+
+*(Coloured Red on Plan No. 3.)*
+
+**A Close of Good Grass Land** with frontage to the Road from Stanton to Nottingham and Sandiacre, well watered and conveniently situated adjoining the Golf Links, and very suitable for building land. It is also situate within a short distance of the Railway Station at Stanton Gate, and is in the occupation of Mr. Henry Morley, on a yearly tenancy at an annual rent of £6.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 817 | Blind Bridge | Grass | 3 | 3 | 26 |
+
+Tithe Rent Charge 7s. 6d.
+
+### Lot 22
+
+*(Edged Green on Plan No. 3.)*
+
+**The Erewash Valley Golf Links.** The House and Buildings and Six Closes of Grass Land formerly known as **THE "WILLOWS FARM,"** and containing a total area of 43 acres, 2 roods, 21 perches or thereabouts, but now converted into, and used as a Golf Links, known as "The Erewash Valley Golf Links," with Club House thereto, and let to Messrs. Charles Robert Crompton and others on lease for 21 years expiring on the 29th September, 1930, at an annual rent during the first Seven years of £65 per annum, during the next Seven years of £85 per annum, and during the remainder of the term of £105 per annum.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 806 | New Close and Corner Close | Grass | 13 | 3 | 2 |
+| 812 | Port Meres | Ditto | 2 | 3 | 35 |
+| 813 | Upper Pasture | Ditto | 4 | 1 | 32 |
+| 815 | Farmhouse and Garden, Stackyard and Buildings |  | 0 | 2 | 24 |
+| 816 | Port Meres | Grass | 18 | 2 | 21 |
+| Part 818 | Part Lane Piece | Ditto | 0 | 0 | 37 |
+| 811 | Port Meres and Garden | Grass & Garden | 2 | 3 | 30 |
+|  |  | **Acres** | **43** | **2** | **21** |
+
+Tithe Rent Charge £6 10s. 5d.
+
+This Lot is sold subject to the provisions of the before-mentioned Agreement as to widening the road from Stanton to Sandiacre, dated the 13th January, 1902, and made between the then Earl Stanhope of the one part, and The Rural District Council of Shardlow of the other part.
+
+### Lot 23
+
+*(Coloured Pink on Plan No. 3.)*
+
+**Two Closes of Useful Grass Land** Adjoining Lot 22, with a frontage to the Stanton Road, Containing an area of 12 acres and 15 perches or thereabouts, and in the occupation of Mr. Henry Morley, on a yearly tenancy at the apportioned annual rent of £18.
+
+By arrangement with the Tenant, the Erewash Valley Golf Club have the privilege of playing over this Lot.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 810 | Port Meres | Grass | 6 | 0 | 23 |
+| 814 | Ditto | Ditto | 5 | 3 | 32 |
+|  |  | **Acres** | **12** | **0** | **15** |
+
+Tithe Rent Charge £1 5s. 8d.
+
+### Lot 24
+
+*(Edged Orange on Plan No. 3.)*
+
+**Three Valuable Parcels of Land** having good frontages on two sides to the Stanton Road, Containing an area of 25 acres and 7 perches or thereabouts, and now in the occupation of Mr. John Blake Pegge at an apportioned annual rent of £25.
+
+By arrangement with the tenant, the Erewash Valley Golf Club have the privilege of playing over this Lot.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 807 | Osworth | Grass | 9 | 2 | 6 |
+| 808 | Cloud Sitch | Ditto | 15 | 0 | 21 |
+| 809 | Willow Bed | Osiers | 0 | 1 | 20 |
+|  |  | **Acres** | **25** | **0** | **7** |
+
+Tithe Rent Charge £3 1s. 6d.
+
+### Lot 25
+
+*(Coloured Light Green on Plan No. 3.)*
+
+**Two Fields of Excellent Grass Land together with Gardens and Disused Stone Quarry,** situate on the Main Road close to the village of Stanton-by-Dale and with a frontage thereto of about 260 yards. Admirably adapted for building purposes, and at present by arrangement with the tenant, forming part of the course laid out for Golf.
+
+This Lot contains an area of 24 acres and 2 perches or thereabouts, and is now in the occupation of Mr. John Blake Pegge and Mr. Robert Frederick Brown on yearly tenancies at apportioned annual rents of £21 and 2s. 0d. respectively.
+
+| No. on Plan No. 3 | Description | Cultivation | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|---|
+| 644 | Little Pits and Shed | Grass | John Blake Pegge | 2 | 2 | 34 |
+| 649 | Windmill Pits | Ditto | Ditto | 17 | 2 | 11 |
+| 651 | Garden, now added to Field | Ditto | Ditto | 0 | 0 | 11 |
+| 650 | Old Stone Quarry & Gardens |  | Robert Frederick Brown | 3 | 2 | 26 |
+|  |  |  | **Acres** | **24** | **0** | **2** |
+
+This Lot will be sold subject to a right of way for all proper and accustomed purposes as shewn on the Plan and as at present used and enjoyed to and from Lot 26 from and to the Main Road.
+
+Tithe Rent Charge £2 19s. 2d.
+
+Land Tax paid by Vendor 3s. 2d.
+
+### Lot 26
+
+*(Coloured Pink on Plan No. 3.)*
+
+**TWO PARCELS OF LAND** CONSISTING OF **An old Stone Quarry and Sand Pit,** adjoining Lot 25 on the West, and close to the village of Stanton-by-Dale.
+
+The Stone Quarry and Sand Pit are in the occupation of Mr. Robert Frederick Brown on yearly tenancy at an apportioned annual rent of £1.
+
+| No. on Plan No. 3 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| Part 642 | Old Stone Quarry and Sand Pit | 0 | 3 | 19 |
+
+This Lot will be sold with the benefit of a right of way for all proper and accustomed purposes as shewn on the Plan and as at present used and enjoyed over Lot 25 to and from the Main Road.
+
+This Lot is occupied by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the annual rent per acre (which is paid to the tenant) therein mentioned.
+
+Tithe Rent Charge 5s. 2d.
+
+### Lot 27
+
+*(Coloured Purple and numbered Part 641 and Part 642 on Plan No. 3.)*
+
+**A Most Desirable Residence with Outbuildings, Grounds and Garden,** situate on the Main Road near to the Village of Stanton-by-Dale, and Containing an area of 2 roods and 2 perches, or thereabouts.
+
+This Lot is let on lease for a term of 99 years, expiring on the 29th September, 1990, at a Ground Rent of £2 per annum, and is in the occupation of Mr. George William Turner.
+
+Tithe Rent Charge, 3s. 1d.
+
+### Lot 28
+
+*(Coloured Orange and numbered Part 641 on Plan No. 3.)*
+
+**Six Well Built and Commodious Dwelling-Houses with Outbuildings, Gardens, and Grass Land,** adjoining Lot 29, with a frontage to the Sandiacre Road, and Containing an area of 1 acre, 2 roods, 31 perches.
+
+This Lot is let on lease dated 15th May, 1896 and varied by Deed dated 27th July, 1897, for a term of 99 years, expiring on the 25th March, 1995, at a Ground Rent of £2 8s. 0d. per annum.
+
+The gross assessment to Poor Rate of all the premises comprised in this Lot is £90.
+
+Tithe Rent Charge 10s. 5d.
+
+### Lot 29
+
+*(Coloured Dark Blue on Plan No. 3.)*
+
+**THREE CLOSES OF LAND** Two of which are Rich Grass and the other is a well planted and productive Orchard with frontage to the Sandiacre Road, Containing an area of 4 acres, 3 roods and 30 perches or thereabouts, and in the occupation of Mr. Robert Frederick Brown on yearly tenancy at an apportioned rent of £6 per annum.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 641 | The Grundy | Grass | 1 | 1 | 16 |
+| 640 | New Garden | Orchard | 0 | 3 | 19 |
+| 645 | Little Goose Bits | Grass | 2 | 2 | 35 |
+|  |  | **Acres** | **4** | **3** | **30** |
+
+Tithe Rent Charge £1 12s. 2d.
+
+### Lot 30
+
+*(Edged Purple on Plan No. 3.)*
+
+**Five Closes of Grass Land** with frontage to the Sandiacre Road and bounded by the Parish of Sandiacre on the South. Three of the Closes are of very good grass, and the remainder are productive Orchards.
+
+The whole contains an area of 28 acres, 1 rood or thereabouts, and is in the occupations of Mr. Robert Frederick Brown and Mr. John Blake Pegge on yearly tenancies at annual apportioned rents of £22 and £10 respectively.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 638 | Orchard | Grass | 1 | 3 | 36 |
+| 639 | Great Goose Pit or Roadside Close | Ditto | 5 | 0 | 15 |
+| 646 | Dale Acre | Ditto | 6 | 3 | 13 |
+| 647 | Orchard | Ditto | 3 | 2 | 2 |
+| 648 | Big Pits | Ditto | 10 | 3 | 14 |
+|  |  | **Acres** | **28** | **1** | **0** |
+
+Tithe Rent Charge £7 10s. 1d.
+
+### Lot 31
+
+*(Edged Red on Plan No. 3.)*
+
+**AN EXCELLENT FARM with well built and commodious Farmhouse, Yards, and Buildings thereto,** IN THE VILLAGE OF STANTON-BY-DALE, Containing 102 acres, 3 roods and 22 perches or thereabouts, and with the exception of 5 acres 3 roods 26 perches in hand in the occupations of Mr. John Blake Pegge, Mr. Albert Harry Thompson and Mr. Louis Sisson on yearly tenancies at annual apportioned rents of £72 5s. 0d., £16 and £8 respectively.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *JOHN BLAKE PEGGE, Tenant.* |  |  |  |  |
+| 583 | Farmhouse, Farm Buildings, Stackyard and Garden |  | 0 | 3 | 14 |
+| 584 | Orchard | Grass | 1 | 2 | 18 |
+| Part 652 | Garden |  | 0 | 0 | 13 |
+| 654 | Hill Side | Arable | 6 | 1 | 24 |
+| 655 | Long Sands | Ditto | 7 | 3 | 6 |
+| 656 | Ditto | Grass | 7 | 2 | 2 |
+| 657 | Tween Fields | Ditto | 13 | 0 | 1 |
+| Part 658 | Stet Folds | Ditto | 19 | 2 | 23 |
+| 660 | Far Stet Folds | Ditto | 7 | 1 | 9 |
+| 661 | Near Otawells | Arable | 7 | 0 | 16 |
+| Part 662 | Blake Hills | Grass | 8 | 2 | 35 |
+|  | *ALBERT HARRY THOMPSON, Tenant.* |  |  |  |  |
+| 696 | Stet Folds | Arable | 3 | 3 | 0 |
+| 695 | Long Town End | Grass | 6 | 1 | 33 |
+| 728 | Stet Fold | Arable | 1 | 2 | 36 |
+| 727 | Railway in ditto | Ditto | 0 | 0 | 30 |
+| 720 | Lower Sitch | Ditto | 0 | 2 | 38 |
+| 721 | Railway in ditto |  | 0 | 0 | 18 |
+|  | *LOUIS SISSON, Tenant.* |  |  |  |  |
+| 732 | Middle Tween Field | Ditto | 2 | 1 | 39 |
+| 733 | Ditto | Ditto | 1 | 2 | 1 |
+|  | *IN HAND.* |  |  |  |  |
+| Part 653 | Old Stone Quarry and Bank |  | 1 | 0 | 13 |
+| Part 731 | Part Cinder Tip |  | 2 | 0 | 12 |
+| Part 659 | Water and Bank |  | 2 | 3 | 1 |
+|  |  | **Acres** | **102** | **3** | **22** |
+
+Tithe Rent Charge £23 18s. 10d.
+
+Part 662 will be sold subject to the right of the owner and occupier of Lot 32 to enter upon it, and thereon to lay, maintain, repair and renew a line of water pipes in the direction indicated on the Plan, such owner and occupier making good any damage thereby occasioned.
+
+Portions of this Lot are occupied by the Stanton Ironworks Company, Ltd., under the provisions of the Mineral Lease, at the annual rent per acre (which is paid to the tenants) therein mentioned.
+
+### Lot 32
+
+*(Coloured Dark Blue and numbered Part 662 on Plan No. 3.)*
+
+**A Charming Detached Residence with Outbuildings and Grounds,** situate on the Main Road near to the village of Stanton-by-Dale known as **"THE EYRIE,"** and containing an area of 1 acre, or thereabouts.
+
+The gross assessment for Poor Rate is £19.
+
+This Lot is let on lease for a term of 80 years expiring on the 25th March, 1978, at an annual Ground Rent of £2 5s. 0d., and is in the occupation of Mr. George William Hibbert.
+
+Tithe Rent Charge 5s. 11d.
+
+### Lot 33
+
+*(Coloured Light Green and Yellow on Plan No. 3.)*
+
+A Most Desirable and Well Built **DETACHED RESIDENCE with Outbuildings, Grounds, Orchard and Paddock, known as "THE LIMES,"** situate very pleasantly at the entrance to Stanton Village, and containing an area of 3 acres 3 roods 29 perches.
+
+The above is let on lease for a term of 44 years expiring on the 25th March, 1936, at an Annual Ground Rent of £30 10s. 0d., and is in the occupation of Mr. Frederick Chambers.
+
+The gross assessment for Poor Rate is £50.
+
+Also the GARDEN, well cultivated, adjoining the above, and let on monthly tenancy to Mr. Elijah Stevenson, at the apportioned annual rent of 5s. 0d.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 668 | The "Limes" House, Garden, Yard and Buildings |  | 0 | 2 | 10 |
+| 667 | Orchard | Grass | 0 | 1 | 25 |
+| 665 | Orchard | Ditto | 1 | 0 | 16 |
+| 664 | Paddock | Ditto | 1 | 3 | 18 |
+|  |  | *Total* | *3* | *3* | *29* |
+| 666 | Garden occupied by Elijah Stevenson |  | 0 | 0 | 19 |
+|  |  | **Acres** | **4** | **0** | **8** |
+
+Tithe Rent Charge £1 8s. 8d.
+
+### Lot 34
+
+*(Coloured Light Blue on Plan No. 3.)*
+
+**A Block of Good Cottage Property** CONSISTING OF **Eleven Cottages with Convenient Outbuildings and Gardens** ATTACHED THERETO, In the occupation of Messrs. Elijah Stevenson, John Thornley, George Winfield, John Thomas Barber, Albert Harry Thompson (or his under-tenant), David Morral, Amos Riley, John Smith, John Blake Pegge (or his under-tenant), George Clift, and Thomas Barber, and containing in all 1 acre 2 roods 24 perches or thereabouts.
+
+This Lot is let on monthly tenancies, with the exception of the Cottages and Gardens occupied by Messrs. Albert Harry Thompson, David Morral, Amos Riley, John Blake Pegge and Thomas Barber, whose tenancies are yearly. Total apportioned annual Rents £71 10s. 6d.
+
+| No. on Plan No. 3 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 669 | Two Tenements and Yard | 0 | 0 | 6 |
+| 670 | Two ditto | 0 | 0 | 37 |
+| 671 | Garden | 0 | 0 | 27 |
+| 672 | Ditto | 0 | 0 | 26 |
+| 673 | Ditto | 0 | 0 | 19 |
+| 674 | Ditto | 0 | 0 | 18 |
+| 675 | Cottage, Buildings and Garden | 0 | 0 | 26 |
+| 676 | Garden | 0 | 0 | 15 |
+| 677 | Ditto | 0 | 0 | 12 |
+| 678 | Two Cottages, Yard, etc. | 0 | 0 | 20 |
+| 679 | Two ditto | 0 | 0 | 16 |
+| 680 | Two ditto | 0 | 1 | 2 |
+|  | **Acres** | **1** | **2** | **24** |
+
+Tithe Rent Charge 10s. 1d.
+
+### Lot 35
+
+*(Coloured Dark Green on Plan No. 3.)*
+
+**A Most Desirable Small Holding** CONSISTING OF **House with Suitable Buildings in the village of Stanton, and Four Closes of Good Grass Land** containing in all 18 acres 2 roods and 32 perches or thereabouts.
+
+Total apportioned annual rents £37 10s. 0d.
+
+| No. on Plan No. 3 | Description | Cultivation | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|---|
+| 681 | House, Shop, Yard & Garden |  | J. H. Brown | 0 | 1 | 0 |
+| 700 | Horse Pasture | Grass | Ditto | 5 | 2 | 36 |
+| 697 | Brick's Town End | Ditto | A. H. Thompson | 9 | 0 | 11 |
+| 712 | Lower Sitch | Ditto | D. R. Scattergood | 2 | 0 | 30 |
+| 713 | Railway in do. | Ditto | Ditto | 0 | 0 | 21 |
+| 719 | Lower Sitch | Ditto | E. H. Francis | 1 | 0 | 36 |
+| 718 | Railway | Ditto | Ditto | 0 | 0 | 18 |
+|  |  |  | **Acres** | **18** | **2** | **32** |
+
+Tithe Rent Charge £4 2s. 4d.
+
+Portions of this Lot are occupied by the Stanton Ironworks Company, Ltd., under the provisions of the Mineral Lease at the annual rent per acre (which is paid to the tenants) therein mentioned.
+
+### Lot 36
+
+*(Coloured Dark Blue on Plan No. 3.)*
+
+**A Substantial Stone Building** USED AS A CLUB ROOM, with outbuildings, situate in Stanhope Street, Stanton-by-Dale, and let on a yearly tenancy to the Stanhope Lodge Oddfellows' Friendly Society at the nominal rent of Sixpence per annum. Area 7 perches or thereabouts.
+
+Gross assessment for Poor Rate £2 5s. 0d.
+
+Tithe Free.
+
+### Lot 37
+
+*(Coloured Purple on Plan No. 3.)*
+
+**Two Comfortable Brick Built and Tiled Cottages with Gardens at the rear and Joiner's Shop,** the whole having a good frontage to Stanhope Street, Stanton-by-Dale, Containing 1 rood and 8 perches, and now in the occupations of the Representatives of Mr. Arthur Scattergood, Mr. William Martin and Mr. Dick Richard Scattergood, at apportioned annual rents of £7 11s. 0d., £9 2s. 0d., and 10s. 0d. respectively.
+
+The Cottages are let on monthly tenancies; and the Garden and Joiner's Shop on yearly tenancy.
+
+| No. on Plan No. 3 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 683 | Tenement and Garden | Reps. A. Scattergood | 0 | 0 | 16 |
+| Part 683 | Ditto | William Martin | 0 | 0 | 10 |
+| 684 | Garden and Joiner's Shop | D. R. Scattergood | 0 | 0 | 22 |
+|  |  | **Acres** | **0** | **1** | **8** |
+
+Tithe Rent Charge 1s. 10d.
+
+### Lot 38
+
+*(Coloured Dark Green on Plan No. 3.)*
+
+**Four Substantial Stone Built and Tiled Cottages WITH OUTBUILDINGS AND GARDENS,** situate in Stanhope Street, Stanton-by-Dale, Containing 2 roods and 5 perches or thereabouts, and now in the occupation of Mr. Henry Adams and The Stanton Ironworks Co., Ltd. on yearly tenancies, and of Mr. George Toplis and Mr. George Adams on monthly tenancies at apportioned annual rents of £7 10s., 0d., £10 8s. 0d., £6 16s. 0d., and £4 19s. 10d. respectively.
+
+| No. on Plan No. 3 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| 685 | House, Shop and Garden | H. Adams | 0 | 0 | 18 |
+| 686 | House and Garden | G. Toplis | 0 | 0 | 24 |
+| Part 687 | Cottage and Garden | The Stanton Ironworks Co., Ltd. | 0 | 0 | 19 |
+| Part 687 | Ditto | George Adams | 0 | 0 | 24 |
+|  |  | **Acres** | **0** | **2** | **5** |
+
+Tithe Rent Charge 3s. 8d.
+
+### Lot 39
+
+*(Coloured Red and Yellow on Plan No. 3.)*
+
+**A Delightfully Situated Residence with Good Stabling, Coach House, Outbuildings, Charming Garden and Orchard,** situate in Stanton Village opposite to the Rectory and occupied for many years past by J. A. Longden Esq., the Managing Director of the Stanton Ironworks Co., Ltd.
+
+The above contains an area of 1 acre, 1 rood, 17 perches, and is held on lease for a term of 45 years expiring on the 25th March, 1936, at an annual ground rent of £18.
+
+The Tithe Rent Charge is paid by the Lessees.
+
+**Also the Freehold Brook Course,** coloured Yellow and No. Part 688 on Plan, containing 1 rood or thereabouts, as occupied by the Stanton Ironworks Co., Ltd. on yearly tenancy at an apportioned annual rent of 10s.
+
+### Lot 40
+
+*(Edged Orange on Plan No. 3.)*
+
+**Two Substantial Brick Built and Tiled Cottages, with the Outbuildings, Cowsheds, Orchard and Gardens, and Two Closes of Excellent Grass Land with small Willow Bed adjoining,** the whole being pleasantly situated at the North end of the Village of Stanton, and making a very desirable Holding of 20 acres and 10 perches or thereabouts.
+
+Nos. Pt. 691 and 692 are occupied by Mr. Rufus Sisson on yearly tenancy at an apportioned annual rent of £7. Part 691 is in the occupation of the Rev. Hugh Ellis Kewley on monthly tenancy at the rent of £2 12s. per annum, and Nos. 694, 663 and 689 are occupied by Mr. Thomas Doar on yearly tenancy at the apportioned annual rent of £24. Pt. 688 part of the Hollow Brook Close is included in this Lot.
+
+| No. on Plan No. 3 | Description | Tenant | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|---|
+| Part 691 | Cottage, Garden & Buildings | Rufus Sisson |  | 0 | 0 | 36 |
+| 692 | Orchard | Ditto |  | 0 | 0 | 29 |
+| Part 691 | Cottage and Garden | Rev. H. E. Kewley |  | 0 | 0 | 10 |
+| 694 | Town End Close | Thos. Doar | Grass | 14 | 3 | 38 |
+| 663 | Croft | Ditto | Ditto | 4 | 1 | 39 |
+| 689 | Willow Bed | Ditto | Ditto | 0 | 0 | 14 |
+| Part 688 | Pt. Hollow Brook Course |  |  | 0 | 0 | 4 |
+|  |  |  | **Acres** | **20** | **0** | **10** |
+
+Tithe Rent Charge £6 2s. 5d.
+
+### Lot 41
+
+*(Coloured Dark Blue on Plan No. 3.)*
+
+**A Compact Block of Property** CONSISTING OF A **Dwelling-house with Outbuildings & Garden, Cottage with Garden and Blacksmith's Shop and Yard** All conveniently situated in Stanhope Street Stanton-by-Dale. AND ALSO **Three Closes of first-class Grass Land** adjoining Lot 40 with good frontage to the Ilkeston Road, and containing in the whole 17 acres, 3 roods and 26 perches, or thereabouts.
+
+The Dwelling-house, Garden, Yard and part of the outbuildings (which include a capital COWSHED in No. Pt. 558) together with the Fields Nos. 693, 698 and 699, are occupied by Mr. Louis Sisson on yearly tenancy at an apportioned annual rent of £35. The remainder of No. Pt. 558, consisting of a Cottage, Garden and outbuildings, is let to the Representatives of the late Frederick Coe on monthly tenancy at an apportioned annual rent of £6. The Blacksmith's Shop and Yard are occupied by Mr. George Toplis on a monthly tenancy at an apportioned annual rent of £2 10s. 0d. The Reading Room is in the occupation of the Rector of Stanton, at the apportioned annual rent of Two Shillings.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 558 | House, Garden, Yard and Outbuildings |  | 0 | 1 | 16 |
+| 693 | Birch's Townend | Grass | 4 | 0 | 21 |
+| 698 | Boring Hole | Ditto | 8 | 2 | 39 |
+| 699 | Town End | Ditto | 4 | 2 | 8 |
+| Part 558 | Cottage, Garden and Buildings |  | 0 | 0 | 14 |
+| 559 | Blacksmith's Shop and Yard |  | 0 | 0 | 7 |
+| Part 558 | Reading Room |  | 0 | 0 | 1 |
+|  |  | **Acres** | **17** | **3** | **26** |
+
+Tithe Rent Charge £4 19s. 7d.
+
+### Lot 42
+
+*(Edged Purple on Plan No. 3.)*
+
+**Six Closes of Productive Accommodation Grass Land AND TWO GARDENS,** With good frontage to Ilkeston Road, Containing 10 acres, 0 roods and 29 perches, or thereabouts, and now in the occupation as to No. 703 of Mr. Louis Sisson on yearly tenancy at an apportioned annual rent of 5s., a *[sic]* to No. 704 of Mr. George Clift on a monthly tenancy at an apportioned annual rent of 6s. 6d.; as to No. 702 of Mr. Amos Riley on yearly tenancy at an apportioned annual rent of £5; as to No. 705 of Mr. David Morral on yearly tenancy at an apportioned annual rent of £5 17s. 6d.; and as to Nos. 701 and 711 of Mr. John Henry Brown on yearly tenancy at an apportioned annual rent of £7.
+
+Total apportioned annual rents £18. 9s. 0d.
+
+Nos. Pt. 706 and 710, are occupied as a railway by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease, at the annual rent per acre, (which is paid to the tenants) therein mentioned.
+
+| No. on Plan No. 3 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 703 | Garden |  | 0 | 0 | 21 |
+| 704 | Ditto |  | 0 | 0 | 18 |
+| 702 | Nether Ponch Hills *[sic; "Pouch Hills" in Lots 45 and 48]* | Grass | 2 | 2 | 5 |
+| 705 | Middle Ponch Hills | Ditto | 3 | 1 | 2 |
+| Part 706 | Railway in ditto |  | 0 | 0 | 15 |
+| 701 | Ponch Hills | Grass | 3 | 0 | 26 |
+| 711 | Ditto | Ditto | 0 | 3 | 5 |
+| 710 | Railway in ditto |  | 0 | 0 | 17 |
+|  |  | **Acres** | **10** | **0** | **29** |
+
+Tithe Rent Charge £2 7s. 9d.
+
+### Lot 43
+
+*(Coloured Dark Blue and numbered Part 707 on Plan No. 3.)*
+
+A COMPACT BLOCK OF **Four Well Built Modern Dwelling-houses, with Outbuildings and Gardens,** SITUATE AT NEW STANTON, And containing an area of 2 roods, or thereabouts.
+
+This Lot is let on lease for a term of 97 years expiring on the 25th March 2003, at an annual Ground Rent of £1.
+
+The gross Poor Rate assessment is £32.
+
+Tithe Rent Charge 2s. 6d.
+
+END OF FIRST DAY'S SALE.
+
+## Particulars: Second Day's Sale
+
+THURSDAY, JULY 11th, 1912, 2 O'CLOCK.
+
+### Lot 44
+
+*(Coloured Dark Green and Orange on Plan No. 4.)*
+
+AN IDEAL LOT COMPRISING THE **Well Built and Commodious Residence with Orchard and Charming Garden,** Containing an area of 1 acre, 2 roods, 34 perches, or thereabouts, and let on lease for a term of 99 years, expiring on the 25th March, 1999 at an annual Ground Rent of £4.
+
+**Also the Excellent Paddock adjoining,** and let on yearly tenancy at an annual rent of £4 10s. 0d.
+
+The whole is in the occupation of Mr. Edwin Harry Francis.
+
+The gross assessment for Poor Rate of the House, Buildings and Garden is £19 10s. 0d.
+
+| No. on Plan No. 4 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 716 | House Buildings and Garden |  | 1 | 2 | 34 |
+| Part 716 | Road |  | 0 | 0 | 18 |
+| Part 717 | Lower Sitch | Grass | 1 | 3 | 35 |
+|  |  | **Acres** | **3** | **3** | **7** |
+
+Tithe Rent Charge 16s. 11d.
+
+### Lot 45
+
+*(Coloured Red on Plan No. 4.)*
+
+**A Very Desirable Farm KNOWN AS LOWE'S LANE FARM,** adjoining the Stanton Ironworks on the East, intersected by the Main Road to Ilkeston, and extending to the boundary of the estate on the North, Containing a total area of 148 acres, 3 roods, and 28 perches, or thereabouts, of which 116 acres 3 roods 28 perches or thereabouts are good grass, 21 acres 2 roods 21 perches or thereabouts are arable and the remainder is land covered with water and plantations.
+
+This is an excellent Dairy Farm and well watered. The arable land is of very good quality and yields well. The Farmhouse and greater portion of the land as shewn by the Schedule are in the occupation of Mr. Albert Harry Thompson on yearly tenancy at an apportioned annual rent of £125.
+
+Mr. Thomas Doar occupies 29 acres 1 rood and 11 perches or thereabouts on yearly tenancy at an apportioned annual rent of £30.
+
+Mr. Dick Richard Scattergood occupies 5 acres 1 rood and 23 perches or thereabouts on yearly tenancy at an apportioned annual rent of £10, and
+
+Mr. John Henry Brown occupies 1 acre 2 roods 14 perches, or thereabouts, on yearly tenancy at an apportioned annual rent of £2 6s. 6d.
+
+Nos. 743 and 742, containing 3 acres and 27 perches or thereabouts, are Allotment Gardens, and are let with Cottages in Stanton Village on monthly tenancies to Messrs. Frederick John Pickering, John Thornley, George Winfield, Arthur Haywood, and James Winfield, and to Mr. Thomas Barber on yearly tenancy at apportioned rents amounting to £7 19s. 0d. per annum.
+
+The remainder of the Lot (10 acres 1 rood and 19 perches) is in hand.
+
+Some of the land on this farm is occupied and used by the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease, at the annual rent per acre (which is paid to the tenants) therein mentioned.
+
+This Lot abuts on the North on the Nutbrook, and is intersected by the Nutbrook Canal.
+
+| No. on Plan No. 4 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *ALBERT HARRY THOMPSON, Tenant.* |  |  |  |  |
+| Part 729 | Great Bridges or Brick Close | Grass | 10 | 1 | 15 |
+| Part 725 | Little Bridges | Ditto | 2 | 0 | 9 |
+| Part 726 | Set Fold | Ditto | 3 | 0 | 10 |
+| 724 | Farm House, Buildings & Orchard |  | 0 | 2 | 37 |
+| Part 723 | Home Field | Grass | 2 | 2 | 1 |
+| Part 722 | Lower Sitch | Ditto | 2 | 0 | 16 |
+| Part 736 | Greasley's Close | Ditto | 1 | 3 | 23 |
+| Part 737 | Lowe's Close | Ditto | 4 | 0 | 21 |
+| Part 738 | Great Lowes | Ditto | 7 | 1 | 12 |
+| 739 | Ditto | Arable | 11 | 3 | 8 |
+| 740 | Hallam Bridge | Grass | 8 | 2 | 30 |
+| 741 | Upper Hallam Bridge | Arable | 6 | 2 | 26 |
+| 744 | Old Allotment Piece | Grass | 3 | 0 | 8 |
+| 746 | Hallam Bridge Meadow | Ditto | 3 | 3 | 5 |
+| 747 | Top Meadow | Ditto | 2 | 3 | 16 |
+| 748 | Big Meadow | Ditto | 3 | 0 | 14 |
+| Part 749 | Meadow | Ditto | 0 | 2 | 26 |
+| Part 750 | Ditto | Ditto | 1 | 1 | 8 |
+| 751 | Big Meadow | Ditto | 2 | 0 | 35 |
+| 753 | Meadow Head | Ditto | 4 | 1 | 24 |
+| Part 755 | Meadow Heads | Ditto | 2 | 3 | 31 |
+| Part 756 | Ditto | Ditto | 13 | 1 | 39 |
+|  |  | *Total* | *99* | *0* | *14* |
+|  | *THOMAS DOAR, Tenant.* |  |  |  |  |
+| 440 | Hallam Bridge Close (now in one with 433) | Grass | 6 | 0 | 35 |
+| 433 | Ditto |  | 0 | 0 | 30 |
+| 434 | Ditto | Ditto | 22 | 3 | 26 |
+|  |  | *Total* | *29* | *1* | *11* |
+|  | *DICK R. SCATTERGOOD, Tenant.* |  |  |  |  |
+| 715 | Lower Sitch | Grass | 1 | 1 | 32 |
+| Part 714 | Ditto | Ditto | 1 | 1 | 9 |
+| 708 | Pouch Hills | Ditto | 2 | 2 | 22 |
+|  |  | *Total* | *5* | *1* | *23* |
+|  | *JOHN HENRY BROWN, Tenant.* |  |  |  |  |
+| Part 707 | Lower Pouch Hills | Grass | 1 | 1 | 2 |
+| Part 709 | Pouch Hills | Ditto | 0 | 1 | 12 |
+|  |  | *Total* | *1* | *2* | *14* |
+|  | *ALLOTMENT GARDENS, various Tenants.* |  |  |  |  |
+| 743 | Allotment Gardens |  | 3 | 0 | 17 |
+| 742 | Garden, James Winfield (Tenant) |  | 0 | 0 | 10 |
+|  |  | *Total* | *3* | *0* | *27* |
+|  | *IN HAND.* |  |  |  |  |
+| 745 | Plantation and Lake |  | 3 | 3 | 25 |
+| 752 | Plantation |  | 2 | 0 | 4 |
+| Part 754 | Lake |  | 4 | 1 | 30 |
+|  |  | *Total* | *10* | *1* | *19* |
+|  |  | **Acres** | **148** | **3** | **28** |
+
+Tithe Rent Charge £29 15s. 9d.
+
+### Lot 46
+
+*(Coloured Dark Blue on Plan No. 4.)*
+
+A Really Choice Lot of **FINE GRASS LAND** situate on the Northern boundary of the Estate, within a mile of Ilkeston, and invaluable as accommodation land to a butcher or milk seller, now in the occupation of Mr. Thomas Doar on yearly tenancy at the apportioned annual rent of £13, and containing a total area of 10 acres, 2 roods and 18 perches, or thereabouts.
+
+| No. on Plan No. 4 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *STANTON-BY-DALE.* |  |  |  |  |
+| 435 | Clark's Meadow | Grass | 3 | 3 | 32 |
+| 439 | Clark's Meadow | Ditto | 4 | 2 | 11 |
+| 437 | Clark's Meadow | Ditto | 0 | 2 | 32 |
+| 436a | Ilkeston Meadow | Ditto | 0 | 0 | 19 |
+| 436b | Ditto | Ditto | 0 | 0 | 18 |
+|  | *ILKESTON.* |  |  |  |  |
+| 436 | Ilkeston Meadow | Ditto | 1 | 0 | 26 |
+|  |  | **Acres** | **10** | **2** | **18** |
+
+Tithe Rent Charge £2 5s. 8d.
+
+### Lot 47
+
+*(Coloured Orange and numbered 448 on Plan No. 5.)*
+
+A Well-cultivated and Productive **ORCHARD AND GARDEN** Containing an area of 1 rood and 5 perches or thereabouts, situate at the cross roads, New Stanton, with a frontage to the Main Road, and suitable for a building site, as now in the occupation of Mr. George Barkes on a yearly tenancy at the annual rent of 12s. 0d.
+
+Tithe Rent Charge 1s. 6d.
+
+### Lot 48
+
+*(Edged Red on Plan No. 5.)*
+
+**The Church Farm, Stanton-by-Dale.** A very conveniently situated and attractive Farm comprising Excellent Brick Built Farmhouse and Buildings, with Yards, Garden, Orchard, &c., and containing a total area of 139 acres, 2 roods, and 30 perches or thereabouts, the greater portion (83 acres 1 rood and 18 perches or thereabouts) being in the occupation of Mr. Thomas Doar on yearly tenancy at an apportioned annual rent of £106 5s. The remainder is occupied on yearly tenancies as follows:—
+
+Mr. Louis Sisson—7 acres and 8 perches or thereabouts at an apportioned annual rent of £10 5s. 0d.
+
+Mr. Rufus Sisson—11 acres 1 rood and 17 perches or thereabouts at an apportioned annual rent of £17.
+
+Mr. Henry Adams—3 acres 3 roods and 32 perches or thereabouts at an apportioned annual rent of £7.
+
+Mr. Samuel Vickers—20 acres 1 rood and 34 perches or thereabouts at an apportioned annual rent of £20, and
+
+The South Notts. Hunt—No. 458 (known as Stanton Fox Covert) at the yearly rent of £11 4s. 0d.
+
+No. 459 a well grown Larch Plantation is in hand.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *THOMAS DOAR, Tenant.* |  |  |  |  |
+| 565 | Farmhouse and Buildings, Yard and Stackyard |  | 0 | 3 | 36 |
+| 566 | Orchard |  | 0 | 1 | 12 |
+| 567 | Garden |  | 0 | 0 | 28 |
+| 561 | Croft | Grass | 0 | 2 | 5 |
+| Part 549 | Near Billings | Grass | 5 | 0 | 35 |
+| 532 | Near Billings | Arable | 11 | 2 | 29 |
+| Part 531 | Far Billings | Arable | 5 | 1 | 14 |
+| Part 530 | Masons Flat | Ditto | 4 | 0 | 33 |
+| 466 | Little Billings | Ditto | 6 | 0 | 37 |
+| 456 | Far Billings | Ditto | 6 | 1 | 28 |
+| 455 | Pouch Hill Head | Grass | 8 | 1 | 12 |
+| 454 | Pouch Hills | Ditto | 10 | 0 | 33 |
+| 457 | Peter Flat | Ditto | 5 | 0 | 39 |
+| 460 | St. Peter Flat | Ditto | 2 | 0 | 35 |
+| 461 | Railway in do. |  | 0 | 0 | 25 |
+| 462 | St. Peter Flat | Ditto | 0 | 2 | 28 |
+| 453 | Osier Bed |  | 0 | 1 | 12 |
+| 452 | Upper Nether Pouch Hills | Ditto | 8 | 2 | 38 |
+| 451 | Pt. of Nether Pouch Hills | Ditto | 3 | 0 | 27 |
+| 449 | Pt. of Nether Pouch Hills | Ditto | 2 | 3 | 17 |
+| 450 | Railway in do. |  | 0 | 1 | 15 |
+|  |  | *Total* | *83* | *1* | *18* |
+|  | *LOUIS SISSON, Tenant.* |  |  |  |  |
+| 443 | Wheat Flat | Grass | 0 | 0 | 17 |
+| 444 | Railway in do. |  | 0 | 0 | 10 |
+| 445 | Wheat Flat | Ditto | 3 | 2 | 36 |
+| 446 | Wheat Flat | Ditto | 0 | 3 | 19 |
+| 442 | Honey Croft | Ditto | 2 | 1 | 6 |
+|  |  | *Total* | *7* | *0* | *8* |
+|  | *RUFUS SISSON, Tenant.* |  |  |  |  |
+| 441 | Honey Croft | Grass | 3 | 1 | 25 |
+| 432 | Near Honey Croft | Ditto | 1 | 0 | 12 |
+| 423 | Bowden Meadow | Ditto | 1 | 0 | 23 |
+| 424 | Cottagers' Hill | Ditto | 1 | 2 | 17 |
+| 421 | Middle Wheat Hill | Ditto | 3 | 0 | 29 |
+| 422 | Ming Acre | Ditto | 0 | 3 | 31 |
+|  |  | *Total* | *11* | *1* | *17* |
+|  | *HENRY ADAMS, Tenant.* |  |  |  |  |
+| 429 | Henry Croft | Grass | 1 | 1 | 34 |
+| 428 | Ditto | Ditto | 2 | 0 | 10 |
+| 427 | Ditto | Ditto | 0 | 1 | 28 |
+|  |  | *Total* | *3* | *3* | *32* |
+|  | *SAMUEL VICKERS, Tenant.* |  |  |  |  |
+| 431 | Far Honey Croft | Arable | 1 | 2 | 33 |
+| 430 | White Flate | Grass | 7 | 3 | 23 |
+| 463 | Ironstone Bank | Ditto | 5 | 2 | 6 |
+| 426 | Long Close | Ditto | 2 | 1 | 22 |
+| 425 | Ditto | Ditto | 2 | 3 | 30 |
+|  |  | *Total* | *20* | *1* | *34* |
+|  | *SOUTH NOTTS. HUNT, Tenants.* |  |  |  |  |
+| 458 | Fox Covert |  | 7 | 0 | 12 |
+|  | *IN HAND.* |  |  |  |  |
+| 459 | Plantation |  | 6 | 1 | 29 |
+|  |  | **Acres** | **139** | **2** | **30** |
+
+Tithe Rent Charge £31 16s. 2d.
+
+Nos. 450, 444, 443, 462 and 461 are occupied by the Stanton Ironworks Co., Ltd. under the provisions of the Mineral Lease at the annual rent per acre (which is paid to the Tenants) therein mentioned.
+
+Nos. 426, 425 and 463 will be sold subject to rights of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed from and to the Road from Kirk Hallam to Ilkeston to and from Lots 69 and 70, and this Lot will be sold with the benefit of a similar right of way over Nos. 464 and 465 in Lot 69, and No. 416 in Lot 70 to and from the sidings of the Stanton Ironworks Co., Ltd.
+
+### Lot 49
+
+*[Not yet transcribed.]*
+
+### Lot 50
+
+*(Coloured Dark Green on Plan No. 5.)*
+
+ALL THAT OLD ESTABLISHED Fully Licensed and well accustomed Inn, KNOWN AS **"THE STANHOPE ARMS"** with the Yard and Buildings situate in Stanhope Street, Stanton-by-Dale, TOGETHER ALSO WITH **Grass Yard and Farm Buildings** situate in Pepper Lane, the whole comprising an area of 1 rood and 4 perches or thereabouts.
+
+The property, which is in very good condition, is let on lease for a term of 21 years expiring 25th March, 1922, at a rental of £35 per annum, and is in the occupation of Mr. Dick Richard Scattergood.
+
+| No. on Plan No. 5 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 563 | "Stanhope Arms" Inn, Yard and Buildings | 0 | 0 | 19 |
+| Part 569 | Grass Yard and Buildings | 0 | 0 | 25 |
+|  | **Acres** | **0** | **1** | **4** |
+
+Tithe Rent Charge 2s. 3d.
+
+### Lot 51
+
+*(Coloured Purple and numbered 562 on Plan No. 5.)*
+
+**A Nice Compact Dwelling-House AND BUTCHER'S SHOP, With Old Stone Quarry** situate in Stanhope Street, Stanton-by-Dale, in the occupation of Messieurs Cook & Carver, comprising 850 square yards in all, and let on lease for a term of 99 years expiring 29th September, 1991, at a Ground Rent of Two Shillings and Sixpence per annum.
+
+The gross assessment for Poor Rate is £13.
+
+Tithe Rent Charge 10d.
+
+### Lot 52
+
+*(Coloured Orange and numbered 560 on Plan No. 5.)*
+
+**TWO WELL BUILT AND COMMODIOUS DWELLING-HOUSES** situate in Stanhope Street, Stanton-by-Dale, adjoining Lot 51, Containing 1320 Square Yards, in the occupations of Messieurs Fawcett and Coddington, and let on lease for a term of 99 years expiring March 25th, 1986, at a Ground Rent of Ten Shillings per annum, the Lessee paying the Tithe Rent Charge.
+
+The gross assessment for Poor Rate is £27 10s. 0d.
+
+### Lot 53
+
+*(Coloured Red and numbered 557 on Plan No. 5.)*
+
+**The Well Cultivated Gardens** IN CHURCH LANE, STANHOPE STREET, STANTON-BY-DALE, now let to the Trustees of Middlemore's Charity for the benefit of the occupiers of the Almshouses at a yearly rental of Ten Shillings, and Containing an area of 1 rood and 4 perches.
+
+Tithe Rent Charge 1s. 6d.
+
+### Lot 54
+
+*(Coloured Orange on Plan No. 5.)*
+
+A GROUP OF **Five Well Built Brick and Tile Cottages Together with Outbuildings and Gardens** situate near the Cross, Stanton-by-Dale, Comprising in all 1 rood and 31 perches, or thereabouts, and now in the occupation of Messrs. Thomas Doar (yearly tenancy) and James Winfield, William Bower, Julius Newton, and Luther Barber (monthly tenancies) at apportioned annual rents amounting in the whole to £29.
+
+| No. on Plan No. 5 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 578 | Cottage and Garden | James Winfield | 0 | 0 | 10 |
+| Part 578 | Ditto | Thos. Doar | 0 | 0 | 2 |
+| Part 578 | Ditto | William Bower | 0 | 0 | 10 |
+| Part 577 | Ditto | Julius Newton | 0 | 1 | 3 |
+| Part 577 | Ditto | Luther Barber | 0 | 0 | 6 |
+|  |  | **Acres** | **0** | **1** | **31** |
+
+Tithe Rent Charge 2s. 9d.
+
+### Lot 55
+
+*(Coloured Dark Green and numbered part 576 on Plan No. 5.)*
+
+**A Well Built Cottage With Outbuildings, Orchard and Garden** thereto adjoining Lot 54, and Containing an area of 26 perches or thereabouts.
+
+This Lot is in the occupation of Mr. Henry Towle on a monthly tenancy at the apportioned annual rent of £9 14s.
+
+Tithe Rent Charge 1s. 5d.
+
+### Lot 56
+
+*(Coloured Purple and numbered Part 578 on Plan No. 5.)*
+
+**The Well Known and Commodious Building containing Reading Rooms and Billiard Room with Outbuildings, known as The Stanton Club and Institute** SITUATE IN THE CENTRE OF STANTON VILLAGE. Containing an area of 644 square yards, and let on lease for a term of 99 years expiring on the 25th March, 2005, at an annual Ground Rent of £3.
+
+The gross assessment for Poor Rate is £12 10s. 0d.
+
+The Lessee holds a letter from the Vendor, dated Aug. 29th, 1906, stating that during his lifetime and so long as the building shall be used as a Club-house, the rent shall be 5s. per annum, and the Lot is sold subject to that condition.
+
+Tithe Rent Charge 10d.
+
+### Lot 57
+
+*(Coloured Light Blue and numbered 575 on Plan No. 5.)*
+
+**The Wesleyan Chapel and Ground** Containing 14 perches, situate in the centre of Stanton Village, and let on lease for terms expiring the 29th September, 1921, at annual Ground Rents of 1s. and 1s.
+
+Tithe Rent Charge 9d.
+
+### Lot 58
+
+*(Coloured Yellow and numbered 574 on Plan No. 5.)*
+
+A COMPACT ROW OF **Five Well Built Brick and Slated Cottages, WITH GARDENS AND OUTBUILDINGS, KNOWN AS CHAPEL ROW,** Containing an area of 1 rood and 25 perches, and in the occupations of Messrs. Arthur Haywood, George Hall, Henry Winfield, Frank Teate, and Edwin Barber on monthly tenancies at apportioned rents amounting in the whole to £36 8s. per annum.
+
+Tithe Rent Charge 1s. 5d.
+
+### Lot 59
+
+*(Coloured Purple on Plan No. 5.)*
+
+The Old Established and well accustomed Beer House called **"THE CHEQUERS,"** together with Outbuildings, Gardens and Two Excellent Closes of Grass Land, and now in the occupation of Mr. William Thornley's Executors on yearly tenancy at the apportioned annual rent of £17 6s. 0d.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 573 | House and Garden and Grass Yard |  | 0 | 1 | 19 |
+| 570 | Garden |  | 0 | 0 | 36 |
+| 546 | Pingle | Grass | 0 | 3 | 9 |
+| 547 | Croft | Ditto | 1 | 1 | 36 |
+|  |  | **Acres** | **2** | **3** | **20** |
+
+Tithe Rent Charge 17s. 11d.
+
+### Lot 60
+
+*(Coloured Red and numbered 571 and 572 on Plan No. 5.)*
+
+**Two Well Built Brick and Tiled Dwelling-houses with Outbuildings and Gardens** in the occupation of Messrs. Arbon and Ankers, Containing an area of 1 rood and 5 perches, and let on lease for a term of 98 years expiring 25th March, 1983, at a Ground Rent of £1 per annum, the Lessee paying Tithe Rent Charge.
+
+Gross assessment to Poor Rate £30
+
+**Also a Thatched Cottage with the Garden adjoining,** Containing an area of 9 perches, now in the occupation of Mr. Robert Frederick Brown on yearly tenancy at the apportioned rent of £2 12s. per annum.
+
+Tithe Rent Charge, 5d.
+
+### Lot 61
+
+*(Coloured Light Green on Plan No. 5.)*
+
+**TWO SUBSTANTIALLY BUILT BRICK AND TILED COTTAGES WITH GARDENS,** situate in a good position on the Dale Abbey Road, adjoining Lot 62, and now in the occupation of Mr. George Winfield and Mr. Frederick John Pickering on monthly tenancies at apportioned annual rents of £7 1s. and £5 5s. respectively.
+
+| No. on Plan No. 5 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 545 | Cottage and Garden | George Winfield | 0 | 0 | 20 |
+| Part 545 | Ditto | F. J. Pickering | 0 | 0 | 14 |
+|  |  | **Acres** | **0** | **0** | **34** |
+
+Tithe Rent Charge 1s. 5d.
+
+### Lot 62
+
+*(Coloured Light Blue and numbered 544 on Plan No. 5.)*
+
+A Very Desirable and Pleasantly Situated **WELL BUILT DWELLING-HOUSE with Outbuildings and Garden** ON THE DALE ROAD, ADJOINING LOT 61, Containing an area of 2 roods and 3 perches, and now in the occupation of Mr. James Martin on monthly tenancy at the apportioned annual rent of £10 18s. 6d.
+
+A portion of the outbuildings in the tenure of Mr. Job Shimwell on monthly tenancy at the apportioned annual rent of £1 is included in this Lot.
+
+Tithe Rent Charge 3s.
+
+### Lot 63
+
+*(Coloured Yellow and numbered 543 on Plan No. 5.)*
+
+**TWO DETACHED WELL BUILT DWELLING-HOUSES with Outbuildings and Gardens** ADJOINING LOT 62 ON THE DALE ROAD, Containing an area of 28 perches or thereabouts, and now in the occupations of Messrs. Job Shimwell and Frank Wallace on monthly tenancies at apportioned annual rents of £12 and £6 15s. 0d. respectively.
+
+Tithe Rent Charge 1s. 1d.
+
+### Lot 64
+
+*(Coloured Red and numbered 542 on Plan No. 5.)*
+
+**A SUBSTANTIAL COTTAGE, WITH GARDEN AND ORCHARD,** SITUATE ON THE DALE ROAD ADJOINING LOT 63, Containing an area of 1 rood and 34 perches, or thereabouts, and in the occupation of Mr. William Waller, on a monthly tenancy at the apportioned annual rent of £6 4s. 0d.
+
+Tithe Rent Charge 2s. 4d.
+
+### Lot 65
+
+*(Coloured Dark Green and numbered 541 on Plan No. 5.)*
+
+**TWO GOOD COTTAGES & GARDENS** ADJOINING LOT 64, Containing 32 perches or thereabouts, and now in the occupations of Messrs. Wm. Collins and Slater on monthly tenancies at a total annual rent of £12 7s.
+
+Tithe Rent Charge 1s. 1d.
+
+### Lot 66
+
+*(Coloured Yellow on Plan No. 5.)*
+
+**A Useful BLOCK OF PROPERTY,** CONSISTING OF **FARMHOUSE With Buildings, Yard, Garden, and Very Good Grass Land** situate on the outskirts of Stanton Village on the Dale Road, now in the occupation of Mr. Henry Morley.
+
+**ALSO TWO COTTAGES AND GARDENS** adjoining thereto, in the occupations of Mrs. Mary Barber and Mr. Richard Stafford.
+
+**ALSO A CROFT OF GRASS LAND,** in the occupation of Mr. Thomas Barber.
+
+**ALSO GARDEN AND ORCHARD** in the occupation of the Derbyshire Police, Miss Eliza Winfield and Mr. Arthur Winfield respectively.
+
+AND ALSO **A PIECE OF ARABLE LAND** in the occupation of Mr. Henry Adams.
+
+The tenancies of Messrs. Henry Morley, Thomas Barber and Henry Adams are yearly, and those of Mrs. Mary Barber, Mr. Richard Stafford, the Derbyshire Police, Miss Eliza Winfield and Mr. Arthur Winfield are monthly.
+
+The total apportioned annual rent is £20 17s. 8d.
+
+This lot is sold subject as to part 540 to a lease granted to Mr. Henry Morley for his life at an annual rent of £6 5s. 0d.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *HENRY MORLEY, Tenant.* |  |  |  |  |
+| Part 540 | House, Buildings and Yard |  | 0 | 0 | 13 |
+| 539 | Far Flatter White | Grass | 1 | 3 | 24 |
+| 538 | Pingle | Ditto | 1 | 1 | 1 |
+| Part 537 | Garden |  | 0 | 0 | 8 |
+| 536 | Pingle | Grass | 0 | 1 | 32 |
+|  |  | *Total* | *3* | *2* | *38* |
+|  | *MARY BARBER, Tenant.* |  |  |  |  |
+| Part 540 | Cottage Buildings and Yard |  | 0 | 0 | 11 |
+|  | *RICHARD STAFFORD, Tenant.* |  |  |  |  |
+| Part 540 | Cottage Buildings and Yard |  | 0 | 0 | 4 |
+|  | *THOMAS BARBER, Tenant.* |  |  |  |  |
+| 548 | Near Flatter White | Grass | 1 | 3 | 1 |
+|  | *DERBYSHIRE POLICE, Tenants.* |  |  |  |  |
+| Part 537 | Garden |  | 0 | 0 | 12 |
+|  | *ELIZA WINFIELD and ARTHUR WINFIELD, Tenants.* |  |  |  |  |
+| 535 | Orchard |  | 0 | 1 | 13 |
+|  | *HENRY ADAMS, Tenant.* |  |  |  |  |
+| 533 | Lees | Arable | 0 | 1 | 22 |
+|  |  | **Acres** | **6** | **1** | **21** |
+
+Tithe Rent Charge £2 5s. 3d.
+
+The Vendor pays rates on the Garden occupied by the Derbyshire Police.
+
+### Lot 67
+
+*(Coloured Orange on Plan No. 5.)*
+
+**Two Good Cottages with Grass Field & Orchard** SITUATE ON THE DALE ROAD.
+
+The cottages and orchard are in the occupations of Mr. Fred Wheatley, Miss Eliza Winfield and Mr. Arthur Winfield on monthly tenancies at the apportioned annual rent of £10 15s. 0d.
+
+The grass field is in the occupation of Mr. Arthur Herbert Barber as yearly tenant at the apportioned annual rent of £3 15s. 0d.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 534 | Cottage and Garden |  | 0 | 0 | 6 |
+| Part 534 | Cottage and Garden |  | 0 | 0 | 6 |
+| Part 529 | Whiting Greave | Grass | 1 | 3 | 24 |
+|  |  | **Acres** | **1** | **3** | **36** |
+
+Tithe Rent Charge 12s. 1d.
+
+### Lot 68
+
+*(Edged Purple on Plan No. 5.)*
+
+**The ALLOTMENT GARDENS** situate on the Dale Road, occupied by various cottage tenants, and Containing an area of 18 acres, 2 roods, 23 perches.
+
+The Allotments are let partly with cottages on monthly tenancies, and partly to Mr. Thomas Doar and other tenants on yearly tenancy at the total apportioned annual rent of £45 1s. 4d.
+
+Tithe Rent Charge £4 11s. 6d.
+
+Land Tax paid by Vendor 2s. 2d.
+
+The Vendor pays rates on the garden occupied by the Derbyshire Police.
+
+### Lot 69
+
+*(Edged Dark Green on Plan No. 5.)*
+
+**THE "GROVE FARM."** A Valuable and Attractive Farm In the Parishes of Stanton-by-Dale and Dale Abbey, with an **Excellent Stone Built House & Commodious Buildings, Yards, Garden and Orchard,** IN A HIGH STATE OF CULTIVATION, and containing a total area of 183 acres, 3 roods, 11 perches or thereabouts, of which 145 acres and 38 perches or thereabouts are in the occupation of Mr. Samuel Vickers on yearly tenancy at the apportioned annual rent of £175; 3 acres 1 rood and 24 perches or thereabouts are in the occupation of Mr. Henry Morley on yearly tenancy at an apportioned annual rent of £5; 10 acres 3 roods and 38 perches or thereabouts, are in the occupation of Mr. Charles Wm. Bown on yearly tenancy at an apportioned annual rent of £13; and 8 acres 2 roods 30 perches or thereabouts, are in the occupation of the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the apportioned annual rent of £23 13s. 4d.
+
+Four Cottages and Gardens (No. 325 on Plan) are included in this Lot, two of which are let on monthly tenancies to Mr. Joseph Hardy and another, at the apportioned annual rent of £11 11s. 0d. The remaining two which were lately let at a rent of £12 5s. 0d. are in hand.
+
+The remainder, consisting of well grown Woods and young Plantations, is in hand and contains an area of 15 acres and 37 perches or thereabouts.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *SAMUEL VICKERS, Tenant* |  |  |  |  |
+| 394 | House, Gardens, Farm Buildings, Stackyard, Garden & Shrubberies |  | 2 | 2 | 0 |
+| 390 | Moses Close | Grass | 3 | 1 | 27 |
+| 473 | Birche's Quarry and Rye Flat | Arable | 9 | 0 | 27 |
+| 472 | Lee Quarry | Ditto | 6 | 1 | 38 |
+| 471 | Carr Sitch | Grass | 2 | 3 | 10 |
+| 469 | Near Quarry | Ditto | 0 | 1 | 7 |
+| 468 | Barn Close, with Barn | Ditto | 7 | 2 | 21 |
+| 467 | Long Billings | Arable | 9 | 1 | 10 |
+| 465 | Long Pasture | Grass | 17 | 1 | 19 |
+| 464 | Railway and Ironstone Bank |  | 1 | 0 | 39 |
+| 415 | Nether Ironstone Bank | Grass | 6 | 2 | 22 |
+| 395 | Home Close | Ditto | 10 | 3 | 15 |
+| 393 | Paddock | Ditto | 2 | 3 | 22 |
+| 396 | Jonas Pasture | Ditto | 11 | 1 | 24 |
+| Part 397 | Old Coalpit and Waste |  | 0 | 0 | 26 |
+| 333a | Part of Hillside Close | Grass | 1 | 3 | 31 |
+| 332a | Part of Bond Close | Ditto | 3 | 3 | 18 |
+| 398 | Calf Close | Ditto | 1 | 0 | 33 |
+| 399 | Chadwick's Four Acre | Ditto | 4 | 0 | 34 |
+| 400 | Little Close | Ditto | 2 | 2 | 31 |
+| 401 | Meadow | Ditto | 9 | 1 | 6 |
+| 402 | Wright's Five Acre | Ditto | 4 | 3 | 14 |
+| 403 | Part Wright's Three Acre | Ditto | 0 | 1 | 1 |
+| 404 | Railway in ditto |  | 0 | 0 | 19 |
+| 405 | Wright's Three Acre | Ditto | 2 | 3 | 25 |
+|  |  | *Total* | *123* | *1* | *39* |
+| 333 | Part of Hill Side Close | Ditto | 2 | 0 | 23 |
+| 332 | Part of Bond Close | Ditto | 6 | 2 | 30 |
+| 336 | Pond |  | 1 | 0 | 19 |
+| 336a | Ditto |  | 0 | 0 | 21 |
+| 324 | Part of Rough and Road | Arable | 2 | 2 | 32 |
+| 326 | Ditto | Ditto | 3 | 1 | 7 |
+| 327 | Cresswell Close | Ditto | 5 | 0 | 25 |
+| 328 | Old Site | Grass | 0 | 0 | 20 |
+| 329 | Ditto | Ditto | 0 | 0 | 26 |
+| 330 | Road |  | 0 | 0 | 36 |
+|  |  | *Total* | *21* | *2* | *39* |
+|  |  | *Total* | *145* | *0* | *38* |
+|  | *HENRY MORLEY, Tenant.* |  |  |  |  |
+| 391 | Baguley's Moor Hill | Grass | 3 | 1 | 24 |
+|  | *CHARLES WILLIAM BOWN, Tenant.* |  |  |  |  |
+| 392 | Willow Bed |  | 0 | 2 | 9 |
+| 378 | Cottager's Hill Close | Grass | 5 | 2 | 0 |
+| 377 | Sand Pit |  | 0 | 1 | 4 |
+| 380 | Road by Wood |  | 0 | 0 | 38 |
+| 388 | Cottager's Hill | Grass | 4 | 1 | 27 |
+|  |  | *Total* | *10* | *3* | *38* |
+|  | *THE STANTON IRONWORKS CO., LTD., Tenants.* |  |  |  |  |
+| Part 397 | Old Coal Pit and Waste |  | 8 | 2 | 30 |
+|  | *JOSEPH HARDY and other Tenants.* |  |  |  |  |
+| 325 | Four Cottages and Gardens |  | 0 | 1 | 4 |
+|  | *IN HAND.* |  |  |  |  |
+| 470 | Thacker Wood |  | 4 | 1 | 30 |
+| 379 | Plantation (Baguley's Hill) |  | 6 | 2 | 25 |
+| Part 331a | Plantation—Stanton Parish |  | 2 | 1 | 28 |
+| Part 331a | Ditto —Dale Parish |  | 1 | 2 | 34 |
+|  |  | *Total* | *15* | *0* | *37* |
+|  |  | **Acres** | **183** | **3** | **11** |
+
+Tithe Rent Charge £31 10s. 1d.
+
+This Lot will be sold subject to rights of way for all proper and accustomed purposes as shewn on the Plan as at present enjoyed to and from Lots 48, 70, 109 and 110a, and with the benefit of a similar right of way over Lot 48 to and from the road from Kirk Hallam to Ilkeston.
+
+Parts of this Lot are occupied by The Stanton Ironworks Co., Ltd. under the provisions of the Mineral Lease at the total rent per acre (which is paid to the Tenants) therein mentioned.
+
+### Lots 70 and 71
+
+*[Not yet transcribed.]*
+
+### Lot 72
+
+*(Coloured Dark Green on Plan No. 6.)*
+
+**STANTON HALL** A Commodious and Well-built Mansion, CONTAINING Hall, Study, Dining Room, Double Drawing Room, Billiard Room, Conservatory, 8 Best Bedrooms, 7 Bedrooms on the second floor, 3 Men Servants' Bedrooms over the stables, Butler's Pantry and Bedroom, 2 Motor Houses and Coach House, 1 Motor House and Garage, 6 Loose Boxes and 3 Stalls. **Charming Pleasure Grounds and Lake,** TOGETHER WITH **Two Excellent Kitchen Gardens and Three Good Glass Houses,** Containing in all 6 acres and 3 roods, or thereabouts, as now in the occupation of Charles Robert Crompton, Esquire, and let on lease for a term of 60 years expiring on the 25th March, 1942, at a rent of £60 0s. 0d. per annum, the Lessees paying Tithe Rent Charge.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 579 | Stanton Hall, Stables, Grounds, &c. |  | 2 | 2 | 5 |
+| 580 | Kitchen Garden |  | 0 | 1 | 31 |
+| 581 | Pingle | Grass | 2 | 1 | 5 |
+| 582 | Kitchen Garden |  | 0 | 1 | 27 |
+| Part 587 | Pt. Hall Field | Ditto | 1 | 0 | 12 |
+|  |  | **Acres** | **6** | **3** | **0** |
+
+The Manor or reputed Manor of Stanton-by-Dale, with all the rights, members and appurtenances thereof (except the advowson of the Living of Stanton-cum-Dale) in the County of Derby will be included in this Lot.
+
+### Lot 73
+
+*(Coloured Light Blue on Plan No. 6.)*
+
+**A Dwelling-house and Garden with Stackyard, Sheds, & Good Grass Land** Containing 25 acres, 3 roods and 18 perches, or thereabouts, adjoining Lot 72, and let on lease for a term of 21 years, expiring on the 25th March, 1924, at an annual rent of £73 9s. 0d., and as now in the occupation of Charles Robert Crompton, Esq.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *STANTON-BY-DALE.* |  |  |  |  |
+| 586 | Cottage and Garden |  | 0 | 0 | 21 |
+| Part 587 | Hall Field | Grass | 11 | 1 | 25 |
+| 588 | Far Near Flats | Ditto | 7 | 0 | 35 |
+| 589 | Near Flats | Ditto | 6 | 3 | 22 |
+| 590 | Stackyard and Sheds |  | 0 | 0 | 35 |
+|  |  | **Acres** | **25** | **3** | **18** |
+
+Tithe Rent Charge £8 9s. 1d.
+
+### Lot 74
+
+*(Coloured Orange on Plan No. 6.)*
+
+TWO NICE OLD FASHIONED **COTTAGES & GARDENS,** situate on the Sandiacre Road and opposite Stanton School, Containing in all 1 rood and 3 perches, or thereabouts, and now in the occupations of Mr. William Hewitt Waller and Mr. John Coe on monthly tenancies at apportioned annual rents of £6 2s. 6d. and £7 respectively.
+
+| No. on Plan No. 6 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| Part 585 | Cottage and Garden | W. H. Waller | 0 | 0 | 23 |
+| Part 585 | Ditto | John Coe | 0 | 0 | 20 |
+|  |  | **Acres** | **0** | **1** | **3** |
+
+Tithe Rent Charge 1s. 8d.
+
+### Lot 75
+
+*(Coloured Purple on Plan No. 6.)*
+
+**Three Rich Grass Fields and Two Excellent Fruit-bearing Orchards** AT BARBADOES, Containing an area of 8 acres, 3 roods and 37 perches, or thereabouts, and as now in the occupation of the Stanton Ironworks Co., Ltd. and Mr. Amos Smith on yearly tenancies, and of Messrs. John Coe and William Hewitt Waller on monthly tenancies at apportioned annual rents amounting to £20 5s.
+
+| No. on Plan No. 6 | Description | Tenant | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|---|
+|  | *IN SANDIACRE.* |  |  |  |  |  |
+| 635 | Orchard Head | Stanton Iron Works Co. | Grass | 4 | 2 | 7 |
+| 633 | Calf Close | A. Smith | Ditto | 1 | 3 | 11 |
+| 634 | Ditto | Ditto | Ditto | 1 | 3 | 10 |
+|  | *IN STANTON-BY-DALE* |  |  |  |  |  |
+| 636 | Orchard | W. H. Waller |  | 0 | 1 | 26 |
+| 637 | Ditto | Jno. Coe |  | 0 | 1 | 23 |
+|  |  |  | **Acres** | **8** | **3** | **37** |
+
+Tithe Rent Charge £1 17s. 1d.
+
+### Lot 76
+
+*(Edged Red on Plan No. 6.)*
+
+**A Compact and Most Desirable Farm** WITH **Excellent Dwelling-house and Grounds, Farm Buildings, Garden and Orchards** IN A HIGH STATE OF CULTIVATION. Containing an area of 88 acres, 2 roods and 25 perches or thereabouts, and as now in the occupation of Mr. Robert Frederick Brown on yearly tenancy at an apportioned annual rent of £116 18s. 0d.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *IN STANTON-BY-DALE PARISH.* |  |  |  |  |
+| 596 | House Garden & Orchard |  | 0 | 2 | 17 |
+| 597 | Farm Buildings, Stackyard and Foldyard |  | 0 | 3 | 35 |
+| 595 | Orchard | Grass | 0 | 3 | 25 |
+| 594 | Ditto | Ditto | 1 | 3 | 2 |
+| Part 598 | Ditto | Ditto | 0 | 0 | 38 |
+| 593 | Bowling Close | Ditto | 7 | 0 | 22 |
+| 605 | Lower Twiner Close | Ditto | 5 | 3 | 2 |
+| 606 | Upper ditto | Arable | 4 | 1 | 23 |
+| 623 | Oak Tree Close | Pt. Grass, Pt. Arable | 8 | 2 | 30 |
+| 592 | Top Bowling Close | Grass | 13 | 3 | 7 |
+| 626 | Lewing Close | Arable | 9 | 1 | 21 |
+| 591 | Orchard Head | Grass | 4 | 1 | 39 |
+| 630 | Dry Close | Arable | 5 | 1 | 14 |
+| 631 | Top Flats | Arable | 5 | 1 | 23 |
+| 632 | Far Flats | Ditto | 5 | 3 | 30 |
+| 601 | Orchard | Grass | 0 | 3 | 1 |
+|  |  | *Total* | *75* | *2* | *9* |
+|  | *IN SANDIACRE PARISH.* |  |  |  |  |
+| 628 | Mow Close | Arable | 8 | 3 | 11 |
+| 629 | Pingle | Ditto | 4 | 1 | 5 |
+|  |  | *Total* | *13* | *0* | *16* |
+|  |  | **Acres** | **88** | **2** | **25** |
+
+No. 628 will be sold subject to a right of way for all proper and accustomed purposes as shewn on the Plan, and as at present enjoyed, to and from the Risley School Estate.
+
+Tithe Rent Charge £19 18s. 2d.
+
+### Lots 77 to 137
 
 *[Not yet transcribed.]*
