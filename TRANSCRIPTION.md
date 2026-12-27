@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 265 of 669 (5 awaiting review)
+Transcribed: 297 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -316,45 +316,45 @@ Transcribed: 265 of 669 (5 awaiting review)
 
 ## 1890s
 
-- [ ] 1890-01-04 nottinghamshireguardian
-- [ ] 1890-08-08 nottinghamshireweeklyexpress
-- [ ] 1891-09-19 longeatonadvertiser
-- [ ] 1892-02-19 derbyshireadvertiserandjour
-- [ ] 1892-05-30 corkdailyherald
-- [ ] 1892-09-30 corkdailyherald
-- [ ] 1892-10-07 irishnewsandbelfastmorning
-- [ ] 1893-10-21 longeatonadvertiser (2 clippings)
-- [ ] 1894-12-07 derbyandchesterfieldreporte
-- [ ] 1896-05-30 longeatonadvertiser
-- [ ] 1897-03-20 derbyshireadvertiserandjour
+- [x] 1890-01-04 nottinghamshireguardian → `1890-01-04-death-john-salt`
+- [x] 1890-08-08 nottinghamshireweeklyexpress → `1890-08-08-william-riley-monitor-chaucer-street`
+- [x] 1891-09-19 longeatonadvertiser → `1891-09-19-mysterious-drowning-robert-stanley`
+- [x] 1892-02-19 derbyshireadvertiserandjour → `1892-02-19-political-meeting-stanhope-arms`
+- [x] 1892-05-30 corkdailyherald → `1892-05-30-shrine-our-lady-of-dale-appeal`
+- [x] 1892-09-30 corkdailyherald → `1892-09-30-shrine-our-lady-of-dale-novena`
+- [x] 1892-10-07 irishnewsandbelfastmorning → `1892-10-07-shrine-our-lady-of-dale-building-fund`
+- [x] 1893-10-21 longeatonadvertiser (2 clippings) → `1893-10-21-death-mary-chadwick`
+- [x] 1894-12-07 derbyandchesterfieldreporte → `1894-12-07-first-parish-council-elected`
+- [x] 1896-05-30 longeatonadvertiser → `1896-05-30-catholic-pilgrimage-ilkeston-dale-abbey`
+- [x] 1897-03-20 derbyshireadvertiserandjour → `1897-03-20-road-material-tenders`
 
 ## 1900s
 
-- [ ] 1900-04-18 derbymercury
-- [ ] 1902-02-21 nottinghamshireweeklyexpress
-- [ ] 1902-03-15 nottinghamshireguardian
-- [ ] 1903-02-07 witneygazetteandwes
-- [ ] 1903-10-08 derbydailytelegraph
-- [ ] 1904-09-16 sheffielddailytelegraph
-- [ ] 1904-12-16 nottinghameveningpost
-- [ ] 1906-04-05 nottinghameveningpost
-- [ ] 1906-04-19 nottinghameveningpost
-- [ ] 1907-03-07 derbydailytelegraph
-- [ ] 1907-06-15 derbyshiretimes
+- [x] 1900-04-18 derbymercury → `1900-04-18-auction-land-stanton-road-sandiacre`
+- [x] 1902-02-21 nottinghamshireweeklyexpress → `1902-02-21-cart-without-light-henry-richards`
+- [x] 1902-03-15 nottinghamshireguardian → `1902-03-15-disgraceful-roads-sandiacre-stanton`
+- [x] 1903-02-07 witneygazetteandwes → `1903-02-07-earl-of-harrington-hunting-accident`
+- [x] 1903-10-08 derbydailytelegraph → `1903-10-08-playing-banker-hall-ankers-feaks`
+- [x] 1904-09-16 sheffielddailytelegraph → `1904-09-16-dick-richard-scattergood-permitting-drunkenness`
+- [x] 1904-12-16 nottinghameveningpost → `1904-12-16-alleged-theft-of-fowls-belfield`
+- [x] 1906-04-05 nottinghameveningpost → `1906-04-05-playing-banker-grundy-tennant-griffiths`
+- [x] 1906-04-19 nottinghameveningpost → `1906-04-19-bookmaker-edward-lancaster`
+- [x] 1907-03-07 derbydailytelegraph → `1907-03-07-john-williams-district-councillor`
+- [x] 1907-06-15 derbyshiretimes → `1907-06-15-association-prevention-of-crime-smalley`
 
 ## 1910s
 
-- [ ] 1910-04-16 derbyshiretimes
-- [ ] 1911-08-04 derbyandchesterfieldreporte
-- [ ] 1912-10-18 alfretonjournal
-- [ ] 1914-08-28 derbyshireadvertiserandjour
-- [ ] 1915-03-05 derbyshireadvertiserandjour
-- [ ] 1916-04-17 dailymirror
-- [ ] 1916-05-26 derbydailytelegraph
-- [ ] 1917-11-02 alfretonjournal
-- [ ] 1919-03-28 derbyandchesterfieldreporte
-- [ ] 1919-05-30 derbyshireadvertiserandjour
-- [ ] 1919-09-06 derbyshireadvertiserandjour
+- [x] 1910-04-16 derbyshiretimes → `1910-04-16-begging-hannah-beresford`
+- [x] 1911-08-04 derbyandchesterfieldreporte → `1911-08-04-refused-to-quit-stanhope-arms-bools`
+- [x] 1912-10-18 alfretonjournal → `1912-10-18-watch-stealing-george-finch`
+- [x] 1914-08-28 derbyshireadvertiserandjour → `1914-08-28-medical-officer-wanted-shardlow`
+- [x] 1915-03-05 derbyshireadvertiserandjour → `1915-03-05-sale-j-h-brown-stock`
+- [ ] 1916-04-17 dailymirror (**needs review**: Sergeant Presslee of Weyhill wins the D.C.M., nothing about Stanton (looks like the same family research as the 1884 Presslee clipping))
+- [x] 1916-05-26 derbydailytelegraph → `1916-05-26-landlords-at-variance-thornley-oldershaw`
+- [x] 1917-11-02 alfretonjournal → `1917-11-02-no-treating-order-pc-parfitt`
+- [x] 1919-03-28 derbyandchesterfieldreporte → `1919-03-28-scattergood-nominated-district-council`
+- [x] 1919-05-30 derbyshireadvertiserandjour → `1919-05-30-housing-scheme-launched-shardlow`
+- [x] 1919-09-06 derbyshireadvertiserandjour → `1919-09-06-stanhope-arms-for-sale`
 
 ## 1920s
 
