@@ -90,6 +90,26 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Mr. J. J. Johnston, retired from Stanton in 1974, and the husband of Mrs. J. D. Johnston of Dale Road, retiring the same summer
 - [ ] Harold Winfield (from Pepper Lane, office boy in 1924) and the earlier Winfields on the site
 
+## To look up on Ancestry
+
+Census page images. Save any found into the matching folder in `~/Desktop/Village/Census`.
+
+- [ ] 1841, two blurred pages (39 people): search William Blunston, or Cornelius Thraves (about 8), Stanton by Dale. Reference HO 107/190/10. Ancestry may have the same blurred film
+- [ ] 1861, pages 13 and 14 (schedules 70 to 79, 46 people): William Stafford, 47, is just before the gap, and Ann Wright, 77, born at Matlock, is just after. Reference RG 9/2491
+- [ ] 1871, images `0120` to `0122` are missing from the folder: check whether they are Stanton pages. Reference RG 10/3555
+- [ ] 1901, the whole village: no images yet
+
+Births, marriages and deaths. Civil registration began in July 1837, so use parish registers before that. The registration district should be Shardlow.
+
+- [ ] Samuel Smedley: baptism, 1831 to 1834, father Robert. His page says born 29 November 1833, but the censuses suggest about 1832
+- [ ] Richard Scattergood: marriage to a Miss Smedley, 1831 (was she Martha?), Martha's death after June 1841, and his marriage to Eliza before 1851
+- [ ] Thomas Mee the younger, shoemaker: born about 1814, death after 1887. Is he the "aged church member" in the 1887 record?
+- [ ] John Carter: death, March 1862. Is he the framework knitter who was 62 in 1851, so about 73?
+- [ ] "Emeleth" Doar (1861, schedule 39): birth, about 1853 to 1854. What is the real first name?
+- [ ] Joseph "Tuxton" (1851, schedule 103): marriage to Rosanna before about 1841, Ilkeston area. What is the correct surname?
+- [ ] William "Glaxwin", perhaps Gladwin (1851, schedule 100): birth of son Godfrey, about 1848 to 1849, at Stanton
+- [ ] Other doubtful names in `TRANSCRIPTION-CENSUS.md`: compare with Ancestry's index of the same census page, as a second opinion
+
 ## Unfinished pages
 
 - [ ] `1839-notes-on-churches`: transcription marked as not complete
