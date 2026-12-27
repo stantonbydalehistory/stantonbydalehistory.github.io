@@ -94,8 +94,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 
 Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
-- [x] Cover, title page, General Remarks, Lots 1-69 and 72-76
-- [ ] Photograph and transcribe Lots 70 and 71
+- [x] Cover, title page, General Remarks, Lots 1-76 (including 69a)
 - [ ] Photograph and transcribe Lots 77-137 and the conditions of sale
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms

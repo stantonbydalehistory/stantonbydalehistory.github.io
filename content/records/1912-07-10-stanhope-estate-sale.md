@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: Lots 70, 71 and everything after Lot 76.
+draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 76.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -1435,9 +1435,80 @@ This Lot will be sold subject to rights of way for all proper and accustomed pur
 
 Parts of this Lot are occupied by The Stanton Ironworks Co., Ltd. under the provisions of the Mineral Lease at the total rent per acre (which is paid to the Tenants) therein mentioned.
 
-### Lots 70 and 71
+### Lot 69a
 
-*[Not yet transcribed.]*
+*(Coloured Red on Plan No. 5.)*
+
+**THE ALLOTMENT GARDENS** situate on the Dale Road, opposite Lot 85, occupied by various Cottage tenants, Containing an area of 2 acres, 2 roods, 10 perches, or thereabouts, and let with Cottages partly on monthly tenancies and partly on yearly tenancies at the total annual rent of £4 14s. 0d.
+
+Tithe Free.
+
+| No. on Plan No. 5 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 334 | Allotment Gardens (in Dale Parish) | 2 | 1 | 4 |
+| 335 | Garden (in Dale Parish—Martha Wheatley, Tenant) | 0 | 0 | 24 |
+| 358 | Ditto (in Stanton Parish) | 0 | 0 | 22 |
+|  | **Acres** | **2** | **2** | **10** |
+
+### Lot 70
+
+*(Coloured Light Blue on Plan No. 5.)*
+
+**A Most Desirable Small Holding** situate on the Northern boundary of the Estate, Containing 48 acres, 3 roods, 17 perches, as now in the occupation of Mr. George Henry Pheasant on yearly tenancy at an annual rent of £45.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *STANTON-BY-DALE.* |  |  |  |  |
+| 407 | Farmhouse, Garden, Stackyard and Buildings |  | 0 | 2 | 6 |
+| 406 | Park Horns | Grass | 3 | 0 | 1 |
+| 408 | Ditto | Ditto | 2 | 0 | 8 |
+| 409 | Railway |  | 0 | 0 | 19 |
+| 410 | Park Horns | Ditto | 1 | 0 | 23 |
+| 411 | Garden Close, part of | Ditto | 2 | 3 | 39 |
+| 412 | Railway |  | 0 | 0 | 31 |
+| 413 | Garden Close, part of | Ditto | 2 | 3 | 28 |
+| 414 | House Piece | Ditto | 4 | 1 | 26 |
+| 416 | Nether Ironstone Bank | Ditto | 3 | 3 | 13 |
+| 416a | Railway in do. |  | 0 | 1 | 1 |
+| 417 | First Cively | Ditto | 2 | 3 | 7 |
+| 418 | Railway in do. |  | 0 | 0 | 24 |
+| 419 | Far Cively | Ditto | 3 | 2 | 30 |
+| 420 | Near Cively | Ditto | 5 | 1 | 38 |
+|  | *DALE ABBEY.* |  |  |  |  |
+| 310b | Spoil Bank, &c. |  | 2 | 0 | 17 |
+| 311 | Far Row Field | Grass | 4 | 1 | 18 |
+| 312 | Ditto | Ditto | 3 | 1 | 1 |
+| 313 | Near Row Field | Ditto | 4 | 1 | 22 |
+| 313a | Railway in Near Row Field |  | 0 | 0 | 30 |
+| 314 | Pt. of Near Row Field |  | 0 | 3 | 35 |
+|  |  | *Total* | *15* | *1* | *3* |
+|  |  | **Acres** | **48** | **3** | **17** |
+
+Tithe Rent Charge £6 4s. 1d.
+
+This Lot will be sold (a) with the benefit of rights of way for all proper and accustomed purposes as shewn on the Plan and as at present enjoyed (1) through Lot 69 to and from the Road from Dale to Stanton-by-Dale, and (2) through Lot 48, to and from the Road from Kirk Hallam to Ilkeston, and (b) subject to a similar right of way to and from Lot 48 from and to the sidings of the Stanton Ironworks Co., Ltd.
+
+Parts of this Lot are occupied by The Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the total rent per acre (which is paid to the Tenant) therein mentioned.
+
+### Lot 71
+
+*(Coloured Orange on Plan No. 5.)*
+
+**A Small Holding of Excellent Grass Land** situated at the Furnace Pond and well watered, Containing 15 acres, 2 roods and 12 perches, or thereabouts, and in the occupations of Mr. Robert Wimbush and the Exors. of Mr. James Wood on yearly tenancies at the apportioned annual rents of £19 and £6 respectively.
+
+| No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *DALE ABBEY.* |  |  |  |  |
+| 338 | House & Garden pt. of Cundy Field | Grass | 1 | 3 | 35 |
+| 339 | Pt. of Cundy Field | Ditto | 3 | 0 | 0 |
+| 340 | Ditto | Ditto | 1 | 1 | 6 |
+|  | *STANTON-BY-DALE.* |  |  |  |  |
+| 353 | Far Sleck Hills | Grass | 3 | 3 | 23 |
+| 352 | Near do. (Exors. of James Wood, Tenants) | Ditto | 5 | 1 | 28 |
+|  |  | *Total* | *9* | *1* | *11* |
+|  |  | **Acres** | **15** | **2** | **12** |
+
+Tithe Rent Charge Nil.
 
 ### Lot 72
 
