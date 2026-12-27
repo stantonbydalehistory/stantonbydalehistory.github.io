@@ -14,7 +14,7 @@ These are handwritten, so they need more checking than the newspapers:
 | 1851 | 34 | Draft, all 667 people |
 | 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
 | 1871 | 22 | Draft, 512 people: pages 17 to 19 (schedules 99 to 117) have no images |
-| 1881 | 29 | Not started |
+| 1881 | 29 | Draft, all 623 people |
 | 1891 | 30 | Draft, all 649 people |
 | 1911 | 294 | Draft, all 661 people |
 | 1921 | 319 | Not started |
@@ -413,35 +413,287 @@ Readings to check:
 
 ## 1881
 
-- [ ] `gbc_1881_4316102_00877.jpg`
-- [ ] `gbc_1881_4316102_00878.jpg`
-- [ ] `gbc_1881_4316102_00879.jpg`
-- [ ] `gbc_1881_4316102_00880.jpg`
-- [ ] `gbc_1881_4316102_00881.jpg`
-- [ ] `gbc_1881_4316102_00882 (1).jpg` (possible duplicate)
-- [ ] `gbc_1881_4316102_00882.jpg`
-- [ ] `gbc_1881_4316102_00883.jpg`
-- [ ] `gbc_1881_4316102_00884.jpg`
-- [ ] `gbc_1881_4316102_00885.jpg`
-- [ ] `gbc_1881_4316102_00886.jpg`
-- [ ] `gbc_1881_4316102_00887.jpg`
-- [ ] `gbc_1881_4316102_00888.jpg`
-- [ ] `gbc_1881_4316102_00889.jpg`
-- [ ] `gbc_1881_4316102_00890.jpg`
-- [ ] `gbc_1881_4316102_00891.jpg`
-- [ ] `gbc_1881_4316102_00892 (1).jpg` (possible duplicate)
-- [ ] `gbc_1881_4316102_00892.jpg`
-- [ ] `gbc_1881_4316102_00893.jpg`
-- [ ] `gbc_1881_4316102_00894.jpg`
-- [ ] `gbc_1881_4316102_00895.jpg`
-- [ ] `gbc_1881_4316102_00896.jpg`
-- [ ] `gbc_1881_4316102_00897.jpg`
-- [ ] `gbc_1881_4316102_00898.jpg`
-- [ ] `gbc_1881_4316102_00899.jpg`
-- [ ] `gbc_1881_4316102_00900.jpg`
-- [ ] `gbc_1881_4316102_00901.jpg`
-- [ ] `gbc_1881_4316102_00902.jpg`
-- [ ] `gbc_1881_4316102_00903.jpg`
+- [x] `gbc_1881_4316102_00877.jpg`
+- [x] `gbc_1881_4316102_00878.jpg`
+- [x] `gbc_1881_4316102_00879.jpg`
+- [x] `gbc_1881_4316102_00880.jpg`
+- [x] `gbc_1881_4316102_00881.jpg`
+- [x] `gbc_1881_4316102_00882 (1).jpg` (possible duplicate)
+- [x] `gbc_1881_4316102_00882.jpg`
+- [x] `gbc_1881_4316102_00883.jpg`
+- [x] `gbc_1881_4316102_00884.jpg`
+- [x] `gbc_1881_4316102_00885.jpg`
+- [x] `gbc_1881_4316102_00886.jpg`
+- [x] `gbc_1881_4316102_00887.jpg`
+- [x] `gbc_1881_4316102_00888.jpg`
+- [x] `gbc_1881_4316102_00889.jpg`
+- [x] `gbc_1881_4316102_00890.jpg`
+- [x] `gbc_1881_4316102_00891.jpg`
+- [x] `gbc_1881_4316102_00892 (1).jpg` (possible duplicate)
+- [x] `gbc_1881_4316102_00892.jpg`
+- [x] `gbc_1881_4316102_00893.jpg`
+- [x] `gbc_1881_4316102_00894.jpg`
+- [x] `gbc_1881_4316102_00895.jpg`
+- [x] `gbc_1881_4316102_00896.jpg`
+- [x] `gbc_1881_4316102_00897.jpg`
+- [x] `gbc_1881_4316102_00898.jpg`
+- [x] `gbc_1881_4316102_00899.jpg`
+- [x] `gbc_1881_4316102_00900.jpg`
+- [x] `gbc_1881_4316102_00901.jpg`
+- [x] `gbc_1881_4316102_00902.jpg`
+- [x] `gbc_1881_4316102_00903.jpg`
+
+### 1881 readings to check
+
+- [ ] Page 1, schedule 3, George N. Barkes: surname could be Barker or Barkes
+- [ ] Page 1, schedule 3, Ruth Barkes: surname could be Barker or Barkes
+- [ ] Page 1, schedule 3, Harold Barkes: surname could be Barker or Barkes
+- [ ] Page 1, schedule 3, Newton Barkes: surname could be Barker or Barkes
+- [ ] Page 1, schedule 7, Annie Barge: surname is unclear
+- [ ] Page 2, schedule 8, Louisa Stevenson: age could be 5 or 8
+- [ ] Page 2, schedule 8, Ruth Handford Stevenson: age could be 6 or 1
+- [ ] Page 2, schedule 8, Handford C. Stevenson: initial is unclear
+- [ ] Page 2, schedule 10, John Pearson: birthplace is written Pie Bridge
+- [ ] Page 3, schedule 11, George Riley: age is crossed through
+- [ ] Page 3, schedule 11, George Riley: age could be 21 or 31
+- [ ] Page 3, schedule 13, Charles Riley: second figure of the age is hidden by a crossing-out
+- [ ] Page 3, schedule 15, Martha Thornley: House Keeper is written and crossed out; birthplace is written Nutall
+- [ ] Page 3, schedule 15, John H. Thornley: first name corrected from William
+- [ ] Page 3, schedule 15, William Thornley: birthplace is written Nutall
+- [ ] Page 3, schedule 15, John Thornley: birthplace is written Nutall
+- [ ] Page 3, schedule 15, Louisa Thornley: birthplace is written Nutall
+- [ ] Page 3, schedule 16, Mary Winfield: squeezed in at the foot of the page; age could be 70 or 74
+- [ ] Page 4, schedule 17, William Thornley: age is crossed through
+- [ ] Page 4, schedule 17, John S. Hancock: middle initial is unclear
+- [ ] Page 4, schedule 18, William Doar: house number is written 15 again
+- [ ] Page 4, schedule 18, Richard Doar: age could be 24 or 34
+- [ ] Page 4, schedule 18, Thomas Doar: age is crossed through: 30 or 20
+- [ ] Page 4, schedule 18, Ruth S. Doar: middle initial is unclear
+- [ ] Page 4, schedule 18, Edith A. Doar: age could be 15 or 18
+- [ ] Page 4, schedule 18, Edward Whitely: surname is unclear
+- [ ] Page 4, schedule 18, Henry Steve: surname is unclear
+- [ ] Page 4, schedule 19, John Parr: surname is unclear
+- [ ] Page 4, schedule 19, Mary Lang: surname could be Lang or Long
+- [ ] Page 4, schedule 20, Eliza W. Barber: middle initial is unclear
+- [ ] Page 4, schedule 20, George F. Barber: middle initial is unclear
+- [ ] Page 5, schedule 21, Cecil Brook Palmer: middle name could be Brook or Brooke
+- [ ] Page 5, schedule 21, Mary Agnes Palmer: birthplace is corrected on the page
+- [ ] Page 5, schedule 21, Gwendolen M. S. Palmer: initials are unclear
+- [ ] Page 5, schedule 21, Marguerite O. Palmer: middle initial is unclear
+- [ ] Page 5, schedule 21, Jemima E. Palmer: surname is a ditto mark under Palmer
+- [ ] Page 5, schedule 21, Elizabeth Pettener: surname is unclear
+- [ ] Page 5, schedule 22, John Seals: house number could be 3 or 4
+- [ ] Page 5, schedule 23, William Winfield: age is crossed through
+- [ ] Page 5, schedule 24, William Seals: age is crossed through
+- [ ] Page 6, schedule 25, Samuel Riley: age is crossed through: 25 or 35
+- [ ] Page 6, schedule 25, George Hall: surname could be Hall or Haw; birthplace is written Stuteley
+- [ ] Page 6, schedule 26, Elizabeth Andrews: surname runs into the next column: Andrew or Andrews
+- [ ] Page 6, schedule 27a, John Chilow: surname is unclear
+- [ ] Page 6, schedule 27a, Alice Chilow: surname is unclear
+- [ ] Page 6, schedule 27b, Anne Hutchinson: first figure of the age is hidden: 56 or 66
+- [ ] Page 6, schedule 29, Elizabeth Matchett: age is too faint to read
+- [ ] Page 7, schedule 33, John K. Hazledine: middle initial is unclear; age is crossed through
+- [ ] Page 7, schedule 34, Harriet M. Slater: middle initial is unclear
+- [ ] Page 7, schedule 34, Hannah M. Slater: middle initial is unclear
+- [ ] Page 7, schedule 34, Joe H. Slater: middle initial could be H or N
+- [ ] Page 7, schedule 35, Ellen Seals: age could be 22 or 23
+- [ ] Page 7, schedule 36, Thomas Fielder: surname is unclear
+- [ ] Page 7, schedule 37, George Hardy: age could be 25 or 35
+- [ ] Page 7, schedule 38, Clara Barber: age is faint: 20 or 30
+- [ ] Page 8, schedule 39, James Norton: surname could be Norton or Horton
+- [ ] Page 8, schedule 39, Eliza Norton: surname could be Norton or Horton
+- [ ] Page 8, schedule 39, George J. Norton: surname could be Norton or Horton; county is partly hidden
+- [ ] Page 8, schedule 39, William Norton: surname could be Norton or Horton; birthplace is unclear
+- [ ] Page 8, schedule 39, Herbert Norton: surname could be Norton or Horton
+- [ ] Page 8, schedule 40, John Warner: surname could be Warner or Wamer
+- [ ] Page 8, schedule 40, Elizabeth Warner: surname could be Warner or Wamer
+- [ ] Page 8, schedule 43, Edward Goodman: written as a widower aged 19
+- [ ] Page 8, schedule 45, Hannah Turpin: age could be 75 or 78
+- [ ] Page 8, schedule 46, Elizabeth Carter: age could be 25 or 28
+- [ ] Page 8, schedule 46, Anne S. Carter: middle initial is unclear
+- [ ] Page 9, schedule 49, Henry Morley: age could be 49 or 59
+- [ ] Page 9, schedule 49, Penelope Morley: birthplace is unclear
+- [ ] Page 9, schedule 49, Lottie B. Godwin: surname is unclear
+- [ ] Page 9, schedule 50, Elizabeth Barber: birthplace is faint
+- [ ] Page 10, schedule 51, John Burwell: surname is unclear
+- [ ] Page 10, schedule 52, Joseph Cook: age is corrected on the page: 25 or 35
+- [ ] Page 10, schedule 53, William Hollingworth: house number could be 27 or 29; a faint note after Farmer cannot be read
+- [ ] Page 10, schedule 53, Sarah Berridge: surname is unclear
+- [ ] Page 10, schedule 53, James Harkin: surname is unclear
+- [ ] Page 10, schedule 53, Charles Hildcock: surname is unclear
+- [ ] Page 10, schedule 53, Henry Bowler: surname is unclear
+- [ ] Page 10, schedule 54, John Salt: age is faint: 55 or 58; a faint note after Farmer cannot be read
+- [ ] Page 10, schedule 54, Anne Salt: age is faint: 55 or 58; county is corrected on the page and may be Staffordshire
+- [ ] Page 10, schedule 54, Emma Marshall: first name is written over
+- [ ] Page 10, schedule 54, Arthur Horne: surname could be Horne or Thorne; age and birthplace are unclear
+- [ ] Page 10, schedule 55, Samuel Stafford: age could be 40 or 60
+- [ ] Page 10, schedule 55, James Quarterman: age could be 20 or 30
+- [ ] Page 11, schedule 56, John Hickson: birthplace is unclear
+- [ ] Page 11, schedule 56, Charles Hickson: age is written over
+- [ ] Page 11, schedule 56, James A. Hickson: squeezed in above the next household; age could be 12 or 14
+- [ ] Page 11, schedule 57, John Pheasant: house name could be Caverley or Coverley; age and acres are faint
+- [ ] Page 11, schedule 57, Mary J. Pheasant: middle initial is unclear
+- [ ] Page 11, schedule 58, Salome Carter: age could be 35 or 38
+- [ ] Page 11, schedule 59, John Dalley: surname could be Dalley or Salley
+- [ ] Page 11, schedule 60, Samuel Mee: surname is unclear
+- [ ] Page 11, schedule 61, Thomas Morrell: age is crossed through: 25 or 35
+- [ ] Page 11, schedule 61, Anne Raven: surname is unclear
+- [ ] Page 11, schedule 61, John Raven: surname is unclear
+- [ ] Page 12, schedule 62, James Butt: surname is unclear
+- [ ] Page 12, schedule 62, Alice Butt: surname is unclear
+- [ ] Page 12, schedule 62, Mary Butt: surname is unclear
+- [ ] Page 12, schedule 62, Philip Butt: surname is unclear
+- [ ] Page 12, schedule 62, James Butt: surname is unclear
+- [ ] Page 12, schedule 62, Eliza Butt: surname is unclear
+- [ ] Page 12, schedule 62, Thomas Butt: surname is unclear
+- [ ] Page 12, schedule 62, Ellen Butt: surname is unclear
+- [ ] Page 12, schedule 62, John Butt: surname is unclear
+- [ ] Page 12, schedule 63, Harold Curwen: surname is unclear
+- [ ] Page 12, schedule 66, John Newton: surname is unclear
+- [ ] Page 12, schedule 67, Mary Saville: age could be 29 or 39
+- [ ] Page 12, schedule 67, William J. Saville: middle initial is unclear
+- [ ] Page 12, schedule 68, Luke Scattergood: age could be 27 or 29
+- [ ] Page 13, schedule 69, William F. Scattergood: middle initial could be F or T
+- [ ] Page 13, schedule 71, James Burch: surname is unclear
+- [ ] Page 13, schedule 71, Fanny Bateman: surname could be Bateman or Pateman
+- [ ] Page 13, schedule 72, Ellen A. Adams: age is unclear: it looks like 10, but falls between brothers and sisters aged 6 and 1
+- [ ] Page 14, schedule 73, Fanny L. Towle: middle initial could be L or S
+- [ ] Page 15, schedule 79, William Fox: age is crossed through: 41 or 44
+- [ ] Page 15, schedule 79, Anna Fox: first name could be Anna or Hanna
+- [ ] Page 15, schedule 79, Jane Wagstaff: birthplace is unclear: it looks like Badmouth
+- [ ] Page 15, schedule 79, Joseph Statham: surname is unclear
+- [ ] Page 15, schedule 81, Eliza Jarvis: second figure of the age is too faint to read
+- [ ] Page 15, schedule 81, Alice A. Jarvis: age could be 2 or 3
+- [ ] Page 15, schedule 82, Sarah Elson: surname and birthplace are unclear
+- [ ] Page 15, schedule 84, Mary Shipley: surname is unclear
+- [ ] Page 16, schedule 88, Elizabeth Holbrook: birthplace is faint
+- [ ] Page 16, schedule 90, John W. Watson: surname could be Watson or Wakon
+- [ ] Page 16, schedule 90, Mary E. Watson: surname could be Watson or Wakon
+- [ ] Page 16, schedule 90, Hannah Bottom: surname could be Bottom or Bottoms
+- [ ] Page 16, schedule 93, Thomas Smith: age is crossed through: 29 or 39
+- [ ] Page 16, schedule 93, Fanny Smith: second figure of the age is unclear
+- [ ] Page 16, schedule 94, Thomas Mee: age is faint and crossed through
+- [ ] Page 16, schedule 94, Ann Mee: county is crossed through and could be Lincolnshire
+- [ ] Page 17, schedule 97, Isabella Leake: surname is unclear
+- [ ] Page 17, schedule 97, George Seagrave: birthplace is written Rempson
+- [ ] Page 17, schedule 98, Alfred Balmforth: surname is unclear; age could be 41 or 47
+- [ ] Page 17, schedule 98, Anne Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Joseph C. Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Alfred E. Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Annie E. Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Lillian Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Thomas C. Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Mary Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, James F. Balmforth: surname is unclear
+- [ ] Page 17, schedule 98, Elizabeth C. Balmforth: surname is unclear
+- [ ] Page 18, schedule 99, Enoch Repton: age is crossed through
+- [ ] Page 18, schedule 99, Charlotte Repton: county is corrected from Staffordshire
+- [ ] Page 18, schedule 99, Eliza E. Repton: age could be 5 or 8
+- [ ] Page 18, schedule 99, Lily D. S. Wood: initials are unclear
+- [ ] Page 18, schedule 99, Hannah Keeling: age is too faint to read; surname is unclear
+- [ ] Page 18, schedule 100, George Oliver: age could be 32 or 39
+- [ ] Page 18, schedule 101, Emma Lowe: birthplace is written without a county and is unclear
+- [ ] Page 18, schedule 102, Joseph Thompson: age is faint
+- [ ] Page 19, schedule 103, Henry Hunt: house number is written 3 again; surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, Hannah Hunt: surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, Harry B. Hunt: surname could be Hunt or Hurt; initial is unclear
+- [ ] Page 19, schedule 103, Emma Hunt: surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, John Hunt: surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, Florance Hunt: surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, Charles Hunt: surname could be Hunt or Hurt
+- [ ] Page 19, schedule 103, Ruben Bull: surname is unclear
+- [ ] Page 19, schedule 104, Joseph T. Smith: middle initial is unclear
+- [ ] Page 19, schedule 104, Eva S. Smith: middle initial is unclear
+- [ ] Page 19, schedule 105, Anne E. Murdock: county is corrected on the page
+- [ ] Page 19, schedule 105, William J. Murdock: middle initial is unclear
+- [ ] Page 19, schedule 106, Anne Smith: written as Derbyshire, though Greasley is in Nottinghamshire
+- [ ] Page 20, schedule 107, Samuel Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Eliza Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, John Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Samuel Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Sarah Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Eliza Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Joseph Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Adben Hopewell: first name is unclear
+- [ ] Page 20, schedule 107, Arthur Hopewell: surname is unclear
+- [ ] Page 20, schedule 107, Elizabeth Hopewell: surname is unclear
+- [ ] Page 20, schedule 108, Edward Severn: second figure of the age is unclear
+- [ ] Page 20, schedule 108, Elizabeth Severn: age could be 35 or 38
+- [ ] Page 20, schedule 109, Eliza Salethorpe: surname is unclear
+- [ ] Page 20, schedule 110, Emma Riley: birthplace is written Litchfield, with a ditto mark for Derby
+- [ ] Page 20, schedule 110, Herbert C. Riley: middle initial is faint
+- [ ] Page 20, schedule 110, George S. Pickersgill: birthplace is written Litchfield
+- [ ] Page 20, schedule 111, Thomas Attenborough: house number could be 1 or 6
+- [ ] Page 21, schedule 112, John Broad: birthplace is unclear; age is crossed through
+- [ ] Page 21, schedule 113, Thomas Broad: birthplace is unclear
+- [ ] Page 21, schedule 113, Sarah B. Broad: birthplace is unclear
+- [ ] Page 21, schedule 114, Catherine Hicklin: surname is unclear
+- [ ] Page 21, schedule 115, William Grundy: age is crossed through
+- [ ] Page 21, schedule 117, Elizabeth Slater: birthplace is unclear
+- [ ] Page 21, schedule 118, Mary Doubty: surname could be Doubty or Doughty
+- [ ] Page 21, schedule 119, John White: surname could be White or Waite
+- [ ] Page 21, schedule 122, Edith Holmes: squeezed in at the foot of the page; surname and age are unclear
+- [ ] Page 21, schedule 122, Elizabeth Holmes: squeezed in at the foot of the page; surname is unclear
+- [ ] Page 22, schedule 123, Mary C. G. Riley: initials are unclear
+- [ ] Page 22, schedule 123, Claud E. Riley: written as a daughter; first name could be Maud
+- [ ] Page 22, schedule 124, Justinian Clark: birthplace is unclear
+- [ ] Page 22, schedule 126, Samuel Short: second figure of the age is hidden; birthplace is unclear
+- [ ] Page 22, schedule 127, William Smith: occupation could be Store Keeper or Horse Keeper
+- [ ] Page 22, schedule 127, Sophia Smith: birthplace is unclear
+- [ ] Page 23, schedule 128a, Rachael Frost: birthplace is written Marpool
+- [ ] Page 23, schedule 128b, John Wood: written as nephew, with Head added above
+- [ ] Page 23, schedule 128b, Charlotte Wood: written as niece, with Wife added above
+- [ ] Page 23, schedule 131, Edwin Robinson: age could be 35 or 36
+- [ ] Page 23, schedule 131, John T. Robinson: middle initial could be T or F
+- [ ] Page 24, schedule 132, William Matchett: birthplace is unclear
+- [ ] Page 24, schedule 132, James Brailsford: birthplace is unclear
+- [ ] Page 24, schedule 132, Ephraim Matchett: birthplace is unclear; first word of the occupation is crossed through
+- [ ] Page 24, schedule 134, James Slater: surname and birthplace are unclear
+- [ ] Page 24, schedule 134, Sarah Slater: surname and birthplace are unclear
+- [ ] Page 24, schedule 134, Thomas Slater: birthplace is written Sanpeet; surname is unclear
+- [ ] Page 24, schedule 134, Eber Slater: surname is unclear
+- [ ] Page 24, schedule 134, John Slater: surname is unclear
+- [ ] Page 24, schedule 134, Joseph Slater: surname is unclear
+- [ ] Page 24, schedule 134, Sarah E. Slater: surname is unclear
+- [ ] Page 24, schedule 134, Caroline A. Slater: surname is unclear
+- [ ] Page 24, schedule 134, Mathew Slater: surname is unclear; age is faint
+- [ ] Page 24, schedule 134, James Vials: written as head, with Father added above; surname is unclear
+- [ ] Page 24, schedule 134, Sarah Vials: written as wife, with Mother added above; surname is unclear
+- [ ] Page 24, schedule 134, William Vials: added below the last line of the page; surname is unclear
+- [ ] Page 25, schedule 135, John Stafford: age is crossed through
+- [ ] Page 25, schedule 136, Edward Cross: squeezed in between two lines; age is unclear and no birthplace is given
+- [ ] Page 25, schedule 137, James Stokes: surname is unclear
+- [ ] Page 25, schedule 137, Ruth Stokes: surname is unclear
+- [ ] Page 25, schedule 137, John W. Stokes: surname is unclear
+- [ ] Page 25, schedule 137, Thomas E. Stokes: surname is unclear
+- [ ] Page 25, schedule 138, Sarah Sallis: age is faint
+- [ ] Page 25, schedule 139, James Bush: surname is unclear
+- [ ] Page 25, schedule 139, Harriet Bush: surname is unclear
+- [ ] Page 25, schedule 139, Mary F. Bush: surname is unclear
+- [ ] Page 25, schedule 140, John Dimmock: surname is unclear
+- [ ] Page 25, schedule 140, Edwin Haden: age is faint
+- [ ] Page 26, schedule 141, Thomas Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Eliza Ankers: surname is unclear
+- [ ] Page 26, schedule 141, George Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Eliza Ankers: surname is unclear
+- [ ] Page 26, schedule 141, John Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Thomas Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Mary A. Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Betsey Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Frederick J. Ankers: surname is unclear
+- [ ] Page 26, schedule 141, Evan Ellis: birthplace is unclear
+- [ ] Page 26, schedule 142, Abraham Stephenson: surname and birthplace are unclear
+- [ ] Page 26, schedule 142, Alfred Stephenson: surname and birthplace are unclear
+- [ ] Page 26, schedule 143, Joseph Derbyshire: house number has been altered
+- [ ] Page 26, schedule 143, Sarah A. Derbyshire: age could be 54 or 64
+- [ ] Page 26, schedule 144, Levi Slater: house number has been altered
+- [ ] Page 27, schedule 145, Samuel Barber: house number has been altered and is unclear
+- [ ] Page 27, schedule 146, James Barton: surname is unclear; no birthplace is given
+- [ ] Page 27, schedule Boat 1, Benjamin Turberfield: surname is unclear
+- [ ] Page 27, schedule Boat 1, Maria Turberfield: age could be 34 or 37; surname is unclear
+- [ ] Page 27, schedule Boat 1, Alice Turberfield: surname is unclear
+- [ ] Page 27, schedule Boat 2, Mathew Canvin: surname is unclear; birthplace is written Deansangar; a word after the boat's number is unclear
+- [ ] Page 27, schedule Boat 3, John Newton: age is crossed through; letters after the boat's number are unclear
 
 ## 1891
 
