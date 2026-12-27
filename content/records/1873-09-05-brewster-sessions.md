@@ -1,40 +1,32 @@
 ---
-title: "Heanor Brewster Sessions - Licensed Victuallers' Licenses"
+title: "A Hare Killed at Stanton, and Public House Licences, 1873"
 date: 1873-09-05
 dateAdded: 2025-12-26
-
-themes: ["licensing", "pub life"]
-
-buildings:
-  - building/stanhope-street/stanhope-arms
-
-institutions:
-  - institution/stanhope-arms
-
+themes: ["court", "poaching", "licensing", "pub life"]
 residents:
-  - resident/mrs-plackett
-
-person_building_links:
-  resident/mrs-plackett:
-    - building/stanhope-street/stanhope-arms
-
-person_institution_links:
-  resident/mrs-plackett:
-    - institution/stanhope-arms
-
+  - resident/john-salt
+  - resident/g-crompton
 sources:
   - type: "newspaper"
     title: "Derby and Chesterfield Reporter"
-    date: 1873-08-30
-    page: null
-
+    date: 1873-09-05
+    page: 7
 ---
-**HEANOR BREWSTER SESSIONS.**
 
-Before R. S. W. SITWELL, F. B. WRIGHT, J. HUISH, W. C. HASLAM, C. SCHWIND, and E. MUNDY, Esqrs.
+**ILKESTON.**
 
-**LICENSED VICTAULLERS' LICENSES.—**The whole of the licenses held by licensed victuallers in the Smalley Petty Sessional Division being again applied for were granted. The division includes the following parishes or townships, viz.:—Codnor and Loscoe, Heanor, Horsley, Horsley Woodhouse, Ilkeston, Mapperley, Morley, Ripley, Pentrich, Sandiacre, Shipley, Smalley, Stanley and Stanton-by-Dale. Edward Gregory, of the Lord Byron Inn, and Josh. Wibberley, of the Jessop's Arms Inn, both of Codnor, had been convicted during the year, the former for adulteration of beer, and the latter for permitting drunkenness in his house. The fine in the latter case being 40s., exclusive of costs. Mr. J. Barber, of the Bridge Inn, Ilkeston, and George Clarke, of Ripley, had also been convicted, the former for selling adulterated beer, and the latter was fined 50s. for selling during prohibited hours. These were cautioned against offending again.
+PETTY SESSIONS, Thursday (before Col. NEWDIGATE and W. H. SCOTT, Esq.)
 
-**BEERHOUSE LICENSES.—**The whole of the beerhouse licenses were renewed.—Wm. Kirkman, of the Coach and Horses, at Loscoe, having been fined 10s. 6d. for allowing drunkenness on his premises, was cautioned.
+[...]
 
-**APPLICATIONS.—**Mrs. Plackett, of the Stanhope Arms, Dale Abbey, applied for a six days' license, which was granted.—Mr. Allsop, of Morley, made a similar application which was granted.—Mrs. Lydia Fletcher, of the Horse and Jockey beerhouse, Ripley, applied for a spirit license to sell for consumption on the premises. Mr. HEXTALL, Derby, appeared for the applicant, but it was refused.—Mr. B. Flinders, of the White Cow beerhouse, Ilkeston, applied for a license to sell spirits to be consumed on the premises. Mr. THURMAN, Ilkeston, appeared for the applicant, but it was refused.—A similar application was made by Mr. E. Waters, of the Gladstone Inn beerhouse, but it was refused.
+GAME OFFENCE.—Francis Jackson, labourer, of Draycott, was charged by John Salt, gamekeeper to G. Crompton, Esq., with unlawfully killing a hare at Stanton-by-Dale, on the 7th ult., on land in the occupation of Mrs. Cresswell.—Defendant, who bore a good character, said the hare was only a leveret about the size of a rabbit, and he had mistaken it for a rabbit.—Mr. Salt admitted that during the cutting of a crop of beans, in which defendant was engaged, permission to kill rabbits had been given.—Fined 1s. and 17s. costs.
+
+**HEANOR.**
+
+BREWSTER SESSIONS, Monday.—Before R. S. SITWELL, F. B. WRIGHT, J. K. FITZHERBERT, P. WRIGHT and F. WRIGHT, Esquires, and Colonel Newdgate [sic].
+
+This was the annual licensing day for the publicans residing in the Smalley Petty Sessional Division, and the attendance in court was large; and an unusual amount of interest was manifested in the proceedings. The licenses held last year by the whole of the Licensed Victuallers and Beer-house keepers were renewed. [...]
+
+The following is the number of licensed victuallers and beerhouse-keepers in the several parishes of the district:—Codnor and Loscoe, 12 L.V., 4 B.; Dale-Abbey, 2 L.V.; Denby, 3 and 2; Heanor, 14 and 11; Horsley, 2 and 1; Horsley-Woodhouse, 3 and 3; Ilkeston, 30 and 18; Mapperley, 2; Morley, 1; Pentrich, 3 and 2; Ripley, 20 and 28; Shipley, 1; Sandiacre, 3 and 2; Smalley, 3 and 1; Stanley, 2 and 1; Stanton-by-Dale, 2 and 1; West Hallam, 3.
+
+*["L.V." is licensed victuallers and "B." is beerhouse-keepers. Reports about other places, and petitions from Ripley and Heanor against new licences, are not transcribed.]*

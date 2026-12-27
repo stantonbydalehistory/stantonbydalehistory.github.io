@@ -2,11 +2,11 @@
 title: "Mrs. Plackett"
 role: ["Licensed Victualler"]
 dates:
-  active: "1873"
+  active: "1878"
 ---
 
-Mrs. Plackett was the licensee of a public house in the Smalley Petty Sessional Division in 1873.
+Mrs. Plackett kept the Stanhope Arms at Dale Abbey in 1878, when she was granted a six days' licence. This was a different inn from the [Stanhope Arms](/building/stanhope-street/stanhope-arms/) in Stanton-by-Dale.
 
 ## References
 
-- [Heanor Brewster Sessions - 1873-09-05](/records/1873-09-05-brewster-sessions/) - Licensed Victuallers' Licenses renewed
+- [Public House Licences Renewed, 1878](/records/1878-08-30-heanor-brewster-sessions/)

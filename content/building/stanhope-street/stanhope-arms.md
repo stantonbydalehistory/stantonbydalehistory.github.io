@@ -16,4 +16,6 @@ The Stanhope Arms is a public house on Stanhope Street in Stanton-by-Dale.
 
 The inn belonged to the Earl Stanhope, who offered it for sale as Lot 50 of his estate in July 1912. Dick Richard Scattergood was then the tenant, on a 21-year lease ending in March 1922, at £35 a year.
 
-*Sources: particulars of sale of the Stanhope estate, 1912, Lot 50; 1861 census; [newspaper report of 1873](/records/1873-05-31-disturbance-stanhope-arms/).*
+There was a second Stanhope Arms at the Flourish, Dale Abbey, on the road between Derby and Ilkeston. It also belonged to the Earl Stanhope and was offered in the same sale as Lot 119. Robert Shelton was its tenant.
+
+*Sources: particulars of sale of the Stanhope estate, 1912, Lots 50 and 119; 1861 census; [newspaper report of 1873](/records/1873-05-31-disturbance-stanhope-arms/).*

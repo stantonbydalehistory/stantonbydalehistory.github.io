@@ -203,6 +203,7 @@ Transcribed: 586 of 669 (23 awaiting review)
 - [x] 1873-05-23 derbyshireadvertiserandjour (2 clippings) → `1873-05-21-winfield-v-grundy-injured-cow`, `1873-05-23-shardlow-guardians-poor-rate-orders`
 - [x] 1873-05-28 derbyshiretimes → `1873-05-28-frank-peel-drowned-canal-stanton-gate`
 - [x] 1873-07-16 derbymercury → `1873-07-16-waggoner-george-roper-no-control-horses`
+- [x] 1873-09-05 derbyandchesterfieldreporte → `1873-09-05-brewster-sessions`
 - [x] 1873-09-26 derbyandchesterfieldreporte (2 clippings) → `1873-09-26-assault-james-daykin-charles-jeffries`, `1873-09-26-brutal-assault-dale-abbey-thomas-walker`
 - [x] 1873-10-01 derbymercury → `1873-10-01-church-reopening-rev-fox-installed`
 - [x] 1873-10-04 ripleyadvertiser → `1873-10-04-stolen-shirt-thomas-bexon`
