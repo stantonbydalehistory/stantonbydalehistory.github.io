@@ -96,6 +96,9 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
 - [x] Cover, title page, General Remarks, Lots 1-137 (including 69a, 110a, 123a and 126a), Summary of Rental, Conditions of Sale and Agreement
 - [ ] Final read-through, then remove `draft: true`
+- [x] Photograph Plans No. 1 (Lots 1-19) and No. 6
+- [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible
+- [ ] Photograph Plans No. 3, 4, 7, 8, 9 and 10, close-ups of No. 5, and the "Plan of the Estate" if this copy has it
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms
 - [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
