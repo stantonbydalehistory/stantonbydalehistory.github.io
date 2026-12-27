@@ -118,8 +118,8 @@
     {{ $censusPage := . }}
     {{ range $entryIndex, $entry := .Params.entries }}
       {{ range $personIndex, $person := $entry.household }}
-        {{ if and $person.resident (eq $person.resident $personID) }}
-          {{ $censusAppearances = $censusAppearances | append (dict "census" $censusPage "entry" $entry "person" $person "personIndex" $personIndex) }}
+        {{ if or (eq $person.resident $personID) (eq $person.resident_possible $personID) }}
+          {{ $censusAppearances = $censusAppearances | append (dict "census" $censusPage "entry" $entry "person" $person "personIndex" $personIndex "possible" (ne $person.resident $personID)) }}
         {{ end }}
       {{ end }}
     {{ end }}
@@ -138,6 +138,7 @@
           <a href="{{ .census.RelPermalink }}#schedule-{{ .entry.schedule }}-person-{{ .personIndex }}" style="border: none; font-weight: bold;">
             {{ .census.Title }}
           </a>
+          {{ if .possible }}<br><small><em>Possibly the same person, recorded as {{ .person.name }}. This has not been confirmed.</em></small>{{ end }}
           <br><span class="date">{{ .census.Params.census_date }}</span>
           {{ if .entry.street }}<br><small style="color: #7d6c5a;">{{ .entry.street }}{{ if .entry.address }}, {{ .entry.address }}{{ end }}</small>{{ end }}
           <br><small style="color: #7d6c5a;">

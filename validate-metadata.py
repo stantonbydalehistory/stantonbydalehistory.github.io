@@ -406,17 +406,19 @@ def validate_census(file_path, content_dir, errors, warnings):
                             errors.append(f"{relative_path}: entries[{i}].household[{j}] should be a dictionary")
                             continue
                         
-                        # Check resident link if present
-                        if 'resident' in person and person['resident']:
-                            resident_path = person['resident']
+                        # Check resident links if present ("resident_possible" is an unconfirmed match)
+                        for key in ('resident', 'resident_possible'):
+                            resident_path = person.get(key)
+                            if not resident_path:
+                                continue
                             if not resident_path.startswith('resident/'):
                                 errors.append(
-                                    f"{relative_path}: entries[{i}].household[{j}].resident '{resident_path}' "
+                                    f"{relative_path}: entries[{i}].household[{j}].{key} '{resident_path}' "
                                     "should start with 'resident/'"
                                 )
                             elif not file_exists(content_dir, resident_path):
                                 errors.append(
-                                    f"{relative_path}: entries[{i}].household[{j}].resident '{resident_path}.md' does not exist"
+                                    f"{relative_path}: entries[{i}].household[{j}].{key} '{resident_path}.md' does not exist"
                                 )
                 
                 # Check building link if present

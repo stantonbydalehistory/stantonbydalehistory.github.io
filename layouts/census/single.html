@@ -136,11 +136,19 @@
                         {{ end }}
                       {{ else }}
                         <td style="padding: 0.75rem; border: 1px solid #e5ddd3; vertical-align: top;">
-                          {{ if and (eq .key "name") $person.resident }}
-                            {{ with site.GetPage $person.resident }}
-                              <a href="{{ .RelPermalink }}" style="font-weight: bold; color: #8b7355; text-decoration: none; border-bottom: 1px solid #8b7355;">{{ $value }}</a>
+                          {{ if eq .key "name" }}
+                            {{ $r := "" }}{{ with $person.resident }}{{ $r = site.GetPage . }}{{ end }}
+                            {{ if $r }}
+                              <a href="{{ $r.RelPermalink }}" style="font-weight: bold; color: #8b7355; text-decoration: none; border-bottom: 1px solid #8b7355;">{{ $value }}</a>
                             {{ else }}
                               {{ $value }}
+                            {{ end }}
+                            {{ with $person.resident_possible }}{{ with site.GetPage . }}
+                              <br><small>Possibly <a href="{{ .RelPermalink }}">{{ .Title }}</a></small>
+                            {{ end }}{{ end }}
+                            {{ with site.GetPage "map/1912-estate" }}{{ $map := .RelPermalink }}
+                              {{ with $person.lots }}<br><small>1912 estate sale: {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</small>{{ end }}
+                              {{ with $person.lots_possible }}<br><small>1912 estate sale, possibly: {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</small>{{ end }}
                             {{ end }}
                           {{ else if eq .key "relation" }}
                             <strong>{{ $value }}</strong>
