@@ -13,14 +13,14 @@ institutions:
   - institution/stanton-ironworks
 
 residents:
-  - resident/richard-scattergood
+  - resident/d-r-scattergood
 
 person_building_links:
-  resident/richard-scattergood:
+  resident/d-r-scattergood:
     - building/stanhope-street/stanhope-arms
 
 person_institution_links:
-  resident/richard-scattergood:
+  resident/d-r-scattergood:
     - institution/stanhope-arms
 
 sources:

@@ -10,7 +10,7 @@ institutions:
 residents:
   - resident/rev-w-fox
   - resident/c-b-palmer
-  - resident/richard-scattergood
+  - resident/d-r-scattergood
 person_institution_links:
   resident/rev-w-fox:
     - institution/st-michaels

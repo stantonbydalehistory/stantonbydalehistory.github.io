@@ -8,7 +8,6 @@ buildings:
 institutions:
   - institution/stanhope-arms
 residents:
-  - resident/richard-scattergood
   - resident/rev-john-dale-wawn
 record_type: "announcement"
 announcement_type: "marriage"

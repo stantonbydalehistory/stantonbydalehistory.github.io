@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 51 of 669 (4 awaiting review)
+Transcribed: 83 of 669 (4 awaiting review)
 
 ## 1730s
 
@@ -87,39 +87,39 @@ Transcribed: 51 of 669 (4 awaiting review)
 
 ## 1850s
 
-- [ ] 1850-01-05 derbyshirecourier
-- [ ] 1850-02-08 derbyandchesterfieldreporte
-- [ ] 1850-03-29 derbyshireadvertiserandjour
-- [ ] 1850-03-30 derbyshirecourier
-- [ ] 1850-04-13 derbyshirecourier
-- [ ] 1850-04-24 derbymercury
-- [ ] 1850-06-05 derbymercury
-- [ ] 1850-06-07 derbyandchesterfieldreporte
-- [ ] 1850-12-20 derbyshireadvertiserandjour
-- [ ] 1851-07-18 derbyshireadvertiserandjour
-- [ ] 1851-08-29 derbyshireadvertiserandjour
-- [ ] 1851-08-30 derbyshirecourier
-- [ ] 1851-09-17 derbymercury
-- [ ] 1851-12-24 derbymercury
-- [ ] 1851-12-26 derbyshireadvertiserandjour
-- [ ] 1852-06-18 derbyandchesterfieldreporte
-- [ ] 1852-09-22 derbymercury
-- [ ] 1853-01-12 derbymercury
-- [ ] 1853-02-04 nottinghamjournal
-- [ ] 1853-06-23 nottinghamshireguardian
-- [ ] 1853-10-26 derbymercury
-- [ ] 1854-03-17 derbyshireadvertiserandjour
-- [ ] 1854-06-30 derbyshireadvertiserandjour
-- [ ] 1854-07-06 nottinghamshireguardian
-- [ ] 1855-03-21 derbymercury
-- [ ] 1855-10-26 derbyandchesterfieldreporte
-- [ ] 1856-02-01 derbyandchesterfield
-- [ ] 1856-07-04 derbyshireadvertiserandjour
-- [ ] 1857-04-10 derbyandchesterfieldreporte
-- [ ] 1857-08-05 derbymercury
-- [ ] 1857-09-25 nottinghamjournal
-- [ ] 1859-03-02 derbymercury
-- [ ] 1859-07-13 derbymercury
+- [x] 1850-01-05 derbyshirecourier → `1850-01-05-porter-theft-william-thompson`
+- [x] 1850-02-08 derbyandchesterfieldreporte → `1850-02-08-committed-william-townsend-vagrancy`
+- [x] 1850-03-29 derbyshireadvertiserandjour → `1850-03-29-pit-rope-theft-william-fogg`
+- [x] 1850-03-30 derbyshirecourier → `1850-03-30-bigamy-david-walters`
+- [x] 1850-04-13 derbyshirecourier → `1850-04-13-thefts-william-jaques`
+- [x] 1850-04-24 derbymercury → `1850-04-24-fatal-accident-isaac-winfield`
+- [x] 1850-06-05 derbymercury → `1850-06-05-assault-on-rev-howard`
+- [x] 1850-06-07 derbyandchesterfieldreporte → `1850-06-07-earl-stanhope-rent-reduction`
+- [x] 1850-12-20 derbyshireadvertiserandjour → `1850-12-20-earl-stanhope-second-rent-reduction`
+- [x] 1851-07-18 derbyshireadvertiserandjour → `1851-07-18-truck-act-daniel-gladwin`
+- [x] 1851-08-29 derbyshireadvertiserandjour → `1851-08-29-fatal-accident-john-bloor`
+- [x] 1851-08-30 derbyshirecourier → `1851-08-29-fatal-accident-john-bloor`
+- [x] 1851-09-17 derbymercury → `1851-09-17-west-hallam-horticultural-society`
+- [x] 1851-12-24 derbymercury → `1851-12-24-clothing-club-tickets`
+- [x] 1851-12-26 derbyshireadvertiserandjour → `1851-12-24-clothing-club-tickets`
+- [x] 1852-06-18 derbyandchesterfieldreporte → `1852-06-18-rev-darling-sermon-heanor`
+- [x] 1852-09-22 derbymercury → `1852-09-22-west-hallam-horticultural-society`
+- [x] 1853-01-12 derbymercury → `1853-01-12-game-list-benjamin-flinders`
+- [x] 1853-02-04 nottinghamjournal → `1853-02-04-auction-hawleys-field`
+- [x] 1853-06-23 nottinghamshireguardian → `1853-06-23-smith-ironmasters-bankruptcy`
+- [x] 1853-10-26 derbymercury → `1853-10-26-false-pretences-michael-eyre`
+- [x] 1854-03-17 derbyshireadvertiserandjour → `1854-03-17-forged-order-william-caulton`
+- [x] 1854-06-30 derbyshireadvertiserandjour → `1854-06-30-robbery-isaac-slater`
+- [x] 1854-07-06 nottinghamshireguardian → `1854-07-06-marriage-porter-spencer`
+- [ ] 1855-03-21 derbymercury (**needs review**: full page, nothing about Stanton found; which item was it saved for?)
+- [x] 1855-10-26 derbyandchesterfieldreporte → `1855-10-26-lead-theft-henry-porter`
+- [x] 1856-02-01 derbyandchesterfield → `1856-02-01-lords-day-petition-meeting`
+- [x] 1856-07-04 derbyshireadvertiserandjour → `1856-07-04-presentation-rev-howard-dale-abbey`
+- [x] 1857-04-10 derbyandchesterfieldreporte → `1857-04-10-theft-ale-barley-henry-porter`
+- [x] 1857-08-05 derbymercury → `1857-08-05-ironworks-neglecting-work-longdon`
+- [x] 1857-09-25 nottinghamjournal → `1857-09-25-marriage-yeomans-blunston`
+- [x] 1859-03-02 derbymercury → `1859-03-02-church-rates-petition`
+- [x] 1859-07-13 derbymercury → `1859-07-13-west-hallam-horticultural-exhibition`
 
 ## 1860s
 
