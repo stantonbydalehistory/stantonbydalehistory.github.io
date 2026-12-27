@@ -125,6 +125,28 @@
     {{ end }}
   {{ end }}
 
+  {{/* Lots of the 1912 estate sale, from the census entries for this person */}}
+  {{ $map := site.GetPage "map/1912-estate" }}
+  {{ $lots := slice }}{{ $maybeLots := slice }}
+  {{ range $censusAppearances }}
+    {{ if .possible }}
+      {{ $maybeLots = $maybeLots | append (.person.lots | default slice) }}
+    {{ else }}
+      {{ $lots = $lots | append (.person.lots | default slice) }}
+    {{ end }}
+    {{ $maybeLots = $maybeLots | append (.person.lots_possible | default slice) }}
+  {{ end }}
+  {{ if and $map (or $lots $maybeLots) }}
+  <hr>
+
+  <div class="content-section">
+    <h2>🗺️ 1912 Estate Sale</h2>
+    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Lots in the sale of Earl Stanhope's estate that name {{ .Title }}. They open on the 1912 map.</p>
+    {{ with $lots }}<p>{{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
+    {{ with $maybeLots }}<p>Possibly also (not confirmed): {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
+  </div>
+  {{ end }}
+
   {{ if $censusAppearances }}
   <hr>
   

@@ -154,3 +154,8 @@ Births, marriages and deaths. Civil registration began in July 1837, so use pari
 - [ ] Trade directories: Kelly's 1941 and the photographed directories in `~/Desktop/Village/Trade Directories`
 - [ ] Replace placeholder text on resident, building and institution pages (`grep -rl Placeholder content`)
 - [ ] Find 1901 census images, and 1861 pages 13 and 14
+
+## Resident pages made from the 1911 census
+
+- [ ] Check the draft pages for people named in the 1912 sale book, and publish them along with the 1911 census. Matches to other censuses use name, age and birthplace, and weaker ones are marked "resident_possible".
+- [ ] Thomas Doar: the 1891 census gives his age as 36, but he should have been about 40.
