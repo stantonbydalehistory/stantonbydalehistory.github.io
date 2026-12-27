@@ -101,8 +101,10 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 - [ ] Who was selling the Stanhope Arms in September 1919: the Stanton Ironworks Company?
 - [ ] Did the Stanton Ironworks Company build 36-42 Dale Road? Look for building plans or company housing records, 1912 to 1921
 - [x] Photograph Plans No. 1 and 3 to 9
+- [x] Photograph the "Plan of the Estate" (whole sheet and close-ups, scale 6 chains to an inch)
+- [ ] The "Plan of the Estate" swaps two numbers: it labels the village and golf links land "Plan No. 2" and the ironworks and New Stanton land "Plan No. 3", but the separate plans and the lot descriptions have them the other way round. Follow the separate plans when making the map
 - [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible. Not urgent: Plan No. 4 shows a row at New Stanton that is probably these cottages
-- [ ] Photograph Plan No. 10, and the "Plan of the Estate" if this copy has it
+- [ ] Photograph Plan No. 10 (coal under Lot 123)
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms
 - [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
