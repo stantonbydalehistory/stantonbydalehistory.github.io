@@ -4,6 +4,7 @@
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Marriage register | Pages 154 to 203 published: 100 marriages, 1911 to 1932. Pages 1 to 153 have no image yet | Below |
 
 ## Needs a decision or manual review
 
@@ -155,6 +156,18 @@ Births, marriages and deaths. Civil registration began in July 1837, so use pari
 - [ ] Replace placeholder text on resident, building and institution pages (`grep -rl Placeholder content`)
 - [ ] Find 1871 census pages 17 to 19: probably Findmypast images `gbc_1871_3555_0120` to `0122`
 - [x] 1861 census pages 13 and 14: not on Findmypast or Ancestry. The folio stamps run straight from 35 (page 11) to 36 (page 15), so the leaf was probably lost before the book was numbered
+
+## Marriage register
+
+Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`).
+
+- [ ] Pages 1 to 153 (entries 1 to 306, 1850s to 1911) are still to be added. No images yet
+- [ ] Find the archive reference for the register, to add to the source line
+- [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
+- [ ] Other doubtful names are marked "unclear" on the page: 307, 322, 323 and 329, 349 residence, 350, 358 father, 361, 365, 368, 384, 388, 389 and 396
+- [ ] Irene Peckworth (no. 355) is Irene Pickworth in the 1921 census. Check which spelling is right
+- [ ] 1901 census, schedule 124, New Stanton: the family is read as "Barker", but the names match the Barks family (George Newton, William Smith, Hilda and Lucy), who appear in the 1911 census and entry 335. Check the image and correct it
+- [ ] Eliza Salt (no. 401) was the daughter of James Batty, licensed victualler. Is he the James Batty of the Seven Oaks Inn? Linked as possible
 
 ## Resident pages made from the 1911 census
 

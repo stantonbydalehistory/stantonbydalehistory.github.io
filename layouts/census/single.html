@@ -13,6 +13,16 @@
 
   <hr>
 
+  {{/* People in this census who appear as bride or groom in the marriage register */}}
+  {{ $married := dict }}
+  {{ range $page := where site.RegularPages "Section" "marriage" }}
+    {{ range $m := .Params.entries }}{{ range (slice $m.groom $m.bride) }}{{ range .census }}
+      {{ if eq (string .year) (string $.Params.census_year) }}
+        {{ $married = merge $married (dict (printf "p%v-%v" .schedule .person) (dict "url" (printf "%s#marriage-%v" $page.RelPermalink $m.number) "m" $m)) }}
+      {{ end }}
+    {{ end }}{{ end }}{{ end }}
+  {{ end }}
+
   {{ if .Params.entries }}
   <div class="content-section">
     <h2>📋 Census Records</h2>
@@ -147,6 +157,7 @@
                             {{ with $person.resident_possible }}{{ with site.GetPage . }}
                               <br><small>Possibly <a href="{{ .RelPermalink }}">{{ .Title }}</a></small>
                             {{ end }}{{ end }}
+                            {{ with index $married (printf "p%v-%v" $entry.schedule $personIndex) }}<br><small>💍 <a href="{{ .url }}">Marriage in {{ .m.year }}</a></small>{{ end }}
                             {{ with site.GetPage "map/1912-estate" }}{{ $map := .RelPermalink }}
                               {{ with $person.lots }}<br><small>1912 estate sale: {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</small>{{ end }}
                               {{ with $person.lots_possible }}<br><small>1912 estate sale, possibly: {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</small>{{ end }}

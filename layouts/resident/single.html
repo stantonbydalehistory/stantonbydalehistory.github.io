@@ -174,6 +174,50 @@
   </div>
   {{ end }}
 
+  {{/* Parish marriage register */}}
+  {{ $marriages := slice }}{{ $officiated := dict }}
+  {{ range $page := where site.RegularPages "Section" "marriage" }}
+    {{ range $m := .Params.entries }}
+      {{ $as := slice }}
+      {{ range (slice $m.groom $m.bride) }}
+        {{ if eq .resident $personID }}{{ $as = $as | append (printf "Married, aged %v" .age) }}{{ end }}
+        {{ if eq .father_resident $personID }}{{ $as = $as | append (printf "Father of %s" .name) }}{{ end }}
+        {{ if eq .father_resident_possible $personID }}{{ $as = $as | append (printf "Possibly the father of %s. This has not been confirmed" .name) }}{{ end }}
+      {{ end }}
+      {{ range $m.witnesses }}
+        {{ if eq .resident $personID }}{{ $as = $as | append "Witness" }}{{ end }}
+        {{ if eq .resident_possible $personID }}{{ $as = $as | append (printf "Possibly a witness, signing as %s. This has not been confirmed" .name) }}{{ end }}
+      {{ end }}
+      {{ if $as }}{{ $marriages = $marriages | append (dict "page" $page "m" $m "as" (delimit $as ". ")) }}{{ end }}
+      {{ if eq $m.officiant.resident $personID }}
+        {{ $n := add (index $officiated $page.RelPermalink | default (dict "count" 0)).count 1 }}
+        {{ $officiated = merge $officiated (dict $page.RelPermalink (dict "page" $page "count" $n)) }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ if or $marriages $officiated }}
+  <hr>
+
+  <div class="content-section">
+    <h2>💍 Marriage Register</h2>
+    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Marriages at the parish church involving {{ .Title }}</p>
+    <ul>
+      {{ range $officiated }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          Conducted {{ .count }} marriages in <a href="{{ .page.RelPermalink }}" style="border: none; font-weight: bold;">{{ .page.Title }}</a>
+        </li>
+      {{ end }}
+      {{ range $marriages }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}" style="border: none; font-weight: bold;">{{ .m.groom.name }} and {{ .m.bride.name }}</a>
+          <br><span class="date">{{ .m.date }}</span>
+          <br><small style="color: #7d6c5a;">{{ .as }}</small>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
   {{/* Show derived buildings and institutions */}}
   {{ if or $relatedBuildings $relatedInstitutions }}
   <hr>

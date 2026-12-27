@@ -517,6 +517,43 @@ def get_file_context(file_path, content_dir):
     relative_path = file_path.relative_to(content_dir)
     return yaml.dump(frontmatter, default_flow_style=False, allow_unicode=True)
 
+def validate_marriages(file_path, content_dir, errors, warnings):
+    """Validate a marriage register page: numbering, and that every link target exists."""
+    relative_path = file_path.relative_to(content_dir)
+    frontmatter = extract_frontmatter(file_path)
+    if not frontmatter:
+        errors.append(f"{relative_path}: No valid frontmatter found")
+        return
+    for field in ('title', 'date', 'period', 'source', 'entries'):
+        if field not in frontmatter:
+            errors.append(f"{relative_path}: Missing '{field}' field")
+    census = {}
+    numbers = set()
+    for entry in frontmatter.get('entries') or []:
+        where = f"{relative_path}: entry {entry.get('number')}"
+        if entry.get('number') in numbers:
+            errors.append(f"{where} appears twice")
+        numbers.add(entry.get('number'))
+        for field in ('number', 'page', 'date', 'year', 'groom', 'bride', 'officiant', 'witnesses'):
+            if not entry.get(field):
+                errors.append(f"{where}: Missing '{field}'")
+        people = [entry.get('groom') or {}, entry.get('bride') or {}, entry.get('officiant') or {}]
+        for person in people + (entry.get('witnesses') or []):
+            if not person.get('name'):
+                errors.append(f"{where}: person without a name")
+            for key in ('resident', 'resident_possible', 'father_resident', 'father_resident_possible'):
+                if person.get(key) and not file_exists(content_dir, person[key]):
+                    errors.append(f"{where}: {key} not found: {person[key]}")
+            for ref in person.get('census') or []:
+                year = ref['year']
+                if year not in census:
+                    page = extract_frontmatter(content_dir / 'census' / f'{year}.md') or {}
+                    census[year] = {str(e['schedule']): len(e.get('household') or []) for e in page.get('entries') or []}
+                if ref['person'] >= census[year].get(str(ref['schedule']), 0):
+                    errors.append(f"{where}: census link not found: {ref}")
+        if entry.get('record') and not file_exists(content_dir, entry['record']):
+            errors.append(f"{where}: record not found: {entry['record']}")
+
 def main():
     """Main validation routine."""
     # Get content directory
@@ -579,6 +616,12 @@ def main():
     # Validate each census record
     for census_file in census_files:
         validate_census(census_file, content_dir, errors, warnings)
+
+    # Validate each marriage register page
+    marriage_files = [f for f in (content_dir / 'marriage').glob('*.md') if f.name != '_index.md']
+    print(f"Found {len(marriage_files)} marriage register pages to validate")
+    for marriage_file in marriage_files:
+        validate_marriages(marriage_file, content_dir, errors, warnings)
 
     # Validate each photograph
     for photograph_file in photograph_files:

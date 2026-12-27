@@ -1,0 +1,81 @@
+{{ define "main" }}
+<article>
+  <h1>💍 {{ .Title }}</h1>
+
+  <div class="metadata">
+    <p><strong>📅 Dates:</strong> <span class="date">{{ .Params.period }}</span></p>
+    <p><strong>📜 Source:</strong> {{ .Params.source }}</p>
+  </div>
+
+  <div class="content-section">
+    {{ .Content }}
+  </div>
+
+  {{ $years := slice }}{{ $clergy := dict }}
+  {{ range .Params.entries }}
+    {{ $years = $years | append .year }}
+    {{ $o := .officiant }}
+    {{ $label := $o.name }}{{ with $o.title }}{{ $label = printf "%s, %s" $label . }}{{ end }}
+    {{ $old := index $clergy $label | default (dict "o" $o "label" $label "numbers" slice) }}
+    {{ $clergy = merge $clergy (dict $label (dict "o" $o "label" $label "count" (add (len $old.numbers) 1) "numbers" ($old.numbers | append .number))) }}
+  {{ end }}
+  {{ $years = $years | uniq }}
+
+  <div class="content-section">
+    <h2>⛪ Who married them</h2>
+    <ul>
+      {{ range sort $clergy "count" "desc" }}
+        <li>
+          {{ partial "marriage-name.html" (dict "name" .label "resident" .o.resident "note" .o.note) }}:
+          {{ if gt .count 5 }}{{ .count }} marriages{{ else }}{{ range $i, $n := .numbers }}{{ if $i }}, {{ end }}<a href="#marriage-{{ $n }}">no. {{ $n }}</a>{{ end }}{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+
+  <p><strong>Jump to:</strong> {{ range $i, $y := $years }}{{ if $i }} · {{ end }}<a href="#year-{{ $y }}">{{ $y }}</a>{{ end }}</p>
+
+  {{ range $y := $years }}
+  <h2 id="year-{{ $y }}">{{ $y }}</h2>
+  {{ range where $.Params.entries "year" $y }}
+    <div id="marriage-{{ .number }}" class="marriage">
+      <h3>{{ .groom.name }} and {{ .bride.name }}</h3>
+      <p><strong>📅</strong> <span class="date">{{ .date }}</span> <small>(entry {{ .number }}, page {{ .page }})</small></p>
+      <div style="overflow-x: auto;">
+        <table>
+          <thead><tr><th>Name</th><th>Age</th><th>Condition</th><th>Occupation</th><th>Living at</th><th>Father</th><th>Father's occupation</th></tr></thead>
+          <tbody>
+            {{ range (slice .groom .bride) }}
+            <tr>
+              <td>
+                <strong>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</strong>
+                {{ with .note }}<br><small><em>Note: {{ . }}</em></small>{{ end }}
+                {{ with .census }}<br><small>Census: {{ range $i, $c := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "census/%v" $c.year) }}<a href="{{ .RelPermalink }}#schedule-{{ $c.schedule }}-person-{{ $c.person }}">{{ $c.year }}</a>{{ end }}{{ end }}</small>{{ end }}
+              </td>
+              <td>{{ .age }}</td><td>{{ .condition }}</td><td>{{ .occupation }}</td><td>{{ .residence }}</td>
+              <td>{{ if .father }}{{ partial "marriage-name.html" (dict "name" .father "resident" .father_resident "possible" .father_resident_possible) }}{{ end }}</td><td>{{ .father_occupation }}</td>
+            </tr>
+            {{ end }}
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Married by:</strong> {{ partial "marriage-name.html" (dict "name" .officiant.name "resident" .officiant.resident "note" .officiant.note) }}{{ with .officiant.title }}, {{ . }}{{ end }}{{ with .authority }} <small>({{ . | lower }})</small>{{ end }}</p>
+      <p><strong>Witnesses:</strong> {{ range $i, $w := .witnesses }}{{ if $i }}, {{ end }}{{ partial "marriage-name.html" (dict "name" $w.name "resident" $w.resident "possible" $w.resident_possible "note" $w.note) }}{{ end }}</p>
+      {{ with .record }}{{ with site.GetPage . }}<p><strong>📰 In the newspaper:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="date">({{ .Date.Format "2 January 2006" }})</span></p>{{ end }}{{ end }}
+      {{ with .notes }}<p class="marriage-note"><strong>📝 Note:</strong> {{ . }}</p>{{ end }}
+    </div>
+  {{ end }}
+  {{ end }}
+</article>
+
+<style>
+  .marriage { margin-bottom: 2rem; padding: 1.25rem 1.5rem; background: #f9f7f4; border-radius: 8px; border-left: 4px solid #8b7355; }
+  .marriage h3 { margin-top: 0; color: #5d4e37; }
+  .marriage p { margin: 0.5rem 0; }
+  .marriage table { width: 100%; border-collapse: collapse; background: white; margin: 0.75rem 0; }
+  .marriage th { background: #5d4e37; color: white; padding: 0.5rem; text-align: left; font-size: 0.85rem; border: 1px solid #d4c4b0; }
+  .marriage td { padding: 0.5rem; vertical-align: top; border: 1px solid #e5ddd3; }
+  .marriage-note { padding: 0.5rem 0.75rem; background: #fff9e6; border-left: 3px solid #f0c808; border-radius: 4px; }
+  @media (max-width: 768px) { .marriage { padding: 1rem 0.75rem; } .marriage table { font-size: 0.85rem; } }
+</style>
+{{ end }}
