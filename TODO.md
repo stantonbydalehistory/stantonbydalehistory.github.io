@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 83 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 124 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -23,6 +23,10 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1850-01-05-porter-theft-william-thompson`: clipping stops before the verdict; find the rest of the column
 - [ ] Clergy table: add Rev. J. G. Darling, curate in 1852
 - [ ] `1853-06-23-smith-ironmasters-bankruptcy`: says the case was first in court "some years ago"; worth finding the original bankruptcy
+- [ ] `1867-12-07-miners-lock-out-south-derbyshire` (draft): probably the Stanton next to Newhall, near Burton
+- [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
+- [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
+- [ ] 1861 census: "Morrel" is probably Morrall. William Morrall was a parish constable in 1864
 
 ### Same name, different person?
 
@@ -33,6 +37,10 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Thomas Mee: aged 81 in 1861, so he would have been about 107 in the 1887 record linked to him. Probably a younger Thomas Mee needing his own page
 - [ ] Eli Whinfield and Wm. Scattergood (`1833-10-23-duck-theft-whinfield-scattergood`): is this the Eli Winfield who was a gamekeeper in 1859? Not linked
 - [ ] "Mr. Blunstone" on the 1859 West Hallam show committee (`1859-07-13-west-hallam-horticultural-exhibition`): John Blunston of Stanton? Not linked
+- [ ] William Doar: a father and son shared the name (the 1861 Risley inquiry lists "W. Doar, jun."). Which one was fined in 1864? Not linked, no page yet
+- [ ] George Holmes, butcher of Sandiacre (`1866-05-30-calves-moved-without-pass`): the Stanton butcher who went bankrupt in 1862? Not linked
+- [ ] Joseph Cresswell (1868) and Mr Cresswell the farmer (`1866-11-22-case-dismissed-joseph-hutchinson`): same person? Not linked
+- [ ] John Bloor of Dale Abbey (1868): another John Bloor was killed at the ironworks in 1851, so this is not him. Perhaps a son
 
 ## Unfinished pages
 

@@ -1,0 +1,13 @@
+---
+title: "Nottingham Naturalists' Society Visits Dale Abbey"
+date: 1863-09-25
+dateAdded: 2026-12-27
+themes: ["history", "church", "tourism"]
+sources:
+  - type: "newspaper"
+    title: "Derbyshire Advertiser and Journal"
+    date: 1863-09-25
+    page: 5
+---
+
+THE NOTTINGHAM NATURALISTS' SOCIETY.—On Thursday, the 17th inst., the members of the Nottingham Naturalists' Society, with their friends, made their last excursion of the season to the ancient Abbey at Deppe Dale, Derbyshire, going by railway to Sandiacre, and thence walking to Sandiacre Moor, forward to the Hermits' Cave, the Dale, and its Church. The latter is well described in the *Builder*, as being a "crazy, old, barn-like building, attached to a small house (now a farm house), with a dovecote in the roof." A painted small door unlocked, led us to the interior of the church. The floor is of old uneven brick; the wall of rough stucco; the seats are all huddled and tumbled together, with apertures for rats, which infest the place. The pulpit is a white, painted tub-like erection in the south-east corner. A painted uncovered box, three feet by two, like a "gude" housewife's meal-tub, forms the altar. The interior is about 20 feet square, with a corner taken out of the north side. Over the west end is a gallery, which is approached from the outside by stone steps. There is a store-house adjoining, to which also there is access from the church, but this passage has lately been used by the singers to pass through for refreshment. The house itself has been, in the memory of many living, a public-house. We next visited the ruins and neighbourhood of the ancient Abbey of Deppe Dale, to which (as tradition says) in 1,204, there were 66 abbots attached. In the centre of a grass field stands a noble arch, being the only observable portion remaining in the said field. A distance from this at the west end, and adjoining some cottages in the village, are other portions of stonework belonging to the ancient monastery. Close by are two large yew trees of great age, which were well described on our visit in a paper read by Mr. W. Stevenson, one of the members. After having visited the places mentioned, the party returned to the house adjoining the church, where they partook of tea provided for them by the hostess, and then they returned through Stanton, by way of Stoneyclouds (of which, in consequence of the approaching darkness, little could be seen), arriving at Sandiacre in time for the last train in the evening to Nottingham. A very interesting day was spent, the pleasures of which were greatly enhanced by the cheerful society of the ladies who accompanied the excursionists.—*Nottingham Daily Express.*

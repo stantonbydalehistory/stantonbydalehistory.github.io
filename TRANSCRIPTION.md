@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 83 of 669 (4 awaiting review)
+Transcribed: 124 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -123,47 +123,47 @@ Transcribed: 83 of 669 (4 awaiting review)
 
 ## 1860s
 
-- [ ] 1860-06-13 derbymercury
-- [ ] 1861-04-03 derbymercury (2 clippings)
-- [ ] 1862-03-08 codnorparkandironvilletele
-- [ ] 1862-07-18 derbyshireadvertiserandjour
-- [ ] 1862-07-25 derbyandchesterfieldreporte
-- [ ] 1862-08-08 derbyshireadvertiserandjour
-- [ ] 1862-11-05 derbymercury (2 clippings)
-- [ ] 1863-03-13 derbyshireadvertiserandjour
-- [ ] 1863-04-15 derbymercury
-- [ ] 1863-06-17 derbymercury
-- [ ] 1863-09-25 derbyshireadvertiserandjour
-- [ ] 1864-04-20 derbymercury
-- [ ] 1864-05-06 derbyshireadvertiserandjour
-- [ ] 1864-07-08 derbyshireadvertiserandjour
-- [ ] 1864-08-19 derbyshireadvertiserandjour
-- [ ] 1864-09-02 derbyshireadvertiserandjour
-- [ ] 1864-10-28 derbyshireadvertiserandjour
-- [ ] 1864-11-30 derbyshireadvertiserandjour
-- [ ] 1864-12-28 derbymercury
-- [ ] 1865-06-23 derbyshireadvertiserandjour (2 clippings)
-- [ ] 1865-07-14 derbyshireadvertiserandjour
-- [ ] 1866-01-18 ilkestonpioneer
-- [ ] 1866-05-30 derbymercury
-- [ ] 1866-11-22 ilkestonpioneer
-- [ ] 1867-02-13 derbymercury
-- [ ] 1867-05-01 derbymercury
-- [ ] 1867-07-13 derbyshirecourier
-- [ ] 1867-08-30 derbyshireadvertiserandjour
-- [ ] 1867-11-20 derbymercury (2 clippings)
-- [ ] 1867-12-07 derbyshiretimes
-- [ ] 1868-05-27 derbymercury
-- [ ] 1868-07-01 derbymercury
-- [ ] 1868-08-21 derbyshireadvertiserandjour
-- [ ] 1868-09-02 derbymercury
-- [ ] 1868-09-04 derbyshireadvertiserandjour
-- [ ] 1868-10-16 derbyshireadvertiserandjour
-- [ ] 1869-02-03 derbymercury
-- [ ] 1869-04-13 derbyshiretimes
-- [ ] 1869-05-05 derbymercury
-- [ ] 1869-05-07 derbyshireadvertiserandjour
-- [ ] 1869-06-02 derbymercury
+- [x] 1860-06-13 derbymercury → `1860-06-13-church-reopening-notice`
+- [x] 1861-04-03 derbymercury (2 clippings) → `1861-04-03-risley-charities-inquiry`
+- [x] 1862-03-08 codnorparkandironvilletele → `1862-03-08-death-jane-wawn`
+- [x] 1862-07-18 derbyshireadvertiserandjour → `1862-07-18-stabbing-seven-oaks`
+- [x] 1862-07-25 derbyandchesterfieldreporte → `1862-07-18-stabbing-seven-oaks`
+- [x] 1862-08-08 derbyshireadvertiserandjour → `1862-08-08-trial-of-sarah-clayton`
+- [x] 1862-11-05 derbymercury (2 clippings) → `1862-11-05-rev-freshfield-presented-to-rectory`
+- [x] 1863-03-13 derbyshireadvertiserandjour → `1863-03-13-game-trespass-charles-hutchinson`
+- [x] 1863-04-15 derbymercury → `1863-04-15-brickyard-damage-stanton`
+- [x] 1863-06-17 derbymercury → `1863-06-17-highway-ditch-abraham-smedley`
+- [x] 1863-09-25 derbyshireadvertiserandjour → `1863-09-25-nottingham-naturalists-dale-abbey`
+- [x] 1864-04-20 derbymercury → `1864-04-20-parish-officers`
+- [x] 1864-05-06 derbyshireadvertiserandjour → `1864-05-06-assault-on-inspector-brady-doar`
+- [x] 1864-07-08 derbyshireadvertiserandjour → `1864-07-08-game-trespass-richard-hall`
+- [x] 1864-08-19 derbyshireadvertiserandjour → `1864-08-19-game-trespass-william-barber`
+- [x] 1864-09-02 derbyshireadvertiserandjour → `1864-09-02-assault-elijah-stevenson`
+- [x] 1864-10-28 derbyshireadvertiserandjour → `1864-10-28-eyres-v-morley-pig-rent`
+- [x] 1864-11-30 derbyshireadvertiserandjour → `1864-11-30-game-trespass-john-tilson`
+- [x] 1864-12-28 derbymercury → `1864-12-28-poachers-caught-at-stanton`
+- [x] 1865-06-23 derbyshireadvertiserandjour (2 clippings) → `1865-06-23-drunk-and-riotous-morris-connelly`, `1865-06-23-fatal-accident-funeral-william-jarvis`
+- [x] 1865-07-14 derbyshireadvertiserandjour → `1865-07-14-bookbinders-dinner-stanhope-arms`
+- [x] 1866-01-18 ilkestonpioneer → `1866-01-18-daykin-fraud-joseph-derbyshire`
+- [x] 1866-05-30 derbymercury → `1866-05-30-calves-moved-without-pass`
+- [x] 1866-11-22 ilkestonpioneer → `1866-11-22-case-dismissed-joseph-hutchinson`
+- [x] 1867-02-13 derbymercury → `1867-02-13-coal-theft-stanton-ironworks`
+- [x] 1867-05-01 derbymercury → `1867-05-01-assault-barber-brothers-scattergoods`
+- [x] 1867-07-13 derbyshirecourier → `1867-07-13-county-court-ilkeston-stanton`
+- [x] 1867-08-30 derbyshireadvertiserandjour → `1867-08-30-ironworks-treat-and-first-flower-show`
+- [x] 1867-11-20 derbymercury (2 clippings) → `1867-11-20-john-blunston-deceased-notice`
+- [x] 1867-12-07 derbyshiretimes → `1867-12-07-miners-lock-out-south-derbyshire` (**draft, needs review**)
+- [x] 1868-05-27 derbymercury → `1868-05-27-game-trespass-bloor-bilby`
+- [x] 1868-07-01 derbymercury → `1868-07-01-geese-theft-haywood`
+- [x] 1868-08-21 derbyshireadvertiserandjour → `1868-08-21-charge-william-sallis`
+- [x] 1868-09-02 derbymercury → `1868-09-02-theft-from-joseph-cresswell`
+- [x] 1868-09-04 derbyshireadvertiserandjour → `1868-09-02-theft-from-joseph-cresswell`
+- [x] 1868-10-16 derbyshireadvertiserandjour → `1868-10-16-stealing-eggs-robert-morley`
+- [x] 1869-02-03 derbymercury → `1869-02-03-killing-rabbits-charles-severn`
+- [x] 1869-04-13 derbyshiretimes → `1869-04-13-trial-william-sallis`
+- [x] 1869-05-05 derbymercury → `1869-05-05-egg-theft-edward-severn`
+- [x] 1869-05-07 derbyshireadvertiserandjour → `1869-05-07-meat-theft-thomas-smith`
+- [x] 1869-06-02 derbymercury → `1869-06-02-unknown-man-dies-at-ironworks`
 
 ## 1870s
 

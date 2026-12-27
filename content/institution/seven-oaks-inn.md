@@ -8,4 +8,4 @@ dates:
   closed: null
 notes: "Public house in Stanton-by-Dale"
 ---
-The Seven Oaks Inn is a public house in Stanton-by-Dale.
+The Seven Oaks Inn is a public house in Stanton-by-Dale. William Thompson was landlord in 1862.
