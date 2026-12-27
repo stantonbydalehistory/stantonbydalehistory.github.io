@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 81.
+draft: true # REVIEW: In progress. Still to be photographed: everything after Lot 105.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -1716,6 +1716,434 @@ Land Tax paid by Vendor 6s. 3d.
 
 Parts of Nos. 610, 611 and 613 are occupied by the Stanton Ironworks Co., Ltd. under the provisions of the Mineral Lease, at the annual rent per acre (which is paid to the tenant) therein mentioned
 
-### Lots 82 to 137
+### Lot 82
+
+*(Edged Pink on Plan No. 6.)*
+
+**AN EXCELLENT SMALL FARM** KNOWN AS **"Dale Moor" Farm,** WITH Good Modern Farmhouse, Suitable Buildings, Garden and Orchard, Situate on the hill adjoining Lot 81, **Containing 63 acres, 2 roods, 21 perches or thereabouts,** and now in the occupation of Mr. Charles William Bown on yearly tenancy at an apportioned annual rent of £77.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *STANTON-BY-DALE.* |  |  |  |  |
+| 370 | Home Close | Grass | 4 | 2 | 14 |
+| 372 | House Buildings, Stackyard, Garden and Home Field | Ditto | 2 | 2 | 13 |
+| 371 | Orchard |  | 0 | 1 | 14 |
+| 373 | Long Close | Grass | 7 | 1 | 14 |
+| 365 | Sand Close | Ditto | 6 | 0 | 34 |
+|  | *DALE ABBEY.* |  |  |  |  |
+| 381 | Far Fret Close | Grass | 6 | 1 | 28 |
+| 382 | Near ditto | Ditto | 4 | 2 | 24 |
+| 383 | First Wheat Hills | Ditto | 3 | 3 | 30 |
+| 384 | Second ditto | Arable | 5 | 1 | 29 |
+| 385 | Top ditto | Ditto | 7 | 0 | 27 |
+| 386 | Middle ditto | Ditto | 7 | 2 | 38 |
+| 387 | Bottom ditto | Ditto | 7 | 0 | 36 |
+|  |  | *Total* | *42* | *2* | *12* |
+|  |  | **Acres** | **63** | **2** | **21** |
+
+Tithe Rent Charge £5 11s. 4d.
+
+### Lot 83
+
+*(Coloured Yellow on Plan No. 6.)*
+
+**A Compact Dwelling-house** with Outbuildings, Garden, Orchard and **TWO CLOSES OF GRASS LAND** SITUATE NEAR DALE MOOR FARM, **Containing 2 acres, 2 roods and 22 perches** and in the occupation of Mr. Thomas Lynam on yearly tenancy at the apportioned annual rent of £15 3s. 0d.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 369 | House Buildings and Garden |  | 0 | 0 | 30 |
+| 368 | Orchard | Grass | 0 | 2 | 28 |
+| 366 | Moor | Ditto | 0 | 3 | 0 |
+| 367 | Workhouse Croft | Ditto | 1 | 0 | 4 |
+|  |  | **Acres** | **2** | **2** | **22** |
+
+Tithe Rent Charge 8s. 3d.
+
+### Lot 84
+
+*(Coloured Light Green on Plan No. 6.)*
+
+**A Conveniently Situated Farmhouse, WITH GOOD BUILDINGS AND LAND,** forming a very desirable Small Holding, **Containing an area of 26 acres, 1 rood and 18 perches or thereabouts,** in the occupation of the Representatives of Mrs. Elizabeth Hickson on yearly tenancy at an apportioned yearly rent of £34 6s. 6d.
+
+**Together with Three Gardens** adjoining the Dale Road, in the occupations of Messrs. Thomas Lynam on yearly tenancy, and of John James Edwards and James Winfield on monthly tenancies at apportioned annual rents amounting to 13s. 0d.
+
+| No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *IN STANTON-BY-DALE PARISH.* |  |  |  |  |
+| 375 | House, Farm Buildings, Garden & Orchard |  | 0 | 2 | 18 |
+| 376 | Hill Close | Grass | 3 | 0 | 22 |
+| 374 | Croft | Ditto | 1 | 1 | 33 |
+| Part 359 | Stone Quarry Close | Ditto | 3 | 0 | 8 |
+| 360 | Sand Close | Arable | 3 | 3 | 18 |
+| 361 | Bottom Sand Close | Grass | 3 | 3 | 5 |
+| 354 | Sleck Hills | Ditto | 2 | 1 | 25 |
+|  |  | *Total* | *18* | *1* | *9* |
+|  | *IN DALE ABBEY PARISH.* |  |  |  |  |
+| 337 | Cundy Field | Grass | 7 | 3 | 5 |
+|  |  | *Total* | *26* | *0* | *14* |
+|  | *IN STANTON-BY-DALE PARISH.* |  |  |  |  |
+| 355 | Garden (Thomas Lynam, Tenant) |  | 0 | 0 | 17 |
+| 356 | Ditto (John James Edwards, Tenant) |  | 0 | 0 | 17 |
+| 357 | Ditto (James Winfield, Tenant) |  | 0 | 0 | 10 |
+|  |  | **Acres** | **26** | **1** | **18** |
+
+Tithe Rent Charge on land in Stanton-by-Dale, 11s. 7d.
+
+### Lot 85
+
+*(Coloured Yellow and Dark Blue and numbered Pt. 359 on Plan No. 6.)*
+
+**A Well Built and Conveniently Arranged SMALL RESIDENCE WITH OUTBUILDINGS AND GARDEN** Situate near Lot 84 on the Dale Abbey Road, **Containing 39 perches,** and let on lease for a term of 99 years expiring on the 29th September, 2000, at a Ground Rent of £1 per annum.
+
+**Also the Stables, Coach-house and Land** ADJOINING THE ABOVE, **Containing 2 roods, 16 perches,** and let on lease for a term of 92½ years expiring on the 25th March, 2000, at a Ground Rent of £1 per annum.
+
+This Lot is in the occupation of Mr. Enos Crampton, and the gross assessment to Poor Rate is £12 15s. 0d.
+
+Tithe Rent Charge, Nil.
+
+### Lot 86
+
+*(Edged Yellow on Plan No. 7.)*
+
+**A Beautifully Situated & Highly Productive Dairy Farm** NEAR "BOYAH GRANGE," at the junction of the Sandiacre and Dale Roads running up to the Parish Boundary **Containing an area of 133 acres, 1 rood and 26 perches, or thereabouts** and now in the occupation of Mr. Caleb Allen Clowes on yearly tenancy at the annual rent of £175.
+
+**ALSO FIVE GARDENS** Situate on Dale Road, **Containing an area of 1 rood, 14 perches, or thereabouts,** in the occupation of Messrs. Robert Morris, Esau Lynam and George Moon, on monthly tenancies, and the Representatives of the late Mrs. Elizabeth Hickson and Mr. Thomas Lynam on yearly tenancies, at total apportioned annual rents of £1.
+
+Also the ARABLE FIELD No. 215, containing an area of 8 acres 2 roods 4 perches or thereabouts, and in the occupation of Mr. Charles Just at the apportioned annual rent of £8.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *IN DALE ABBEY PARISH.* |  |  |  |  |
+| 214 | Great Close | Arable | 11 | 0 | 12 |
+| 216 | Ox Close and Nether Heywood | Ditto | 24 | 1 | 19 |
+| 217 | Top Heywood | Ditto | 12 | 2 | 23 |
+| 218 | Park Close | Ditto | 11 | 3 | 13 |
+| 219 | Moor Close | Grass | 9 | 2 | 19 |
+| 220 | Road |  | 0 | 1 | 29 |
+| 221 | Near Close and Shed | Grass | 10 | 1 | 35 |
+| 222 | Sough Close | Ditto | 2 | 2 | 3 |
+| 223 | Part of Road |  | 0 | 0 | 21 |
+| 223a | Ditto |  | 0 | 1 | 18 |
+| 224 | Part of Garden Close | Grass | 2 | 1 | 19 |
+| 224a | Ditto | Ditto | 0 | 0 | 5 |
+| 225 | Orchard | Ditto | 1 | 3 | 1 |
+| 226 | Farm House Gardens &c. |  | 0 | 1 | 12 |
+| 227 | Farm Buildings, Grass Yard, &c. |  | 1 | 0 | 27 |
+| 227a | Part of Stackyard |  | 0 | 0 | 6 |
+| 228 | Croft | Grass | 0 | 3 | 33 |
+| 236 | Willow Bed |  | 0 | 0 | 34 |
+| 237 | Pillow Close and Coney Croft | Grass | 28 | 3 | 11 |
+|  | *IN STANTON-BY-DALE PARISH.* |  |  |  |  |
+| 362 | Far Sand Hill | Arable | 3 | 3 | 8 |
+| 363 | Near Sand Hill | Ditto | 3 | 2 | 36 |
+| 364 | Far Sand Close | Ditto | 6 | 3 | 2 |
+|  |  | *Total* | *14* | *1* | *6* |
+|  |  | *Total* | *133* | *1* | *26* |
+|  | *IN DALE ABBEY PARISH.* |  |  |  |  |
+| 238 | Garden (Robert Morris, Tenant) |  | 0 | 0 | 11 |
+| 239 | Ditto (Thos. Lynam, Tenant) |  | 0 | 0 | 8 |
+| 240 | Ditto (George Moon, Tenant) |  | 0 | 0 | 8 |
+| 241 | Ditto (Reps. of E. Hickson, Tenant) |  | 0 | 0 | 11 |
+| 242 | Ditto (Esau Lynam, Tenant) |  | 0 | 0 | 16 |
+|  |  | *Total* | *0* | *1* | *14* |
+|  |  | *Total* | *133* | *3* | *0* |
+|  | *CHARLES JUST, Tenant.* |  |  |  |  |
+| 215 | Three Square Close | Arable | 8 | 2 | 4 |
+|  |  | **Acres** | **142** | **1** | **4** |
+
+Tithe Rent Charge, Nil.
+
+This Lot will be sold subject to a right of way for all proper and accustomed purposes as at present enjoyed over Nos. 223a and 223 from and to Lot 87 to and from the Road to Sandiacre and Dale.
+
+### Lot 87
+
+*(Edged Light Blue on Plan No. 7.)*
+
+**"BOYAH GRANGE"** A Choice and old-established Dairy Farm, known as above, situate adjoining Lot 86 WITH Farmhouse, Cottage & Garden, Old Maltrooms, Outbuildings, &c., **Containing in all an area of 101 acres, 0 roods, 18 perches or thereabouts,** and now in the occupation of Mr. Charles Just on yearly tenancy at an apportioned annual rent of £132 of which £10 has been returned to the Tenant for some years.
+
+ALSO **A Close of Grass Land, Containing 2 acres, 2 roods and 13 perches,** in the occupation of the Executors of the late James Wood on yearly tenancy at the apportioned annual rent of £3.
+
+ALSO **A CHOICE YOUNG COPPICE, Containing 2 acres, 3 roods and 29 perches,** which is in hand.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 205 | Pool |  | 0 | 1 | 13 |
+| 206 | Upper Close | Grass | 7 | 1 | 5 |
+| 207 | Long Close | Ditto | 7 | 1 | 22 |
+| 208 | Upper Close | Arable | 5 | 3 | 38 |
+| 209 | Cow Close | Grass | 5 | 2 | 0 |
+| 210 | Ditto | Ditto | 4 | 3 | 7 |
+| 211 | Brown Close | Ditto | 7 | 3 | 27 |
+| 212 | Long Meadow | Arable | 5 | 0 | 11 |
+| 213 | Ditto | Ditto | 5 | 1 | 1 |
+| 229 | Barn Yard | Grass | 3 | 3 | 35 |
+| 230 | Orchard | Grass | 0 | 1 | 36 |
+| 231 | Garden and Pond |  | 0 | 1 | 29 |
+| 232 | Road |  | 0 | 1 | 9 |
+| 233 | Orchard | Grass | 0 | 2 | 33 |
+| 234 | Farm House Garden Stackyard, Buildings, &c. |  | 1 | 0 | 7 |
+| 235 | Willow Bed |  | 0 | 1 | 13 |
+| 823 |  | Grass | 1 | 3 | 3 |
+| 824 |  | Ditto | 7 | 1 | 16 |
+| 825 |  | Ditto | 10 | 3 | 16 |
+| 826 |  | Ditto | 0 | 3 | 1 |
+| 827 |  | Arable | 5 | 0 | 7 |
+| 828 |  |  | 0 | 0 | 13 |
+| 829 |  |  | 0 | 1 | 6 |
+| 830 |  |  | 0 | 2 | 23 |
+| 831 | Orchard | Grass | 0 | 1 | 37 |
+| 832 |  | Arable | 5 | 1 | 23 |
+| 833 |  | Grass | 11 | 1 | 13 |
+| 834 |  |  | 0 | 0 | 25 |
+| 835 |  |  | 0 | 0 | 29 |
+|  |  | *Total* | *101* | *0* | *18* |
+|  | *THE EXECUTORS OF THE LATE JAMES WOOD (Tenants).* |  |  |  |  |
+| 204 | Cock Shot | Grass | 2 | 2 | 13 |
+|  | *IN HAND.* |  |  |  |  |
+| 202 | Coppice |  | 2 | 3 | 29 |
+|  |  | **Acres** | **106** | **2** | **20** |
+
+This Lot will be sold (1) subject to and with the benefit of an Agreement dated the 29th day of April, 1912, and made between the Vendor and Captain William Drury Drury-Lowe, by which determinable grants of rights of road were made, and (2) with the benefit of a right of way for all proper and accustomed purposes as at present enjoyed over Nos. 223a and 223 in Lot 86 from and to the Road to Sandiacre and Dale.
+
+### Lot 88
+
+*(Coloured Dark Blue and numbered 187 on Plan No. 7.)*
+
+**A Detached Cottage Brick Built and Tiled with Good Garden and Outbuildings** Situate adjoining the Abbey Ruins at Dale, **Containing 19 perches,** and now in the occupation of Mr. Charles Wheatley on monthly tenancy at the apportioned annual rent of £7 16s.
+
+### Lot 89
+
+*(Coloured Purple on Plan No. 7.)*
+
+**A Pair of Substantially Stone Built Cottages with Outbuildings, Orchard and Gardens** ADJOINING, Situate in Dale Abbey Village adjacent to the Abbey Ruins, **Containing 3 roods and 16 perches,** and now in the occupation of Mrs. Martha Wheatley on yearly tenancy, and Mr. Esau Lynam on monthly tenancy, at the apportioned annual rents of £4 10s. and £8 18s. respectively.
+
+**Also A Choice Piece of Grass Land Containing 3 roods or thereabouts,** in the occupation of Mr. Thomas Jaques on yearly tenancy at the apportioned annual rent of £1 15s. 0d.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *MARTHA WHEATLEY (Tenant).* |  |  |  |  |
+| Part 186 | Cottage Garden & Outbuildings |  | 0 | 0 | 23 |
+|  | *ESAU LYNAM (Tenant.)* |  |  |  |  |
+| 185 | Garden and Orchard |  | 0 | 2 | 1 |
+| Part 186 | Cottage, &c. |  | 0 | 0 | 2 |
+| 171 | Garden |  | 0 | 0 | 30 |
+|  |  | *Total* | *0* | *2* | *33* |
+|  | *THOMAS JAQUES (Tenant.)* |  |  |  |  |
+| 170 | Hop Yard | Grass | 0 | 3 | 0 |
+|  |  | **Acres** | **1** | **2** | **16** |
+
+### Lot 90
+
+*(Coloured Red and numbered Pt. 184 on Plan No. 7.)*
+
+**A Substantial Brick Building** KNOWN AS THE CLUB ROOM, Situate in Dale Abbey Village, **Containing 4 perches,** and let on yearly tenancy to the Dale Abbey Friendly Sick Society at the nominal rent of Sixpence per annum.
+
+### Lot 91
+
+*(Coloured Pink and numbered Pt. 183a on Plan No. 7.)*
+
+**A Well Built and Compact Small Residence With Outbuildings and Garden** Situate in Dale Abbey Village, **Containing 30 perches,** and let to Miss Elizabeth Sarah Malin on lease for her life at an annual rent of Six Shillings. The gross assessment to Poor Rate is £5 15s. 0d.
+
+### Lot 92
+
+*(Coloured Red on Plan No. 7.)*
+
+A **Very Attractive & Convenient Small Holding** COMPRISING A **Detached Dwelling-house, with Outbuildings, Gardens, & Six Closes of Valuable Grass Land** adjoining, situate in the Village of Dale, **Containing 12 acres, 0 roods, and 10 perches, or thereabouts,** of which 3 acres 1 rood 7 perches are now in the occupation of Mr. Thomas Jaques on yearly tenancy at the apportioned annual rent of £10 9s. and 8 acres 3 roods 3 perches are in the occupation of the Executors of the late Mr. James Wood on yearly tenancy at the apportioned annual rent of £11.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 175 | House and Garden (Thomas Jaques, Tenant) |  | 0 | 0 | 35 |
+| 176 | Pingle .. Ditto | Grass | 0 | 1 | 2 |
+| 177 | Garden .. Ditto |  | 0 | 0 | 24 |
+| 164 | Pool Close .. Ditto | Grass | 0 | 3 | 16 |
+| 165 | Smithy Pool and Shed .. Ditto | Ditto | 0 | 2 | 14 |
+| 166 | Hop Yard .. Ditto | Ditto | 1 | 0 | 36 |
+| 199 | Pool Close (Exors. of J. Wood, Tenants) | Ditto | 2 | 1 | 9 |
+| 200 | Ditto .. Ditto | Ditto | 2 | 2 | 8 |
+| 198 | The Pasture .. Ditto | Ditto | 2 | 0 | 3 |
+| 201 | Ditto .. Ditto | Ditto | 1 | 3 | 23 |
+|  |  | **Acres** | **12** | **0** | **10** |
+
+### Lot 93
+
+*(Coloured Orange on Plan No. 7.)*
+
+A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDENS,** situate adjoining Lot 92 in the Village of Dale, **Containing an area of 27 perches or thereabouts,** and now in the occupation of Mr. John Edward Soresby (or his under tenant) on yearly tenancy, and of Mr. John Edwards on monthly tenancy at apportioned annual rents of £4 and £4 16s. respectively.
+
+| No. on Plan No. 7 | Description | A. | R. | P. |
+|---|---|---|---|---|
+|  | *JOHN EDWARD SORESBY, Tenant.* |  |  |  |
+| Part 174 | Cottage and Garden | 0 | 0 | 7 |
+| 167 | Garden | 0 | 0 | 6 |
+|  | *Total* | *0* | *0* | *13* |
+|  | *JOHN EDWARDS, Tenant.* |  |  |  |
+| Part 174 | Cottage and Garden | 0 | 0 | 7 |
+| 168 | Garden | 0 | 0 | 7 |
+|  | *Total* | *0* | *0* | *14* |
+|  | **Acres** | **0** | **0** | **27** |
+
+### Lot 94
+
+*(Coloured Yellow on Plan No. 7.)*
+
+**A DETACHED COTTAGE** adjoining Lot 93 in the Village of Dale, WITH **Gardens and Outbuildings** ADJOINING, **Containing an area of 37 perches or thereabouts,** and let on lease to John Bacon and Emily Bacon his wife for their lives, and the life of the survivor of them at an annual rent of £4.
+
+| No. on Plan No. 7 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 172 | Old Site | 0 | 0 | 3 |
+| 173 | Cottage and Garden | 0 | 0 | 3 |
+| Part 169 | Garden and Piggery | 0 | 0 | 30 |
+| Part 169 | Piggery | 0 | 0 | 1 |
+|  | **Acres** | **0** | **0** | **37** |
+
+### Lot 95
+
+*(Coloured Light Blue and numbered 178 on Plan No. 7.)*
+
+**A DETACHED COTTAGE** adjoining Lot 94 in the Village of Dale, **With Good Garden and Outbuildings adjoining Containing 1 rood, 11 perches, or thereabouts,** and in the occupation of Mr. Robert Wheatley on a monthly tenancy at the apportioned annual rent of £3 8s. 0d.
+
+### Lot 96
+
+*(Coloured Orange and numbered Pt. 179 on Plan No. 7.)*
+
+**The Wesleyan Chapel & Ground** occupied therewith, situate in the Village of Dale, and **Containing 18 perches or thereabouts,** and let on lease for a term of 60 years expiring on the 29th September, 1961, at a Ground Rent of Ten Shillings per annum.
+
+### Lot 97
+
+*(Coloured Dark Blue and numbered 181 on Plan No. 7.)*
+
+**A Very Good Dwelling-house, known as The "School-house" with Outbuildings and Garden** SITUATE IN THE VILLAGE OF DALE, **Containing 16 perches or thereabouts,** and now held by the Dale Abbey School Managers on monthly tenancy at an annual rent of £7 16s. 0d.
+
+### Lot 98
+
+*(Edged Dark Green on Plan No. 7.)*
+
+**A DESIRABLE SMALL FARM with Good House and Excellent Buildings known as The "CLOSES FARM,"** pleasantly situated above Dale Village, with frontage to the main road between Derby and Ilkeston, and with a hard private road leading therefrom to the farm, **Containing 60 acres, 1 rood, 3 perches, or thereabouts,** and now in the occupation of Mr. John Williams on yearly tenancy at the apportioned annual rent of £74 10s.
+
+Also a GARDEN, No. 142 in the Schedule, containing 16 perches, and occupied by Mr. John Fletcher on a monthly tenancy at the apportioned annual rent of 4/-.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 158 | Farmhouse Garden, Orchard & Buildings |  | 1 | 0 | 9 |
+| 159 | Croft | Grass | 1 | 0 | 22 |
+| 160 | Spring Close | Ditto | 4 | 1 | 17 |
+| 161 | Pool Nook | Ditto | 1 | 1 | 27 |
+| 162 | Pool Close | Ditto | 0 | 3 | 29 |
+| 163 | Shaw Croft | Ditto | 1 | 2 | 25 |
+| 146 | Meadow | Ditto | 4 | 3 | 36 |
+| 148 | Orchard | Ditto | 1 | 1 | 14 |
+| 147 | Ditto | Ditto | 0 | 2 | 15 |
+| 150 | Well Close | Ditto | 2 | 2 | 0 |
+| 149 | Dingle | (Planted with Cricket bat Willow) | 0 | 1 | 28 |
+| 151 | Ley Close | Grass | 3 | 3 | 13 |
+| 152 | Corn Close | Ditto | 3 | 1 | 28 |
+| 143 | Hills | Arable | 3 | 3 | 10 |
+| Part 144 | Orchard |  | 1 | 0 | 6 |
+| 141 | Meg Nook | Arable | 5 | 0 | 9 |
+| 140 | Shop Close | Ditto | 5 | 1 | 1 |
+| 139 | Ditto | Grass | 4 | 1 | 23 |
+| 153 | Little Close | Ditto | 1 | 2 | 36 |
+| 154 | Long Close | Ditto | 3 | 2 | 1 |
+| 155 | Garden |  | 0 | 0 | 11 |
+| 156 | Wood Close | Arable | 4 | 1 | 37 |
+| 157 | Ditto | Grass | 3 | 1 | 6 |
+|  |  | *Total* | *60* | *1* | *3* |
+|  | *JOHN FLETCHER, Tenant.* |  |  |  |  |
+| 142 | Garden |  | 0 | 0 | 16 |
+|  |  | **Acres** | **60** | **1** | **19** |
+
+Portions of this Lot are occupied by The Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the annual acreage rent (which is paid to the tenant) therein mentioned.
+
+### Lot 99
+
+*(Edged Red on Plan No. 7.)*
+
+**"WATERLOG FARM." A Well-situated and Very Valuable Farm** known as above, with **SAND QUARRY** situate on the Derby Road, Dale Abbey, looking on to Dale Hills, **Containing 44 acres, 2 roods and 39 perches, or thereabouts,** and now in the occupation of Mr. John Williams on yearly tenancy at the apportioned annual rent of £52.
+
+The Sand Quarry is a very profitable adjunct to this Farm, and produces the finest class of moulding sand. The average annual amount received as royalty by the Vendor during the last five years has been £135 9s. 2d.
+
+| No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 130 | Farmhouse, Garden, Farm Buildings and Foldyard |  | 0 | 2 | 4 |
+| 129 | Spring Close | Grass | 12 | 2 | 24 |
+| 131 | Middle Close | Arable | 3 | 1 | 9 |
+| 132 | Broom Close | Ditto | 6 | 2 | 15 |
+| 133 | Near Hill Close | Ditto | 2 | 3 | 28 |
+| 134 | Sandpit, &c. |  | 5 | 2 | 36 |
+| 135 | Dickinson's Close | Arable | 3 | 0 | 34 |
+| 136 | Nether Close | Grass | 3 | 3 | 39 |
+| 137 | Hanging Close | Arable | 3 | 0 | 7 |
+| 138 | Little Close | Ditto | 2 | 3 | 3 |
+|  |  | **Acres** | **44** | **2** | **39** |
+
+### Lot 100
+
+*(Coloured Orange and numbered 128 on Plan No. 7.)*
+
+**A Detached Cottage, Brick Built and Tiled With Garden adjoining** having a good frontage to the Derby Road, Dale Abbey, **Containing 19 perches or thereabouts,** and now in the occupation of Mr. John Williams (or his under tenant) on yearly tenancy at the apportioned annual rent of £4.
+
+### Lot 101
+
+*(Coloured Dark Blue and numbered 127 on Plan No. 7.)*
+
+A VALUABLE **Piece of Building or Accommodation Land** situate adjoining Lot 100, with a long frontage to the Derby Road, Dale Abbey, **Containing 2 roods and 24 perches or thereabouts,** and now in the occupation of Mr. John Williams on yearly tenancy at the apportioned annual rent of £1.
+
+### Lot 102
+
+*(Coloured Yellow on Plan No. 7.)*
+
+A Valuable Piece of **Building or Accommodation Land with Two Cottages, Outbuildings and Gardens,** adjoining Lot 101, and having a good frontage to the Derby Road, Dale Abbey, the whole **Containing 1 rood and 30 perches or thereabouts,** and as to Nos. 124 and 126 now in the occupation of Mr. John Williams (or his under tenant) on a yearly tenancy at the apportioned annual rent of £4; and as to No. 125 in the occupation of Mr. John Wheatley on a monthly tenancy at the rent of 1s. 6d. per week.
+
+| No. on Plan No. 7 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| 126 | Orchard | 0 | 0 | 29 |
+| 125 | Cottage and Garden | 0 | 0 | 27 |
+| 124 | Ditto | 0 | 0 | 14 |
+|  | **Acres** | **0** | **1** | **30** |
+
+### Lot 103
+
+*(Coloured Purple and numbered 123 on Plan No. 7.)*
+
+Another Piece of Valuable **Building or Accommodation Land,** with a long frontage to the Derby Road, Dale Abbey, **Containing 1 rood and 23 perches, or thereabouts,** and now in the occupation of Mr. John Williams on yearly tenancy at the apportioned annual rent of 12s.
+
+END OF SECOND DAY'S SALE.
+
+## Particulars: Third Day's Sale
+
+FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
+
+### Lot 104
+
+*(Edged Dark Blue on Plan No. 8.)*
+
+**Five Closes of Valuable Grass Land** adjoining the Dale Road, with a good frontage thereto on two sides, **Containing 12 acres, 3 roods, 36 perches, or thereabouts,** of which 8 acres 1 rood and 1 perch are in the occupation of Mr. William Newton on yearly tenancy at the apportioned annual rent of £17, and 4 acres 2 roods 35 perches are in the occupation of the Executors of the late Mr. James Wood on yearly tenancy at the apportioned annual rent of £5.
+
+| No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+|  | *WILLIAM NEWTON, Tenant.* |  |  |  |  |
+| 346 | Far Common | Grass | 2 | 0 | 3 |
+| 348 | Ditto | Ditto | 1 | 3 | 21 |
+| 349 | Bunker's Hill | Ditto | 1 | 3 | 30 |
+| 350 | Ditto | Ditto | 2 | 1 | 27 |
+|  |  | *Total* | *8* | *1* | *1* |
+|  | *EXECUTORS OF JAMES WOOD, Tenants.* |  |  |  |  |
+| 351 | Moor Close | Grass | 4 | 2 | 35 |
+|  |  | **Acres** | **12** | **3** | **36** |
+
+### Lot 105
+
+*(Coloured Red on Plan No. 8.)*
+
+**A Block of Three Well Built Cottages with Outbuildings and Large Gardens adjoining,** pleasantly situated on Woodpecker Hill, Dale Road, **Containing 3 roods and 20 perches,** and now in the occupation of the Representatives of the late Mr. Joseph Redgate, Mr. Robert Morris and Mr. George Moon respectively, on monthly tenancies at apportioned annual rents amounting to £14 12s. 0d.
+
+| No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|
+| 243a | Cottage and Garden | Reps. of the late Joseph Redgate | 0 | 1 | 7 |
+| 243b | Ditto | Robert Morris | 0 | 1 | 2 |
+| 243c | Ditto | George Moon | 0 | 1 | 11 |
+|  |  | **Acres** | **0** | **3** | **20** |
+
+### Lots 106 to 137
 
 *[Not yet transcribed.]*
