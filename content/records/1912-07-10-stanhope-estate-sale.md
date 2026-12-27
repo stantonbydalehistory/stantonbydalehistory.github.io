@@ -2559,6 +2559,8 @@ This Lot will be sold (1) with the benefit of rights of way for all proper and a
 
 *(Coloured Red on Plan No. 10.)*
 
+*[Plan No. 10 is missing from the copy transcribed here.]*
+
 **A Piece of the Ladywood or Kilburn Seam of Coal** LYING UNDER PART OF LOT 123 **and containing an area of 26 acres, 0 roods, 31 perches, or thereabouts.**
 
 This Coal with all rights and liberties held therewith, was surrendered to the Vendor by the above mentioned Agreement of the 22nd March, 1911, and is shewn on a separate Plan.
