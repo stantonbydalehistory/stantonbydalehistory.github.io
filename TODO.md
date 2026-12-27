@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 174 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 224 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -30,6 +30,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
 - [ ] Rev. J. M. Freshfield is said to have become rector in 1862 (1872 report) but his resident page says 1863
+- [ ] Harness theft of July 1879: the arrested man is Thomas Barton in one paper and Thomas Arthur or Arthur Burton in the others. Decide which name the resident page `thomas-barton` should use
+- [ ] `1878-02-27-crompton-evans-bank-shareholders-stanton`: three names are cut off at the column edge, including a Stanton widow whose name ends "-mma"
 
 ### Same name, different person?
 
@@ -46,6 +48,10 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] John Bloor of Dale Abbey (1868): another John Bloor was killed at the ironworks in 1851, so this is not him. Perhaps a son
 - [ ] George Holmes in the 1873 pigs case: the Stanton butcher who went bankrupt in 1862? Not linked
 - [ ] Mr. Hollingworth of Grove Farm (1877 fire) and William Hollingworth jun. of Stanton Grove (1870 auction): linked as the same man; confirm
+- [ ] Thomas Mee, Mr. Crompton's night watcher in the 1877 poaching affray: not the shoemaker born 1780. Not linked
+- [ ] John Salt: farmer, parish surveyor (1864), overseer (1879) and Mr. Crompton's gamekeeper (1878). One man or two? All linked to `john-salt`
+- [ ] "R. Scattergood", singer at Dale Abbey in October 1878: the landlord Richard would have been about 75, so probably Dick Richard. Not linked
+- [ ] Mr. Barston, Stanton Ironworks cashier (1878): is he the same as any Barston in the trade directories?
 
 ## Unfinished pages
 

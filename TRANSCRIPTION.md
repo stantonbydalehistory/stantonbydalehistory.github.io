@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 174 of 669 (5 awaiting review)
+Transcribed: 224 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -218,56 +218,56 @@ Transcribed: 174 of 669 (5 awaiting review)
 - [x] 1874-11-13 derbyandchesterfieldreporte → `1874-11-13-adcock-brothers-attack-policeman`
 - [x] 1874-11-20 derbyandchesterfieldreporte → `1874-11-20-bread-sold-without-weighing`
 - [x] 1874-12-08 sheffielddailytelegraph → `1874-12-08-stolen-horse-rug-stanhope-arms`
-- [ ] 1875-04-07 derbymercury
-- [ ] 1875-05-21 derbyandchesterfieldreporte
-- [ ] 1875-06-30 derbymercury
-- [ ] 1875-07-02 derbyshireadvertiserandjour
-- [ ] 1875-09-01 derbyshiretimes
-- [ ] 1875-09-17 derbyandchesterfieldreporte
-- [ ] 1875-11-26 derbyshireadvertiserandjour
-- [ ] 1875-12-01 derbymercury
-- [ ] 1876-04-01 derbyshiretimes
-- [ ] 1876-05-31 derbymercury
-- [ ] 1876-06-02 alfretonjournal
-- [ ] 1876-06-07 derbymercury
-- [ ] 1876-08-18 derbyshireadvertiserandjour
-- [ ] 1876-08-23 derbymercury
-- [ ] 1876-09-08 derbyshireadvertiserandjour
-- [ ] 1876-09-09 derbyshirecourier
-- [ ] 1876-09-20 derbymercury
-- [ ] 1877-02-02 derbyshireadvertiserandjour
-- [ ] 1877-04-04 derbymercury
-- [ ] 1877-04-25 derbymercury
-- [ ] 1877-06-01 derbyshireadvertiserandjour
-- [ ] 1877-06-08 derbyshireadvertiserandjour
-- [ ] 1877-06-15 derbyshireadvertiserandjour
-- [ ] 1877-08-17 derbyshireadvertiserandjour
-- [ ] 1877-10-26 derbyshireadvertiserandjour
-- [ ] 1877-11-21 derbymercury
-- [ ] 1877-11-30 derbyshireadvertiserandjour
-- [ ] 1878-01-09 derbymercury
-- [ ] 1878-01-12 derbyshiretimes
-- [ ] 1878-01-30 derbymercury
-- [ ] 1878-01-30 sheffielddailytelegraph
-- [ ] 1878-02-27 derbymercury
-- [ ] 1878-04-10 derbymercury (2 clippings)
-- [ ] 1878-04-12 derbyandchesterfieldreporte (2 clippings)
-- [ ] 1878-07-03 derbymercury
-- [ ] 1878-07-10 derbymercury
-- [ ] 1878-08-07 derbymercury
-- [ ] 1878-08-30 derbyandchesterfieldreporte
-- [ ] 1878-10-02 derbymercury
-- [ ] 1878-10-23 derbymercury (2 clippings)
-- [ ] 1878-10-25 derbyandchesterfieldreporte
-- [ ] 1878-10-30 derbymercury
-- [ ] 1878-11-30 glossoptimes
-- [ ] 1879-04-12 derbyshirecourier
-- [ ] 1879-05-09 derbyshireadvertiserandjour
-- [ ] 1879-09-06 derbyshirecourier
-- [ ] 1879-10-15 derbydailytelegraph
-- [ ] 1879-10-17 derbyandchesterfieldreporte
-- [ ] 1879-11-14 derbyshireadvertiserandjour (2 clippings)
-- [ ] 1879-12-20 derbyshiretimes
+- [x] 1875-04-07 derbymercury → `1875-04-07-arthur-hemstock-drowned-nutbrook-canal`
+- [x] 1875-05-21 derbyandchesterfieldreporte → `1875-05-21-setting-snare-henry-cook`
+- [x] 1875-06-30 derbymercury → `1875-06-30-earl-stanhope-receives-schliemann`
+- [x] 1875-07-02 derbyshireadvertiserandjour → `1875-07-02-lichfield-church-extension-collection`
+- [x] 1875-09-01 derbyshiretimes → `1875-09-01-henry-andrews-licence-renewed`
+- [x] 1875-09-17 derbyandchesterfieldreporte → `1875-09-17-stealing-pears-smedley-garden`
+- [x] 1875-11-26 derbyshireadvertiserandjour → `1875-11-26-shardlow-guardians-poor-rate-orders`
+- [x] 1875-12-01 derbymercury → `1875-12-01-jonathan-bottom-refusing-to-quit-seven-oaks`
+- [x] 1876-04-01 derbyshiretimes → `1876-04-01-eli-wrigley-grievous-bodily-harm`
+- [x] 1876-05-31 derbymercury → `1876-05-31-sailor-begging-john-williams`
+- [x] 1876-06-02 alfretonjournal → `1876-06-02-gun-without-licence-stanton`
+- [x] 1876-06-07 derbymercury → `1876-06-07-tulip-show`
+- [x] 1876-08-18 derbyshireadvertiserandjour → `1876-08-18-tom-clarke-killed-tram`
+- [x] 1876-08-23 derbymercury → `1876-08-23-floral-society-show`
+- [x] 1876-09-08 derbyshireadvertiserandjour → `1876-09-08-prize-bull-calf-hollingworth`
+- [x] 1876-09-09 derbyshirecourier → `1876-09-09-assault-on-girl-william-sadler`
+- [x] 1876-09-20 derbymercury → `1876-09-20-setting-snare-robert-monks`
+- [x] 1877-02-02 derbyshireadvertiserandjour → `1877-02-02-divorce-cook-v-cook-richardson`
+- [x] 1877-04-04 derbymercury → `1877-04-04-risley-school-trustees-rev-fox`
+- [x] 1877-04-25 derbymercury → `1877-04-25-sandiacre-confirmation-rev-fox`
+- [x] 1877-06-01 derbyshireadvertiserandjour → `1877-06-01-sanitary-authority-contributions`
+- [x] 1877-06-08 derbyshireadvertiserandjour → `1877-06-08-ralph-oakley-great-eater`
+- [x] 1877-06-15 derbyshireadvertiserandjour → `1877-06-15-valuation-appeals-stanton`
+- [x] 1877-08-17 derbyshireadvertiserandjour → `1877-08-17-dale-abbey-singular-chronicle`
+- [x] 1877-10-26 derbyshireadvertiserandjour → `1877-10-26-census-of-children-school-attendance`
+- [x] 1877-11-21 derbymercury → `1877-11-21-luther-story-and-entertainment-club-room`
+- [x] 1877-11-30 derbyshireadvertiserandjour → `1877-11-30-cart-accident-hollingworth-carter`
+- [x] 1878-01-09 derbymercury → `1878-01-09-choir-tea-and-trowell-coal-train-accident`
+- [x] 1878-01-12 derbyshiretimes → `1878-01-12-stanton-ironworks-new-company-formed`
+- [x] 1878-01-30 derbymercury → `1878-01-30-west-hallam-railway-collision-inquest`
+- [x] 1878-01-30 sheffielddailytelegraph → `1878-01-30-west-hallam-railway-collision-inquest`
+- [x] 1878-02-27 derbymercury → `1878-02-27-crompton-evans-bank-shareholders-stanton`
+- [x] 1878-04-10 derbymercury (2 clippings) → `1878-04-10-poaching-affray-spray-hallam-staton`
+- [x] 1878-04-12 derbyandchesterfieldreporte (2 clippings) → `1878-04-10-poaching-affray-spray-hallam-staton`
+- [x] 1878-07-03 derbymercury → `1878-07-03-ufford-hall-school-referee-barston`
+- [x] 1878-07-10 derbymercury → `1878-07-10-william-pheasant-killed-dale-abbey-colliery`
+- [x] 1878-08-07 derbymercury → `1878-08-07-sunday-school-treat-dale-abbey`
+- [x] 1878-08-30 derbyandchesterfieldreporte → `1878-08-30-heanor-brewster-sessions`
+- [x] 1878-10-02 derbymercury → `1878-10-02-rabbits-killed-harvest-doar-lee`
+- [x] 1878-10-23 derbymercury (2 clippings) → `1878-10-23-electric-light-experiment-ironworks`, `1878-10-23-dale-abbey-harvest-entertainment`
+- [x] 1878-10-25 derbyandchesterfieldreporte → `1878-10-25-dale-abbey-excavations`
+- [x] 1878-10-30 derbymercury → `1878-10-30-rabbits-killed-harvest-doar-lee-fined`
+- [x] 1878-11-30 glossoptimes → `1878-11-30-electric-light-ironworks-success`
+- [x] 1879-04-12 derbyshirecourier → `1879-04-12-overseers-sisson-salt-appointed`
+- [x] 1879-05-09 derbyshireadvertiserandjour → `1879-05-09-shardlow-guardians-poor-rate-school-cases`
+- [x] 1879-09-06 derbyshirecourier → `1879-09-06-theft-of-harness-burton-committed`
+- [x] 1879-10-15 derbydailytelegraph → `1879-10-15-stolen-leather-smith-morrell`
+- [x] 1879-10-17 derbyandchesterfieldreporte → `1879-10-15-stolen-leather-smith-morrell`, `1879-10-17-harness-theft-burton-penal-servitude`
+- [x] 1879-11-14 derbyshireadvertiserandjour (2 clippings) → `1879-11-14-old-furnaces-accident-grey-wombell`
+- [x] 1879-12-20 derbyshiretimes → `1879-12-20-james-berry-killed-ironworks`
 
 ## 1880s
 
