@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 297 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 349 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -34,6 +34,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1878-02-27-crompton-evans-bank-shareholders-stanton`: three names are cut off at the column edge, including a Stanton widow whose name ends "-mma"
 - [ ] `1889-03-22-dancing-in-lent-sisson`: is the Mr. Sisson who ran the Ilkeston dance class one of the Stanton Sissons? If not, this record may not belong
 - [ ] John Salt's age at death in December 1889 (`1890-01-04-death-john-salt`) is blurred: 67 or 57
+- [ ] Stanhope Arms: Dick Richard Scattergood gave way to the Widdowsons some time between the September 1919 sale and February 1923. Date not known
 
 ### Same name, different person?
 
@@ -58,6 +59,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] The wheelwright Scattergood of the 1882 court case: first name not given, not linked
 - [ ] Playing-cards case of 1903: Henry Hall would be about 70 if he is the gardener born 1833. Not linked
 - [ ] J. A. (John Arthur) Salt, on the bank list in 1878 and in the 1894 parish council election, is not the John Salt who died in 1889. A son?
+- [ ] Master Ronald Cox, who sang solos at Christmas 1926: son of the organist S. P. Cox?
 
 ## Unfinished pages
 

@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 297 of 669 (5 awaiting review)
+Transcribed: 349 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -358,59 +358,59 @@ Transcribed: 297 of 669 (5 awaiting review)
 
 ## 1920s
 
-- [ ] 1920-01-23 alfretonjournal
-- [ ] 1920-09-17 ?bl
-- [ ] 1920-10-01 staplefordsandiacrenews
-- [ ] 1920-12-22 nottinghamjournal
-- [ ] 1921-01-22 derbydailytelegraph
-- [ ] 1921-01-28 alfretonjournal
-- [ ] 1921-10-04 nottinghamjournal
-- [ ] 1921-10-07 staplefordsandiacrenews (2 clippings)
-- [ ] 1921-10-14 ?bl
-- [ ] 1922-05-13 staplefordsandiacrenews
-- [ ] 1922-06-30 nottinghamjournal
-- [ ] 1922-12-13 derbydailytelegraph
-- [ ] 1922-12-15 derbyandchesterfieldreporte
-- [ ] 1923-01-06 nottinghameveningpost
-- [ ] 1923-02-02 nottinghameveningpost
-- [ ] 1923-03-03 nottinghamadvertiser
-- [ ] 1923-03-03 staplefordsandiacrenews
-- [ ] 1923-04-07 southnottsecho
-- [ ] 1923-06-30 southnottsecho
-- [ ] 1923-06-30 staplefordsandiacrenews
-- [ ] 1923-10-20 staplefordsandiacrenews
-- [ ] 1923-10-27 nottinghamadvertiser
-- [ ] 1923-10-27 southnottsecho
-- [ ] 1923-10-27 staplefordsandiacrenews
-- [ ] 1924-02-21 derbydailytelegraph
-- [ ] 1925-03-21 staplefordsandiacrenews
-- [ ] 1925-04-29 nottinghamjournal
-- [ ] 1925-05-09 staplefordsandiacrenews
-- [ ] 1925-05-23 staplefordsandiacrenews
-- [ ] 1925-05-25 nottinghamjournal
-- [ ] 1925-10-31 staplefordsandiacrenews
-- [ ] 1926-02-05 staplefordsandiacrenews
-- [ ] 1926-05-07 derbyshireadvertiserandjour
-- [ ] 1926-06-25 nottinghamjournal
-- [ ] 1926-07-02 derbyshireadvertiserandjour
-- [ ] 1926-07-09 ashbournetelegraph
-- [ ] 1926-12-24 derbyshireadvertiserandjour
-- [ ] 1926-12-31 derbyshireadvertiserandjour
-- [ ] 1927-01-14 staplefordsandiacrenews
-- [ ] 1927-02-11 derbyshireadvertiserandjour
-- [ ] 1927-04-22 derbyshireadvertiserandjour
-- [ ] 1928-05-25 derbyshireadvertiserandjour
-- [ ] 1928-09-14 derbydailytelegraph
-- [ ] 1928-12-05 sheffielddailytelegraph
-- [ ] 1928-12-07 derbyshireadvertiserandjour
-- [ ] 1929-03-23 staplefordsandiacrenews
-- [ ] 1929-05-03 nottinghamjournal
-- [ ] 1929-06-22 nottinghamadvertiser
-- [ ] 1929-06-26 nottinghamjournal
-- [ ] 1929-11-09 staplefordsandiacrenews
-- [ ] 1929-11-16 nottinghamadvertiser
-- [ ] 1929-11-19 derbydailytelegraph
-- [ ] 1929-12-21 nottinghameveningpost
+- [x] 1920-01-23 alfretonjournal → `1920-01-23-earl-of-harringtons-hounds-barn-wood`
+- [x] 1920-09-17 ?bl → `1920-09-17-dale-abbey-war-memorial-unveiled`
+- [x] 1920-10-01 staplefordsandiacrenews → `1920-10-01-hounds-at-stanton`
+- [x] 1920-12-22 nottinghamjournal → `1920-12-22-devoted-dog-thomas-lacey`
+- [x] 1921-01-22 derbydailytelegraph → `1921-01-22-james-davis-killed-in-shafting`
+- [x] 1921-01-28 alfretonjournal → `1921-01-22-james-davis-killed-in-shafting`
+- [x] 1921-10-04 nottinghamjournal → `1921-10-04-furnaceman-william-durose-death`
+- [x] 1921-10-07 staplefordsandiacrenews (2 clippings) → `1921-10-04-furnaceman-william-durose-death`, `1921-10-07-visit-of-the-hounds`
+- [x] 1921-10-14 ?bl → `1921-10-14-sidney-day-open-hole`
+- [x] 1922-05-13 staplefordsandiacrenews → `1922-05-13-gallimore-pond-george-dilkes`
+- [x] 1922-06-30 nottinghamjournal → `1922-06-30-john-samuel-burton-ironworks-closure`
+- [x] 1922-12-13 derbydailytelegraph → `1922-12-13-two-days-married-william-mellows`
+- [x] 1922-12-15 derbyandchesterfieldreporte → `1922-12-13-two-days-married-william-mellows`
+- [x] 1923-01-06 nottinghameveningpost → `1923-01-06-duke-of-portland-visits-ironworks`
+- [x] 1923-02-02 nottinghameveningpost → `1923-02-02-three-more-furnaces-to-restart`
+- [x] 1923-03-03 nottinghamadvertiser → `1923-03-03-girls-rash-act-stanhope-arms`
+- [x] 1923-03-03 staplefordsandiacrenews → `1923-03-03-girls-rash-act-stanhope-arms`
+- [x] 1923-04-07 southnottsecho → `1923-04-07-william-godber-molten-metal`
+- [x] 1923-06-30 southnottsecho → `1923-06-30-benjamin-green-killed-on-the-line`
+- [x] 1923-06-30 staplefordsandiacrenews → `1923-06-30-benjamin-green-killed-on-the-line`
+- [x] 1923-10-20 staplefordsandiacrenews → `1923-10-20-william-henry-rouse-crushing-machine`
+- [x] 1923-10-27 nottinghamadvertiser → `1923-10-20-william-henry-rouse-crushing-machine`
+- [x] 1923-10-27 southnottsecho → `1923-10-20-william-henry-rouse-crushing-machine`
+- [x] 1923-10-27 staplefordsandiacrenews → `1923-10-27-sudden-death-charles-geeson`
+- [x] 1924-02-21 derbydailytelegraph → `1924-02-21-captain-cyril-hammond-rectory`
+- [x] 1925-03-21 staplefordsandiacrenews → `1925-03-21-pegge-nominated-district-council`
+- [x] 1925-04-29 nottinghamjournal → `1925-04-29-frank-hudson-open-hole`
+- [x] 1925-05-09 staplefordsandiacrenews → `1925-05-09-john-simpson-killed-by-lorry`
+- [x] 1925-05-23 staplefordsandiacrenews → `1925-05-23-great-storm-cloudburst`
+- [x] 1925-05-25 nottinghamjournal → `1925-05-25-thomas-brown-drowned`
+- [x] 1925-10-31 staplefordsandiacrenews → `1925-10-31-john-wilson-loco-crane`
+- [x] 1926-02-05 staplefordsandiacrenews → `1926-02-05-joe-henson-slater-crushed-by-lift`
+- [x] 1926-05-07 derbyshireadvertiserandjour → `1926-05-07-wedding-grattan-holt-crompton`
+- [x] 1926-06-25 nottinghamjournal → `1926-06-25-copper-cable-theft-pritchard`
+- [x] 1926-07-02 derbyshireadvertiserandjour → `1926-07-02-joseph-smedley-attacked-by-bull`
+- [ ] 1926-07-09 ashbournetelegraph (**needs review**: the "Stanton boy" is from Stanton near Ashbourne in Staffordshire (Bull Gap, Calton Moor), not Stanton-by-Dale)
+- [x] 1926-12-24 derbyshireadvertiserandjour → `1926-12-24-dale-abbey-school-party-cromptons`
+- [x] 1926-12-31 derbyshireadvertiserandjour → `1926-12-31-quiet-christmas-carol-services`
+- [x] 1927-01-14 staplefordsandiacrenews → `1927-01-14-alfred-midgley-dead-on-railway`
+- [x] 1927-02-11 derbyshireadvertiserandjour → `1927-02-11-induction-rev-finlay-sanderson`
+- [x] 1927-04-22 derbyshireadvertiserandjour → `1927-04-22-easter-services`
+- [x] 1928-05-25 derbyshireadvertiserandjour → `1928-05-25-prayer-book-measure-conference`
+- [x] 1928-09-14 derbydailytelegraph → `1928-09-14-saddle-club-ride-no-mans-lane`
+- [x] 1928-12-05 sheffielddailytelegraph → `1928-12-05-pc-john-jess-motorcycle-claim`
+- [x] 1928-12-07 derbyshireadvertiserandjour → `1928-12-07-village-news-billiards-middlemore`
+- [x] 1929-03-23 staplefordsandiacrenews → `1929-03-23-john-thomas-edwards-stanton-gate`
+- [x] 1929-05-03 nottinghamjournal → `1929-05-03-chemical-society-visit-ironworks`
+- [x] 1929-06-22 nottinghamadvertiser → `1929-06-22-arthur-starbuck-stanton-gate-lock`
+- [x] 1929-06-26 nottinghamjournal → `1929-06-26-john-james-mccann-killed-by-lorry`
+- [x] 1929-11-09 staplefordsandiacrenews → `1929-11-09-william-shelton-spun-plant`
+- [x] 1929-11-16 nottinghamadvertiser → `1929-11-09-william-shelton-spun-plant`
+- [x] 1929-11-19 derbydailytelegraph → `1929-11-19-several-stantons-in-derbyshire`
+- [x] 1929-12-21 nottinghameveningpost → `1929-12-21-samuel-cully-shunter-crushed`
 
 ## 1930s
 
