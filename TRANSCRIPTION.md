@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 20 of 669 (4 awaiting review)
+Transcribed: 51 of 669 (4 awaiting review)
 
 ## 1730s
 
@@ -53,37 +53,37 @@ Transcribed: 20 of 669 (4 awaiting review)
 
 ## 1840s
 
-- [ ] 1840-03-04 derbymercury
-- [ ] 1840-04-09 derbyandchesterfieldreporte
-- [ ] 1841-12-10 nottinghamandnewarkmercury
-- [ ] 1842-01-08 derbyshirecourier
-- [ ] 1842-02-09 derbymercury
-- [ ] 1842-12-14 derbymercury (2 clippings)
-- [ ] 1843-11-10 derbyandchesterfieldreporte
-- [ ] 1844-07-10 derbymercury
-- [ ] 1845-03-21 derbyandchesterfieldreporte
-- [ ] 1845-10-22 derbymercury
-- [ ] 1846-10-16 derbyandchesterfieldreporte
-- [ ] 1847-01-08 derbyandchesterfieldreporte
-- [ ] 1847-08-06 derbyandchesterfieldreporte
-- [ ] 1847-10-22 derbyandchesterfieldreporte
-- [ ] 1847-11-12 derbyshireadvertiserandjour
-- [ ] 1847-11-26 derbyandchesterfieldreporte
-- [ ] 1847-12-10 nottinghamandnewarkmercury
-- [ ] 1848-01-08 derbyshirecourier
-- [ ] 1848-03-17 derbyandchesterfieldreporte
-- [ ] 1848-03-17 derbyshireadvertiserandjour
-- [ ] 1848-03-18 derbyshirecourier (2 clippings)
-- [ ] 1848-03-22 derbymercury (2 clippings)
-- [ ] 1848-03-24 derbyshireadvertiserandjour
-- [ ] 1848-05-26 derbyandchesterfieldreporte
-- [ ] 1848-09-01 nottinghamreview
-- [ ] 1848-11-01 derbymercury
-- [ ] 1848-11-10 nottinghamreview
-- [ ] 1849-03-02 nottinghamandnewarkmercury
-- [ ] 1849-09-05 derbymercury
-- [ ] 1849-10-24 derbymercury
-- [ ] 1849-11-29 morningpost
+- [x] 1840-03-04 derbymercury → `1840-03-04-inquests-dale-abbey-stanton`
+- [x] 1840-04-09 derbyandchesterfieldreporte → `1840-04-09-death-rev-j-d-wawn`
+- [x] 1841-12-10 nottinghamandnewarkmercury → `1841-12-10-burglary-moses-holmes`
+- [x] 1842-01-08 derbyshirecourier → `1842-01-08-rope-theft-canal-boatman`
+- [x] 1842-02-09 derbymercury → `1842-02-09-tithe-commission-notice`
+- [x] 1842-12-14 derbymercury (2 clippings) → `1842-12-14-birth-pugh-daughter`, `1842-12-14-committed-john-potter-gun-theft`
+- [x] 1843-11-10 derbyandchesterfieldreporte → `1843-11-10-erewash-valley-railway-notice`
+- [x] 1844-07-10 derbymercury → `1844-07-10-rev-pugh-rectory-pupils`
+- [x] 1845-03-21 derbyandchesterfieldreporte → `1845-03-21-embezzlement-joseph-hall`
+- [x] 1845-10-22 derbymercury → `1845-10-22-nutbrook-canal-railway-proposal`
+- [x] 1846-10-16 derbyandchesterfieldreporte → `1846-10-16-inquest-thomas-turner`
+- [x] 1847-01-08 derbyandchesterfieldreporte → `1847-01-08-stocking-theft-john-denston`
+- [x] 1847-08-06 derbyandchesterfieldreporte → `1847-08-06-committed-abraham-booth-coal`
+- [x] 1847-10-22 derbyandchesterfieldreporte → `1847-10-22-abraham-booth-coal-theft-trial`
+- [x] 1847-11-12 derbyshireadvertiserandjour → `1847-11-12-policemen-stationed-at-stanton`
+- [x] 1847-11-26 derbyandchesterfieldreporte → `1847-11-26-committed-morrell-and-wallis`
+- [x] 1847-12-10 nottinghamandnewarkmercury → `1847-12-10-fatal-accident-richard-smedley`
+- [x] 1848-01-08 derbyshirecourier → `1848-01-08-merrell-wallis-atkin-sentenced`
+- [x] 1848-03-17 derbyandchesterfieldreporte → `1848-03-18-james-waterfield-forgery-trial`
+- [x] 1848-03-17 derbyshireadvertiserandjour → `1848-03-17-inquest-caroline-bailey`
+- [x] 1848-03-18 derbyshirecourier (2 clippings) → `1848-03-18-james-waterfield-forgery-trial`
+- [x] 1848-03-22 derbymercury (2 clippings) → `1848-03-18-james-waterfield-forgery-trial`
+- [x] 1848-03-24 derbyshireadvertiserandjour → `1848-03-18-james-waterfield-forgery-trial`
+- [x] 1848-05-26 derbyandchesterfieldreporte → `1848-05-26-begging-letter-impostors`
+- [x] 1848-09-01 nottinghamreview → `1848-09-01-ironworks-accident-william-denson`
+- [x] 1848-11-01 derbymercury → `1848-11-03-auction-grocery-business` (same notice, already on site)
+- [x] 1848-11-10 nottinghamreview → `1848-11-10-ironworks-accident-william-king`
+- [x] 1849-03-02 nottinghamandnewarkmercury → `1849-03-02-fatal-accident-thomas-hardy`
+- [x] 1849-09-05 derbymercury → `1849-09-05-mining-commissioner-stanton-accidents`
+- [x] 1849-10-24 derbymercury → `1849-10-24-sunday-post-petition`
+- [x] 1849-11-29 morningpost → `1849-11-29-suspected-murder-joseph-walker`
 
 ## 1850s
 

@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 20 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 51 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -16,6 +16,9 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Derby Mercury, 21 June 1792: full front page, no mention of Stanton found
 - [ ] Robert Smedley: resident page says he died around 1833, but the 1835 and 1837 death notices suggest 1837
 - [ ] `1829-01-18-association-meeting`: source date still says 1929
+- [ ] Rev. Pugh: named J. B. Pugh in the 1840s notices but J. H. Pugh on the 1860 record and resident page. Linked as the same man; check the initials
+- [ ] Rev. J. D. Wawn: add his death (2 April 1840, aged 48) to the resident page and clergy table
+- [ ] `1848-11-03-auction-grocery-business`: source says Derby Mercury, 3 November, but that clipping is dated 1 November and spells the name "Sesson"
 
 ## Unfinished pages
 
