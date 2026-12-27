@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -168,3 +168,8 @@ These are published, and their claims come from newspaper property features.
 - [ ] Lilock Cottage (6 Dale Road): check the Lilock Road name against old maps, and the cottage against the 1841 census
 - [ ] Bird Watchers Cottage (64 Dale Road): check the 1780 date and the three separate homes against maps and the census
 - [ ] Manor Cottage (3 Dale Road): was it part of the Manor Farm conversion allowed on appeal in November 1982? The 1989 article does not say so
+
+## 1912 estate map repairs
+
+- [ ] Lot 30: plot 648 is split in two where two plan photos meet
+- [ ] Lot 66: the plan is doubled where two photos meet, and the outline needs redrawing

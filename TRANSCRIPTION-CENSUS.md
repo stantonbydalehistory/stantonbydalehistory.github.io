@@ -18,7 +18,7 @@ These are handwritten, so they need more checking than the newspapers:
 | 1891 | 30 | Published, all 649 people |
 | 1901 | 25 | Published, all 655 people |
 | 1911 | 294 | Published, all 661 people |
-| 1921 | 319 | Not started |
+| 1921 | 319 | Published, all 672 people |
 | 1939 Register | 17 | Published, all 512 people whose records are open. 82 more entries are officially closed |
 
 ## 1841
@@ -1323,325 +1323,386 @@ Two series: `rg14` and `rg78`. `rg14` is the household forms (odd numbers) and t
 
 ## 1921
 
-- [ ] `GBC_1921_RG15_16224_0001.jpg`
-- [ ] `GBC_1921_RG15_16224_0003.jpg`
-- [ ] `GBC_1921_RG15_16224_0004.jpg`
-- [ ] `GBC_1921_RG15_16224_0005.jpg`
-- [ ] `GBC_1921_RG15_16224_0006.jpg`
-- [ ] `GBC_1921_RG15_16224_0007.jpg`
-- [ ] `GBC_1921_RG15_16224_0008.jpg`
-- [ ] `GBC_1921_RG15_16224_0009.jpg`
-- [ ] `GBC_1921_RG15_16224_0010.jpg`
-- [ ] `GBC_1921_RG15_16224_0011.jpg`
-- [ ] `GBC_1921_RG15_16224_0012.jpg`
-- [ ] `GBC_1921_RG15_16224_0013.jpg`
-- [ ] `GBC_1921_RG15_16224_0014.jpg`
-- [ ] `GBC_1921_RG15_16224_0015.jpg`
-- [ ] `GBC_1921_RG15_16224_0016.jpg`
-- [ ] `GBC_1921_RG15_16224_0017.jpg`
-- [ ] `GBC_1921_RG15_16224_0018.jpg`
-- [ ] `GBC_1921_RG15_16224_0019.jpg`
-- [ ] `GBC_1921_RG15_16224_0020.jpg`
-- [ ] `GBC_1921_RG15_16224_0021.jpg`
-- [ ] `GBC_1921_RG15_16224_0022.jpg`
-- [ ] `GBC_1921_RG15_16224_0023.jpg`
-- [ ] `GBC_1921_RG15_16224_0024.jpg`
-- [ ] `GBC_1921_RG15_16224_0025.jpg`
-- [ ] `GBC_1921_RG15_16224_0026.jpg`
-- [ ] `GBC_1921_RG15_16224_0027.jpg`
-- [ ] `GBC_1921_RG15_16224_0028.jpg`
-- [ ] `GBC_1921_RG15_16224_0029.jpg`
-- [ ] `GBC_1921_RG15_16224_0030.jpg`
-- [ ] `GBC_1921_RG15_16224_0031.jpg`
-- [ ] `GBC_1921_RG15_16224_0032.jpg`
-- [ ] `GBC_1921_RG15_16224_0033.jpg`
-- [ ] `GBC_1921_RG15_16224_0034.jpg`
-- [ ] `GBC_1921_RG15_16224_0035.jpg`
-- [ ] `GBC_1921_RG15_16224_0036.jpg`
-- [ ] `GBC_1921_RG15_16224_0037.jpg`
-- [ ] `GBC_1921_RG15_16224_0038.jpg`
-- [ ] `GBC_1921_RG15_16224_0039.jpg`
-- [ ] `GBC_1921_RG15_16224_0040.jpg`
-- [ ] `GBC_1921_RG15_16224_0041.jpg`
-- [ ] `GBC_1921_RG15_16224_0042.jpg`
-- [ ] `GBC_1921_RG15_16224_0043.jpg`
-- [ ] `GBC_1921_RG15_16224_0044.jpg`
-- [ ] `GBC_1921_RG15_16224_0045.jpg`
-- [ ] `GBC_1921_RG15_16224_0046.jpg`
-- [ ] `GBC_1921_RG15_16224_0047.jpg`
-- [ ] `GBC_1921_RG15_16224_0048.jpg`
-- [ ] `GBC_1921_RG15_16224_0049.jpg`
-- [ ] `GBC_1921_RG15_16224_0050.jpg`
-- [ ] `GBC_1921_RG15_16224_0051.jpg`
-- [ ] `GBC_1921_RG15_16224_0052.jpg`
-- [ ] `GBC_1921_RG15_16224_0053.jpg`
-- [ ] `GBC_1921_RG15_16224_0054.jpg`
-- [ ] `GBC_1921_RG15_16224_0055.jpg`
-- [ ] `GBC_1921_RG15_16224_0056.jpg`
-- [ ] `GBC_1921_RG15_16224_0057.jpg`
-- [ ] `GBC_1921_RG15_16224_0058.jpg`
-- [ ] `GBC_1921_RG15_16224_0059.jpg`
-- [ ] `GBC_1921_RG15_16224_0060.jpg`
-- [ ] `GBC_1921_RG15_16224_0061.jpg`
-- [ ] `GBC_1921_RG15_16224_0062.jpg`
-- [ ] `GBC_1921_RG15_16224_0063.jpg`
-- [ ] `GBC_1921_RG15_16224_0064.jpg`
-- [ ] `GBC_1921_RG15_16224_0065.jpg`
-- [ ] `GBC_1921_RG15_16224_0066.jpg`
-- [ ] `GBC_1921_RG15_16224_0067.jpg`
-- [ ] `GBC_1921_RG15_16224_0068.jpg`
-- [ ] `GBC_1921_RG15_16224_0069.jpg`
-- [ ] `GBC_1921_RG15_16224_0070.jpg`
-- [ ] `GBC_1921_RG15_16224_0071.jpg`
-- [ ] `GBC_1921_RG15_16224_0072.jpg`
-- [ ] `GBC_1921_RG15_16224_0073.jpg`
-- [ ] `GBC_1921_RG15_16224_0074.jpg`
-- [ ] `GBC_1921_RG15_16224_0075.jpg`
-- [ ] `GBC_1921_RG15_16224_0076.jpg`
-- [ ] `GBC_1921_RG15_16224_0077.jpg`
-- [ ] `GBC_1921_RG15_16224_0078.jpg`
-- [ ] `GBC_1921_RG15_16224_0079.jpg`
-- [ ] `GBC_1921_RG15_16224_0080.jpg`
-- [ ] `GBC_1921_RG15_16224_0081.jpg`
-- [ ] `GBC_1921_RG15_16224_0082.jpg`
-- [ ] `GBC_1921_RG15_16224_0083.jpg`
-- [ ] `GBC_1921_RG15_16224_0084.jpg`
-- [ ] `GBC_1921_RG15_16224_0085.jpg`
-- [ ] `GBC_1921_RG15_16224_0086.jpg`
-- [ ] `GBC_1921_RG15_16224_0087.jpg`
-- [ ] `GBC_1921_RG15_16224_0088.jpg`
-- [ ] `GBC_1921_RG15_16224_0089.jpg`
-- [ ] `GBC_1921_RG15_16224_0090.jpg`
-- [ ] `GBC_1921_RG15_16224_0091.jpg`
-- [ ] `GBC_1921_RG15_16224_0092.jpg`
-- [ ] `GBC_1921_RG15_16224_0093.jpg`
-- [ ] `GBC_1921_RG15_16224_0094.jpg`
-- [ ] `GBC_1921_RG15_16224_0095.jpg`
-- [ ] `GBC_1921_RG15_16224_0096.jpg`
-- [ ] `GBC_1921_RG15_16224_0097.jpg`
-- [ ] `GBC_1921_RG15_16224_0098.jpg`
-- [ ] `GBC_1921_RG15_16224_0099.jpg`
-- [ ] `GBC_1921_RG15_16224_0100.jpg`
-- [ ] `GBC_1921_RG15_16224_0101.jpg`
-- [ ] `GBC_1921_RG15_16224_0102.jpg`
-- [ ] `GBC_1921_RG15_16224_0103.jpg`
-- [ ] `GBC_1921_RG15_16224_0104.jpg`
-- [ ] `GBC_1921_RG15_16224_0105.jpg`
-- [ ] `GBC_1921_RG15_16224_0106.jpg`
-- [ ] `GBC_1921_RG15_16224_0107.jpg`
-- [ ] `GBC_1921_RG15_16224_0108.jpg`
-- [ ] `GBC_1921_RG15_16224_0109.jpg`
-- [ ] `GBC_1921_RG15_16224_0110.jpg`
-- [ ] `GBC_1921_RG15_16224_0111.jpg`
-- [ ] `GBC_1921_RG15_16224_0112.jpg`
-- [ ] `GBC_1921_RG15_16224_0113.jpg`
-- [ ] `GBC_1921_RG15_16224_0114.jpg`
-- [ ] `GBC_1921_RG15_16224_0115.jpg`
-- [ ] `GBC_1921_RG15_16224_0116.jpg`
-- [ ] `GBC_1921_RG15_16224_0117.jpg`
-- [ ] `GBC_1921_RG15_16224_0118.jpg`
-- [ ] `GBC_1921_RG15_16224_0119.jpg`
-- [ ] `GBC_1921_RG15_16224_0120.jpg`
-- [ ] `GBC_1921_RG15_16224_0121.jpg`
-- [ ] `GBC_1921_RG15_16224_0122.jpg`
-- [ ] `GBC_1921_RG15_16224_0123.jpg`
-- [ ] `GBC_1921_RG15_16224_0124.jpg`
-- [ ] `GBC_1921_RG15_16224_0125.jpg`
-- [ ] `GBC_1921_RG15_16224_0126.jpg`
-- [ ] `GBC_1921_RG15_16224_0127.jpg`
-- [ ] `GBC_1921_RG15_16224_0128.jpg`
-- [ ] `GBC_1921_RG15_16224_0129.jpg`
-- [ ] `GBC_1921_RG15_16224_0130.jpg`
-- [ ] `GBC_1921_RG15_16224_0131.jpg`
-- [ ] `GBC_1921_RG15_16224_0132.jpg`
-- [ ] `GBC_1921_RG15_16224_0133.jpg`
-- [ ] `GBC_1921_RG15_16224_0134.jpg`
-- [ ] `GBC_1921_RG15_16224_0135.jpg`
-- [ ] `GBC_1921_RG15_16224_0136.jpg`
-- [ ] `GBC_1921_RG15_16224_0137.jpg`
-- [ ] `GBC_1921_RG15_16224_0138.jpg`
-- [ ] `GBC_1921_RG15_16224_0139.jpg`
-- [ ] `GBC_1921_RG15_16224_0140.jpg`
-- [ ] `GBC_1921_RG15_16224_0141.jpg`
-- [ ] `GBC_1921_RG15_16224_0142.jpg`
-- [ ] `GBC_1921_RG15_16224_0143.jpg`
-- [ ] `GBC_1921_RG15_16224_0144.jpg`
-- [ ] `GBC_1921_RG15_16224_0145.jpg`
-- [ ] `GBC_1921_RG15_16224_0146.jpg`
-- [ ] `GBC_1921_RG15_16224_0147.jpg`
-- [ ] `GBC_1921_RG15_16224_0148.jpg`
-- [ ] `GBC_1921_RG15_16224_0149.jpg`
-- [ ] `GBC_1921_RG15_16224_0150.jpg`
-- [ ] `GBC_1921_RG15_16224_0151.jpg`
-- [ ] `GBC_1921_RG15_16224_0152.jpg`
-- [ ] `GBC_1921_RG15_16224_0153.jpg`
-- [ ] `GBC_1921_RG15_16224_0154.jpg`
-- [ ] `GBC_1921_RG15_16224_0155.jpg`
-- [ ] `GBC_1921_RG15_16224_0156.jpg`
-- [ ] `GBC_1921_RG15_16224_0157.jpg`
-- [ ] `GBC_1921_RG15_16224_0158.jpg`
-- [ ] `GBC_1921_RG15_16224_0159.jpg`
-- [ ] `GBC_1921_RG15_16224_0160.jpg`
-- [ ] `GBC_1921_RG15_16224_0161.jpg`
-- [ ] `GBC_1921_RG15_16224_0162.jpg`
-- [ ] `GBC_1921_RG15_16224_0163.jpg`
-- [ ] `GBC_1921_RG15_16224_0164.jpg`
-- [ ] `GBC_1921_RG15_16224_0165.jpg`
-- [ ] `GBC_1921_RG15_16224_0166.jpg`
-- [ ] `GBC_1921_RG15_16224_0167.jpg`
-- [ ] `GBC_1921_RG15_16224_0168.jpg`
-- [ ] `GBC_1921_RG15_16224_0169.jpg`
-- [ ] `GBC_1921_RG15_16224_0170.jpg`
-- [ ] `GBC_1921_RG15_16224_0171.jpg`
-- [ ] `GBC_1921_RG15_16224_0172.jpg`
-- [ ] `GBC_1921_RG15_16224_0173.jpg`
-- [ ] `GBC_1921_RG15_16224_0174.jpg`
-- [ ] `GBC_1921_RG15_16224_0175.jpg`
-- [ ] `GBC_1921_RG15_16224_0176.jpg`
-- [ ] `GBC_1921_RG15_16224_0177.jpg`
-- [ ] `GBC_1921_RG15_16224_0178.jpg`
-- [ ] `GBC_1921_RG15_16224_0179.jpg`
-- [ ] `GBC_1921_RG15_16224_0180.jpg`
-- [ ] `GBC_1921_RG15_16224_0181.jpg`
-- [ ] `GBC_1921_RG15_16224_0182.jpg`
-- [ ] `GBC_1921_RG15_16224_0183.jpg`
-- [ ] `GBC_1921_RG15_16224_0184.jpg`
-- [ ] `GBC_1921_RG15_16224_0185.jpg`
-- [ ] `GBC_1921_RG15_16224_0186.jpg`
-- [ ] `GBC_1921_RG15_16224_0187.jpg`
-- [ ] `GBC_1921_RG15_16224_0188.jpg`
-- [ ] `GBC_1921_RG15_16224_0189.jpg`
-- [ ] `GBC_1921_RG15_16224_0190.jpg`
-- [ ] `GBC_1921_RG15_16224_0191.jpg`
-- [ ] `GBC_1921_RG15_16224_0192.jpg`
-- [ ] `GBC_1921_RG15_16224_0193.jpg`
-- [ ] `GBC_1921_RG15_16224_0194.jpg`
-- [ ] `GBC_1921_RG15_16224_0195.jpg`
-- [ ] `GBC_1921_RG15_16224_0196.jpg`
-- [ ] `GBC_1921_RG15_16224_0197.jpg`
-- [ ] `GBC_1921_RG15_16224_0198.jpg`
-- [ ] `GBC_1921_RG15_16224_0199.jpg`
-- [ ] `GBC_1921_RG15_16224_0200.jpg`
-- [ ] `GBC_1921_RG15_16224_0201.jpg`
-- [ ] `GBC_1921_RG15_16224_0202.jpg`
-- [ ] `GBC_1921_RG15_16224_0203.jpg`
-- [ ] `GBC_1921_RG15_16224_0204.jpg`
-- [ ] `GBC_1921_RG15_16224_0205.jpg`
-- [ ] `GBC_1921_RG15_16224_0206.jpg`
-- [ ] `GBC_1921_RG15_16224_0207.jpg`
-- [ ] `GBC_1921_RG15_16224_0208.jpg`
-- [ ] `GBC_1921_RG15_16224_0209.jpg`
-- [ ] `GBC_1921_RG15_16224_0210.jpg`
-- [ ] `GBC_1921_RG15_16224_0211.jpg`
-- [ ] `GBC_1921_RG15_16224_0212.jpg`
-- [ ] `GBC_1921_RG15_16224_0213.jpg`
-- [ ] `GBC_1921_RG15_16224_0214.jpg`
-- [ ] `GBC_1921_RG15_16224_0215.jpg`
-- [ ] `GBC_1921_RG15_16224_0216.jpg`
-- [ ] `GBC_1921_RG15_16224_0217.jpg`
-- [ ] `GBC_1921_RG15_16224_0218.jpg`
-- [ ] `GBC_1921_RG15_16224_0219.jpg`
-- [ ] `GBC_1921_RG15_16224_0220.jpg`
-- [ ] `GBC_1921_RG15_16224_0221.jpg`
-- [ ] `GBC_1921_RG15_16224_0222.jpg`
-- [ ] `GBC_1921_RG15_16224_0223.jpg`
-- [ ] `GBC_1921_RG15_16224_0224.jpg`
-- [ ] `GBC_1921_RG15_16224_0225.jpg`
-- [ ] `GBC_1921_RG15_16224_0226.jpg`
-- [ ] `GBC_1921_RG15_16224_0227.jpg`
-- [ ] `GBC_1921_RG15_16224_0228.jpg`
-- [ ] `GBC_1921_RG15_16224_0229.jpg`
-- [ ] `GBC_1921_RG15_16224_0230.jpg`
-- [ ] `GBC_1921_RG15_16224_0231.jpg`
-- [ ] `GBC_1921_RG15_16224_0232.jpg`
-- [ ] `GBC_1921_RG15_16224_0233.jpg`
-- [ ] `GBC_1921_RG15_16224_0234.jpg`
-- [ ] `GBC_1921_RG15_16224_0235.jpg`
-- [ ] `GBC_1921_RG15_16224_0236.jpg`
-- [ ] `GBC_1921_RG15_16224_0237.jpg`
-- [ ] `GBC_1921_RG15_16224_0238.jpg`
-- [ ] `GBC_1921_RG15_16224_0239.jpg`
-- [ ] `GBC_1921_RG15_16224_0240.jpg`
-- [ ] `GBC_1921_RG15_16224_0241.jpg`
-- [ ] `GBC_1921_RG15_16224_0242.jpg`
-- [ ] `GBC_1921_RG15_16224_0243.jpg`
-- [ ] `GBC_1921_RG15_16224_0244.jpg`
-- [ ] `GBC_1921_RG15_16224_0245.jpg`
-- [ ] `GBC_1921_RG15_16224_0246.jpg`
-- [ ] `GBC_1921_RG15_16224_0247.jpg`
-- [ ] `GBC_1921_RG15_16224_0248.jpg`
-- [ ] `GBC_1921_RG15_16224_0249.jpg`
-- [ ] `GBC_1921_RG15_16224_0250.jpg`
-- [ ] `GBC_1921_RG15_16224_0251.jpg`
-- [ ] `GBC_1921_RG15_16224_0252.jpg`
-- [ ] `GBC_1921_RG15_16224_0253.jpg`
-- [ ] `GBC_1921_RG15_16224_0254.jpg`
-- [ ] `GBC_1921_RG15_16224_0255.jpg`
-- [ ] `GBC_1921_RG15_16224_0256.jpg`
-- [ ] `GBC_1921_RG15_16224_0257.jpg`
-- [ ] `GBC_1921_RG15_16224_0258.jpg`
-- [ ] `GBC_1921_RG15_16224_0259.jpg`
-- [ ] `GBC_1921_RG15_16224_0260.jpg`
-- [ ] `GBC_1921_RG15_16224_0261.jpg`
-- [ ] `GBC_1921_RG15_16224_0262.jpg`
-- [ ] `GBC_1921_RG15_16224_0263.jpg`
-- [ ] `GBC_1921_RG15_16224_0264.jpg`
-- [ ] `GBC_1921_RG15_16224_0265.jpg`
-- [ ] `GBC_1921_RG15_16224_0266.jpg`
-- [ ] `GBC_1921_RG15_16224_0267.jpg`
-- [ ] `GBC_1921_RG15_16224_0268.jpg`
-- [ ] `GBC_1921_RG15_16224_0269.jpg`
-- [ ] `GBC_1921_RG15_16224_0270.jpg`
-- [ ] `GBC_1921_RG15_16224_0271.jpg`
-- [ ] `GBC_1921_RG15_16224_0272.jpg`
-- [ ] `GBC_1921_RG15_16224_0273.jpg`
-- [ ] `GBC_1921_RG15_16224_0274.jpg`
-- [ ] `GBC_1921_RG15_16224_0275.jpg`
-- [ ] `GBC_1921_RG15_16224_0276.jpg`
-- [ ] `GBC_1921_RG15_16224_0277.jpg`
-- [ ] `GBC_1921_RG15_16224_0278.jpg`
-- [ ] `GBC_1921_RG15_16224_0279.jpg`
-- [ ] `GBC_1921_RG15_16224_0280.jpg`
-- [ ] `GBC_1921_RG15_16224_0281.jpg`
-- [ ] `GBC_1921_RG15_16224_0282.jpg`
-- [ ] `GBC_1921_RG15_16224_0283.jpg`
-- [ ] `GBC_1921_RG15_16224_0284.jpg`
-- [ ] `GBC_1921_RG15_16224_0285.jpg`
-- [ ] `GBC_1921_RG15_16224_0286.jpg`
-- [ ] `GBC_1921_RG15_16224_0287.jpg`
-- [ ] `GBC_1921_RG15_16224_0288.jpg`
-- [ ] `GBC_1921_RG15_16224_0289.jpg`
-- [ ] `GBC_1921_RG15_16224_0290.jpg`
-- [ ] `GBC_1921_RG15_16224_0291.jpg`
-- [ ] `GBC_1921_RG15_16224_0292.jpg`
-- [ ] `GBC_1921_RG15_16224_0293.jpg`
-- [ ] `GBC_1921_RG15_16224_0294.jpg`
-- [ ] `GBC_1921_RG15_16224_0295.jpg`
-- [ ] `GBC_1921_RG15_16224_0296.jpg`
-- [ ] `GBC_1921_RG15_16224_0297.jpg`
-- [ ] `GBC_1921_RG15_16224_0298.jpg`
-- [ ] `GBC_1921_RG15_16224_0299.jpg`
-- [ ] `GBC_1921_RG15_16224_0300.jpg`
-- [ ] `GBC_1921_RG15_16224_0301.jpg`
-- [ ] `GBC_1921_RG15_16224_0302.jpg`
-- [ ] `GBC_1921_RG15_16224_0303.jpg`
-- [ ] `GBC_1921_RG15_16224_0304.jpg`
-- [ ] `GBC_1921_RG15_16224_0305.jpg`
-- [ ] `GBC_1921_RG15_16224_0306.jpg`
-- [ ] `GBC_1921_RG15_16224_0307.jpg`
-- [ ] `GBC_1921_RG15_16224_0308.jpg`
-- [ ] `GBC_1921_RG15_16224_0309.jpg`
-- [ ] `GBC_1921_RG15_16224_0310.jpg`
-- [ ] `GBC_1921_RG15_16224_0311.jpg`
-- [ ] `GBC_1921_RG15_16224_0312.jpg`
-- [ ] `GBC_1921_RG15_16224_0313.jpg`
-- [ ] `GBC_1921_RG15_16224_0314.jpg`
-- [ ] `GBC_1921_RG15_16224_0315.jpg`
-- [ ] `GBC_1921_RG15_16224_0316.jpg`
-- [ ] `GBC_1921_RG15_16224_0317.jpg`
-- [ ] `GBC_1921_RG15_16224_0318.jpg`
-- [ ] `GBC_1921_RG15_16224_0319.jpg`
-- [ ] `GBC_1921_RG15_16224_0320.jpg`
+- [x] `GBC_1921_RG15_16224_0001.jpg`
+- [x] `GBC_1921_RG15_16224_0003.jpg`
+- [x] `GBC_1921_RG15_16224_0004.jpg`
+- [x] `GBC_1921_RG15_16224_0005.jpg`
+- [x] `GBC_1921_RG15_16224_0006.jpg`
+- [x] `GBC_1921_RG15_16224_0007.jpg`
+- [x] `GBC_1921_RG15_16224_0008.jpg`
+- [x] `GBC_1921_RG15_16224_0009.jpg`
+- [x] `GBC_1921_RG15_16224_0010.jpg`
+- [x] `GBC_1921_RG15_16224_0011.jpg`
+- [x] `GBC_1921_RG15_16224_0012.jpg`
+- [x] `GBC_1921_RG15_16224_0013.jpg`
+- [x] `GBC_1921_RG15_16224_0014.jpg`
+- [x] `GBC_1921_RG15_16224_0015.jpg`
+- [x] `GBC_1921_RG15_16224_0016.jpg`
+- [x] `GBC_1921_RG15_16224_0017.jpg`
+- [x] `GBC_1921_RG15_16224_0018.jpg`
+- [x] `GBC_1921_RG15_16224_0019.jpg`
+- [x] `GBC_1921_RG15_16224_0020.jpg`
+- [x] `GBC_1921_RG15_16224_0021.jpg`
+- [x] `GBC_1921_RG15_16224_0022.jpg`
+- [x] `GBC_1921_RG15_16224_0023.jpg`
+- [x] `GBC_1921_RG15_16224_0024.jpg`
+- [x] `GBC_1921_RG15_16224_0025.jpg`
+- [x] `GBC_1921_RG15_16224_0026.jpg`
+- [x] `GBC_1921_RG15_16224_0027.jpg`
+- [x] `GBC_1921_RG15_16224_0028.jpg`
+- [x] `GBC_1921_RG15_16224_0029.jpg`
+- [x] `GBC_1921_RG15_16224_0030.jpg`
+- [x] `GBC_1921_RG15_16224_0031.jpg`
+- [x] `GBC_1921_RG15_16224_0032.jpg`
+- [x] `GBC_1921_RG15_16224_0033.jpg`
+- [x] `GBC_1921_RG15_16224_0034.jpg`
+- [x] `GBC_1921_RG15_16224_0035.jpg`
+- [x] `GBC_1921_RG15_16224_0036.jpg`
+- [x] `GBC_1921_RG15_16224_0037.jpg`
+- [x] `GBC_1921_RG15_16224_0038.jpg`
+- [x] `GBC_1921_RG15_16224_0039.jpg`
+- [x] `GBC_1921_RG15_16224_0040.jpg`
+- [x] `GBC_1921_RG15_16224_0041.jpg`
+- [x] `GBC_1921_RG15_16224_0042.jpg`
+- [x] `GBC_1921_RG15_16224_0043.jpg`
+- [x] `GBC_1921_RG15_16224_0044.jpg`
+- [x] `GBC_1921_RG15_16224_0045.jpg`
+- [x] `GBC_1921_RG15_16224_0046.jpg`
+- [x] `GBC_1921_RG15_16224_0047.jpg`
+- [x] `GBC_1921_RG15_16224_0048.jpg`
+- [x] `GBC_1921_RG15_16224_0049.jpg`
+- [x] `GBC_1921_RG15_16224_0050.jpg`
+- [x] `GBC_1921_RG15_16224_0051.jpg`
+- [x] `GBC_1921_RG15_16224_0052.jpg`
+- [x] `GBC_1921_RG15_16224_0053.jpg`
+- [x] `GBC_1921_RG15_16224_0054.jpg`
+- [x] `GBC_1921_RG15_16224_0055.jpg`
+- [x] `GBC_1921_RG15_16224_0056.jpg`
+- [x] `GBC_1921_RG15_16224_0057.jpg`
+- [x] `GBC_1921_RG15_16224_0058.jpg`
+- [x] `GBC_1921_RG15_16224_0059.jpg`
+- [x] `GBC_1921_RG15_16224_0060.jpg`
+- [x] `GBC_1921_RG15_16224_0061.jpg`
+- [x] `GBC_1921_RG15_16224_0062.jpg`
+- [x] `GBC_1921_RG15_16224_0063.jpg`
+- [x] `GBC_1921_RG15_16224_0064.jpg`
+- [x] `GBC_1921_RG15_16224_0065.jpg`
+- [x] `GBC_1921_RG15_16224_0066.jpg`
+- [x] `GBC_1921_RG15_16224_0067.jpg`
+- [x] `GBC_1921_RG15_16224_0068.jpg`
+- [x] `GBC_1921_RG15_16224_0069.jpg`
+- [x] `GBC_1921_RG15_16224_0070.jpg`
+- [x] `GBC_1921_RG15_16224_0071.jpg`
+- [x] `GBC_1921_RG15_16224_0072.jpg`
+- [x] `GBC_1921_RG15_16224_0073.jpg`
+- [x] `GBC_1921_RG15_16224_0074.jpg`
+- [x] `GBC_1921_RG15_16224_0075.jpg`
+- [x] `GBC_1921_RG15_16224_0076.jpg`
+- [x] `GBC_1921_RG15_16224_0077.jpg`
+- [x] `GBC_1921_RG15_16224_0078.jpg`
+- [x] `GBC_1921_RG15_16224_0079.jpg`
+- [x] `GBC_1921_RG15_16224_0080.jpg`
+- [x] `GBC_1921_RG15_16224_0081.jpg`
+- [x] `GBC_1921_RG15_16224_0082.jpg`
+- [x] `GBC_1921_RG15_16224_0083.jpg`
+- [x] `GBC_1921_RG15_16224_0084.jpg`
+- [x] `GBC_1921_RG15_16224_0085.jpg`
+- [x] `GBC_1921_RG15_16224_0086.jpg`
+- [x] `GBC_1921_RG15_16224_0087.jpg`
+- [x] `GBC_1921_RG15_16224_0088.jpg`
+- [x] `GBC_1921_RG15_16224_0089.jpg`
+- [x] `GBC_1921_RG15_16224_0090.jpg`
+- [x] `GBC_1921_RG15_16224_0091.jpg`
+- [x] `GBC_1921_RG15_16224_0092.jpg`
+- [x] `GBC_1921_RG15_16224_0093.jpg`
+- [x] `GBC_1921_RG15_16224_0094.jpg`
+- [x] `GBC_1921_RG15_16224_0095.jpg`
+- [x] `GBC_1921_RG15_16224_0096.jpg`
+- [x] `GBC_1921_RG15_16224_0097.jpg`
+- [x] `GBC_1921_RG15_16224_0098.jpg`
+- [x] `GBC_1921_RG15_16224_0099.jpg`
+- [x] `GBC_1921_RG15_16224_0100.jpg`
+- [x] `GBC_1921_RG15_16224_0101.jpg`
+- [x] `GBC_1921_RG15_16224_0102.jpg`
+- [x] `GBC_1921_RG15_16224_0103.jpg`
+- [x] `GBC_1921_RG15_16224_0104.jpg`
+- [x] `GBC_1921_RG15_16224_0105.jpg`
+- [x] `GBC_1921_RG15_16224_0106.jpg`
+- [x] `GBC_1921_RG15_16224_0107.jpg`
+- [x] `GBC_1921_RG15_16224_0108.jpg`
+- [x] `GBC_1921_RG15_16224_0109.jpg`
+- [x] `GBC_1921_RG15_16224_0110.jpg`
+- [x] `GBC_1921_RG15_16224_0111.jpg`
+- [x] `GBC_1921_RG15_16224_0112.jpg`
+- [x] `GBC_1921_RG15_16224_0113.jpg`
+- [x] `GBC_1921_RG15_16224_0114.jpg`
+- [x] `GBC_1921_RG15_16224_0115.jpg`
+- [x] `GBC_1921_RG15_16224_0116.jpg`
+- [x] `GBC_1921_RG15_16224_0117.jpg`
+- [x] `GBC_1921_RG15_16224_0118.jpg`
+- [x] `GBC_1921_RG15_16224_0119.jpg`
+- [x] `GBC_1921_RG15_16224_0120.jpg`
+- [x] `GBC_1921_RG15_16224_0121.jpg`
+- [x] `GBC_1921_RG15_16224_0122.jpg`
+- [x] `GBC_1921_RG15_16224_0123.jpg`
+- [x] `GBC_1921_RG15_16224_0124.jpg`
+- [x] `GBC_1921_RG15_16224_0125.jpg`
+- [x] `GBC_1921_RG15_16224_0126.jpg`
+- [x] `GBC_1921_RG15_16224_0127.jpg`
+- [x] `GBC_1921_RG15_16224_0128.jpg`
+- [x] `GBC_1921_RG15_16224_0129.jpg`
+- [x] `GBC_1921_RG15_16224_0130.jpg`
+- [x] `GBC_1921_RG15_16224_0131.jpg`
+- [x] `GBC_1921_RG15_16224_0132.jpg`
+- [x] `GBC_1921_RG15_16224_0133.jpg`
+- [x] `GBC_1921_RG15_16224_0134.jpg`
+- [x] `GBC_1921_RG15_16224_0135.jpg`
+- [x] `GBC_1921_RG15_16224_0136.jpg`
+- [x] `GBC_1921_RG15_16224_0137.jpg`
+- [x] `GBC_1921_RG15_16224_0138.jpg`
+- [x] `GBC_1921_RG15_16224_0139.jpg`
+- [x] `GBC_1921_RG15_16224_0140.jpg`
+- [x] `GBC_1921_RG15_16224_0141.jpg`
+- [x] `GBC_1921_RG15_16224_0142.jpg`
+- [x] `GBC_1921_RG15_16224_0143.jpg`
+- [x] `GBC_1921_RG15_16224_0144.jpg`
+- [x] `GBC_1921_RG15_16224_0145.jpg`
+- [x] `GBC_1921_RG15_16224_0146.jpg`
+- [x] `GBC_1921_RG15_16224_0147.jpg`
+- [x] `GBC_1921_RG15_16224_0148.jpg`
+- [x] `GBC_1921_RG15_16224_0149.jpg`
+- [x] `GBC_1921_RG15_16224_0150.jpg`
+- [x] `GBC_1921_RG15_16224_0151.jpg`
+- [x] `GBC_1921_RG15_16224_0152.jpg`
+- [x] `GBC_1921_RG15_16224_0153.jpg`
+- [x] `GBC_1921_RG15_16224_0154.jpg`
+- [x] `GBC_1921_RG15_16224_0155.jpg`
+- [x] `GBC_1921_RG15_16224_0156.jpg`
+- [x] `GBC_1921_RG15_16224_0157.jpg`
+- [x] `GBC_1921_RG15_16224_0158.jpg`
+- [x] `GBC_1921_RG15_16224_0159.jpg`
+- [x] `GBC_1921_RG15_16224_0160.jpg`
+- [x] `GBC_1921_RG15_16224_0161.jpg`
+- [x] `GBC_1921_RG15_16224_0162.jpg`
+- [x] `GBC_1921_RG15_16224_0163.jpg`
+- [x] `GBC_1921_RG15_16224_0164.jpg`
+- [x] `GBC_1921_RG15_16224_0165.jpg`
+- [x] `GBC_1921_RG15_16224_0166.jpg`
+- [x] `GBC_1921_RG15_16224_0167.jpg`
+- [x] `GBC_1921_RG15_16224_0168.jpg`
+- [x] `GBC_1921_RG15_16224_0169.jpg`
+- [x] `GBC_1921_RG15_16224_0170.jpg`
+- [x] `GBC_1921_RG15_16224_0171.jpg`
+- [x] `GBC_1921_RG15_16224_0172.jpg`
+- [x] `GBC_1921_RG15_16224_0173.jpg`
+- [x] `GBC_1921_RG15_16224_0174.jpg`
+- [x] `GBC_1921_RG15_16224_0175.jpg`
+- [x] `GBC_1921_RG15_16224_0176.jpg`
+- [x] `GBC_1921_RG15_16224_0177.jpg`
+- [x] `GBC_1921_RG15_16224_0178.jpg`
+- [x] `GBC_1921_RG15_16224_0179.jpg`
+- [x] `GBC_1921_RG15_16224_0180.jpg`
+- [x] `GBC_1921_RG15_16224_0181.jpg`
+- [x] `GBC_1921_RG15_16224_0182.jpg`
+- [x] `GBC_1921_RG15_16224_0183.jpg`
+- [x] `GBC_1921_RG15_16224_0184.jpg`
+- [x] `GBC_1921_RG15_16224_0185.jpg`
+- [x] `GBC_1921_RG15_16224_0186.jpg`
+- [x] `GBC_1921_RG15_16224_0187.jpg`
+- [x] `GBC_1921_RG15_16224_0188.jpg`
+- [x] `GBC_1921_RG15_16224_0189.jpg`
+- [x] `GBC_1921_RG15_16224_0190.jpg`
+- [x] `GBC_1921_RG15_16224_0191.jpg`
+- [x] `GBC_1921_RG15_16224_0192.jpg`
+- [x] `GBC_1921_RG15_16224_0193.jpg`
+- [x] `GBC_1921_RG15_16224_0194.jpg`
+- [x] `GBC_1921_RG15_16224_0195.jpg`
+- [x] `GBC_1921_RG15_16224_0196.jpg`
+- [x] `GBC_1921_RG15_16224_0197.jpg`
+- [x] `GBC_1921_RG15_16224_0198.jpg`
+- [x] `GBC_1921_RG15_16224_0199.jpg`
+- [x] `GBC_1921_RG15_16224_0200.jpg`
+- [x] `GBC_1921_RG15_16224_0201.jpg`
+- [x] `GBC_1921_RG15_16224_0202.jpg`
+- [x] `GBC_1921_RG15_16224_0203.jpg`
+- [x] `GBC_1921_RG15_16224_0204.jpg`
+- [x] `GBC_1921_RG15_16224_0205.jpg`
+- [x] `GBC_1921_RG15_16224_0206.jpg`
+- [x] `GBC_1921_RG15_16224_0207.jpg`
+- [x] `GBC_1921_RG15_16224_0208.jpg`
+- [x] `GBC_1921_RG15_16224_0209.jpg`
+- [x] `GBC_1921_RG15_16224_0210.jpg`
+- [x] `GBC_1921_RG15_16224_0211.jpg`
+- [x] `GBC_1921_RG15_16224_0212.jpg`
+- [x] `GBC_1921_RG15_16224_0213.jpg`
+- [x] `GBC_1921_RG15_16224_0214.jpg`
+- [x] `GBC_1921_RG15_16224_0215.jpg`
+- [x] `GBC_1921_RG15_16224_0216.jpg`
+- [x] `GBC_1921_RG15_16224_0217.jpg`
+- [x] `GBC_1921_RG15_16224_0218.jpg`
+- [x] `GBC_1921_RG15_16224_0219.jpg`
+- [x] `GBC_1921_RG15_16224_0220.jpg`
+- [x] `GBC_1921_RG15_16224_0221.jpg`
+- [x] `GBC_1921_RG15_16224_0222.jpg`
+- [x] `GBC_1921_RG15_16224_0223.jpg`
+- [x] `GBC_1921_RG15_16224_0224.jpg`
+- [x] `GBC_1921_RG15_16224_0225.jpg`
+- [x] `GBC_1921_RG15_16224_0226.jpg`
+- [x] `GBC_1921_RG15_16224_0227.jpg`
+- [x] `GBC_1921_RG15_16224_0228.jpg`
+- [x] `GBC_1921_RG15_16224_0229.jpg`
+- [x] `GBC_1921_RG15_16224_0230.jpg`
+- [x] `GBC_1921_RG15_16224_0231.jpg`
+- [x] `GBC_1921_RG15_16224_0232.jpg`
+- [x] `GBC_1921_RG15_16224_0233.jpg`
+- [x] `GBC_1921_RG15_16224_0234.jpg`
+- [x] `GBC_1921_RG15_16224_0235.jpg`
+- [x] `GBC_1921_RG15_16224_0236.jpg`
+- [x] `GBC_1921_RG15_16224_0237.jpg`
+- [x] `GBC_1921_RG15_16224_0238.jpg`
+- [x] `GBC_1921_RG15_16224_0239.jpg`
+- [x] `GBC_1921_RG15_16224_0240.jpg`
+- [x] `GBC_1921_RG15_16224_0241.jpg`
+- [x] `GBC_1921_RG15_16224_0242.jpg`
+- [x] `GBC_1921_RG15_16224_0243.jpg`
+- [x] `GBC_1921_RG15_16224_0244.jpg`
+- [x] `GBC_1921_RG15_16224_0245.jpg`
+- [x] `GBC_1921_RG15_16224_0246.jpg`
+- [x] `GBC_1921_RG15_16224_0247.jpg`
+- [x] `GBC_1921_RG15_16224_0248.jpg`
+- [x] `GBC_1921_RG15_16224_0249.jpg`
+- [x] `GBC_1921_RG15_16224_0250.jpg`
+- [x] `GBC_1921_RG15_16224_0251.jpg`
+- [x] `GBC_1921_RG15_16224_0252.jpg`
+- [x] `GBC_1921_RG15_16224_0253.jpg`
+- [x] `GBC_1921_RG15_16224_0254.jpg`
+- [x] `GBC_1921_RG15_16224_0255.jpg`
+- [x] `GBC_1921_RG15_16224_0256.jpg`
+- [x] `GBC_1921_RG15_16224_0257.jpg`
+- [x] `GBC_1921_RG15_16224_0258.jpg`
+- [x] `GBC_1921_RG15_16224_0259.jpg`
+- [x] `GBC_1921_RG15_16224_0260.jpg`
+- [x] `GBC_1921_RG15_16224_0261.jpg`
+- [x] `GBC_1921_RG15_16224_0262.jpg`
+- [x] `GBC_1921_RG15_16224_0263.jpg`
+- [x] `GBC_1921_RG15_16224_0264.jpg`
+- [x] `GBC_1921_RG15_16224_0265.jpg`
+- [x] `GBC_1921_RG15_16224_0266.jpg`
+- [x] `GBC_1921_RG15_16224_0267.jpg`
+- [x] `GBC_1921_RG15_16224_0268.jpg`
+- [x] `GBC_1921_RG15_16224_0269.jpg`
+- [x] `GBC_1921_RG15_16224_0270.jpg`
+- [x] `GBC_1921_RG15_16224_0271.jpg`
+- [x] `GBC_1921_RG15_16224_0272.jpg`
+- [x] `GBC_1921_RG15_16224_0273.jpg`
+- [x] `GBC_1921_RG15_16224_0274.jpg`
+- [x] `GBC_1921_RG15_16224_0275.jpg`
+- [x] `GBC_1921_RG15_16224_0276.jpg`
+- [x] `GBC_1921_RG15_16224_0277.jpg`
+- [x] `GBC_1921_RG15_16224_0278.jpg`
+- [x] `GBC_1921_RG15_16224_0279.jpg`
+- [x] `GBC_1921_RG15_16224_0280.jpg`
+- [x] `GBC_1921_RG15_16224_0281.jpg`
+- [x] `GBC_1921_RG15_16224_0282.jpg`
+- [x] `GBC_1921_RG15_16224_0283.jpg`
+- [x] `GBC_1921_RG15_16224_0284.jpg`
+- [x] `GBC_1921_RG15_16224_0285.jpg`
+- [x] `GBC_1921_RG15_16224_0286.jpg`
+- [x] `GBC_1921_RG15_16224_0287.jpg`
+- [x] `GBC_1921_RG15_16224_0288.jpg`
+- [x] `GBC_1921_RG15_16224_0289.jpg`
+- [x] `GBC_1921_RG15_16224_0290.jpg`
+- [x] `GBC_1921_RG15_16224_0291.jpg`
+- [x] `GBC_1921_RG15_16224_0292.jpg`
+- [x] `GBC_1921_RG15_16224_0293.jpg`
+- [x] `GBC_1921_RG15_16224_0294.jpg`
+- [x] `GBC_1921_RG15_16224_0295.jpg`
+- [x] `GBC_1921_RG15_16224_0296.jpg`
+- [x] `GBC_1921_RG15_16224_0297.jpg`
+- [x] `GBC_1921_RG15_16224_0298.jpg`
+- [x] `GBC_1921_RG15_16224_0299.jpg`
+- [x] `GBC_1921_RG15_16224_0300.jpg`
+- [x] `GBC_1921_RG15_16224_0301.jpg`
+- [x] `GBC_1921_RG15_16224_0302.jpg`
+- [x] `GBC_1921_RG15_16224_0303.jpg`
+- [x] `GBC_1921_RG15_16224_0304.jpg`
+- [x] `GBC_1921_RG15_16224_0305.jpg`
+- [x] `GBC_1921_RG15_16224_0306.jpg`
+- [x] `GBC_1921_RG15_16224_0307.jpg`
+- [x] `GBC_1921_RG15_16224_0308.jpg`
+- [x] `GBC_1921_RG15_16224_0309.jpg`
+- [x] `GBC_1921_RG15_16224_0310.jpg`
+- [x] `GBC_1921_RG15_16224_0311.jpg`
+- [x] `GBC_1921_RG15_16224_0312.jpg`
+- [x] `GBC_1921_RG15_16224_0313.jpg`
+- [x] `GBC_1921_RG15_16224_0314.jpg`
+- [x] `GBC_1921_RG15_16224_0315.jpg`
+- [x] `GBC_1921_RG15_16224_0316.jpg`
+- [x] `GBC_1921_RG15_16224_0317.jpg`
+- [x] `GBC_1921_RG15_16224_0318.jpg`
+- [x] `GBC_1921_RG15_16224_0319.jpg`
+- [x] `GBC_1921_RG15_16224_0320.jpg`
+
+### 1921 readings to check
+
+- [ ] Schedule 1, Helena Crompton (`0003`): relation is written as Mother, though she is the head's wife
+- [ ] Schedule 1, Elizabeth Bushell (`0003`): surname is unclear
+- [ ] Schedule 1, Amy Laura Leary (`0003`): birthplace as written; Ulceby is in Lincolnshire
+- [ ] Schedule 1, Charles Jeffrey (`0003`): surname spelling is unclear
+- [ ] Schedule 3, Jane Barber (`0009`): age is overwritten, 62 or 63
+- [ ] Schedule 6, Minnie Smith (`0015`): employer's name is unclear
+- [ ] Schedule 10, O. J. Braisby (`0023`): first initials are unclear; the enumerator wrote the name as Mr J. Blaseby
+- [ ] Schedule 14, Beryl Pretoria Robinson (`0031`): the page puts Stapleford in Derbyshire
+- [ ] Schedule 18, John Edward Branson (`0039`): months are overwritten; birthplace as written, perhaps Purbrook
+- [ ] Schedule 18, Emma Mycroft Branson (`0039`): middle name is unclear
+- [ ] Schedule 34, Elsie Elizabeth Mellinship (`0071`): surname is unclear
+- [ ] Schedule 37, Clara Minnie Stevenson (`0077`): age is overwritten
+- [ ] Schedule 37, Louie Agnes Stevenson (`0077`): years of age are overwritten
+- [ ] Schedule 40, William James Tanner (`0083`): birthplace reads Cass or Eass Coulston
+- [ ] Schedule 40, Harry Dudeney (`0083`): surname is unclear
+- [ ] Schedule 44, Herbert Briggs (`0091`): birthplace as written; Bottesford is in Leicestershire
+- [ ] Schedule 46, M. A. Treece (`0095`): birthplace as written; Pensnett was in Staffordshire
+- [ ] Schedule 46, E. Severn (`0095`): years of age are unclear
+- [ ] Schedule 49, W. Adkin (`0101`): first initial is unclear
+- [ ] Schedule 57, Thirza Palmer (`0117`): first name is unclear
+- [ ] Schedule 60, Daisy Maria Emery (`0123`): months are unclear
+- [ ] Schedule 61, Margaret Ineis (`0125`): surname is unclear
+- [ ] Schedule 62, Sarah Valande Francis (`0127`): middle name is unclear
+- [ ] Schedule 66, Mary Jane Whiting (`0135`): birthplace is written Normanington
+- [ ] Schedule 67, Ruth Barks (`0137`): months of age are blotted
+- [ ] Schedule 67, Gwe. D. Matchett (`0137`): first name is unclear
+- [ ] Schedule 68, Cnnei Matchett (`0139`): first name reads "Cnnei", perhaps Connie
+- [ ] Schedule 68, Ivan Matchett (`0139`): first name is written Ivav
+- [ ] Schedule 73, Eva Chattings (`0149`): months are unclear
+- [ ] Schedule 77, William Thomas Durose (`0157`): birthplace is unclear
+- [ ] Schedule 77, Henry Lenoid Bennett (`0157`): second name reads Lenoid, probably Leonard
+- [ ] Schedule 77, John Jarvis Shephard (`0157`): age is overwritten; the first name is written Jhon
+- [ ] Schedule 79, William Robert Sisson (`0161`): age is altered from 10
+- [ ] Schedule 81, Rebecca Kirk (`0165`): age was written "Full", with 60 added later in another hand
+- [ ] Schedule 89, Harriet Lavinia Trinfield (`0181`): surname is unclear
+- [ ] Schedule 89, Mary Ann Kerry (`0181`): surname could be Kerry or Perry
+- [ ] Schedule 94, Albert Victor Rofe (`0191`): surname could be Rofe or Rolfe
+- [ ] Schedule 104, Stanley Higgett Saville (`0211`): middle name is unclear
+- [ ] Schedule 104, William Saville (`0211`): birthplace is written Whimbish
+- [ ] Schedule 108, Herbert Billbie (`0219`): surname could be Billbie or Bilbie
+- [ ] Schedule 112, Beryl Helen Scattergood (`0227`): second name is unclear
+- [ ] Schedule 114, Ellen Agnes Walker (`0231`): surname is unclear
+- [ ] Schedule 120, Arthur Henry Towle (`0243`): his mother is recorded as dead
+- [ ] Schedule 124, Joe Wood (`0251`): age could be 35 or 38
+- [ ] Schedule 126, Joseph Lomas Pickering (`0255`): birthplace is written Kirkirton
+- [ ] Schedule 127, Robert Morbery Churchill (`0257`): second name is unclear
+- [ ] Schedule 128, Joseph Lemon Potts (`0259`): second name is unclear
+- [ ] Schedule 129, Arthur L. Bower (`0261`): second initial is unclear
+- [ ] Schedule 130, Phylliss Irene Daykin (`0263`): second name is unclear
+- [ ] Schedule 133, William R. Collins (`0269`): second initial is unclear; the 1911 census gives M.
+- [ ] Schedule 147, Frederick Chell (`0297`): age was written "N.K." (not known), with 40 added in another hand
+- [ ] Schedule 150, Alfred Charles Fredrick Wolfe (`0303`): birthplace is unclear
+- [ ] Schedule 150, John William Casterton (`0303`): employer is unclear
+- [ ] Schedule 151, Mary Foster (`0305`): no birthplace is given
+- [ ] Schedule 151, Nellie Lowndes Foster (`0305`): second name is unclear
+- [ ] Schedule 154, Gertrude Stevens (`0311`): birthplace is smudged and may have been crossed out
+- [ ] Schedule 156, Harriett Laud (`0315`): entry is much altered
+- [ ] Schedule 156, Florance Laud (`0315`): birthplace is unclear
 
 ## 1939 Register
 
