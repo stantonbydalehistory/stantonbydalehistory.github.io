@@ -106,7 +106,7 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
 - [ ] Dale Road, on Plans No. 5 and 6: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66, 67, 77, 78, 79 (the Co-op shop) and 80?
-- [ ] Confirm matches from a first overlay of Plan No. 6 on OpenStreetMap (typical road error about 3 m): Lot 77 = 13 Dale Road; Lot 78 = 15, 17, 19; Lot 79 (Co-op block) = the row numbered in the 20s at the Bowling Close corner, which agrees with local knowledge; Lot 80 residence = 43
+- [ ] Confirm matches from a first overlay of Plan No. 6 on OpenStreetMap (typical road error about 3 m): Lot 77 = 13 Dale Road; Lot 78 = 15, 17, 19; Lot 79 (Co-op block) = the row at the Bowling Close corner, with the shop at 23 (local knowledge); Lot 80 residence = 43
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] Stanhope Street, on Plans No. 3 and 5: which houses today are Lots 34, 35, 37, 38, 40, 41, 49, 51 and 52?
 - [ ] Sandiacre Road, Main Street and the edge of the village, on Plans No. 3 and 6: which houses today are Lots 27, 28, 31, 32 (The Eyrie), 33 (The Limes), 39, 73, 74 and 76?
