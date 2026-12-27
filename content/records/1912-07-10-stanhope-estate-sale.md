@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: Lots 49, 70, 71 and everything after Lot 76.
+draft: true # REVIEW: In progress. Still to be photographed: Lots 70, 71 and everything after Lot 76.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -1081,7 +1081,28 @@ Nos. 426, 425 and 463 will be sold subject to rights of way for all proper and a
 
 ### Lot 49
 
-*[Not yet transcribed.]*
+*(Coloured Yellow and Light Blue on Plan No. 5.)*
+
+**A Substantial Block of Property,** adjoining the "Stanhope Arms" Inn (Lot 50), and consisting of **Two Cottages with Outbuildings and Yard** Containing an area of 14 perches, or thereabouts, and occupied on monthly tenancies by Mr. William Saville at the apportioned rent (including the garden No. 568 in Schedule) of £7 14s. per annum, and by the Derbyshire Police at the apportioned rent of £10 10s. per annum.
+
+**ALSO A WELL BUILT HOUSE WITH YARD** in the occupation of Mrs. Eliza Carter, and let on lease for a term of 99 years expiring on the 25th March 1985, at a Ground Rent of 10s. per annum, the gross assessment for Poor Rate being £7 15s. 0d.
+
+**ALSO A STABLE AND LOFT** occupied as to part by Mrs. Carter on a monthly tenancy at a rent of 10s. per annum, and as to the remainder by Mr. Thomas Doar on a yearly tenancy at the apportioned rent of 2s. per annum.
+
+**ALSO A GARDEN** occupied by Mr. William Saville on a monthly tenancy.
+
+| No. on Plan No. 5 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| Part 564 | Tenement Yard, &c., occupied by Mr. William Saville | 0 | 0 | 7 |
+| Part 564 | Ditto occupied by Derbyshire Police | 0 | 0 | 7 |
+| Part 564 | Ditto let on lease for 99 years | 0 | 0 | 5 |
+| Part 564 | Stable and Loft occupied by Mrs. Carter | 0 | 0 | 2 |
+| 568 | Garden occupied by Mr. William Saville (in Pepper Lane) | 0 | 0 | 15 |
+| | **Acres** | **0** | **0** | **36** |
+
+Tithe Rent Charge 1s. 7d.
+
+Land Tax 3s. 3d. and Rates are paid by the Vendor on the Tenement occupied by the Derbyshire Police.
 
 ### Lot 50
 
