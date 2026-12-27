@@ -34,7 +34,7 @@ COMMITTEE:
 - Mr. E. Canner.
 - Mr. L. Small.
 
-Private view to Subscribers at half-past Twelve, to Non-Subscribers on payment of One Shilling.
+Private view to Subscribers at half-past Twelve, to Non-Subscribers on payment of One Shillling [sic].
 
 The Exhibition will be open to the Public at One p.m.
 

@@ -32,6 +32,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Mrs. Scattergood (1889): Richard's widow Eliza, or a son's wife?
 - [ ] Thomas Mee: aged 81 in 1861, so he would have been about 107 in the 1887 record linked to him. Probably a younger Thomas Mee needing his own page
 - [ ] Eli Whinfield and Wm. Scattergood (`1833-10-23-duck-theft-whinfield-scattergood`): is this the Eli Winfield who was a gamekeeper in 1859? Not linked
+- [ ] "Mr. Blunstone" on the 1859 West Hallam show committee (`1859-07-13-west-hallam-horticultural-exhibition`): John Blunston of Stanton? Not linked
 
 ## Unfinished pages
 

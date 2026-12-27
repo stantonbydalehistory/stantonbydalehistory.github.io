@@ -12,4 +12,4 @@ sources:
 
 **OBTAINING MONEY UNDER FALSE PRETENCES.**
 
-*Michael Eyre*, 36, charged with having, on the 9th day of September last, in the township of Stanton-by-Dale, unlawfully obtained by false pretence from Robert Davidson, the sum of 5s., with intent to cheat and defraud Henry Gordon.—Pleaded guilty: Four months.
+*Michael Eyre*, 36, charged with having, on the 9th day of September last, in the township of Stanton-by-Dale, unlawfully obtained by false pretence from Robert Davidson, the sum of 5s., with intent to cheat and defraud Henry Gordon.—Pleaded guilty; Four months.
