@@ -16,4 +16,8 @@ built: null             # TODO: year if known
 aliases:
   - "The Chequers"
 ---
-Placeholder for the Chequers Inn building record.
+The Chequers is on Dale Road in Stanton-by-Dale.
+
+It was offered for sale as Lot 59 of the Earl Stanhope's estate in July 1912, described as an "old established and well accustomed beer house", with outbuildings, gardens and two closes of grass land. The whole covered 2 acres, 3 roods and 20 perches. It was let to the executors of William Thornley at £17 6s. a year.
+
+*Source: particulars of sale of the Stanhope estate, 1912, Lot 59 and Plan No. 5.*

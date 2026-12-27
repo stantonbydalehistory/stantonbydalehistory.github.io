@@ -99,9 +99,9 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 - [ ] Find a 1912 report of the result. The whole estate is said to have gone to the Stanton Ironworks Company (local knowledge); articles of 1978 and 1979 say "a majority of the village" and "the village". Look for July 1912 reports in the Nottingham and Derby papers, and the company's records
 - [ ] Who was selling the Stanhope Arms in September 1919: the Stanton Ironworks Company?
 - [ ] Did the Stanton Ironworks Company build 36-42 Dale Road? Look for building plans or company housing records, 1912 to 1921
-- [x] Photograph Plans No. 1, 3, 4 and 6
+- [x] Photograph Plans No. 1, 3, 4, 5 and 6
 - [ ] Photograph the folded-in end of Plan No. 2 beside the spine: the title and compass are cut off, and plot 447 (twelve cottages at New Stanton) is not visible. Not urgent: Plan No. 4 shows a row at New Stanton that is probably these cottages
-- [ ] Photograph Plans No. 7, 8, 9 and 10, close-ups of No. 5, and the "Plan of the Estate" if this copy has it
+- [ ] Photograph Plans No. 7, 8, 9 and 10, and the "Plan of the Estate" if this copy has it
 - [x] Plan No. 5: plot 537, the garden let to the Derbyshire Police, is at the back of Lot 66, away from Dale Road
 - [x] The constable's house on Stanhope Street in the 1911 census is probably the cottage let to the Derbyshire Police in Lot 49, next to the Stanhope Arms
 - [ ] Cross-reference tenants with the 1911 and 1921 censuses and the 1912 Kelly's. Check: is James Whall of Rock Villa the John James Whall at Stanton Gate in 1921?
@@ -111,7 +111,7 @@ Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 For each house: match it to a 1912 sale lot, then follow the household order through the 1911, 1921 and 1939 lists. Say on the page when a house is identified by deduction.
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
-- [ ] Dale Road, on Plans No. 5 and 6: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66, 67, 77, 78, 79 (the Co-op shop) and 80?
+- [ ] Dale Road, on Plans No. 5 and 6: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66, 67, 77, 78, 79 (the Co-op shop) and 80? Order on Plan No. 5, north side, from the corner by the Cross towards Dale: Lot 56 (Institute), part of 54, 57 (chapel, with 55 behind), 58, 59 (Chequers), 60, 61, 62, 63, 64 (Rose Cottage), 65, 66, 67
 - [ ] Confirm matches from a first overlay of Plan No. 6 on OpenStreetMap (typical road error about 3 m): Lot 77 = 13 Dale Road; Lot 78 = 15, 17, 19; Lot 79 (Co-op block) = the row at the Bowling Close corner, with the shop at 23 (local knowledge); Lot 80 residence = 43
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] 1939 households on Lots 78 and 79, deduced from register order and later addresses: 139 Sisson = 19 Dale Road (address in 1963 and 1973), 140 Kerry = 17?, 141 Churchill = 15 (address in 1963), 142 Joseph Henry Pickering, grocery branch manager = 23, the Co-op?, 143 Smith = 25 or 27?, 144 Daykin = 21 (address in 1953). Was Robert Churchill related to William Churchill, tenant of Lot 78 in 1912?
