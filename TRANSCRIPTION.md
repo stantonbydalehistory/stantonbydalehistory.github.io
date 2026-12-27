@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 427 of 669 (5 awaiting review)
+Transcribed: 476 of 669 (11 awaiting review)
 
 ## 1730s
 
@@ -495,64 +495,64 @@ Transcribed: 427 of 669 (5 awaiting review)
 
 ## 1940s
 
-- [ ] 1940-01-02 nottinghamjournal
-- [ ] 1940-02-24 nottinghamjournal
-- [ ] 1940-03-23 nottinghamadvertiser
-- [ ] 1940-12-31 nottinghameveningpost
-- [ ] 1941-03-22 staplefordsandiacrenews
-- [ ] 1941-07-19 staplefordsandiacrenews
-- [ ] 1941-07-26 longeatonadvertiser (2 clippings)
-- [ ] 1941-07-26 staplefordsandiacrenews
-- [ ] 1941-07-31 nottinghamjournal
-- [ ] 1941-08-02 staplefordsandiacrenews (2 clippings)
-- [ ] 1942-03-10 derbydailytelegraph
-- [ ] 1942-03-14 longeatonadvertiser
-- [ ] 1942-04-18 longeatonadvertiser (2 clippings)
-- [ ] 1942-05-19 derbydailytelegraph
-- [ ] 1942-07-15 derbydailytelegraph
-- [ ] 1942-07-25 staplefordsandiacrenews
-- [ ] 1942-11-05 nottinghamjournal
-- [ ] 1943-06-17 nottinghamjournal
-- [ ] 1943-07-24 longeatonadvertiser
-- [ ] 1943-08-07 staplefordsandiacrenews
-- [ ] 1943-08-21 staplefordsandiacrenews
-- [ ] 1944-09-02 staplefordsandiacrenews
-- [ ] 1944-12-15 derbydailytelegraph
-- [ ] 1945-06-16 staplefordsandiacrenews
-- [ ] 1945-08-04 longeatonadvertiser
-- [ ] 1946-08-24 southnottsecho
-- [ ] 1947-05-17 staplefordandsandiacre
-- [ ] 1948-11-06 staplefordsandiacrenews
-- [ ] 1949-01-22 ?bl
-- [ ] 1949-04-30 longeatonadvertiser
-- [ ] 1949-09-03 longeatonadvertiser
-- [ ] 1949-12-10 staplefordsandiacrenews
+- [x] 1940-01-02 nottinghamjournal → `1940-01-02-matthew-henry-meads-milk-van`
+- [x] 1940-02-24 nottinghamjournal → `1939-11-25-richard-william-dixon-boiler-fall`
+- [x] 1940-03-23 nottinghamadvertiser → `1940-03-23-olive-eileen-adams-stanton-gate`
+- [x] 1940-12-31 nottinghameveningpost → `1940-12-31-albert-beardsley-fell-over-wall`
+- [x] 1941-03-22 staplefordsandiacrenews → `1941-03-22-rationing-order-canteen-meat`
+- [x] 1941-07-19 staplefordsandiacrenews → `1941-07-19-william-henry-doar-crushing-plant`
+- [x] 1941-07-26 longeatonadvertiser (2 clippings) → `1941-07-19-william-henry-doar-crushing-plant`, `1941-07-26-war-weapons-week-shardlow-aim`
+- [x] 1941-07-26 staplefordsandiacrenews → `1941-07-19-william-henry-doar-crushing-plant`
+- [x] 1941-07-31 nottinghamjournal → `1941-07-31-ronald-joseph-garvey-buffers`
+- [x] 1941-08-02 staplefordsandiacrenews (2 clippings) → `1941-08-02-war-weapons-week-victory-totals`
+- [x] 1942-03-10 derbydailytelegraph → `1942-03-10-clarence-william-hooks-motorcycle`
+- [x] 1942-03-14 longeatonadvertiser → `1942-03-10-clarence-william-hooks-motorcycle`
+- [x] 1942-04-18 longeatonadvertiser (2 clippings) → `1942-04-18-william-fryer-link-with-tradition`
+- [x] 1942-05-19 derbydailytelegraph → `1942-05-19-coventry-halfpenny-new-stanton`
+- [x] 1942-07-15 derbydailytelegraph → `1942-07-15-james-wright-crane-driver`
+- [x] 1942-07-25 staplefordsandiacrenews → `1942-07-15-james-wright-crane-driver`
+- [x] 1942-11-05 nottinghamjournal → `1942-11-05-ronald-clark-injured-at-work`
+- [x] 1943-06-17 nottinghamjournal → `1943-06-17-gas-explosion-bertram-john-addis`
+- [ ] 1943-07-24 longeatonadvertiser (**needs review**: The clipping (prisoner of war Gunner James Mee, of Sandiacre) does not mention Stanton)
+- [x] 1943-08-07 staplefordsandiacrenews → `1943-08-07-traffic-signal-golf-house`
+- [x] 1943-08-21 staplefordsandiacrenews → `1943-08-21-alexander-williams-painter-gassed`
+- [x] 1944-09-02 staplefordsandiacrenews → `1944-09-02-works-wonders-bbc-broadcast`
+- [x] 1944-12-15 derbydailytelegraph → `1944-12-15-george-hubble-molten-metal`
+- [x] 1945-06-16 staplefordsandiacrenews → `1945-06-16-new-ration-books-parish-institute`
+- [x] 1945-08-04 longeatonadvertiser → `1945-08-04-labour-party-victory-social`
+- [x] 1946-08-24 southnottsecho → `1946-08-24-robert-arthur-grainger-ladle`
+- [x] 1947-05-17 staplefordandsandiacre → `1947-05-17-newmann-dog-cockerel-torn-to-pieces`
+- [x] 1948-11-06 staplefordsandiacrenews → `1948-11-06-andrei-selling-estonian-labourer`
+- [x] 1949-01-22 ?bl → `1949-01-22-fined-for-trespassing-spinney-rabbits`
+- [x] 1949-04-30 longeatonadvertiser → `1949-04-30-foremen-126-years-john-coe`
+- [x] 1949-09-03 longeatonadvertiser → `1949-09-03-sandiacre-produce-show-scopes`
+- [x] 1949-12-10 staplefordsandiacrenews → `1949-12-10-methodist-sale-of-work-oddfellows-hall`
 
 ## 1950s
 
-- [ ] 1950-01-28 southnottsecho
-- [ ] 1950-05-23 nottinghamjournal
-- [ ] 1950-08-05 longeatonadvertiser
-- [ ] 1950-11-01 nottinghameveningpost
-- [ ] 1950-12-23 staplefordsandiacrenews
-- [ ] 1951-12-15 staplefordsandiacrenews
-- [ ] 1952-06-07 nottinghameveningpost
+- [x] 1950-01-28 southnottsecho → `1950-01-28-village-green-reduced-and-kerbed`
+- [x] 1950-05-23 nottinghamjournal → `1950-05-23-inquest-infant-stapleford` (**draft, needs review**)
+- [x] 1950-08-05 longeatonadvertiser → `1950-08-05-stack-fire-stanton-ironworks-farm`
+- [x] 1950-11-01 nottinghameveningpost → `1950-11-01-harry-harvey-holwell-fog`
+- [x] 1950-12-23 staplefordsandiacrenews → `1950-12-23-ernest-charles-brown-inquest` (**draft, needs review**)
+- [x] 1951-12-15 staplefordsandiacrenews → `1951-12-15-scrap-metal-theft-ironworks` (**draft, needs review**)
+- [x] 1952-06-07 nottinghameveningpost → `1952-06-07-malcolm-savage-cycling-home`
 - [ ] 1952-07-23 derbydailytelegraph
 - [ ] 1952-09-17 derbydailytelegraph
-- [ ] 1952-11-22 longeatonadvertiser
-- [ ] 1952-12-20 southnottsecho
-- [ ] 1952-12-20 staplefordsandiacrenews
-- [ ] 1953-01-03 staplefordsandiacrenews
-- [ ] 1953-05-09 southnottsecho
+- [x] 1952-11-22 longeatonadvertiser → `1952-11-22-heifer-impaled-trap-gate`
+- [x] 1952-12-20 southnottsecho → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
+- [x] 1952-12-20 staplefordsandiacrenews → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
+- [x] 1953-01-03 staplefordsandiacrenews → `1953-01-03-w-daykin-co-op-fifty-years`
+- [x] 1953-05-09 southnottsecho → `1953-05-09-robert-lacey-power-house`
 - [ ] 1953-06-25 derbydailytelegraph
 - [ ] 1953-07-25 derbydailytelegraph
 - [ ] 1953-10-27 derbydailytelegraph
-- [ ] 1954-11-20 staplefordsandiacrenews
-- [ ] 1954-11-27 longeatonadvertiser
-- [ ] 1955-01-15 staplefordsandiacrenews
-- [ ] 1955-02-26 staplefordsandiacrenews (2 clippings)
-- [ ] 1955-04-09 southnottsecho
-- [ ] 1955-04-23 longeatonadvertiser
+- [x] 1954-11-20 staplefordsandiacrenews → `1954-11-20-furnace-explosion-riley-harris`
+- [x] 1954-11-27 longeatonadvertiser → `1954-11-27-lorry-stopped-lane-stanton` (**draft, needs review**)
+- [x] 1955-01-15 staplefordsandiacrenews → `1955-01-15-lassie-co-op-dale-road-branch`
+- [x] 1955-02-26 staplefordsandiacrenews (2 clippings) → `1955-02-26-forty-four-coke-ovens`
+- [x] 1955-04-09 southnottsecho → `1955-04-09-sewage-works-opened-draycott`
+- [x] 1955-04-23 longeatonadvertiser → `1955-04-23-sandiacre-sewage-works-stanton-pipes`
 - [ ] 1956-11-23 derbydailytelegraph
 - [ ] 1957-01-11 belpernews
 - [ ] 1957-10-25 staplefordsandiacrenews

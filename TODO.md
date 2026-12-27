@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 427 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 476 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -41,6 +41,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Frederick Chambers (Stanton Ironworks director, of Holme Lea, Sandiacre, died March 1936 aged 79) was buried in a family grave in Stanton churchyard: check the gravestone and burial register.
 - [ ] Who kept the Stanhope Arms in November 1937? Liza Byetheway (perhaps Bytheway), aged 78, lived there. Find out whether she survived the accident, and how she was connected to the landlord.
 - [ ] When was the Rev. E. H. Samwell curate at Stanton-by-Dale? Named as a former curate in a report of 19 May 1938.
+- [ ] Marlo Gervastri of Brickyard Cottage, Stanton Gate (naturalisation notice, July 1953): the first name may be a misprint for Mario. Check the London Gazette naturalisation lists.
+- [ ] Where were the old Stanton-by-Dale sewage disposal works, abandoned by April 1955?
 
 ### Same name, different person?
 
@@ -68,6 +70,9 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Master Ronald Cox, who sang solos at Christmas 1926: son of the organist S. P. Cox?
 - [ ] D. R. Scattergood, entertainer at the British Legion dinner (February 1933) and Stanton member of the Shardlow Old-age Pensions Sub-committee (August 1934): the former Stanhope Arms landlord Dick Richard Scattergood (born about 1859, so about 74), or a younger relative? Not linked.
 - [ ] "Mr. and Mrs. H. Vickers" and Misses Betty and Jean Vickers, mourners for Sarah Ann Marriott (December 1937), who had moved to Stanton: is this the village policeman, PC Harry Vickers, and was Mrs. Vickers her daughter? Not linked.
+- [ ] "J. J. Smith" of The Spinney (May 1947) is treated as a misprint for John T. Smith of The Spinney (January 1949): check.
+- [ ] Was Mrs. K. Scopes, works entertainment officer at Stanton Ironworks in 1944, the same person as Mrs. F. V. Scopes of Stanton-by-Dale (1949)? Not linked.
+- [ ] N. Stevens of Hall Farm (1952): how related to Mrs. V. Stevens, who already has a page? Not linked.
 
 ## Unfinished pages
 
