@@ -1,7 +1,6 @@
 ---
 title: "Joseph Henry Hanson"
 roles: ["Coal Miner (Hewer)"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

@@ -3,7 +3,7 @@
 | Work | Progress | Checklist |
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
-| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 in draft: 441 of 480 people. 1851 in draft: all 667 people. 1871 in draft: 512 people (3 pages have no image). 1891 in draft: all 649 people. 1881 in draft: all 623 people on 27 pages. 1911 in draft: all 661 people. 1939 Register in draft: all 512 open records. 1921 not started, 1901 has no images | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
+| Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 not started | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
 
@@ -27,7 +27,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] `1864-05-06-assault-on-inspector-brady-doar`: date of the assault is smudged, 18th or 13th April
 - [ ] `1862-03-08-death-jane-wawn`: check the newspaper's full name; the filename is cut short ("Codnor Park and Ironville Tele")
 - [ ] 1861 census: 22 doubtful readings to check by eye, listed in `TRANSCRIPTION-CENSUS.md`
-- [ ] 1841, 1851, 1871, 1881, 1891, 1911 and 1939: check the doubtful readings listed in `TRANSCRIPTION-CENSUS.md`, then remove `draft: true`
+- [ ] All censuses are published, with a note under each name where a reading is uncertain. When a reading listed in `TRANSCRIPTION-CENSUS.md` is settled, correct it and remove the `note:` line
 - [ ] 1841 census image `gbc_1841_0190_0297.jpg` is too blurred to read (39 people missing, enhancement tried). See whether another website has a clearer scan of the same page
 - [ ] `1871-02-22-false-pretences-stanhope-arms-walter`: the two papers disagree on the landlord's first name (Richard or Wm. Scattergood), the prisoner's name and the date
 - [ ] `1873-02-26-pig-theft-george-holmes-committed`: the pigs' owner is "Henry Hixon" here but John Hickson in the other reports; the same man is assumed
@@ -92,10 +92,10 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 
 ### Stanhope estate sale, July 1912
 
-Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
+Published: `content/records/1912-07-10-stanhope-estate-sale.md`
 
 - [x] Cover, title page, General Remarks, Lots 1-137 (including 69a, 110a, 123a and 126a), Summary of Rental, Conditions of Sale and Agreement
-- [ ] Final read-through, then remove `draft: true`
+- [ ] Final read-through
 - [ ] Find a 1912 report of the result. The whole estate is said to have gone to the Stanton Ironworks Company (local knowledge); articles of 1978 and 1979 say "a majority of the village" and "the village". Look for July 1912 reports in the Nottingham and Derby papers, and the company's records
 - [ ] There were two pubs called the Stanhope Arms: one in Stanton (Lot 50) and one at the Flourish, Dale Abbey (Lot 119). `1860-11-30-inquest-william-grundy`, `1892-02-19-political-meeting-stanhope-arms` and `1883-11-23-death-stanton-cart` do not say which. All three have Stanton headings, so they are linked to the Stanton pub
 - [ ] Who was selling the Stanhope Arms in September 1919: the Stanton Ironworks Company?
@@ -134,7 +134,7 @@ Census page images. Save any found into the matching folder in `~/Desktop/Villag
 - [ ] 1841, two blurred pages (39 people): search William Blunston, or Cornelius Thraves (about 8), Stanton by Dale. Reference HO 107/190/10. Ancestry may have the same blurred film
 - [ ] 1861, pages 13 and 14 (schedules 70 to 79, 46 people): William Stafford, 47, is just before the gap, and Ann Wright, 77, born at Matlock, is just after. Reference RG 9/2491
 - [ ] 1871, pages 17 to 19 (schedules 99 to 117), images `0120` to `0122`: George Matchet, lodger, is just before the gap, and Thomas Chadwick, 50, farmer, Lowes Lane, is just after. Reference RG 10/3555
-- [ ] 1901, the whole village: no images yet
+- [x] 1901, the whole village: images now saved, all 24 pages
 
 Births, marriages and deaths. Civil registration began in July 1837, so use parish registers before that. The registration district should be Shardlow.
 
@@ -153,9 +153,10 @@ Births, marriages and deaths. Civil registration began in July 1837, so use pari
 - [ ] `1878-07-26-foresters-fete`: text stops mid-sentence
 - [ ] Trade directories: Kelly's 1941 and the photographed directories in `~/Desktop/Village/Trade Directories`
 - [ ] Replace placeholder text on resident, building and institution pages (`grep -rl Placeholder content`)
-- [ ] Find 1901 census images, and 1861 pages 13 and 14
+- [ ] Find 1871 census pages 17 to 19: probably Findmypast images `gbc_1871_3555_0120` to `0122`
+- [x] 1861 census pages 13 and 14: not on Findmypast or Ancestry. The folio stamps run straight from 35 (page 11) to 36 (page 15), so the leaf was probably lost before the book was numbered
 
 ## Resident pages made from the 1911 census
 
-- [ ] Check the draft pages for people named in the 1912 sale book, and publish them along with the 1911 census. Matches to other censuses use name, age and birthplace, and weaker ones are marked "resident_possible".
+- [ ] Check the pages for people named in the 1912 sale book. They are published. Matches to other censuses use name, age and birthplace, and weaker ones are marked "resident_possible"
 - [ ] Thomas Doar: the 1891 census gives his age as 36, but he should have been about 40.

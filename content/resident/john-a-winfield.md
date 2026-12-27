@@ -1,7 +1,6 @@
 ---
 title: "John A. Winfield"
 roles: ["Blast Furnace Charger"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

@@ -1,7 +1,6 @@
 ---
 title: "Job Shimwell"
 roles: ["Box Fitter, Iron Foundry"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

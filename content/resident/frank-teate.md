@@ -1,7 +1,6 @@
 ---
 title: "Frank Teate"
 roles: ["Foundry Cupola Labourer"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

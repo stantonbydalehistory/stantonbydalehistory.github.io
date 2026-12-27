@@ -1,7 +1,6 @@
 ---
 title: "Thomas Ankers"
 roles: ["Iron Pipe Moulder, Core Maker"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

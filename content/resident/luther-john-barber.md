@@ -1,7 +1,6 @@
 ---
 title: "Luther John Barber"
 roles: ["Platelayer, Railway"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

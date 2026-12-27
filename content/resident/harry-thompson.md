@@ -1,7 +1,6 @@
 ---
 title: "Harry Thompson"
 roles: ["Farmer"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

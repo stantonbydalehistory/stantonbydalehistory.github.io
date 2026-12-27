@@ -1,7 +1,6 @@
 ---
 title: "Thomas Barber"
 roles: ["Sand Quarry Carter, Contractor & General Carter"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

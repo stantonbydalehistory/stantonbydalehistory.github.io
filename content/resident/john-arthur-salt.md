@@ -1,7 +1,6 @@
 ---
 title: "John Arthur Salt"
 roles: ["Commercial Clerk"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

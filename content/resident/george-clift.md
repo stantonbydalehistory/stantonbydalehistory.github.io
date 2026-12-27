@@ -1,7 +1,6 @@
 ---
 title: "George Clift"
 roles: ["Horse Driver at Stanton Iron Works, Cinder Drawing"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

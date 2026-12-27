@@ -1,7 +1,6 @@
 ---
 title: "George Winfield (born about 1863)"
 roles: ["Blast Furnace Labourer, Filler"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

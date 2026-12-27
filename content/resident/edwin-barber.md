@@ -1,7 +1,6 @@
 ---
 title: "Edwin Barber"
 roles: ["Bricklayer's Labourer"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

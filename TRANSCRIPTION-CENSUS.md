@@ -4,22 +4,22 @@ Images are in `~/Desktop/Village/Census`. One box per image; the transcriptions 
 
 These are handwritten, so they need more checking than the newspapers:
 
-- Add uncertain readings with a `# REVIEW:` comment beside the entry. Put `draft: true` on a new census year until it has been checked.
+- Add uncertain readings as a `note:` on the person, which shows under the name. Put `draft: true` on a new census year until its page totals have been checked.
 - Check each page's head count and male/female totals against the figures at the foot of the page.
 - Some images will be covers, instructions, totals or neighbouring parishes. Tick those off as "not needed".
 
 | Census | Images | Status |
 |---|---|---|
-| 1841 | 11 | Draft, 441 of 480 people: one image too blurred to read fully |
-| 1851 | 34 | Draft, all 667 people |
-| 1861 | 24 | Done, 453 of 499 people: pages 13 and 14 have no images |
-| 1871 | 22 | Draft, 512 people: pages 17 to 19 (schedules 99 to 117) have no images |
-| 1881 | 29 | Draft, all 623 people |
-| 1891 | 30 | Draft, all 649 people |
-| 1911 | 294 | Draft, all 661 people |
+| 1841 | 11 | Published, 441 of 480 people: one image too blurred to read fully |
+| 1851 | 34 | Published, all 667 people |
+| 1861 | 24 | Published, 453 of 499 people: pages 13 and 14 have no images |
+| 1871 | 22 | Published, 512 people: pages 17 to 19 (schedules 99 to 117) have no images |
+| 1881 | 29 | Published, all 623 people |
+| 1891 | 30 | Published, all 649 people |
+| 1901 | 25 | Published, all 655 people |
+| 1911 | 294 | Published, all 661 people |
 | 1921 | 319 | Not started |
-| 1939 Register | 17 | Draft, all 512 people whose records are open. 82 more entries are officially closed |
-| 1901 | 0 | **No images saved: need to be found** |
+| 1939 Register | 17 | Published, all 512 people whose records are open. 82 more entries are officially closed |
 
 ## 1841
 
@@ -231,7 +231,7 @@ Readings to check:
 
 The enumerator's summary (image 306) gives 21 pages, 122 schedules and 499 people. Every page with an image is done, and each page's males and females match the totals at its foot.
 
-- [ ] **Find the missing images for pages 13 and 14** (46 people if 23 on each)
+- [x] Pages 13 and 14 (46 people if 23 on each) are not on Findmypast or Ancestry, and are probably lost: the folio stamps run straight from 35 (page 11) to 36 (page 15)
 - [x] Check spelling, schedule 3: site has "Hurst", the page looks like "Hurt"
 - [x] Check spelling, schedule 7: site has "Morrel", the page looks like "Morral"
 - [x] Add the person missed in schedule 4: Samuel Higgott, son, 13, scholar (after John Higgott)
@@ -239,7 +239,7 @@ The enumerator's summary (image 306) gives 21 pages, 122 schedules and 499 peopl
 - [x] Check name, schedule 15: site has "Tammy Hall", the page looks like "Fanney Hall"
 - [x] Fill in the street for schedule 7: blank on the site, "Stanhope St" on the page
 
-Readings to check by eye (each also has a `# REVIEW:` comment in `content/census/1861.md`):
+Readings to check by eye (each also has a `note:` in `content/census/1861.md`):
 
 - [ ] Page 4, schedule 18, William Hollingwork: surname may be Hollingworth
 - [ ] Page 6, schedule 32, Samuel Smedley: age reads 29; the resident page has him born 29 November 1833, which makes him 27
@@ -894,6 +894,92 @@ Readings to check:
 - [ ] Page 23, schedule 125, Sarah Jane Barber: age is crossed through
 - [ ] Page 23, schedule 125, Hannah M. Barber: initial is faint
 - [ ] Page 23, schedule 126, William Taylor: called the head's father, but his surname is the wife's family or a stepfather's
+
+## 1901
+
+- [x] `DBYRG13_3210_3212-0287.jpg` (title page)
+- [x] `DBYRG13_3210_3212-0293.jpg`
+- [x] `DBYRG13_3210_3212-0294.jpg`
+- [x] `DBYRG13_3210_3212-0295.jpg`
+- [x] `DBYRG13_3210_3212-0296.jpg`
+- [x] `DBYRG13_3210_3212-0297.jpg`
+- [x] `DBYRG13_3210_3212-0298.jpg`
+- [x] `DBYRG13_3210_3212-0299.jpg`
+- [x] `DBYRG13_3210_3212-0300.jpg`
+- [x] `DBYRG13_3210_3212-0301.jpg`
+- [x] `DBYRG13_3210_3212-0302.jpg`
+- [x] `DBYRG13_3210_3212-0303.jpg`
+- [x] `DBYRG13_3210_3212-0304.jpg`
+- [x] `DBYRG13_3210_3212-0305.jpg`
+- [x] `DBYRG13_3210_3212-0306.jpg`
+- [x] `DBYRG13_3210_3212-0307.jpg`
+- [x] `DBYRG13_3210_3212-0308.jpg`
+- [x] `DBYRG13_3210_3212-0309.jpg`
+- [x] `DBYRG13_3210_3212-0310.jpg`
+- [x] `DBYRG13_3210_3212-0311.jpg`
+- [x] `DBYRG13_3210_3212-0312.jpg`
+- [x] `DBYRG13_3210_3212-0313.jpg`
+- [x] `DBYRG13_3210_3212-0314.jpg`
+- [x] `DBYRG13_3210_3212-0315.jpg`
+- [x] `DBYRG13_3210_3212-0316.jpg`
+
+### 1901 readings to check
+
+- [ ] Page 2, schedule 14, Frederick Coe: occupation is partly written over
+- [ ] Page 3, schedule 19, Charles Davis Fawcett: middle name could be Davis or Davie
+- [ ] Page 3, schedule 20, Sucy Coddington: first name could be Lucy
+- [ ] Page 3, schedule 22, Beryil Heba Scattergood: spelling of the first names is unclear
+- [ ] Page 3, schedule 22, Fred. Chell: Fenny Bentley is in Derbyshire
+- [ ] Page 4, schedule 24, Jesse Arbon: first name could be Jesse or Jessie
+- [ ] Page 5, schedule 28, Edith Doar: age could be 30 or 31
+- [ ] Page 5, schedule 30, Luther Barber: birthplace has been crossed through or written over
+- [ ] Page 5, schedule 30, Matilda Barber: an occupation, Railway Platelayer, was entered and crossed out
+- [ ] Page 5, schedule 34, James Winfield: age could be 50 or 56
+- [ ] Page 6, schedule 36, Mary Blanchon: surname is unclear
+- [ ] Page 6, schedule 39, Minnie Winfield: relation and birthplace are left blank on the last line of the page
+- [ ] Page 7, schedule 40, Edward Baker: birthplace is written Mamby
+- [ ] Page 7, schedule 43, Reginald H. Morrell: middle initial is unclear
+- [ ] Page 8, schedule 46, John Thornley: birthplace is left blank
+- [ ] Page 8, schedule 47, Harriett Eliza Stevenson: an occupation, House Keeper, was entered and crossed out
+- [ ] Page 9, schedule 56, Arthur Hopewell: occupation is partly written over
+- [ ] Page 10, schedule 63, Maria Stevens: surname is partly blotted
+- [ ] Page 11, schedule 64, Clara Barber: an occupation, Housekeeper, was entered and crossed out
+- [ ] Page 11, schedule 68, William Thornley: occupation is partly written over
+- [ ] Page 11, schedule 68, Ruth Ellen Tunstall: surname could be Dunstall
+- [ ] Page 11, schedule 69, William Sd. Martin: middle name is shortened and unclear
+- [ ] Page 12, schedule 73, Jessie Horace Slater: age is overwritten
+- [ ] Page 13, schedule 76, John Crook: surname reads Crooks here and Crook on the next line; birthplace is written Leckhampton
+- [ ] Page 13, schedule 82, Mathew Reed Scott: birthplace is unclear
+- [ ] Page 14, schedule 84, Ruth Bagaley Waller: middle name is unclear
+- [ ] Page 15, schedule 88, Job Barber: age could be 50 or 58
+- [ ] Page 15, schedule 90, Henry Mooreley: surname could be Mooreley or Moorley
+- [ ] Page 15, schedule 91, Mary Ann Winfield: an occupation, Lace Worker at Factory, was entered and crossed out
+- [ ] Page 15, schedule 92, John Bugwell: surname is unclear
+- [ ] Page 15, schedule 94, Ann Sophia Hall: age is overwritten
+- [ ] Page 16, schedule 96, Wilmer Vera Morley: first name is unclear
+- [ ] Page 16, schedule 96, Jane Tapworth: surname could be Tapworth or Lapworth
+- [ ] Page 16, schedule 98, Elizabeth Hickson: age could be 75 or 76
+- [ ] Page 17, schedule 99, Charles William Bown: birthplace is written Callon
+- [ ] Page 17, schedule 103, Joseph Wolles Lowe: middle name is unclear
+- [ ] Page 17, schedule 104, Susannah Thompson: age is unclear
+- [ ] Page 18, schedule 106, Samuel Hopwell: Sutton Bonington is in Nottinghamshire
+- [ ] Page 18, schedule 106, Eliza Hopwell: Sutton Bonington is in Nottinghamshire
+- [ ] Page 18, schedule 107, Elizabeth Willis: birthplace is a correction written above Gloucester, Willersey
+- [ ] Page 18, schedule 107, Lucy Betts: relation is corrected from Visitor, and birthplace from Normanton on Soar
+- [ ] Page 18, schedule 107, Albert Betts: birthplace is corrected from Bulwell
+- [ ] Page 19, schedule 110, William Brown: age is overwritten
+- [ ] Page 19, schedule 111, Edward Severn: relation is left blank
+- [ ] Page 19, schedule 112, Mary Hawkins: an occupation, Midland Railway Porter, is entered on this line, probably by mistake
+- [ ] Page 19, schedule 113, Charlotte Mary Goodwin: age is entered in the males column, and counted there in the page total
+- [ ] Page 19, schedule 116, John Broad: birthplace is unclear: the 1881 census has Worcestershire
+- [ ] Page 20, schedule 121, Susan Jackson: place name is unclear
+- [ ] Page 20, schedule 122, Maud Elizabeth Riley: Long Eaton is in Derbyshire
+- [ ] Page 20, schedule 122, Oswald Medton Riley: middle name is unclear
+- [ ] Page 20, schedule 122, Gladis Evans: entered as a grandson, in the males column
+- [ ] Page 21, schedule 124, George W. Barker: middle initial is unclear
+- [ ] Page 21, schedule 124, Edith Ruth Barker: first name is overwritten
+- [ ] Page 22, schedule 129, George Bush: birthplace is written Saffon Wells
+- [ ] Page 24, schedule 135, Hannah Hall: relation and condition are under an ink blot
 
 ## 1911
 

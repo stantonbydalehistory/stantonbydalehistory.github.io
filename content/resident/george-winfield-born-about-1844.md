@@ -1,7 +1,6 @@
 ---
 title: "George Winfield (born about 1844)"
 roles: ["Fitter's Labourer"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""

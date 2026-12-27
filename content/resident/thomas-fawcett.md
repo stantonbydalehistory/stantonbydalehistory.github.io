@@ -1,7 +1,6 @@
 ---
 title: "Thomas Fawcett"
 roles: ["Gardener, Domestic"]
-draft: true # Made from the 1911 census. Publish along with it.
 dates:
   birth: ""
   death: ""
