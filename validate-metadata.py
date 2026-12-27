@@ -338,6 +338,18 @@ def validate_resident(file_path, content_dir, errors, warnings):
             f"{relative_path}: Resident should not have 'institutions' field. Institutions are derived from records"
         )
 
+_sale_lots = None
+
+
+def sale_lots(content_dir):
+    """Lot numbers that have a heading in the 1912 sale book."""
+    global _sale_lots
+    if _sale_lots is None:
+        text = (content_dir / 'records' / '1912-07-10-stanhope-estate-sale.md').read_text()
+        _sale_lots = set(re.findall(r'^#+ .*?Lot (\d+a?)', text, re.M))
+    return _sale_lots
+
+
 def validate_census(file_path, content_dir, errors, warnings):
     """Validate a single census record's metadata."""
     relative_path = file_path.relative_to(content_dir)
@@ -421,16 +433,26 @@ def validate_census(file_path, content_dir, errors, warnings):
                                     f"{relative_path}: entries[{i}].household[{j}].{key} '{resident_path}.md' does not exist"
                                 )
                 
-                # Check building link if present
-                if 'building' in entry and entry['building']:
-                    building_path = entry['building']
+                # Check the house's 1912 sale lot ("_possible" is an unconfirmed match)
+                if entry.get('home_lot') and entry.get('home_lot_possible'):
+                    errors.append(f"{relative_path}: entries[{i}] has both 'home_lot' and 'home_lot_possible'")
+                for key in ('home_lot', 'home_lot_possible'):
+                    lot = entry.get(key)
+                    if lot and lot not in sale_lots(content_dir):
+                        errors.append(f"{relative_path}: entries[{i}].{key} '{lot}' is not a lot in the sale book")
+
+                # Check building links if present
+                for key in ('building', 'building_possible'):
+                    building_path = entry.get(key)
+                    if not building_path:
+                        continue
                     if not building_path.startswith('building/'):
                         errors.append(
-                            f"{relative_path}: entries[{i}].building '{building_path}' should start with 'building/'"
+                            f"{relative_path}: entries[{i}].{key} '{building_path}' should start with 'building/'"
                         )
                     elif not file_exists(content_dir, building_path):
                         errors.append(
-                            f"{relative_path}: entries[{i}].building '{building_path}.md' does not exist"
+                            f"{relative_path}: entries[{i}].{key} '{building_path}.md' does not exist"
                         )
 
 def validate_photograph(file_path, content_dir, errors, warnings):

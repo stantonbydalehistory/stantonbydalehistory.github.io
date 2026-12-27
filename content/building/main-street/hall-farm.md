@@ -2,6 +2,7 @@
 title: "Hall Farm"
 street: "Main Street"
 institutions: []
+lots: ["31"]
 ---
 
 Hall Farm on Main Street in Stanton-by-Dale had fields that were used for community events.

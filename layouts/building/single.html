@@ -13,10 +13,11 @@
     {{ end }}
   {{ end }}
   {{ if $street }}
-    Street: <a href="/streets/{{ urlize $street }}/">{{ $street }}</a><br>
+    Street: {{ $street }}<br>
   {{ end }}
   {{ if .Params.number }}Number: {{ .Params.number }}<br>{{ end }}
   {{ if .Params.name }}Name: {{ .Params.name }}<br>{{ end }}
+  {{ with .Params.lots }}1912 estate sale: {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="/map/1912-estate/#lot-{{ $l }}">Lot {{ $l }} on the map</a>{{ end }}<br>{{ end }}
 </p>
 
 {{ if and .Content (not (hasPrefix .Plain "Placeholder")) }}
@@ -114,12 +115,13 @@
   {{ $censusPage := . }}
   {{ if .Params.entries }}
     {{ range $entryIndex, $entry := .Params.entries }}
-      {{ if eq $entry.building $currentFile }}
+      {{ if or (eq $entry.building $currentFile) (eq $entry.building_possible $currentFile) }}
         {{ $censusEntries = $censusEntries | append (dict 
           "censusLink" $censusPage.RelPermalink 
           "censusTitle" $censusPage.Title 
           "censusYear" $censusPage.Params.census_year
           "censusDate" $censusPage.Params.census_date
+          "possible" (ne $entry.building $currentFile)
           "schedule" $entry.schedule
           "street" $entry.street
           "address" $entry.address
@@ -145,6 +147,7 @@
           {{ if .street }} - {{ .street }}{{ end }}
           {{ if .address }} ({{ .address }}){{ end }}
         </p>
+        {{ if .possible }}<p style="margin: 0.5rem 0;"><em>Possibly this house (not confirmed).</em></p>{{ end }}
         
         {{ if .household }}
           <div style="margin-top: 1rem; background: white; border-radius: 4px; padding: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">

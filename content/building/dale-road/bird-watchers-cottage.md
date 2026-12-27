@@ -2,7 +2,7 @@
 title: "Bird Watchers Cottage"
 street: "Dale Road"
 number: 64
-type: "residence"
+building_type: "residence"
 aliases:
   - "64 Dale Road"
 ---

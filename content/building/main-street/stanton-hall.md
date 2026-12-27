@@ -2,6 +2,7 @@
 title: "Stanton Hall"
 street: "Main Street"
 institutions: []
+lots: ["72"]
 ---
 
 A comfortable and genteel dwelling house advertised for let in 1842, containing dining, drawing, and breakfast rooms, with two kitchens and water closet on the ground floor.

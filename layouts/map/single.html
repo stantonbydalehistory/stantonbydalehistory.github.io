@@ -19,6 +19,13 @@
 </div>
 <div class="m12"><div id="map12"></div><div id="lot12" aria-live="polite"><p>Click a plot to see what the 1912 sale book says about it.</p></div></div>
 <p><small>The old plans have been stretched to fit the modern map and usually line up to within a few metres, but can be further out near the edges of the estate. They are for local history only and cannot settle a boundary. The sale book shows what was offered for sale, not who bought it.</small></p>
+{{ $bld := slice }}
+{{ range where site.RegularPages "Section" "building" }}{{ $b := . }}{{ range .Params.lots }}{{ $bld = $bld | append (dict "lot" . "title" $b.Title "url" $b.RelPermalink) }}{{ end }}{{ end }}
+{{ $home := slice }}
+{{ range where site.RegularPages "Section" "census" }}{{ $c := . }}{{ range .Params.entries }}{{ if or .home_lot .home_lot_possible }}
+  {{ $where := delimit (slice .address .street | complement (slice nil "")) ", " }}
+  {{ $home = $home | append (dict "year" $c.Params.census_year "name" (index .household 0).name "where" $where "lot" (.home_lot | default .home_lot_possible) "sure" (ne .home_lot nil) "url" (printf "%s#schedule-%v" $c.RelPermalink .schedule)) }}
+{{ end }}{{ end }}{{ end }}
 {{ $ten := slice }}
 {{ range where site.RegularPages "Section" "census" }}{{ $c := . }}{{ range $e := .Params.entries }}{{ range $i, $p := $e.household }}
   {{ if or $p.lots $p.lots_possible }}
@@ -32,7 +39,7 @@
 <script src="/map-1912/leaflet.js"></script>
 <script>
 (async()=>{
-  const TEN={{ $ten }};
+  const TEN={{ $ten }},BLD={{ $bld }},HOME={{ $home }};
   const SALE='/records/1912-07-10-stanhope-estate-sale/',$=i=>document.getElementById(i);
   const d=await (await fetch('/map-1912/lots.json',{cache:'no-cache'})).json();
   const sale=fetch(SALE).then(r=>r.ok?r.text():'').then(t=>new DOMParser().parseFromString(t,'text/html')).catch(()=>null);
@@ -46,13 +53,20 @@
     if(sel)by[sel.n].setStyle(base(sel));sel=l;by[l.n].setStyle({weight:4,color:'#b00020',fillOpacity:.35});$('go12').value=l.n;
     const p=$('lot12'),h=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
     p.replaceChildren(h('h2','Lot '+l.n+': '+l.t));if(l.note)p.append(h('p','On this map: '+l.note+'.'));
-    for(const [t,u] of l.b){const q=h('p','House history: '),a=h('a',t);a.href='/building/'+u+'/';q.append(a);p.append(q)}
+    for(const b of BLD.filter(b=>b.lot==l.n)){const q=h('p','House history: '),a=h('a',b.title);a.href=b.url;q.append(a);p.append(q)}
     for(const [k,label] of [['lots','People named in this lot'],['maybe','Possibly also this lot (not confirmed)']]){
       const m=TEN.filter(x=>x[k].includes(l.n+''));if(!m.length)continue;
       const ul=document.createElement('ul');
       for(const x of m){const li=document.createElement('li'),a=h('a',x.name);a.href=x.url;li.append(a,` (${x.age}${x.occ?', '+x.occ:''}), ${x.where}${x.guess?'. Possibly the same person as '+x.guess+' (not confirmed)':''}`);ul.append(li)}
       p.append(h('h3',label),ul);
       const s=document.createElement('small');s.textContent='Ages, jobs and homes are from the 1911 census.';p.append(s);
+    }
+    const hs=HOME.filter(x=>x.lot==l.n).sort((a,b)=>a.year-b.year);
+    if(hs.length){
+      const ul=document.createElement('ul');
+      for(const x of hs){const li=document.createElement('li'),a=h('a',x.name);a.href=x.url;li.append(x.year+': ',a,(x.where?', '+x.where:'')+(x.sure?'':' (possible, not confirmed)'));ul.append(li)}
+      p.append(h('h3','Homes here in the census'),ul);
+      const s=document.createElement('small');s.textContent='The first person listed in each household.';p.append(s);
     }
     const doc=await sale;if(sel!==l)return;
     let e=doc&&doc.getElementById('lot-'+l.n);

@@ -2,7 +2,7 @@
 title: "Manor Cottage"
 street: "Dale Road"
 number: 3
-type: "residence"
+building_type: "residence"
 aliases:
   - "3 Dale Road"
 ---

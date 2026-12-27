@@ -15,6 +15,7 @@ residents:
 built: null             # TODO: year if known
 aliases:
   - "The Chequers"
+lots: ["59"]
 ---
 The Chequers is on Dale Road in Stanton-by-Dale.
 

@@ -1,13 +1,14 @@
 ---
 title: "Rose Cottage"
 street: "Dale Road"
-type: "residence"
+building_type: "residence"
 current_status: "unknown"
 aliases:
   - "Rose Cottage, Dale Road"
 residents:
   - resident/ernest-palmer
 notes: "Lot 64 in the 1912 Stanhope estate sale. Later home of Ernest and Violet Palmer after Ernest's retirement from the Seven Oaks Inn."
+lots: ["64"]
 ---
 
 Rose Cottage was offered for sale as Lot 64 of the Earl Stanhope's estate in July 1912. It was described as "a substantial cottage, with garden and orchard", in an area of 1 rood and 34 perches, and was let to William Waller on a monthly tenancy at £6 4s. a year. Nos. 36–42 Dale Road were later built on the garden and orchard.

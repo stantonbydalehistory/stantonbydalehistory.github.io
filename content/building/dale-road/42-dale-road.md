@@ -1,7 +1,7 @@
 ---
 title: "42 Dale Road"
 street: "Dale Road"
-type: "residence"
+building_type: "residence"
 current_status: "unknown"
 aliases:
   - "42 Dale Road, Stanton-by-Dale"

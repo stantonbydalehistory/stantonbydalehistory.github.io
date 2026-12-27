@@ -9,6 +9,7 @@ roles:
 built: null
 aliases:
   - "The Stanhope"
+lots: ["50"]
 ---
 The Stanhope Arms is a public house on Stanhope Street in Stanton-by-Dale.
 

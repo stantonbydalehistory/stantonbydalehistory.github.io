@@ -12,6 +12,7 @@ institutions:
 residents: []
 built: null
 aliases: []
+lots: ["41"]
 ---
 The Smithy stood on the west side of Stanhope Street, between the church drive and the Stanhope Arms.
 

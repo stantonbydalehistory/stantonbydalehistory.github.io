@@ -2,7 +2,7 @@
 title: "Lilock Cottage"
 street: "Dale Road"
 number: 6
-type: "residence"
+building_type: "residence"
 aliases:
   - "6 Dale Road"
 ---

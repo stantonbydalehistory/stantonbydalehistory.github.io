@@ -41,6 +41,15 @@
             <p style="margin-top: 0.5rem;"><strong>🏛️ Building:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>
           {{ end }}
         {{ end }}
+        {{ with $entry.building_possible }}{{ with site.GetPage . }}
+          <p style="margin-top: 0.5rem;"><strong>🏛️ Building:</strong> possibly <a href="{{ .RelPermalink }}">{{ .Title }}</a> (not confirmed)</p>
+        {{ end }}{{ end }}
+        {{ with $entry.home_lot }}
+          <p style="margin-top: 0.5rem;"><strong>🗺️ House in the 1912 estate sale:</strong> <a href="/map/1912-estate/#lot-{{ . }}">Lot {{ . }}</a></p>
+        {{ end }}
+        {{ with $entry.home_lot_possible }}
+          <p style="margin-top: 0.5rem;"><strong>🗺️ House in the 1912 estate sale:</strong> possibly <a href="/map/1912-estate/#lot-{{ . }}">Lot {{ . }}</a> (not confirmed)</p>
+        {{ end }}
 
         {{ if $entry.household }}
         <div style="overflow-x: auto; margin-top: 1rem;">

@@ -12,6 +12,7 @@ institutions:
 residents: []           # ministers, caretakers, etc.
 built: null
 aliases: []
+lots: ["57"]
 ---
 The Wesleyan Chapel stood on Dale Road, beside the row of five cottages known as Chapel Row.
 

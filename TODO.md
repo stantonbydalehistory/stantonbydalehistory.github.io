@@ -157,6 +157,21 @@ Births, marriages and deaths. Civil registration began in July 1837, so use pari
 - [ ] Find 1871 census pages 17 to 19: probably Findmypast images `gbc_1871_3555_0120` to `0122`
 - [x] 1861 census pages 13 and 14: not on Findmypast or Ancestry. The folio stamps run straight from 35 (page 11) to 36 (page 15), so the leaf was probably lost before the book was numbered
 
+## Census houses matched to 1912 lots
+
+Each census household can have `home_lot` (the sale book or the house name settles it) or `home_lot_possible` (same family or same place in the walking order, not confirmed). Both show on the census, building and map pages.
+
+- [x] 1911: 72 households placed and 31 possible, out of 143
+- [x] 1901, 1921, 1939 and the named houses in the older censuses
+- [ ] 1891: "The Hall Farm" (schedule 2) is Robert F. Brown, next door to John Arthur Salt. In 1901 both are in the same order at Manor Farm and the next house. It is probably Manor Farm, not today's Hall Farm
+- [ ] 1911: William Collins (schedule 123) comes between Thomas Carter (Lot 79) and James Martin (Lot 62), but the sale book has him in Lot 65. He may have moved between April 1911 and July 1912
+- [ ] 1911: Edward Morgan and Mary Hall (schedules 128 and 129) come after Rose Cottage, so may be the two cottages of Lot 65
+- [ ] 1911: Fred Goodman (schedule 113), between the Chequers and Lot 61. Which house?
+- [ ] Lot 28, six houses by the school: the sale book names no tenants. The 1911 households at The Spinney and School Villas (schedules 54 to 60) are the likely ones
+- [ ] Is Littlewell Cottage (Rufus Sisson, 1939) the cottage in Lot 40?
+- [ ] Is Furnace Farm (1891 to 1911) the same as Lows Lane Farm?
+- [ ] Is Field Farm (William Pheasant, 1939) the same as Old Furnace Farm, Lot 70?
+
 ## Marriage register
 
 Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`).
