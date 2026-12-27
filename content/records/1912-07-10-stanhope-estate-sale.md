@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: In progress. Still to be photographed: Lots 15-18, 49, 70, 71 and everything after Lot 76.
+draft: true # REVIEW: In progress. Still to be photographed: Lots 49, 70, 71 and everything after Lot 76.
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -14,6 +14,7 @@ buildings:
   - building/dale-road/grove-farm
   - building/stanhope-street/stanhope-arms
   - building/main-street/stanton-hall
+  - building/lows-lane/seven-oaks-inn
 
 institutions:
   - institution/stanton-ironworks
@@ -313,9 +314,71 @@ Tithe Rent Charge £2 13s. 11d.
 
 Tithe Rent Charge £1 0s. 7d.
 
-### Lots 15 to 18
+### Lot 15
 
-*[Not yet transcribed.]*
+*(Coloured Red on Plan No. 1.)*
+
+**"THE SEVENOAKS" INN.**
+
+A very old established, fully licensed and well accustomed Inn, known as "The Sevenoaks," with Clubroom, Kitchens, and every accommodation for a large business, situate on the main road, and in close proximity to the Stanton Iron Works.
+
+The house is doing a very lucrative trade, and has a reputation for excellent catering. It is let on lease for a term expiring on the 25th March, 1917, at a rental of £60 per annum, and is in the occupation of Mr. John Smith.
+
+| No. on Plan No. 1 | Description | A. | R. | P. |
+|---|---|---|---|---|
+| Part 797 | Garden, etc. | 0 | 0 | 11 |
+| 798 | The "Sevenoaks" Inn Buildings and Garden | 0 | 1 | 5 |
+| | **Acres** | **0** | **1** | **16** |
+
+Tithe Rent Charge 1s. 0d.
+
+### Lot 16
+
+*(Edged Yellow on Plan No. 1.)*
+
+**Two Valuable Closes of GRASS LAND & GARDEN GROUND** ADJOINING THE "SEVENOAKS" INN, And containing an area of 4 acres, 1 rood, 22 perches or thereabouts.
+
+This Lot has a good frontage to two roads, and is well watered by a stream running through it.
+
+No. 799 in the Schedule is occupied by Mr. Louis Sisson on yearly tenancy, at the apportioned annual rent of £3. Part No. 797 is occupied by Mr. John Smith, on yearly tenancy at the apportioned annual rent of £2, and No. 796 is occupied by Mr. Dick Richard Scattergood, on yearly tenancy at the apportioned annual rent of £4.
+
+| No. on Plan No. 1 | Description | Cultivation | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|---|
+| 799 | Far Tween Field | Grass | Louis Sisson | 1 | 3 | 0 |
+| Part 797 | Part of Garden | | John Smith | 0 | 2 | 7 |
+| 796 | Thatch Meadow | Grass | Dick Richard Scattergood | 2 | 0 | 15 |
+| | | | **Acres** | **4** | **1** | **22** |
+
+Tithe Rent Charge 18s. 3d.
+
+### Lot 17
+
+*(Coloured Dark Green on Plan No. 1.)*
+
+**Two Excellent Closes of Grass Land WELL WATERED,** with frontage to Road to Stanton Village, Containing 6 acres, 3 roods and 6 perches or thereabouts, and in the occupation of Mr. Henry Morley on a yearly tenancy at the apportioned annual rent of £8 10s. 0d.
+
+| No. on Plan No. 1 | Description | Cultivation | A. | R. | P. |
+|---|---|---|---|---|---|
+| 801 | Far Tween Field | Grass | 2 | 3 | 37 |
+| 802 | Great Tween Field | Ditto | 3 | 3 | 9 |
+| | | **Acres** | **6** | **3** | **6** |
+
+Tithe Rent Charge £1 15s. 8d.
+
+### Lot 18
+
+*(Coloured Dark Blue on Plan No. 1.)*
+
+**Three Excellent Closes of Grass Land,** well watered, with frontage to Road from Ilkeston to Stanton and Nottingham, Containing 9 acres, 0 roods and 17 perches or thereabouts, and in the occupation as to Nos. 795 and 804 of Mr. John Smith, on yearly tenancy at the annual rent of £11 10s., and as to No. 803 of Mr. Dick Richard Scattergood, on yearly tenancy at the apportioned annual rent of £6 10s.
+
+| No. on Plan No. 1 | Description | Cultivation | Tenant | A. | R. | P. |
+|---|---|---|---|---|---|---|
+| 795 | Thatch Meadow | Grass | John Smith | 1 | 3 | 35 |
+| 804 | Great Tween Field | Ditto | Ditto | 3 | 2 | 3 |
+| 803 | Ditto | Ditto | Dick Richard Scattergood | 3 | 2 | 19 |
+| | | | **Acres** | **9** | **0** | **17** |
+
+Tithe Rent Charge £1 17s. 11d.
 
 ### Lot 19
 

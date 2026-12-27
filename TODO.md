@@ -94,8 +94,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 
 Draft: `content/records/1912-07-10-stanhope-estate-sale.md`
 
-- [x] Cover, title page, General Remarks, Lots 1-14, 19-48, 50-69 and 72-76
-- [ ] Photograph and transcribe Lots 15-18 (two pages, including the Sevenoaks Inn)
+- [x] Cover, title page, General Remarks, Lots 1-48, 50-69 and 72-76
 - [ ] Photograph and transcribe Lot 49
 - [ ] Photograph and transcribe Lots 70 and 71
 - [ ] Photograph and transcribe Lots 77-137 and the conditions of sale
