@@ -2,7 +2,7 @@
 <link rel="stylesheet" href="/map-1912/leaflet.css">
 <style>
   .m12{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:1rem;margin:1rem 0}
-  #map12{height:640px;border:1px solid #8b7355;z-index:0}
+  #map12{height:640px;background:#f4efe6;border:1px solid #8b7355;z-index:0}
   #lot12{height:640px;overflow:auto;border:1px solid #d8cfc2;background:#fff;padding:1rem;font-size:.92rem}
   #lot12 table{width:100%;font-size:.8rem;border-collapse:collapse}#lot12 td,#lot12 th{padding:2px 4px;border-bottom:1px solid #eee}
   #lot12 h2{margin-top:0;font-size:1.25rem}#lot12 p{margin:.6rem 0}
@@ -13,20 +13,33 @@
 {{ .Content }}
 <div class="c12">
   <label>1912 plan: <input id="fade12" type="range" min="0" max="100" value="60" aria-label="Strength of the 1912 plan"></label>
+  <label><input id="osm12" type="checkbox" checked> Show modern map</label>
   <label><input id="sh12" type="checkbox" checked> Show plot outlines</label>
   <label>Go to: <select id="go12"><option value="">Choose a lot</option></select></label>
 </div>
 <div class="m12"><div id="map12"></div><div id="lot12" aria-live="polite"><p>Click a plot to see what the 1912 sale book says about it.</p></div></div>
-<p><small>The old plans have been stretched to fit the modern map and are typically within about 5 metres. They are for local history only and cannot settle a boundary. The sale book shows what was offered for sale, not who bought it. Plots marked as part of a lot continue beyond this map.</small></p>
+<p><small>The old plans have been stretched to fit the modern map and usually line up to within a few metres, but can be further out near the edges of the estate. They are for local history only and cannot settle a boundary. The sale book shows what was offered for sale, not who bought it.</small></p>
+{{ $ten := slice }}
+{{ range where site.RegularPages "Section" "census" }}{{ $c := . }}{{ range $e := .Params.entries }}{{ range $i, $p := $e.household }}
+  {{ if or $p.lots $p.lots_possible }}
+    {{ $where := $e.street }}{{ with $e.address }}{{ $where = printf "%s, %s" . $e.street }}{{ end }}
+    {{ $url := printf "%s#schedule-%v-person-%d" $c.RelPermalink $e.schedule $i }}{{ $guess := "" }}
+    {{ with $p.resident_possible }}{{ with site.GetPage . }}{{ $url = .RelPermalink }}{{ $guess = .Title }}{{ end }}{{ end }}
+    {{ with $p.resident }}{{ with site.GetPage . }}{{ $url = .RelPermalink }}{{ $guess = "" }}{{ end }}{{ end }}
+    {{ $ten = $ten | append (dict "name" $p.name "age" $p.age "occ" $p.occupation "where" $where "lots" ($p.lots | default slice) "maybe" ($p.lots_possible | default slice) "url" $url "guess" $guess) }}
+  {{ end }}
+{{ end }}{{ end }}{{ end }}
 <script src="/map-1912/leaflet.js"></script>
 <script>
 (async()=>{
+  const TEN={{ $ten }};
   const SALE='/records/1912-07-10-stanhope-estate-sale/',$=i=>document.getElementById(i);
-  const d=await (await fetch('/map-1912/lots.json')).json();
+  const d=await (await fetch('/map-1912/lots.json',{cache:'no-cache'})).json();
   const sale=fetch(SALE).then(r=>r.ok?r.text():'').then(t=>new DOMParser().parseFromString(t,'text/html')).catch(()=>null);
-  const map=L.map('map12',{maxZoom:20});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:20,maxNativeZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-  const plan=L.imageOverlay('/map-1912/plans.webp',d.bounds,{opacity:.6}).addTo(map);
+  const map=L.map('map12',{maxZoom:20,zoomSnap:.25});
+  const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:20,maxNativeZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  const ll=(x,y)=>[52.937-y/111250,-1.31+x/67090],est=[ll(-4700,950),ll(2050,-2450)];
+  const plan=L.tileLayer('/map-1912/tiles/{z}/{x}/{y}.webp?v='+(d.v||1),{opacity:.6,minNativeZoom:12,maxNativeZoom:18,maxZoom:20,bounds:est}).addTo(map);
   const g=L.featureGroup().addTo(map),by={};let sel;
   const base=l=>({color:'#3b2a1a',weight:1.5,fillColor:l.c,fillOpacity:.18});
   async function show(l){
@@ -34,19 +47,33 @@
     const p=$('lot12'),h=(t,x)=>{const e=document.createElement(t);e.textContent=x;return e};
     p.replaceChildren(h('h2','Lot '+l.n+': '+l.t));if(l.note)p.append(h('p','On this map: '+l.note+'.'));
     for(const [t,u] of l.b){const q=h('p','House history: '),a=h('a',t);a.href='/building/'+u+'/';q.append(a);p.append(q)}
+    for(const [k,label] of [['lots','People named in this lot'],['maybe','Possibly also this lot (not confirmed)']]){
+      const m=TEN.filter(x=>x[k].includes(l.n+''));if(!m.length)continue;
+      const ul=document.createElement('ul');
+      for(const x of m){const li=document.createElement('li'),a=h('a',x.name);a.href=x.url;li.append(a,` (${x.age}${x.occ?', '+x.occ:''}), ${x.where}${x.guess?'. Possibly the same person as '+x.guess+' (not confirmed)':''}`);ul.append(li)}
+      p.append(h('h3',label),ul);
+      const s=document.createElement('small');s.textContent='Ages, jobs and homes are from the 1911 census.';p.append(s);
+    }
     const doc=await sale;if(sel!==l)return;
     let e=doc&&doc.getElementById('lot-'+l.n);
     for(e=e&&e.nextElementSibling;e&&!/^H[1-3]$/.test(e.tagName);e=e.nextElementSibling)p.append(document.importNode(e,true));
     const a=h('a','Open in the sale book');a.href=SALE+'#lot-'+l.n;p.append(a);p.scrollTop=0;
   }
-  for(const l of [...d.lots].sort((a,b)=>(b.n==66||b.n==72)-(a.n==66||a.n==72))){
+  for(const l of d.lots.map(l=>[l,L.polygon(l.p.map(r=>[r])).getBounds()]).map(([l,b])=>[l,(b.getEast()-b.getWest())*(b.getNorth()-b.getSouth())]).sort((a,b)=>b[1]-a[1]).map(x=>x[0])){
     by[l.n]=L.polygon(l.p.map(r=>[r]),base(l)).bindTooltip('Lot '+l.n+': '+l.t,{sticky:true}).on('click',()=>show(l)).addTo(g);
   }
   for(const l of d.lots)$('go12').add(new Option('Lot '+l.n+': '+l.t,l.n));
   $('go12').onchange=e=>{const l=d.lots.find(l=>l.n==e.target.value);if(l){map.fitBounds(by[l.n].getBounds(),{maxZoom:19});show(l)}};
   $('fade12').oninput=e=>plan.setOpacity(e.target.value/100);
+  let fade=60;
+  $('osm12').onchange=e=>{
+    if(e.target.checked){osm.addTo(map).bringToBack();$('fade12').value=fade}else{osm.remove();fade=$('fade12').value;$('fade12').value=100}
+    plan.setOpacity($('fade12').value/100);
+  };
   $('sh12').onchange=e=>e.target.checked?g.addTo(map):g.remove();
-  map.fitBounds(g.getBounds());
+  map.fitBounds(est,{padding:[4,4]});
+  const jump=()=>{const l=d.lots.find(l=>'#lot-'+l.n==location.hash);if(l){map.fitBounds(by[l.n].getBounds(),{maxZoom:18});show(l)}};
+  jump();addEventListener('hashchange',jump);
 })();
 </script>
 {{ end }}
