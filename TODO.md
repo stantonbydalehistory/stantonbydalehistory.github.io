@@ -109,6 +109,8 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 - [ ] Confirm matches from a first overlay of Plan No. 6 on OpenStreetMap (typical road error about 3 m): Lot 77 = 13 Dale Road; Lot 78 = 15, 17, 19; Lot 79 (Co-op block) = the row at the Bowling Close corner, with the shop at 23 (local knowledge); Lot 80 residence = 43
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] 1939 households on Lots 78 and 79, deduced from register order and later addresses: 139 Sisson = 19 Dale Road (address in 1963 and 1973), 140 Kerry = 17?, 141 Churchill = 15 (address in 1963), 142 Joseph Henry Pickering, grocery branch manager = 23, the Co-op?, 143 Smith = 25 or 27?, 144 Daykin = 21 (address in 1953). Was Robert Churchill related to William Churchill, tenant of Lot 78 in 1912?
+- [ ] Workhouse Croft (plot 367, Lot 83, beside Dale Moor Farm): is it the site of the workhouse in the 1907 note on 1738?
+- [ ] Is Julia Mary Crampton (1939, schedule 148) related to Enos Crampton, occupier of Lot 85 in 1912?
 - [ ] Stanhope Street, on Plans No. 3 and 5: which houses today are Lots 34, 35, 37, 38, 40, 41, 49, 51 and 52?
 - [ ] Sandiacre Road, Main Street and the edge of the village, on Plans No. 3 and 6: which houses today are Lots 27, 28, 31, 32 (The Eyrie), 33 (The Limes), 39, 73, 74 and 76?
 - [ ] Is the Village Hall the Oddfellows' club room (Lot 36), the Stanton Club and Institute (Lot 56), or neither?
