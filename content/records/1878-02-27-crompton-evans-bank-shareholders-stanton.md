@@ -7,7 +7,6 @@ institutions:
   - institution/stanton-ironworks
 residents:
   - resident/james-batty
-  - resident/john-salt
 sources:
   - type: "newspaper"
     title: "Derby Mercury"

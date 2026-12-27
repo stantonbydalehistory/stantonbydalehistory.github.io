@@ -7,7 +7,7 @@ Images are in `~/Desktop/Village/Newspaper` (a few are in `~/Downloads`). Paper 
 - A long s (ſ) is transcribed as a modern s. Original errors are kept and marked [sic].
 - A clipping may be relevant because of the people in it, even if Stanton is not named.
 
-Transcribed: 224 of 669 (5 awaiting review)
+Transcribed: 265 of 669 (5 awaiting review)
 
 ## 1730s
 
@@ -271,48 +271,48 @@ Transcribed: 224 of 669 (5 awaiting review)
 
 ## 1880s
 
-- [ ] 1880-06-25 derbydailytelegraph
-- [ ] 1880-08-27 derbyshireadvertiserandjour
-- [ ] 1880-09-04 derbyshiretimes
-- [ ] 1880-10-01 derbyshireadvertiserandjour
-- [ ] 1881-01-12 derbymercury
-- [ ] 1881-03-30 derbymercury
-- [ ] 1881-06-22 derbymercury
-- [ ] 1881-06-24 derbyshireadvertiserandjour
-- [ ] 1881-06-29 derbymercury
-- [ ] 1881-07-27 derbymercury
-- [ ] 1881-07-29 derbyandchesterfieldreporte
-- [ ] 1881-09-07 derbymercury
-- [ ] 1882-02-08 derbymercury
-- [ ] 1882-03-08 derbymercury
-- [ ] 1882-04-22 glossoptimes
-- [ ] 1882-05-24 derbydailytelegraph
-- [ ] 1882-05-31 derbymercury
-- [ ] 1882-06-03 glossoptimes
-- [ ] 1882-06-10 ripleyadvertiser
-- [ ] 1882-06-21 derbymercury
-- [ ] 1882-06-28 derbymercury
-- [ ] 1882-07-01 derbyshirecourier
-- [ ] 1882-07-01 derbyshiretimes
-- [ ] 1882-08-09 derbymercury
-- [ ] 1882-08-25 derbyshireadvertiserandjour
-- [ ] 1882-08-25 nottinghamshireguardian
-- [ ] 1882-10-14 derbyshirecourier
-- [ ] 1883-01-20 derbyshiretimes
-- [ ] 1883-02-17 longeatonadvertiser
-- [ ] 1883-03-09 derbyshireadvertiserandjour
-- [ ] 1883-03-31 longeatonadvertiser
-- [ ] 1883-04-07 derbyshirecourier
-- [ ] 1883-04-11 derbymercury
-- [ ] 1883-09-27 sheffieldindependent
-- [ ] 1884-07-11 blandfordandwimbornetelegra
-- [ ] 1888-10-05 derbyshireadvertiserandjour
-- [ ] 1888-12-29 longeatonadvertiser
-- [ ] 1889-03-22 ilkestonpioneer
-- [ ] 1889-04-09 nottinghamguardian
-- [ ] 1889-06-14 derbyshireadvertiserandjour
-- [ ] 1889-07-06 longeatonadvertiser
-- [ ] 1889-10-11 ilkestonpioneer
+- [x] 1880-06-25 derbydailytelegraph → `1880-06-25-wage-claim-wilder-v-hollingworth`
+- [x] 1880-08-27 derbyshireadvertiserandjour → `1880-08-27-hallam-fields-church-opening`
+- [x] 1880-09-04 derbyshiretimes → `1880-09-04-hallam-fields-church-gift-cromptons`
+- [x] 1880-10-01 derbyshireadvertiserandjour → `1880-09-29-church-dedication-festival`
+- [x] 1881-01-12 derbymercury → `1881-01-12-childrens-new-year-tea-hallam-fields`
+- [x] 1881-03-30 derbymercury → `1881-03-30-attack-on-sarah-bagshaw-quarry-lane`
+- [x] 1881-06-22 derbymercury → `1881-06-22-foot-and-mouth-william-doar`
+- [x] 1881-06-24 derbyshireadvertiserandjour → `1881-06-24-earl-and-countess-stanhope-visit`
+- [x] 1881-06-29 derbymercury → `1881-06-22-foot-and-mouth-william-doar`
+- [x] 1881-07-27 derbymercury → `1881-07-27-erewash-valley-trade-report`
+- [x] 1881-07-29 derbyandchesterfieldreporte → `1881-07-29-cruelty-to-cats-hannah-stone`
+- [x] 1881-09-07 derbymercury → `1881-09-07-flower-show`
+- [x] 1882-02-08 derbymercury → `1882-02-08-annual-party-national-school`
+- [x] 1882-03-08 derbymercury → `1882-03-08-scattergood-v-small-cart-wheels`
+- [x] 1882-04-22 glossoptimes → `1882-04-22-mendelssohn-hymn-of-praise`
+- [x] 1882-05-24 derbydailytelegraph → `1882-05-24-ruridecanal-conference-rev-fox`
+- [x] 1882-05-31 derbymercury → `1882-05-31-straying-cows-amos-smith`
+- [x] 1882-06-03 glossoptimes → `1882-06-03-sick-and-funeral-society-anniversary`
+- [x] 1882-06-10 ripleyadvertiser → `1882-06-10-drunkenness-simon-shakespeare`
+- [x] 1882-06-21 derbymercury → `1882-06-21-hallam-fields-workmens-club-opening`
+- [x] 1882-06-28 derbymercury → `1882-06-21-hallam-fields-workmens-club-opening`
+- [x] 1882-07-01 derbyshirecourier → `1882-07-01-pleasley-office-break-in-peter-evans`
+- [x] 1882-07-01 derbyshiretimes → `1882-07-01-pleasley-office-break-in-peter-evans`
+- [x] 1882-08-09 derbymercury → `1882-08-09-sunday-school-anniversary-rectory-lawn`
+- [x] 1882-08-25 derbyshireadvertiserandjour → `1882-08-25-flower-show`
+- [x] 1882-08-25 nottinghamshireguardian → `1882-08-25-flower-show`
+- [x] 1882-10-14 derbyshirecourier → `1882-10-14-assault-on-child-wm-john`
+- [x] 1883-01-20 derbyshiretimes → `1883-01-20-steep-hill-stanton-railway-contractor`
+- [x] 1883-02-17 longeatonadvertiser → `1883-02-17-drunk-and-disorderly-george-richards`
+- [x] 1883-03-09 derbyshireadvertiserandjour → `1883-03-09-detached-parishes-inquiry-shardlow`
+- [x] 1883-03-31 longeatonadvertiser → `1883-03-31-wesleyan-good-friday-concert`
+- [x] 1883-04-07 derbyshirecourier → `1883-04-07-overseers-repton-chadwick-appointed`
+- [x] 1883-04-11 derbymercury → `1883-04-11-hms-pinafore-club-room`
+- [x] 1883-09-27 sheffieldindependent → `1883-09-27-voters-revision-court-ilkeston`
+- [ ] 1884-07-11 blandfordandwimbornetelegra (**needs review**: Dorset court case (a fir tree damaged at West Lulworth), nothing about Stanton)
+- [x] 1888-10-05 derbyshireadvertiserandjour → `1888-10-05-harvest-thanksgiving`
+- [x] 1888-12-29 longeatonadvertiser → `1888-12-29-death-eliza-scattergood`
+- [x] 1889-03-22 ilkestonpioneer → `1889-03-22-dancing-in-lent-sisson`
+- [x] 1889-04-09 nottinghamguardian → `1889-04-09-overseers-repton-chadwick-appointed`
+- [x] 1889-06-14 derbyshireadvertiserandjour → `1889-06-14-miners-wage-notices-stanton`
+- [x] 1889-07-06 longeatonadvertiser → `1889-07-06-girls-friendly-society-festival-risley`
+- [x] 1889-10-11 ilkestonpioneer → `1889-10-11-harvest-festival`
 
 ## 1890s
 

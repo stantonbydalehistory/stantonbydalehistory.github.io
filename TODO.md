@@ -2,7 +2,7 @@
 
 | Work | Progress | Checklist |
 |---|---|---|
-| Newspaper clippings | 224 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
+| Newspaper clippings | 265 of the 669 outstanding on 27 December 2026 | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 only: 75 of 499 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 
 ## Needs a decision or manual review
@@ -32,6 +32,7 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] Rev. J. M. Freshfield is said to have become rector in 1862 (1872 report) but his resident page says 1863
 - [ ] Harness theft of July 1879: the arrested man is Thomas Barton in one paper and Thomas Arthur or Arthur Burton in the others. Decide which name the resident page `thomas-barton` should use
 - [ ] `1878-02-27-crompton-evans-bank-shareholders-stanton`: three names are cut off at the column edge, including a Stanton widow whose name ends "-mma"
+- [ ] `1889-03-22-dancing-in-lent-sisson`: is the Mr. Sisson who ran the Ilkeston dance class one of the Stanton Sissons? If not, this record may not belong
 
 ### Same name, different person?
 
@@ -52,6 +53,8 @@ Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW
 - [ ] John Salt: farmer, parish surveyor (1864), overseer (1879) and Mr. Crompton's gamekeeper (1878). One man or two? All linked to `john-salt`
 - [ ] "R. Scattergood", singer at Dale Abbey in October 1878: the landlord Richard would have been about 75, so probably Dick Richard. Not linked
 - [ ] Mr. Barston, Stanton Ironworks cashier (1878): is he the same as any Barston in the trade directories?
+- [ ] Eliza Scattergood, died December 1888 aged 66: matches Eliza in the 1861 census (38). She cannot be the "Mrs. Scattergood" of the August 1889 fight
+- [ ] The wheelwright Scattergood of the 1882 court case: first name not given, not linked
 
 ## Unfinished pages
 
