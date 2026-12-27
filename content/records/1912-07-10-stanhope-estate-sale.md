@@ -2,7 +2,7 @@
 title: "Sale of the Earl Stanhope's Derbyshire Estate, 1912"
 date: 1912-07-10
 dateAdded: 2026-12-27
-draft: true # REVIEW: Every lot and the conditions are transcribed. Needs a final read-through before publishing.
+draft: false
 
 themes: ["land", "property", "auction", "ironworks", "farming", "canal"]
 
@@ -34,7 +34,7 @@ sources:
     date: 1912
 ---
 
-*[Transcribed from a privately owned copy of the printed sale particulars. Areas are in acres, roods and perches: 40 perches make a rood and 4 roods make an acre. The plans are not reproduced. These particulars show what was offered for sale, not who bought it. A [1978 newspaper article](/records/1978-08-10-unsmirched-village-no-pipe-dream/) says the Earl sold most of the village to the Stanton Ironworks Company in 1912.]*
+*[Transcribed from a privately owned copy of the printed sale particulars. Areas are in acres, roods and perches: 40 perches make a rood and 4 roods make an acre. The plans are shown on the [1912 estate sale map](/map/1912-estate/). These particulars show what was offered for sale, not who bought it. A [1978 newspaper article](/records/1978-08-10-unsmirched-village-no-pipe-dream/) says the Earl sold most of the village to the Stanton Ironworks Company in 1912.]*
 
 ## Cover
 
