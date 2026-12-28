@@ -14,10 +14,8 @@
       {{ range .Pages }}
         <li style="padding: 0.75rem; margin-bottom: 0.75rem; background: #f9f7f4; border-left: 3px solid #8b7355; border-radius: 4px;">
           <a href="{{ .RelPermalink }}" style="border: none; font-weight: bold; font-size: 1.05rem;">{{ .Title }}</a>
-          {{ with .Date }}<br><span class="date">{{ .Format "2 January 2006" }}</span>{{ end }}
-          {{ with .Params.directory_name }}
-            <br><small style="color: #7d6c5a;">📚 {{ . }}</small>
-          {{ end }}
+          {{ $n := 0 }}{{ range .Params.groups }}{{ $n = add $n (len .entries) }}{{ end }}
+          {{ if $n }}<br><small style="color: #7d6c5a;">{{ $n }} entries</small>{{ end }}
         </li>
       {{ end }}
     </ul>

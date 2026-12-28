@@ -101,6 +101,23 @@
   </div>
   {{ end }}
 
+  {{/* Trade directories */}}
+  {{ with $people.Get (printf "directory:%s" $personID) }}
+  <hr>
+
+  <div class="content-section">
+    <h2>📖 In Trade Directories</h2>
+    <ul>
+      {{ range . }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #6b6b6b; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#entry-{{ .e.number }}" style="border: none; font-weight: bold;">{{ .page.Title }}</a>
+          <br><small style="color: #7d6c5a;">{{ if eq .as "possibly" }}Possibly this person. This has not been confirmed. {{ end }}{{ .heading }}: {{ .e.name }}{{ with .e.detail }}, {{ . }}{{ end }}</small>
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
   {{/* Burial register */}}
   {{ $burials := slice }}{{ $burialsTaken := slice }}
   {{ range $people.Get (printf "burial:%s" $personID) | default slice }}

@@ -1,5 +1,5 @@
 {{- /* Everything known about each resident, gathered once for the whole site.
-Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:resident/x", "read:resident/x", "baptism:resident/x", "burial:resident/x". Use with partialCached. */ -}}
+Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:resident/x", "read:resident/x", "baptism:resident/x", "burial:resident/x", "directory:resident/x". Use with partialCached. */ -}}
 {{- $s := newScratch -}}
 {{- range sort (where site.RegularPages "Section" "census") "Date" -}}
   {{- $page := . -}}
@@ -48,6 +48,13 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:re
       {{- $s.Add (printf "burial:%s" .) (slice (dict "page" $page "b" $b "as" $as)) -}}
     {{- end -}}{{- end -}}
   {{- end -}}
+{{- end -}}
+{{- range $page := sort (where site.RegularPages "Section" "trade-directory") "Date" -}}
+  {{- range .Params.groups -}}{{- $heading := .heading -}}{{- range $e := .entries -}}
+    {{- range slice (dict "r" .resident "as" "listed") (dict "r" .possibly "as" "possibly") -}}{{- $as := .as -}}{{- with .r -}}
+      {{- $s.Add (printf "directory:%s" .) (slice (dict "page" $page "e" $e "heading" $heading "as" $as)) -}}
+    {{- end -}}{{- end -}}
+  {{- end -}}{{- end -}}
 {{- end -}}
 {{- range $page := site.RegularPages -}}
   {{- if not (in (slice "resident" "building" "institution" "story" "source") .Section) -}}

@@ -676,6 +676,27 @@ def validate_burials(file_path, content_dir, errors, warnings):
             if resident and not (resident.startswith('resident/') and file_exists(content_dir, resident)):
                 errors.append(f"{here}: resident not found: {resident}")
 
+def validate_directory(file_path, content_dir, errors, warnings):
+    """Validate one trade directory page."""
+    where = file_path.relative_to(content_dir)
+    data = extract_frontmatter(file_path) or {}
+    if data.get('draft'):
+        return
+    seen = set()
+    for group in data.get('groups') or []:
+        for entry in group.get('entries') or []:
+            here = f"{where}: entry {entry.get('number')}"
+            if entry.get('number') in seen:
+                errors.append(f"{here}: number used twice")
+            seen.add(entry.get('number'))
+            if not entry.get('name'):
+                errors.append(f"{here}: missing 'name'")
+            for link in (entry.get('resident'), entry.get('possibly'), entry.get('building')):
+                if link and not file_exists(content_dir, link):
+                    errors.append(f"{here}: not found: {link}")
+    if not seen:
+        errors.append(f"{where}: no entries")
+
 def main():
     """Main validation routine."""
     # Get content directory
@@ -752,6 +773,10 @@ def main():
     # Validate the burial register
     for burial_file in (content_dir / 'burial').glob('*.md'):
         validate_burials(burial_file, content_dir, errors, warnings)
+
+    # Validate the trade directories
+    for directory_file in (content_dir / 'trade-directory').glob('[0-9]*.md'):
+        validate_directory(directory_file, content_dir, errors, warnings)
 
     # Validate each record from elsewhere
     source_files = [f for f in (content_dir / 'source').glob('*.md') if f.name != '_index.md']

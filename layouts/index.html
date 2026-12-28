@@ -52,20 +52,20 @@
   <p style="text-align: right; margin-top: 1rem;"><a href="/census/">View census records →</a></p>
 </div>
 
-{{/*
 <div class="content-section">
   <h2>📖 Trade Directories</h2>
   <p style="font-style: italic; color: #7d6c5a;">Historical directory excerpts listing people working in the village during different periods.</p>
-  <ul id="trade-directory-list">
-    {{ range (where site.RegularPages "Section" "trade-directory") }}
+  <ul>
+    {{ range (where site.RegularPages "Section" "trade-directory").ByDate }}
       {{ if .Title }}
-        <li style="display: none;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{ end }}
     {{ end }}
   </ul>
   <p style="text-align: right; margin-top: 1rem;"><a href="/trade-directory/">View all trade directories →</a></p>
 </div>
 
+{{/*
 <div class="content-section">
   <h2>🎙️ Interviews</h2>
   <p style="font-style: italic; color: #7d6c5a;">Primary research interviews with people living in or connected to the village.</p>

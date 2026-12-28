@@ -113,6 +113,20 @@
 
 <hr>
 
+{{ $listed := slice }}{{ $here := strings.TrimSuffix ".md" .File.Path }}
+{{ range $page := sort (where site.RegularPages "Section" "trade-directory") "Date" }}{{ range .Params.groups }}{{ range .entries }}
+  {{ if eq .building $here }}{{ $listed = $listed | append (dict "page" $page "e" .) }}{{ end }}
+{{ end }}{{ end }}{{ end }}
+{{ with $listed }}
+<h2>📖 Trade Directories</h2>
+<ul>
+  {{ range . }}<li><a href="{{ .page.RelPermalink }}#entry-{{ .e.number }}">{{ .page.Title }}</a>: {{ partial "marriage-name.html" (dict "name" .e.name "resident" .e.resident) }}{{ with .e.detail }}, {{ . }}{{ end }}</li>
+  {{ end }}
+</ul>
+
+<hr>
+{{ end }}
+
 <h2>📊 Census Records</h2>
 {{ $currentFile := strings.TrimSuffix ".md" .File.Path }}
 {{ $censusEntries := slice }}

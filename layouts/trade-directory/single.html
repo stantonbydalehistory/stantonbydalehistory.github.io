@@ -14,6 +14,33 @@
     {{ end }}
   </div>
 
+  {{ with .Params.groups }}
+  <h2>People and businesses listed</h2>
+  <p><small>Names and spelling are as printed. Links go to the person we think is meant.</small></p>
+  <div style="overflow-x: auto;">
+    <table class="directory">
+      {{ range . }}
+      <tbody>
+        <tr><th colspan="2">{{ .heading }}</th></tr>
+        {{ range .entries }}
+        <tr id="entry-{{ .number }}">
+          <td><strong>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</strong>{{ with .possibly }}{{ with site.GetPage . }}<br><small>Possibly <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.birth }}, born {{ . }}{{ end }}. This has not been confirmed.</small>{{ end }}{{ end }}{{ with .note }}<br><small><em>Note: {{ . }}</em></small>{{ end }}</td>
+          <td>{{ .detail }}{{ with .building }}{{ with site.GetPage . }}<br><small>🏠 <a href="{{ .RelPermalink }}">{{ .Title }}</a></small>{{ end }}{{ end }}</td>
+        </tr>
+        {{ end }}
+      </tbody>
+      {{ end }}
+    </table>
+  </div>
+  <style>
+    .directory { width: 100%; border-collapse: collapse; background: white; }
+    .directory th { background: #f0e9dc; color: #5d4e37; padding: 0.5rem; text-align: left; border: 1px solid #d4c4b0; }
+    .directory td { padding: 0.5rem; vertical-align: top; border: 1px solid #e5ddd3; font-size: 0.95rem; width: 50%; }
+    .directory tr:target td { background: #fff9e6; }
+  </style>
+  <h2>What the directory says about the village</h2>
+  {{ end }}
+
   <div class="content">
     {{ .Content }}
   </div>
@@ -30,7 +57,7 @@
           {{ else }}
             {{ .title }}
           {{ end }}
-          {{ with .date }} ({{ . }}){{ end }}
+          {{ with .date }}, {{ . }}{{ end }}
           {{ with .page }}, p. {{ . }}{{ end }}
         </li>
       {{ end }}
