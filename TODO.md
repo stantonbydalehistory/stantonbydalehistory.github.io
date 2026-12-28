@@ -334,12 +334,16 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
   - [ ] Ask at Our Lady and St Thomas's, Ilkeston: is there a list of past priests, who was there in 1916, and do the baptism and burial registers for 1914 to 1919 show Belgian names or Stanton addresses?
   - [ ] Who was L. Simon? No Ilkeston priest of 1916 found online by name. Try the Catholic Directory for 1916 and the Nottingham diocesan archives. Canon McCarthy of Ilkeston died in 1908, so is too early
   - [ ] No sister or brother found in the GRO index for Shardlow, 1914 to 1918
-  - [ ] Belgian-looking names in the birth and marriage indexes, 1916 to 1919. None is linked to Stanton yet: the indexes give only the district. Certificates or the Catholic registers would give addresses
+  - [ ] Belgian-looking names in the birth and marriage indexes, 1914 to 1919. None is linked to Stanton yet: the indexes give only the district. Certificates or the Catholic registers would give addresses
     - Shardlow district: Franscois D'Haese, born Dec quarter 1916 (7b 874), mother Vanden Brock
     - Shardlow district: Joseph Verhoeven and Cecilia Van Den Brock, married Dec quarter 1916. Was Cecilia related to Franscois's mother?
     - Shardlow district: Henrie H. (Mar quarter 1916), Ramon L. (June quarter 1917) and Maria L. (June quarter 1918) Van Wolvelaer
     - Basford district, which took in Ilkeston but also the edge of Nottingham: Joseph Van Unsel (Dec quarter 1916), Rita (Mar quarter 1917) and Doris (June quarter 1918) Van Herrewege, Julia Vanden Heuvel (June quarter 1918)
-    - Only names starting with Van and Ver, and mothers starting with Van, have been searched. Still to try: De, Declerc, Peeters, Janssens, Maes, Claes, Willems, and Basford marriages. The indexes searched start in 1916, so 1914 and 1915 need the GRO or FreeBMD
+    - Shardlow district: George P. N. Deheneuw (born Mar quarter 1915) and Pierre L. Detries (born Sept quarter 1915), spellings as indexed
+    - Basford district: Elizabeth F. M. C. "Decleron" (Sept quarter 1916, 7b 504, mother Schelpe), possibly De Clercq misread. Phyllis Defosse (Sept quarter 1917) is less certain
+    - Basford district marriages: Maria Verdickt and Jules E. C. Alderweireld (Sept quarter 1916), Maurice Van "Speybrcock" and Judith "Cleayssens" (Sept quarter 1918), Rosa Verreyen and Timothy E. O'Halloran (Sept quarter 1918), Rose Van Cauwenbergh and Charles H. Tinklin (Dec quarter 1918)
+    - Searched for Shardlow births 1916 to 1919: Van, Ver, De, Du, Mae, Claes, Willem, Merten, Goos, Jans, Peeters. For 1914 and 1915: Van and De. Shardlow marriages: Van 1914 to 1919, De 1916 to 1919. No Basford births or marriages before 1916, and only the first 50 of 116 Basford births under De
+    - Still to try: other surnames, deaths, Basford 1914 and 1915
     - Nothing under Van in the Derbyshire Church of England burials for 1915 to 1919 or baptisms to 1916 looks Belgian
   - [ ] Amandus Lifibori (Nottingham Evening Post, 6 January 1916): the surname looks like a reporter's guess. Nothing found for "Lefebure"
   - [ ] National Archives MH 8 history cards for Belgian refugees are filed by surname, on paper at Kew: De Clercq, Peeters, D'Haese
