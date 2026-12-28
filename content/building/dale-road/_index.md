@@ -34,4 +34,4 @@ This table matches the houses on the 1912 Stanhope estate sale plans with today'
 | 43 | [80](/map/1912-estate/#lot-80) | [The Croft](/building/dale-road/the-croft/), Arthur Herbert Barber |
 | 45, 45a, 47, 49 | [81](/map/1912-estate/#lot-81) | Fields of [Lodge Farm](/building/dale-road/lodge-farm/). No houses on the plan |
 
-*Sources: particulars of sale of the Stanhope estate, 1912, with Plans No. 5 and 6; modern buildings and numbers from OpenStreetMap; local knowledge for No. 8, the Co-op shop at No. 23 Rose Cottage and No. 34, and the date of Nos. 48 and 50.*
+*Sources: particulars of sale of the Stanhope estate, 1912, with Plans No. 5 and 6; modern buildings and numbers from OpenStreetMap; local knowledge for No. 8, the Co-op shop at No. 23, Rose Cottage and No. 34, and the date of Nos. 48 and 50.*
