@@ -1,9 +1,523 @@
 ---
 title: "Burials"
-date: 1918-01-19
-period: "19 January 1918 to 11 June 1926, more to follow"
-source: "Stanton-by-Dale parish church, register of burials from 1891 (Derbyshire Record Office, D2179 A/PI/4/2), pages 35 to 43"
+date: 1913-08-24
+period: "24 August 1913 to 11 June 1926, more to follow"
+source: "Stanton-by-Dale parish church, register of burials from 1891 (Derbyshire Record Office, D2179 A/PI/4/2), pages 30 to 43"
 entries:
+  - number: 233
+    register: "1891"
+    page: 30
+    date: "24 August 1913"
+    year: 1913
+    person:
+      name: "Ann Sisson"
+      resident: resident/ann-sisson-born-about-1834
+    abode: "Stewart Street, Greenhill Lane, Riddings"
+    age: "79 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 234
+    register: "1891"
+    page: 30
+    date: "30 August 1913"
+    year: 1913
+    person:
+      name: "William Waller"
+      resident: resident/william-waller
+    abode: "Stanton by Dale, died in Derby Infirmary"
+    age: "54 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 235
+    register: "1891"
+    page: 30
+    date: "14 September 1913"
+    year: 1913
+    person:
+      name: "Harriett Sisson"
+    abode: "7 Union Street, Beeston"
+    age: "34 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 236
+    register: "1891"
+    page: 30
+    date: "16 September 1913"
+    year: 1913
+    person:
+      name: "Ruth Ellen Towle"
+      resident: resident/ruth-towle-born-about-1875
+    abode: "Stanton by Dale"
+    age: "38 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 237
+    register: "1891"
+    page: 30
+    date: "30 October 1913"
+    year: 1913
+    person:
+      name: "Edward Cross"
+      resident: resident/edward-cross-born-about-1846-2
+    abode: "Stanton by Dale, died in Mickleover Asylum"
+    age: "68 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 238
+    register: "1891"
+    page: 30
+    date: "29 December 1913"
+    year: 1913
+    person:
+      name: "James Winfield"
+      resident: resident/james-winfield
+    abode: "Stanton by Dale"
+    age: "68 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 239
+    register: "1891"
+    page: 30
+    date: "13 January 1914"
+    year: 1914
+    person:
+      name: "Rosa Birch"
+      resident: resident/rosa-birch-born-about-1895
+    abode: "Stanton by Dale"
+    age: "18 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 240
+    register: "1891"
+    page: 30
+    date: "22 January 1914"
+    year: 1914
+    person:
+      name: "Alfred Ernest Durose"
+      resident: resident/alfred-ernest-durose-born-about-1912
+    abode: "Stanton by Dale"
+    age: "22 months"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+    notes: "In the margin: in grave with No 238. The numbers were later changed, so this could mean Rosa Birch or James Winfield."
+  - number: 241
+    register: "1891"
+    page: 31
+    date: "18 February 1914"
+    year: 1914
+    person:
+      name: "Hannah Mary Greatorex"
+      resident: resident/hannah-mary-greatorex-born-about-1877
+    abode: "Stanton by Dale"
+    age: "36 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 242
+    register: "1891"
+    page: 31
+    date: "3 March 1914"
+    year: 1914
+    person:
+      name: "Elizabeth Marshall"
+    abode: "Smedley's Avenue, Sandiacre"
+    age: "75 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 243
+    register: "1891"
+    page: 31
+    date: "6 April 1914"
+    year: 1914
+    person:
+      name: "Emma Hickson"
+      resident: resident/emma-hickson-born-about-1855
+    abode: "Moorfield Farm, Stanton by Dale"
+    age: "69 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+    notes: "The 1911 census gives her age as 56, so this age may be ten years too high."
+  - number: 244
+    register: "1891"
+    page: 31
+    date: "24 June 1914"
+    year: 1914
+    person:
+      name: "Thomas Morral"
+      resident: resident/thomas-morral-born-about-1828
+    abode: "Stanton by Dale"
+    age: "86 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 245
+    register: "1891"
+    page: 31
+    date: "8 July 1914"
+    year: 1914
+    person:
+      name: "Elizabeth Saville"
+      possibly: resident/elizabeth-saville-born-about-1848
+    abode: "Dale Abbey"
+    age: "68 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 246
+    register: "1891"
+    page: 31
+    date: "15 August 1914"
+    year: 1914
+    person:
+      name: "George Newton Barks"
+      resident: resident/george-newton-barks
+    abode: "New Stanton, Stanton by Dale"
+    age: "61 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 247
+    register: "1891"
+    page: 31
+    date: "12 November 1914"
+    year: 1914
+    person:
+      name: "Hannah Thornley"
+      resident: resident/hannah-thornley
+    abode: "Stanton by Dale"
+    age: "74 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 248
+    register: "1891"
+    page: 31
+    date: "3 December 1914"
+    year: 1914
+    person:
+      name: "Martha Whitby"
+      possibly: resident/martha-whitby-born-about-1845
+    abode: "Roe Farm, Chaddesden"
+    age: "70 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 249
+    register: "1891"
+    page: 32
+    date: "16 December 1914"
+    year: 1914
+    person:
+      name: "William Thomas Bolton"
+      resident: resident/william-bolton-born-about-1865
+    abode: "Oak Cottage, Stanton by Dale"
+    age: "49 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 250
+    register: "1891"
+    page: 32
+    date: "9 January 1915"
+    year: 1915
+    person:
+      name: "Mary Martin"
+      possibly: resident/mary-eliza-martin-born-about-1880
+    abode: "Stanton by Dale"
+    age: "34 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 251
+    register: "1891"
+    page: 32
+    date: "19 January 1915"
+    year: 1915
+    person:
+      name: "Elizabeth Farnsworth"
+    abode: "Roberts Street, Ilkeston"
+    age: "64 years"
+    officiant:
+      name: "F. Mellows"
+    notes: "The end of the clergyman's name is hard to read. He signed as Vicar of St John's, Ilkeston."
+  - number: 252
+    register: "1891"
+    page: 32
+    date: "20 January 1915"
+    year: 1915
+    person:
+      name: "Mary Fawcett"
+      resident: resident/mary-fawcett-born-about-1851
+    abode: "Stanton by Dale"
+    age: "68 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 253
+    register: "1891"
+    page: 32
+    date: "27 January 1915"
+    year: 1915
+    person:
+      name: "John William Doar"
+    abode: "Freezeland Farm, Sandiacre"
+    age: "60 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 254
+    register: "1891"
+    page: 32
+    date: "28 January 1915"
+    year: 1915
+    person:
+      name: "Hannah Tedder"
+      resident: resident/hannah-tedder-born-about-1834
+    abode: "Stanton by Dale"
+    age: "81 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 255
+    register: "1891"
+    page: 32
+    date: "27 March 1915"
+    year: 1915
+    person:
+      name: "Edna May Wilton"
+      resident: resident/edna-may-wilton-born-about-1914
+    abode: "Stanton by Dale"
+    age: "4 months"
+    officiant:
+      name: "C. Westwell"
+    notes: "The clergyman signed as Curate of Lenton."
+  - number: 256
+    register: "1891"
+    page: 32
+    date: "6 April 1915"
+    year: 1915
+    person:
+      name: "Mary Sophia Smith"
+      possibly: resident/mary-smith-born-about-1893
+    abode: "Stanton by Dale"
+    age: "22 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 257
+    register: "1891"
+    page: 33
+    date: "16 July 1915"
+    year: 1915
+    person:
+      name: "Alpheus Smith"
+      resident: resident/alpheus-smith-born-about-1862
+    abode: "Kimberley"
+    age: "53 years"
+    officiant:
+      name: "F. Hurst"
+    notes: "The minister's name is hard to read. He signed as officiating minister."
+  - number: 258
+    register: "1891"
+    page: 33
+    date: "3 November 1915"
+    year: 1915
+    person:
+      name: "Emma Shimwell"
+      resident: resident/emma-shimwell-born-about-1839
+    abode: "Stanton by Dale"
+    age: "76 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 259
+    register: "1891"
+    page: 33
+    date: "3 November 1915"
+    year: 1915
+    person:
+      name: "Sibella Illesley"
+      resident: resident/sybella-illsley
+    abode: "Stanton by Dale, died at Breadsall"
+    age: "62 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 260
+    register: "1891"
+    page: 33
+    date: "11 January 1916"
+    year: 1916
+    person:
+      name: "James Goldstraw"
+    abode: "Shardlow Workhouse"
+    age: "81 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 261
+    register: "1891"
+    page: 33
+    date: "20 February 1916"
+    year: 1916
+    person:
+      name: "David Morral"
+      resident: resident/david-morral
+    abode: "Stanton by Dale"
+    age: "54 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 262
+    register: "1891"
+    page: 33
+    date: "23 March 1916"
+    year: 1916
+    person:
+      name: "Hannah Taylor"
+      resident: resident/hannah-taylor-born-about-1835
+    abode: "New Stanton, Stanton by Dale"
+    age: "82 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 263
+    register: "1891"
+    page: 33
+    date: "22 April 1916"
+    year: 1916
+    person:
+      name: "Betsey Winfield"
+      resident: resident/betsey-winfield-born-about-1841
+    abode: "Stanton by Dale"
+    age: "77 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 264
+    register: "1891"
+    page: 33
+    date: "22 May 1916"
+    year: 1916
+    person:
+      name: "Charles George De Clercq"
+      resident: resident/charles-george-de-clercq-born-about-1916
+    abode: "Stanton by Dale"
+    age: "30 minutes"
+    officiant:
+      name: "L. Simon"
+    notes: "The entry says certified by. Mr Kewley's name was written first and crossed out. The name L. Simon is hard to read."
+  - number: 265
+    register: "1891"
+    page: 34
+    date: "14 June 1916"
+    year: 1916
+    person:
+      name: "John Baguley"
+      resident: resident/john-baguley-born-about-1827-2
+    abode: "The Alms House, Stanton by Dale"
+    age: "89 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 266
+    register: "1891"
+    page: 34
+    date: "20 September 1916"
+    year: 1916
+    person:
+      name: "John Henry Barber"
+      resident: resident/john-henry-barber-born-about-1913
+    abode: "Stanton by Dale"
+    age: "3 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 267
+    register: "1891"
+    page: 34
+    date: "15 December 1916"
+    year: 1916
+    person:
+      name: "Samuel Riley"
+    abode: "Died in Shardlow Workhouse"
+    age: "67 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 268
+    register: "1891"
+    page: 34
+    date: "27 January 1917"
+    year: 1917
+    person:
+      name: "Enos Crampton"
+      resident: resident/enos-crampton
+    abode: "Stanton by Dale"
+    age: "82 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 269
+    register: "1891"
+    page: 34
+    date: "22 March 1917"
+    year: 1917
+    person:
+      name: "Joseph Thompson"
+      resident: resident/joseph-thompson-born-about-1845
+    abode: "Stanton by Dale"
+    age: "71 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 270
+    register: "1891"
+    page: 34
+    date: "27 September 1917"
+    year: 1917
+    person:
+      name: "Hannah Hurt"
+      resident: resident/hannah-hurt-born-about-1842
+    abode: "Stanton by Dale"
+    age: "76 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 271
+    register: "1891"
+    page: 34
+    date: "22 October 1917"
+    year: 1917
+    person:
+      name: "Henry Pickering"
+    abode: "Risley Park, Risley"
+    age: "65 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 272
+    register: "1891"
+    page: 34
+    date: "15 January 1918"
+    year: 1918
+    person:
+      name: "Mary Severn"
+    abode: "Stapleford"
+    age: "82 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
   - number: 273
     register: "1891"
     page: 35
@@ -233,7 +747,6 @@ entries:
     officiant:
       name: "E. M. Cox"
       resident: resident/rev-e-e-machell-cox
-    notes: "The surname is hard to read. It could be Tarnsworth."
   - number: 291
     register: "1891"
     page: 37
@@ -312,7 +825,7 @@ entries:
     age: "27 years"
     officiant:
       name: "F. A. Page"
-    notes: "The clergyman's surname is hard to read."
+      resident: resident/rev-f-a-page
   - number: 297
     register: "1891"
     page: 38
@@ -941,6 +1454,6 @@ entries:
     notes: "The minister signed as a Wesleyan minister."
 ---
 
-We have started with nine pages of the parish burial registers, from 1918 to 1926, and more will follow.
+We have started with 14 pages of the parish burial registers, from 1913 to 1926, and more will follow.
 
 The dates are when people were buried, not when they died. Some people had moved away and were brought back here to be buried. Most of the numbers on these pages were corrected in the register, and we give the corrected ones.
