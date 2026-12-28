@@ -64,7 +64,7 @@ groups:
         name: "Hibbert George William"
         detail: "The Eyrie"
         resident: resident/george-william-hibbert-born-about-1861
-        building: building/main-street/the-eyrie
+        building: building/quarry-hill/the-moorings
       - number: 13
         name: "Kewley Rev. Hugh Ellis (rector)"
         detail: "Rectory"
