@@ -1,6 +1,5 @@
 ---
 title: "Stabbed at the Seven Oaks"
-draft: true
 summary: "In June 1862 Sarah Clayton stabbed a travelling scissor-grinder outside the Seven Oaks. It was not the first time, and it did not part them."
 period: "1860 to 1867"
 residents:
