@@ -8,7 +8,7 @@
 
 ## Needs a decision or manual review
 
-Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW:` line.
+Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW:` line. Drafts are kept, not deleted, even the sad ones.
 
 - [ ] `1734-12-05-thornhill-cook-marriage`: probably Stanton-in-Peak
 - [ ] `1774-12-09-death-frances-clerke`: which Stanton?
