@@ -235,6 +235,8 @@ All 435 entries are on the Marriages page, and 295 of them link to a wedding her
 - [ ] Look for the weddings that are not in our registers in the bride's parish
 - [ ] Handford C. Stevenson of the censuses is probably the Handford Walter Stevenson of no. 256
 
+Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md).
+
 ### Clergy
 
 - [x] Claude Augustus Lillingston: sources on his later life in Norway are linked on his page
