@@ -13,16 +13,18 @@ The 1911 census uses "Chapel Row" for a longer stretch of the road, not only the
 
 This table is worked out from the order of the entries, so it is likely but not certain. The census takers came to Chapel Row before the Chequers, so cottage 1 is the one nearest the chapel and the village cross, and cottage 5 is next to the Chequers. The names are the first person listed in each home.
 
-| Cottage | 1881 | 1891 | 1911 | 1912 sale | 1921 | 1939 |
-|---|---|---|---|---|---|---|
-| 1 (chapel end) | Frederick Barber | Fredrick Barber | Edwin Barber | Edwin Barber | Edwin Barber | Edwin Barber |
-| 2 | John Seals | Joseph Seals | Frank Teate | Frank Teate | Lillian Jane Teate | Harold Ray Jukes |
-| 3 | Abraham Winfield | Abraham Winfield | Henry Winfield | Henry Winfield | George Frith Brackenbury | Beatrice Alice Riley |
-| 4 | William Seals | William Seals | George Hall | George Hall | Anne S. Hall | Samuel Wilson |
-| 5 (Chequers end) | Anne Riley | Anne Riley | not listed | Arthur Haywood | Arthur Haywood | Harry Aldred |
+| Cottage | Today | 1881 | 1891 | 1911 | 1912 sale | 1921 | 1939 |
+|---|---|---|---|---|---|---|---|
+| 1 (chapel end) | No. 6 | Frederick Barber | Fredrick Barber | Edwin Barber | Edwin Barber | Edwin Barber | Edwin Barber |
+| 2 | No. 6 | John Seals | Joseph Seals | Frank Teate | Frank Teate | Lillian Jane Teate | Harold Ray Jukes |
+| 3 | No. 6 or 8 | Abraham Winfield | Abraham Winfield | Henry Winfield | Henry Winfield | George Frith Brackenbury | Beatrice Alice Riley |
+| 4 | No. 10 | William Seals | William Seals | George Hall | George Hall | Anne S. Hall | Samuel Wilson |
+| 5 (Chequers end) | No. 12 | Anne Riley | Anne Riley | not listed | Arthur Haywood | Arthur Haywood | Harry Aldred |
+
+The modern house numbers come from laying the 1912 sale plan over a present-day map. The plan shows five front gardens, and the walls of Nos. 10 and 12 today line up with the two nearest the Chequers. The other three cottages are where the map now shows only No. 6, [Lilock Cottage](/building/dale-road/lilock-cottage/), which was made from two cottages. The map shows no No. 8, so the number for cottage 3 is not certain.
 
 The 1912 sale book gives the five tenants in the opposite order, starting with Arthur Haywood and ending with Edwin Barber.
 
 The 1901 census lists only four homes here, so they cannot all be placed: Frederick Barber came first and Ann Riley last, with Sarah Towle and Eliza Ann Woolley between them.
 
-*Source: particulars of sale of the Stanhope estate, 1912, Lot 58, and the census returns shown below.*
+*Source: particulars of sale of the Stanhope estate, 1912, Lot 58, and Plan No. 5; the census returns shown below; modern buildings from OpenStreetMap.*

@@ -168,7 +168,7 @@ Each census household can have `home_lot` (the sale book or the house name settl
 - [ ] 1911: Edward Morgan and Mary Hall (schedules 128 and 129) come after Rose Cottage, so may be the two cottages of Lot 65
 - [ ] 1911: Fred Goodman (schedule 113), between the Chequers and Lot 61. Which house?
 - [x] Lot 28, six houses by the school: The Spinney, from local knowledge. The six 1911 households are taken as schedules 54 to 59 (Coe, Matchett, Smith, Cross, Winfield, Branson), in the same order as schedules 23 to 18 in 1921, so they are marked possible
-- [ ] Chapel Row (Lot 58): which house numbers are the five cottages today? No. 6 was made from two cottages, so 6, 8, 10 and 12 would fit five. Check that No. 6 is at the chapel end
+- [ ] Chapel Row (Lot 58): No. 12 = cottage 5, No. 10 = cottage 4, No. 6 = cottages 1 and 2, from the 1912 plan over OpenStreetMap. Is there a No. 8 today, or was it joined to No. 6 (cottage 3)?
 - [ ] Is Littlewell Cottage (Rufus Sisson, 1939) the cottage in Lot 40?
 - [ ] Is Furnace Farm (1891 to 1911) the same as Lows Lane Farm?
 - [ ] Is Field Farm (William Pheasant, 1939) the same as Old Furnace Farm, Lot 70?
