@@ -120,7 +120,7 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 - [ ] Dale Road: Nos. 32 and 34 are probably the two detached houses of Lot 63. Which was Job Shimwell's and which Frank Wallace's? Was No. 32 (Old Barn Cottage) a barn in 1912?
 - [ ] Dale Road: Lot 66, which of Nos. 52 to 60 are the old farmhouse and two cottages? Redo when the doubled plan there is repaired
 - [x] Dale Road: Nos. 48 and 50 were built in the 1950s (local knowledge), on the site of the Lot 65 cottages
-- [ ] Dale Road: Lot 67 (two cottages) has one unnumbered house on OpenStreetMap. Is it Bird Watchers Cottage, No. 74 (local knowledge; the 1992 feature says 64)?
+- [x] Dale Road: Lot 67 is Bird Watchers Cottage, No. 74 (local knowledge, and the building on the plan is in the same place)
 - [ ] Where was the thatched cottage in Lot 60, let to Robert Brown in 1912?
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] 1939 households on Lots 78 and 79, deduced from register order and later addresses: 139 Sisson = 19 Dale Road (address in 1963 and 1973), 140 Kerry = 17?, 141 Churchill = 15 (address in 1963), 142 Joseph Henry Pickering, grocery branch manager = 23, the Co-op?, 143 Smith = 25 or 27?, 144 Daykin = 21 (address in 1953). Was Robert Churchill related to William Churchill, tenant of Lot 78 in 1912?
@@ -202,7 +202,7 @@ Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1
 These are published, and their claims come from newspaper property features.
 
 - [ ] Lilock Cottage (6 Dale Road): check the Lilock Road name against old maps, and the cottage against the 1841 census
-- [ ] Bird Watchers Cottage (64 Dale Road): check the 1780 date and the three separate homes against maps and the census
+- [ ] Bird Watchers Cottage (74 Dale Road): check the 1780 date against maps, and the three separate homes against the censuses before 1901. In 1912 there were two cottages
 - [ ] Manor Cottage (3 Dale Road): was it part of the Manor Farm conversion allowed on appeal in November 1982? The 1989 article does not say so
 
 ## 1912 estate map repairs
