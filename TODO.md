@@ -245,7 +245,8 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Lucy Howard's marriage to a Rev. Ussher, and what became of their son or relative Arland Samuel Ussher, born at Renhold about 1859
 - [ ] James and Sarah Slater (born Vials?) in the 1870 US census, Sanpete County, Utah, with sons Thomas and Eber
 - [x] John Slater, born near Guide Bridge: found as John Harrold Slater, September quarter 1872, Ashton-under-Lyne, 8D 448, mother's maiden name Vials
-- [ ] William Vials, born about 1871 or 1872 near Guide Bridge, in the General Register Office birth index: what is his mother's maiden name?
+- [x] William Vials: December quarter 1871, Ashton-under-Lyne, 8D 427, no maiden name given for the mother
+- [ ] The Vials family in the 1861 and 1871 censuses: was there another daughter, who could be William's mother?
 - [ ] Marriage of James Slater and Sarah Vials, about 1855 to 1865
 - [ ] James and Sarah Slater in the 1871 English census, perhaps near Guide Bridge, Lancashire
 - [ ] Birth at sea of John Knowles, about 1894
