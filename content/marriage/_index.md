@@ -3,10 +3,6 @@ title: "Marriages 1857 to 1932"
 date: 1857-11-16
 period: "16 November 1857 to 10 September 1932"
 source: "Stanton-by-Dale parish church, register of marriages, pages 41 to 152 and 154 to 203 (entries 81 to 304 and 307 to 406)"
-aliases:
-  - /marriage/1857-1883/
-  - /marriage/1883-1910/
-  - /marriage/1911-1932/
 entries:
   - number: 81
     page: 41
