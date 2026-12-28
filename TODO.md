@@ -243,11 +243,14 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Marriage of Claude Augustus Lillingston and Edith Pares, autumn 1863, probably at Ockbrook
 - [ ] Baptism of Mary Jane Howard, about 1819 to 1830, Stanton or St Michael's, Derby
 - [ ] Lucy Howard's marriage to a Rev. Ussher, and what became of their son or relative Arland Samuel Ussher, born at Renhold about 1859
-- [ ] James and Sarah Slater (born Vials?) in the 1870 US census, Sanpete County, Utah, with sons Thomas and Eber
+- [ ] James and Sarah Slater in the 1870 US census: an Ancestry tree has them at Council Bluffs, Iowa (image not seen yet)
+- [ ] The Slaters after 1881: the same tree has them going back to America in 1882 and Sarah dying near Albany, New York, in 1912 (records not seen yet)
 - [x] John Slater, born near Guide Bridge: found as John Harrold Slater, September quarter 1872, Ashton-under-Lyne, 8D 448, mother's maiden name Vials
 - [x] William Vials: December quarter 1871, Ashton-under-Lyne, 8D 427, no maiden name given for the mother
-- [ ] The Vials family in the 1861 and 1871 censuses: was there another daughter, who could be William's mother?
-- [ ] Marriage of James Slater and Sarah Vials, about 1855 to 1865
+- [x] The Vials family in 1851 (Barnetby le Wold, HO 107/2116, schedule 116) and 1871 (Audenshaw, RG 10/4075, schedule 111). The Slaters are not in the house in 1871
+- [ ] The Vials family in the 1861 census: is Sarah, about 20, still at home?
+- [ ] Agnes Jamieson Vials, June quarter 1870, Ashton-under-Lyne, 8D 410: does the General Register Office index give a maiden name for her mother?
+- [ ] Marriage of James Slater and Sarah Vials, about 1861. FreeBMD has no Sarah Vials marrying between 1851 and 1867, and the 1868 Leeds one is too late
 - [ ] James and Sarah Slater in the 1871 English census, perhaps near Guide Bridge, Lancashire
 - [ ] Birth at sea of John Knowles, about 1894
 - [ ] Robert Charles Ransome and other Ipswich men: any sign of them in Durham around 1850
