@@ -10,6 +10,8 @@ sources:
     page: 5
 ---
 
+*[The [court's own register](/source/1876-1878-criminal-registers-stanton-cases/) spells his name Eli Rigley.]*
+
 **STANTON-BY-DALE.—MALICIOUS INJURY.**
 
 Eli Wrigley, 31, labourer, pleaded guilty to inflicting grievous bodily harm on Henry Godlin at Stanton.—Mr. Weightman addressed the Court in mitigation of punishment.—His Lordship: This is a bad case, Wrigley. I have read the depositions and your conduct was savage; so you must go to prison for 12 months with hard labour.

@@ -37,4 +37,4 @@ The prisoner Spray, for his defence, stated that he was not in company with the 
 
 His LORDSHIP summed up at considerable length, and the jury retired to consider their verdict. When they returned they gave a verdict of guilty against Spray and Hallam; Staton they found not guilty. His Lordship sentenced the two former prisoners to nine months' hard labour each. Staton was acquitted.
 
-*[This is the Derby Mercury's report. The Derby and Chesterfield Reporter of 12 April 1878 carried a similar account, in which the keeper is called William Dally.]*
+*[This is the Derby Mercury's report. The Derby and Chesterfield Reporter of 12 April 1878 carried a similar account, in which the keeper is called William Dally. The [court's own register](/source/1876-1878-criminal-registers-stanton-cases/) gives the same verdicts and sentences.]*

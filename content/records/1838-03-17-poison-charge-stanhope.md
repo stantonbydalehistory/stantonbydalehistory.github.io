@@ -21,7 +21,7 @@ sources:
 
 ---
 
-*[From a report of the Derbyshire Spring Assizes. The other cases are not transcribed. The charge gives the date as 25 September, but Barber says the 26th.]*
+*[From a report of the Derbyshire Spring Assizes. The other cases are not transcribed. The charge gives the date as 25 September, but Barber says the 26th. The [court's own register](/source/1838-criminal-register-riley-cresswell/) gives the second man's name as Joseph Cresswell, not John Preswell.]*
 
 **CHARGE OF ADMINISTERING POISON.—**John Riley and John Preswell (who had been out on bail) were charged with having, on the 25th of September, administered to Benjamin Barber half an ounce of nitric acid, with the intent to kill him.
 
