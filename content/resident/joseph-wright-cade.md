@@ -1,0 +1,3 @@
+---
+title: "Joseph Wright Cade"
+---

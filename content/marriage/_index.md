@@ -1,9 +1,2755 @@
 ---
-title: "Marriages 1857 to 1932"
-date: 1857-11-16
-period: "16 November 1857 to 10 September 1932"
-source: "Stanton-by-Dale parish church, register of marriages, pages 41 to 152 and 154 to 203 (entries 81 to 304 and 307 to 406)"
+title: "Marriages 1837 to 1932"
+date: 1837-09-26
+period: "26 September 1837 to 10 September 1932"
+source: "Stanton-by-Dale parish church, register of marriages, pages 1 to 152 and 154 to 203 (entries 1 to 304 and 307 to 406)"
 entries:
+  - number: 1
+    page: 1
+    date: "26 September 1837"
+    year: 1837
+    groom:
+      name: "Samuel Higgett"
+      resident: resident/samuel-higgott-born-about-1815
+      age: 21
+      condition: Bachelor
+      occupation: "Shoemaker"
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Elizabeth Stafford"
+      resident: resident/elizabeth-higgot-born-about-1811
+      age: 26
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Stafford"
+      father_resident: resident/john-stafford-2
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. D. Wawn"
+      resident: resident/rev-john-dale-wawn
+    witnesses:
+      - name: "Sarah Mee"
+        resident: resident/sarah-mee
+      - name: "Elizabeth Higgett"
+        resident: resident/elizabeth-higgett
+      - name: "David Barber"
+        resident: resident/david-barber-born-about-1816
+      - name: "E. Thornton Codd"
+        resident: resident/e-thornton-codd
+        note: "St John's College, Cambridge"
+      - name: "C. N. Wawn"
+        resident: resident/c-n-wawn
+        note: "St John's College, Cambridge"
+      - name: "W. H. Wawn"
+        resident: resident/w-h-wawn
+        note: "St John's College, Cambridge"
+      - name: "W. Hides"
+        resident: resident/w-hides
+        note: "St John's College, Cambridge, surname is unclear"
+    notes: "Only one father was written, John Stafford, and he shares the bride's surname."
+  - number: 2
+    page: 1
+    date: "23 November 1837"
+    year: 1837
+    groom:
+      name: "Henry Yates"
+      resident: resident/henry-yates-born-about-1797
+      age: 40
+      condition: Bachelor
+      occupation: "Gentleman"
+      residence: "Tutbury, Staffordshire"
+    bride:
+      name: "Elizabeth Gillott"
+      resident: resident/elizabeth-yates-born-about-1809
+      age: 34
+      condition: Spinster
+      occupation: "Farmer"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Gillott (dead)"
+      father_resident: resident/thomas-gillott
+      father_occupation: "Farmer"
+    officiant:
+      name: "J. D. Wawn"
+      resident: resident/rev-john-dale-wawn
+    witnesses:
+      - name: "Phebe Sutton"
+        resident: resident/phebe-sutton
+      - name: "Thomas Gillott"
+        resident: resident/thomas-gillott-born-about-1804
+    notes: "Only one father was written, Thomas Gillott, and he shares the bride's surname."
+  - number: 3
+    page: 2
+    date: "11 June 1838"
+    year: 1838
+    groom:
+      name: "Thomas Winfield"
+      resident: resident/thomas-winfield-born-about-1777
+      age: "Full age"
+      condition: Widower
+      occupation: "Shopkeeper"
+      residence: "Stanton-by-Dale"
+      note: "Father's name not given, only \"dead\"."
+    bride:
+      name: "Elizabeth Johnson"
+      resident: resident/elizabeth-grundy-born-about-1814
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Francis Johnson"
+      father_resident: resident/francis-johnson-born-about-1769
+      father_occupation: "Framework knitter"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Winfield"
+        resident: resident/mary-winfield
+      - name: "William Winfield"
+        resident: resident/william-winfield-3
+  - number: 4
+    page: 2
+    date: "28 June 1838"
+    year: 1838
+    groom:
+      name: "John German Brooks"
+      resident: resident/john-german-brooks-born-about-1815
+      age: 23
+      condition: Bachelor
+      occupation: "Builder"
+      residence: "Long Eaton"
+      father: "Samuel Brooks"
+      father_resident: resident/samuel-brooks
+      father_occupation: "Builder"
+    bride:
+      name: "Mary Wood"
+      resident: resident/mary-wood-born-about-1818
+      age: 20
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Samuel Wood"
+      father_resident: resident/samuel-wood-2
+      father_occupation: "Canal agent"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Phillis Brooks"
+        resident: resident/phillis-brooks
+      - name: "Samuel Wood"
+        resident: resident/samuel-wood-3
+      - name: "W. H. Wawn"
+        resident: resident/w-h-wawn
+  - number: 5
+    page: 3
+    date: "5 November 1838"
+    year: 1838
+    groom:
+      name: "Edward Jervis"
+      resident: resident/edward-jervis-born-about-1817
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark; father's name not given, only \"dead\"."
+    bride:
+      name: "Elizabeth Brown"
+      resident: resident/elizabeth-jarvis-born-about-1819
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Brown"
+      father_resident: resident/john-brown
+      father_occupation: "Cow keeper"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Robina Brown"
+        resident: resident/robina-brown
+        note: "first name is unclear"
+      - name: "William Jervis"
+        resident: resident/william-jervis
+    notes: "The year was left blank, but the entries before and after are both from 1838."
+  - number: 6
+    page: 3
+    date: "3 December 1838"
+    year: 1838
+    groom:
+      name: "Joseph Woollin"
+      resident: resident/joseph-woollin-born-about-1816
+      age: 22
+      condition: Bachelor
+      occupation: "Stone mason"
+      residence: "Stanton-by-Dale"
+      father: "William Woollin"
+      father_resident: resident/william-woollin
+      father_occupation: "Labourer"
+    bride:
+      name: "Elizabeth Winfield"
+      resident: resident/elizabeth-winfield-born-about-1816
+      age: 22
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark; father's name not given, only \"dead\"."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Ann Riley"
+        resident: resident/mary-ann-riley
+      - name: "John Winfield"
+        resident: resident/john-winfield-3
+  - number: 7
+    page: 4
+    date: "24 December 1838"
+    year: 1838
+    groom:
+      name: "James Bull"
+      resident: resident/james-bull-born-about-1819
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Charles Bull"
+      father_resident: resident/charles-bull
+      father_occupation: "Butcher"
+    bride:
+      name: "Sarah Mee"
+      resident: resident/sarah-bull-born-about-1807
+      age: "Full age"
+      condition: Widow
+      residence: "Stanton-by-Dale"
+      father: "Samuel Spencer (dead)"
+      father_resident: resident/samuel-spencer
+      father_occupation: "Farmer"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Spencer"
+        resident: resident/mary-spencer
+      - name: "Charles Bull"
+        resident: resident/charles-bull-2
+  - number: 8
+    page: 4
+    date: "2 April 1839"
+    year: 1839
+    groom:
+      name: "William Higgett"
+      resident: resident/william-higgett
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Sandiacre"
+      father: "William Higgett"
+      father_resident: resident/william-higgett-2
+      father_occupation: "Labourer"
+    bride:
+      name: "Jane Barber"
+      resident: resident/jane-barber
+      age: "Full age"
+      condition: Spinster
+      occupation: "Lace runner"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Barber"
+      father_resident: resident/thomas-barber-born-about-1771
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Catharine Higgett"
+        resident: resident/catharine-higgett
+      - name: "David Barber"
+        resident: resident/david-barber-born-about-1816
+  - number: 9
+    page: 5
+    date: "18 June 1839"
+    year: 1839
+    groom:
+      name: "Daniel Roper"
+      resident: resident/daniel-roper
+      age: "Full age"
+      condition: Widower
+      occupation: "Schoolmaster"
+      residence: "Toton"
+      father: "John Roper"
+      father_resident: resident/john-roper
+      father_occupation: "Schoolmaster"
+    bride:
+      name: "Mary Thraves"
+      resident: resident/mary-thraves
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      note: "Father's name not given, only \"dead\"."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Minister"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Ann Thraves"
+        resident: resident/ann-thraves-2
+      - name: "John Roper"
+        resident: resident/john-roper-2
+  - number: 10
+    page: 5
+    date: "6 October 1840"
+    year: 1840
+    groom:
+      name: "John Holloway"
+      resident: resident/john-holloway
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Longford, Derbyshire"
+      father: "William Holloway"
+      father_resident: resident/william-holloway
+      father_occupation: "Labourer"
+    bride:
+      name: "Hannah Holmes"
+      resident: resident/hannah-holmes
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Lemuel Holmes"
+      father_resident: resident/lemuel-holmes-born-about-1798
+      father_occupation: "Labourer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Officiating Minister"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Holloway"
+        resident: resident/thomas-holloway
+      - name: "Rebecca Gregson"
+        resident: resident/rebecca-gregson
+        note: "signed with a mark"
+  - number: 11
+    page: 6
+    date: "26 October 1840"
+    year: 1840
+    groom:
+      name: "John Winfield"
+      resident: resident/john-winfield-born-about-1799
+      age: 40
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Winfield"
+      father_resident: resident/thomas-winfield
+      father_occupation: "Labourer"
+    bride:
+      name: "Mary Abbott"
+      resident: resident/mary-winfield-born-about-1812
+      age: 29
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Thomas Abbott"
+      father_resident: resident/thomas-abbott
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    witnesses:
+      - name: "William Smith"
+        resident: resident/william-smith-4
+      - name: "Hannah Abbott"
+        resident: resident/hannah-kirk-born-about-1823
+        note: "signed with a mark"
+  - number: 12
+    page: 6
+    date: "28 December 1840"
+    year: 1840
+    groom:
+      name: "John Pretchell"
+      resident: resident/john-pretchell-born-about-1818
+      age: 22
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Dale Abbey"
+      father: "John Pretchell"
+      father_resident: resident/john-pretchell
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Eliza Grundy"
+      resident: resident/eliza-grundy-born-about-1820
+      age: 20
+      condition: Spinster
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "John Grundy"
+      father_resident: resident/john-grundy
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      title: "Rector"
+      resident: resident/rev-j-g-howard
+    witnesses:
+      - name: "John Grundy"
+        resident: resident/john-grundy-2
+        note: "signed with a mark"
+      - name: "Mary Hallam"
+        resident: resident/mary-hallam
+        note: "signed with a mark"
+  - number: 13
+    page: 7
+    date: "4 February 1841"
+    year: 1841
+    groom:
+      name: "Thomas Wood"
+      resident: resident/thomas-wood-born-about-1814
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Gardener"
+      residence: "Stanton-by-Dale"
+      father: "William Wood"
+      father_resident: resident/william-wood
+      father_occupation: "Farmer"
+    bride:
+      name: "Hannah Chadwick"
+      resident: resident/hannah-wood-born-about-1819
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Anthony Chadwick"
+      father_resident: resident/anthony-chadwick-born-about-1791
+      father_occupation: "Farmer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Chadwick"
+        resident: resident/thomas-chadwick-2
+      - name: "Ann Wood"
+        resident: resident/ann-wood
+  - number: 14
+    page: 7
+    date: "25 May 1841"
+    year: 1841
+    groom:
+      name: "William Doar"
+      resident: resident/william-doar-born-about-1816
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Farmer"
+      residence: "Stanton-by-Dale"
+      father: "William Doar"
+      father_resident: resident/william-doar-born-about-1784
+      father_occupation: "Farmer"
+    bride:
+      name: "Sarah Baguley"
+      resident: resident/sarah-doar-born-about-1821
+      age: "Minor"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Michael Baguley"
+      father_resident: resident/michael-baguley-born-about-1789
+      father_occupation: "Farmer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "By licence"
+    witnesses:
+      - name: "Thomas Smith"
+        resident: resident/thomas-smith-3
+      - name: "Ruth Baguley"
+        resident: resident/ruth-baguley
+  - number: 15
+    page: 8
+    date: "2 November 1841"
+    year: 1841
+    groom:
+      name: "Robert Lakin"
+      resident: resident/robert-lakin-born-about-1791
+      age: "Full age"
+      condition: Widower
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Robert Lakin"
+      father_resident: resident/robert-lakin
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Hannah Holmes"
+      resident: resident/hannah-lakin-born-about-1811
+      age: "Full age"
+      condition: Spinster
+      occupation: "Housekeeper"
+      residence: "Risley"
+      father: "John Holmes"
+      father_resident: resident/john-holmes
+      father_occupation: "Shoemaker"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Edward Baguley"
+        resident: resident/edward-baguley
+      - name: "Mary Ann Richardson"
+        resident: resident/mary-ann-richardson
+  - number: 16
+    page: 8
+    date: "28 November 1841"
+    year: 1841
+    groom:
+      name: "William Morley"
+      resident: resident/william-morley
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Risley"
+      note: "Father \"not known\"."
+    bride:
+      name: "Eliza Brown"
+      resident: resident/eliza-brown
+      age: "Full age"
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "John Brown"
+      father_resident: resident/john-brown-2
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Morral"
+        resident: resident/thomas-morral
+      - name: "Elizabeth Ward"
+        resident: resident/elizabeth-ward
+        note: "surname is unclear"
+  - number: 17
+    page: 9
+    date: "28 December 1841"
+    year: 1841
+    groom:
+      name: "Thomas Barber"
+      resident: resident/thomas-barber-born-about-1820
+      age: 22
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Barber"
+      father_resident: resident/thomas-barber-born-about-1771
+      father_occupation: "Labourer"
+    bride:
+      name: "Elizabeth Sisson"
+      resident: resident/elizabeth-barber-born-about-1822
+      age: 19
+      condition: Spinster
+      occupation: "Lace runner"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Sisson"
+      father_resident: resident/samuel-sisson
+      father_occupation: "Lace runner"
+    officiant:
+      name: "John Hamilton"
+      title: "Officiating Minister"
+      resident: resident/rev-john-hamilton
+      note: "surname is a little unclear"
+    witnesses:
+      - name: "Eliza Grundy"
+        resident: resident/eliza-smith-born-about-1819
+      - name: "George Riley"
+        resident: resident/george-riley-born-about-1818
+  - number: 18
+    page: 9
+    date: "18 July 1842"
+    year: 1842
+    groom:
+      name: "William Smith"
+      resident: resident/william-smith-born-about-1814
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Lace manufacturer"
+      residence: "Stanton-by-Dale"
+      father: "Edward Smith"
+      father_resident: resident/edward-smith-2
+      father_occupation: "Labourer"
+    bride:
+      name: "Eliza Grundy"
+      resident: resident/eliza-smith-born-about-1819
+      age: "Full age"
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "Robert Grundy"
+      father_resident: resident/robert-grundy-born-about-1797
+      father_occupation: "Labourer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "David Barber"
+        resident: resident/david-barber-born-about-1816
+      - name: "Elizabeth Smith"
+        resident: resident/elizabeth-smith-born-about-1819
+  - number: 19
+    page: 10
+    date: "27 July 1842"
+    year: 1842
+    groom:
+      name: "George Riley"
+      resident: resident/george-riley-born-about-1818
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Groom"
+      residence: "Stanton-by-Dale"
+      father: "Richard Riley"
+      father_resident: resident/richard-riley-born-about-1786
+      father_occupation: "Parish clerk"
+    bride:
+      name: "Robina Brown"
+      resident: resident/robina-riley-born-about-1818
+      age: "Full age"
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "Robert Whyman"
+      father_resident: resident/robert-whyman
+      father_occupation: "Farmer"
+      note: "Signed with a mark."
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "William Henson"
+        resident: resident/william-henson
+      - name: "Sarah Mee"
+        resident: resident/sarah-mee-2
+  - number: 20
+    page: 10
+    date: "4 October 1842"
+    year: 1842
+    groom:
+      name: "Frederic Piggin"
+      resident: resident/frederic-piggin
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Butcher"
+      residence: "Stapleford"
+      father: "John Piggin"
+      father_resident: resident/john-piggin
+      father_occupation: "Butcher"
+    bride:
+      name: "Ann Salt"
+      resident: resident/ann-salt-born-about-1819
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Richard Salt"
+      father_resident: resident/richard-salt
+      father_occupation: "Farmer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "By licence"
+    witnesses:
+      - name: "Thomas Salt"
+        resident: resident/thomas-salt-born-about-1819
+      - name: "Jane Salt"
+        resident: resident/jane-salt
+  - number: 21
+    page: 11
+    date: "27 December 1842"
+    year: 1842
+    groom:
+      name: "Abraham Winfield"
+      resident: resident/abraham-winfield-born-about-1822
+      age: 20
+      condition: Bachelor
+      occupation: "Framework knitter"
+      residence: "Stanton-by-Dale"
+      father: "William Winfield"
+      father_resident: resident/william-winfield-2
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Pearson"
+      resident: resident/sarah-winfield-born-about-1820
+      age: "Full age"
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "John Pearson"
+      father_resident: resident/john-barson-born-about-1789
+      father_occupation: "Framework knitter"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "William Winfield"
+        resident: resident/william-winfield-4
+        note: "signed with a mark"
+      - name: "Mary Winfield"
+        resident: resident/mary-winfield-2
+  - number: 22
+    page: 11
+    date: "27 May 1844"
+    year: 1844
+    groom:
+      name: "Joseph Winfield"
+      resident: resident/joseph-winfield-born-about-1824
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Framework knitter"
+      residence: "Stanton-by-Dale"
+      father: "Jacob Winfield"
+      father_resident: resident/jacob-winfield-born-about-1782
+      father_occupation: "Labourer"
+    bride:
+      name: "Matilda Grundy"
+      resident: resident/matilda-grundy-born-about-1824
+      age: 19
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "Robert Grundy"
+      father_resident: resident/robert-grundy-born-about-1797
+      father_occupation: "Labourer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "James Hannay"
+        resident: resident/james-hannay
+        note: "surname is unclear"
+      - name: "Sarah Winfield"
+        resident: resident/sarah-winfield-2
+  - number: 23
+    page: 12
+    date: "14 July 1844"
+    year: 1844
+    groom:
+      name: "Joseph Hall"
+      resident: resident/joseph-hall-born-about-1819
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Dale Abbey"
+      father: "William Hall"
+      father_resident: resident/william-hall
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Felicia Dalley"
+      resident: resident/felecia-hall-born-about-1825
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Peter Dalley"
+      father_resident: resident/peter-dalley
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "William Winfield"
+        resident: resident/william-winfield-5
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 24
+    page: 12
+    date: "9 September 1844"
+    year: 1844
+    groom:
+      name: "Thomas Draycott"
+      resident: resident/thomas-draycott-born-about-1826
+      age: "Minor"
+      condition: Bachelor
+      occupation: "Lace manufacturer"
+      residence: "Stapleford"
+      father: "Henry Draycott"
+      father_resident: resident/henry-draycott
+      father_occupation: "Lace manufacturer"
+    bride:
+      name: "Elizabeth Hallam"
+      resident: resident/elizabeth-draycott-born-about-1824
+      age: "Minor"
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark; father \"not known\"."
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Bower"
+        resident: resident/thomas-bower-2
+      - name: "Elizabeth Draycott"
+        resident: resident/elizabeth-draycott
+  - number: 25
+    page: 13
+    date: "30 September 1844"
+    year: 1844
+    groom:
+      name: "George Brentnall"
+      resident: resident/george-brentnal-born-about-1822
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Blacksmith"
+      residence: "Spondon"
+      father: "George Brentnall"
+      father_resident: resident/george-brentnall-2
+      father_occupation: "Blacksmith"
+    bride:
+      name: "Sarah Hancock"
+      resident: resident/sarah-brentnal-born-about-1824
+      age: "Minor"
+      condition: Spinster
+      occupation: "Lace runner"
+      residence: "Stanton-by-Dale"
+      father: "Matthew Hancock"
+      father_resident: resident/matthew-hancock-born-about-1792
+      father_occupation: "Carrier"
+      note: "Signed with a mark."
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "John Hancock"
+        resident: resident/john-hancock-born-about-1824
+      - name: "Harriet Hancock"
+        resident: resident/harriet-bradshaw-born-about-1826
+        note: "signed with a mark"
+  - number: 26
+    page: 13
+    date: "29 October 1844"
+    year: 1844
+    groom:
+      name: "John Pheasant"
+      resident: resident/john-pheasant-born-about-1819
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Nathaniel Pheasant"
+      father_resident: resident/nathanial-pheasant-born-about-1788
+      father_occupation: "Labourer"
+    bride:
+      name: "Mary Pearson"
+      resident: resident/mary-pheasant-born-about-1819
+      age: "Full age"
+      condition: Spinster
+      occupation: "Lace runner"
+      residence: "Stanton-by-Dale"
+      father: "John Pearson"
+      father_resident: resident/john-barson-born-about-1789
+      father_occupation: "Labourer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Waters"
+        resident: resident/thomas-waters
+      - name: "Elizabeth Pearson"
+        resident: resident/elizabeth-barson-born-about-1824
+  - number: 27
+    page: 14
+    date: "5 November 1844"
+    year: 1844
+    groom:
+      name: "Richard Chadwick"
+      resident: resident/richard-chadwick
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Anthony Chadwick"
+      father_resident: resident/anthony-chadwick-born-about-1791
+      father_occupation: "Farmer"
+    bride:
+      name: "Mary Winfield"
+      resident: resident/mary-chadwick-born-about-1812
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Jacob Winfield"
+      father_resident: resident/jacob-winfield-born-about-1782
+      father_occupation: "Labourer"
+    officiant:
+      name: "James B. Pugh"
+      title: "Curate"
+      resident: resident/rev-james-b-pugh
+    authority: "After banns"
+    witnesses:
+      - name: "William Winfield"
+        resident: resident/william-winfield-born-about-1819
+      - name: "Sarah Winfield"
+        resident: resident/sarah-winfield-3
+  - number: 28
+    page: 14
+    date: "18 August 1845"
+    year: 1845
+    groom:
+      name: "Samuel Rayner"
+      resident: resident/samuel-rayner-born-about-1820
+      age: 25
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "John Rayner"
+      father_resident: resident/john-rayner
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Harris"
+      resident: resident/sarah-harris-born-about-1819
+      age: 26
+      condition: Spinster
+      occupation: "Worker in cotton mill"
+      residence: "Stanton-by-Dale"
+      father: "Francis Harris"
+      father_resident: resident/francis-harris
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      title: "Rector"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Walker"
+        resident: resident/elizabeth-walker
+        note: "signed with a mark"
+      - name: "John Harris"
+        resident: resident/john-harris
+  - number: 29
+    page: 15
+    date: "2 November 1845"
+    year: 1845
+    groom:
+      name: "James Stubbins"
+      resident: resident/james-stubbins
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Stone cutter"
+      residence: "Stanton-by-Dale"
+      father: "James Stubbins"
+      father_resident: resident/james-stubbins-2
+      father_occupation: "Stone cutter"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Riley"
+      resident: resident/ann-riley
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Richard Riley"
+      father_resident: resident/richard-riley-born-about-1786
+      father_occupation: "Parish clerk"
+    officiant:
+      name: "R. M. Hope"
+      title: "Officiating Minister"
+      resident: resident/rev-r-m-hope
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-3
+      - name: "Selina Riley"
+        resident: resident/selina-riley-born-about-1824
+  - number: 30
+    page: 15
+    date: "29 December 1845"
+    year: 1845
+    groom:
+      name: "James Hood"
+      resident: resident/james-hood-born-about-1824
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "John Hood"
+      father_resident: resident/john-hood
+      father_occupation: "Labourer"
+    bride:
+      name: "Jane Holmes"
+      resident: resident/jane-holmes
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Lemuel Holmes"
+      father_resident: resident/lemuel-holmes-born-about-1798
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "R. M. Hope"
+      title: "Officiating Minister"
+      resident: resident/rev-r-m-hope
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Longden"
+        resident: resident/joseph-longden
+      - name: "Elizabeth Hood"
+        resident: resident/elizabeth-hood-born-about-1824
+        note: "signed with a mark"
+  - number: 31
+    page: 16
+    date: "12 October 1846"
+    year: 1846
+    groom:
+      name: "Henry Lee"
+      resident: resident/henry-lee-born-about-1827
+      age: 20
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Lee"
+      father_resident: resident/samuel-lee
+      father_occupation: "Miner"
+    bride:
+      name: "Jane Abbott"
+      resident: resident/jane-lee-born-about-1827
+      age: 21
+      condition: Spinster
+      occupation: "Lace maker"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Abbott"
+      father_resident: resident/thomas-abbott-born-about-1793
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "William Baguley"
+        resident: resident/william-baguley
+        note: "signed with a mark"
+      - name: "Hannah Abbott"
+        resident: resident/hannah-kirk-born-about-1823
+        note: "signed with a mark"
+  - number: 32
+    page: 16
+    date: "30 November 1846"
+    year: 1846
+    groom:
+      name: "William Hewett"
+      resident: resident/william-hewett-born-about-1825
+      age: 21
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "Robert Hewett"
+      father_resident: resident/robert-hewett
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Selina Riley"
+      resident: resident/selina-riley-born-about-1824
+      age: 20
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "John Riley"
+      father_resident: resident/john-riley-born-about-1799
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "George Hewett"
+        resident: resident/george-hewett
+        note: "signed with a mark"
+      - name: "Elizabeth Riley"
+        resident: resident/elizabeth-walker-born-about-1829
+  - number: 33
+    page: 17
+    date: "28 December 1846"
+    year: 1846
+    groom:
+      name: "Joseph Bacon"
+      resident: resident/joseph-bacon-born-about-1805
+      age: 41
+      condition: Widower
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "William Bacon"
+      father_resident: resident/william-bacon-2
+      father_occupation: "Labourer"
+    bride:
+      name: "Fanny Mee"
+      resident: resident/fanny-bacon-born-about-1816
+      age: 31
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "John Mee"
+      father_resident: resident/john-mee
+      father_occupation: "Shoemaker"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Eliza Bowmer"
+        resident: resident/eliza-bowmer
+      - name: "William Handford"
+        resident: resident/william-handford
+        note: "signed with a mark"
+  - number: 34
+    page: 17
+    date: "5 April 1847"
+    year: 1847
+    groom:
+      name: "Thomas Bradshaw"
+      resident: resident/thomas-bradshaw-born-about-1823
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "Luke Bradshaw"
+      father_resident: resident/luke-bradshaw
+      father_occupation: "Moulder"
+      note: "Signed with a mark."
+    bride:
+      name: "Harriett Hancock"
+      resident: resident/harriet-bradshaw-born-about-1826
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Matthew Hancock"
+      father_resident: resident/matthew-hancock-born-about-1792
+      father_occupation: "Carrier"
+      note: "Signed with a mark."
+    officiant:
+      name: "R. M. Hope"
+      title: "Officiating Minister"
+      resident: resident/rev-r-m-hope
+    authority: "After banns"
+    witnesses:
+      - name: "Hannah Stevens"
+        resident: resident/hannah-stevens-born-about-1826
+      - name: "Matthew Hancock"
+        resident: resident/matthew-hancock
+  - number: 35
+    page: 18
+    date: "19 April 1847"
+    year: 1847
+    groom:
+      name: "Alfred Rayner"
+      resident: resident/alfred-rayner
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "William Rayner"
+      father_resident: resident/william-rayner
+      father_occupation: "Blacksmith"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Hood"
+      resident: resident/elizabeth-hood-born-about-1824
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Hood"
+      father_resident: resident/john-hood-2
+      father_occupation: "Stone mason"
+      note: "Signed with a mark."
+    officiant:
+      name: "R. M. Hope"
+      title: "Curate"
+      resident: resident/rev-r-m-hope
+    authority: "After banns"
+    witnesses:
+      - name: "David Barber"
+        resident: resident/david-barber-born-about-1816
+      - name: "William Needham"
+        resident: resident/william-needham
+        note: "signed with a mark"
+  - number: 36
+    page: 18
+    date: "27 April 1847"
+    year: 1847
+    groom:
+      name: "Frederick Barber"
+      resident: resident/frederick-barber-born-about-1828-2
+      age: 20
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "William Barber"
+      father_resident: resident/william-barber
+      father_occupation: "Labourer"
+    bride:
+      name: "Sarah Riley"
+      resident: resident/sarah-barber-born-about-1828-2
+      age: 20
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Richard Riley"
+      father_resident: resident/richard-riley-born-about-1786
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Edward Riley"
+        resident: resident/edward-riley-born-about-1827
+      - name: "Eliza Riley"
+        resident: resident/eliza-riley-born-about-1832
+  - number: 37
+    page: 19
+    date: "14 June 1847"
+    year: 1847
+    groom:
+      name: "Jesse Thompson"
+      resident: resident/jesse-tomson-born-about-1814
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "John Mee"
+      father_resident: resident/john-mee-2
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Turner"
+      resident: resident/sarah-tomson-born-about-1810
+      age: "Full age"
+      condition: Widow
+      residence: "Stanton-by-Dale"
+      father: "Thomas Starbrook"
+      father_resident: resident/thomas-starbrook
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "John Wadham"
+      title: "Officiating Minister"
+      resident: resident/rev-john-wadham
+    authority: "After banns"
+    witnesses:
+      - name: "James Bull"
+        resident: resident/james-bull-born-about-1819
+      - name: "Ann Starbrook"
+        resident: resident/ann-starbrook
+        note: "signed with a mark"
+  - number: 38
+    page: 19
+    date: "21 June 1847"
+    year: 1847
+    groom:
+      name: "William Baguley"
+      resident: resident/william-baguley-born-about-1822
+      age: 25
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Baguley"
+      father_resident: resident/thomas-baguley
+      father_occupation: "Labourer"
+    bride:
+      name: "Elizabeth Pearson"
+      resident: resident/elizabeth-baguley-born-about-1828
+      age: 20
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Michael Pearson"
+      father_resident: resident/michael-pearson-born-about-1795
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "James Baguley"
+        resident: resident/james-baguley-born-about-1823
+      - name: "Sarah Pearson"
+        resident: resident/sarah-pearson
+  - number: 39
+    page: 20
+    date: "4 October 1847"
+    year: 1847
+    groom:
+      name: "Herbert Walker"
+      resident: resident/herbert-walker-born-about-1825
+      age: 23
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "John Walker"
+      father_resident: resident/john-walker
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Riley"
+      resident: resident/elizabeth-walker-born-about-1829
+      age: 19
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "John Riley"
+      father_resident: resident/john-riley-born-about-1799
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "James Longdon"
+        resident: resident/james-longdon
+        note: "signed with a mark"
+      - name: "Ann Longdon"
+        resident: resident/ann-longdon
+        note: "signed with a mark"
+  - number: 40
+    page: 20
+    date: "12 June 1848"
+    year: 1848
+    groom:
+      name: "Samuel Bower"
+      resident: resident/samuel-bower-born-about-1828
+      age: 20
+      condition: Bachelor
+      occupation: "Nailer"
+      residence: "Stanton-by-Dale"
+      father: "William Bower"
+      father_resident: resident/william-bower-2
+      father_occupation: "Nailer"
+    bride:
+      name: "Ann Barber"
+      resident: resident/ann-barber-born-about-1829
+      age: 20
+      condition: Spinster
+      occupation: "Service"
+      residence: "Stanton-by-Dale"
+      father: "Henry Barber"
+      father_resident: resident/henry-barber-born-about-1806
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Robert Hallam"
+        resident: resident/robert-hallam-born-about-1830
+      - name: "Hannah Hallam"
+        resident: resident/hannah-hallam
+  - number: 41
+    page: 21
+    date: "10 September 1848"
+    year: 1848
+    groom:
+      name: "Thomas Trigg"
+      resident: resident/thomas-trigg-born-about-1827
+      age: 21
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Sawley"
+      father: "Thomas Trigg"
+      father_resident: resident/thomas-trigg
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Grundy"
+      resident: resident/ann-grundy-born-about-1827
+      age: 20
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "John Grundy"
+      father_resident: resident/john-grundy-born-about-1794-2
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Grundy"
+        resident: resident/joseph-grundy
+      - name: "Alice Grundy"
+        resident: resident/alice-grundy
+        note: "signed with a mark"
+  - number: 42
+    page: 21
+    date: "20 November 1848"
+    year: 1848
+    groom:
+      name: "Jacob Godber"
+      resident: resident/jacob-godber-born-about-1813
+      age: 35
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "James Godber"
+      father_resident: resident/james-godber
+      father_occupation: "Miner"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Brown"
+      resident: resident/mary-brown-born-about-1825
+      age: 23
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Brown"
+      father_resident: resident/john-brown-3
+      father_occupation: "Farmer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Edward Jervis"
+        resident: resident/edward-jervis-born-about-1817
+      - name: "Hannah Halley"
+        resident: resident/hannah-halley
+        note: "signed with a mark"
+  - number: 43
+    page: 22
+    date: "1 October 1849"
+    year: 1849
+    groom:
+      name: "Philip Smith"
+      resident: resident/philip-smith-born-about-1826
+      age: 25
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "William Walker"
+      father_resident: resident/william-walker
+      father_occupation: "Farmer"
+    bride:
+      name: "Mary Barber"
+      resident: resident/mary-barber-born-about-1831
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Samuel Barber"
+      father_resident: resident/samuel-barber-born-about-1804
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Peter Smith"
+        resident: resident/peter-smith
+      - name: "Rachael Smith"
+        resident: resident/rachael-smith
+  - number: 44
+    page: 22
+    date: "5 November 1849"
+    year: 1849
+    groom:
+      name: "James Carter"
+      resident: resident/james-carter-born-about-1825
+      age: 24
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Dale Abbey"
+      father: "James Carter"
+      father_resident: resident/james-carter-born-about-1799
+      father_occupation: "Labourer"
+    bride:
+      name: "Ann Waters"
+      resident: resident/ann-carter-born-about-1827
+      age: 22
+      condition: Spinster
+      occupation: "Lace maker"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Waters"
+      father_resident: resident/thomas-waters-born-about-1766
+      father_occupation: "Stocking maker"
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Henry Carter"
+        resident: resident/henry-carter-born-about-1831
+        note: "signed with a mark"
+      - name: "Eliza Riley"
+        resident: resident/eliza-riley
+  - number: 45
+    page: 23
+    date: "1 April 1850"
+    year: 1850
+    groom:
+      name: "George Smith"
+      resident: resident/george-smith-born-about-1827
+      age: 23
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "William Smith"
+      father_resident: resident/william-smith-3
+      father_occupation: "Stocking maker"
+    bride:
+      name: "Lydia Hall"
+      resident: resident/lydia-hall-born-about-1823
+      age: 27
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "William Hall"
+      father_resident: resident/william-hall-2
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Robert Hall"
+        resident: resident/robert-hall
+      - name: "Sarah Hall"
+        resident: resident/sarah-hall
+        note: "signed with a mark"
+  - number: 46
+    page: 23
+    date: "2 April 1850"
+    year: 1850
+    groom:
+      name: "Moses Rigley"
+      resident: resident/moses-rigley-born-about-1829
+      age: 21
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "James Rigley"
+      father_resident: resident/james-rigley
+      father_occupation: "Collier"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Hampson"
+      resident: resident/sarah-rigley-born-about-1823
+      age: 26
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "William Hampson"
+      father_resident: resident/william-hampson-born-about-1789
+      father_occupation: "Labourer"
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "John Hampson"
+        resident: resident/john-hampson-born-about-1828
+      - name: "Mary Rigley"
+        resident: resident/mary-rigley
+  - number: 47
+    page: 24
+    date: "26 December 1850"
+    year: 1850
+    groom:
+      name: "John Hackett"
+      resident: resident/john-hackett
+      age: "Full age"
+      condition: Widower
+      occupation: "Builder"
+      residence: "Tipton, Staffordshire"
+      father: "William Hackett"
+      father_resident: resident/william-hackett
+      father_occupation: "Hosier"
+    bride:
+      name: "Mary James"
+      resident: resident/mary-james
+      age: "Full age"
+      condition: Spinster
+      occupation: "Schoolmistress"
+      residence: "Stanton-by-Dale"
+      father: "John James"
+      father_resident: resident/john-james
+      father_occupation: "Excise man"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "By licence"
+    witnesses:
+      - name: "Thomas Hancock"
+        resident: resident/thomas-hancock
+      - name: "Anne Joynes"
+        resident: resident/anne-joynes
+  - number: 48
+    page: 24
+    date: "26 February 1851"
+    year: 1851
+    groom:
+      name: "Thomas Morrall"
+      resident: resident/thomas-morral-born-about-1828
+      age: 23
+      condition: Bachelor
+      occupation: "Saddler"
+      residence: "Stanton-by-Dale"
+      father: "Thomas Morrall"
+      father_resident: resident/thomas-morral-born-about-1781
+      father_occupation: "Saddler"
+    bride:
+      name: "Sarah Mee"
+      resident: resident/sarah-morrall-born-about-1817
+      age: 35
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Thomas Mee"
+      father_resident: resident/thomas-mee
+      father_occupation: "Shoemaker"
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "George Mee"
+        resident: resident/george-mee-born-about-1831
+      - name: "Elizabeth Sharman"
+        resident: resident/elizabeth-sharman
+  - number: 49
+    page: 25
+    date: "9 June 1851"
+    year: 1851
+    groom:
+      name: "William Broadhead"
+      resident: resident/william-broadhead-born-about-1826
+      age: 26
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "George Broadhead"
+      father_resident: resident/george-broadhead
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Harriet Hardy"
+      resident: resident/harriott-hardy-born-about-1834
+      age: 20
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark; father \"unknown\"."
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "George Wagstaff"
+        resident: resident/george-wagstaff-born-about-1824
+      - name: "Ruth Winfield"
+        resident: resident/ruth-winfield
+  - number: 50
+    page: 25
+    date: "20 July 1851"
+    year: 1851
+    groom:
+      name: "Edward Riley"
+      resident: resident/edward-riley-born-about-1827
+      age: 25
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Richard Riley"
+      father_resident: resident/richard-riley-born-about-1786
+      father_occupation: "Labourer"
+    bride:
+      name: "Ann Walvin"
+      resident: resident/ann-riley-born-about-1831
+      age: 21
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Walvin"
+      father_resident: resident/samuel-walvin
+      father_occupation: "Labourer"
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-4
+      - name: "Eliza Riley"
+        resident: resident/eliza-riley-born-about-1832-2
+  - number: 51
+    page: 26
+    date: "1 September 1851"
+    year: 1851
+    groom:
+      name: "William Handford"
+      resident: resident/william-handford-born-about-1827
+      age: 24
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "William Handford"
+      father_resident: resident/william-handford-born-about-1803
+      father_occupation: "Labourer"
+    bride:
+      name: "Rhoda Bond"
+      resident: resident/rhoda-bond-born-about-1829
+      age: 22
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "John Bond"
+      father_resident: resident/john-bond
+      father_occupation: "Farmer"
+    officiant:
+      name: "Robert Wildig"
+      title: "Curate"
+      resident: resident/rev-robert-wildig-born-about-1823
+    authority: "After banns"
+    witnesses:
+      - name: "Henry Handford"
+        resident: resident/henry-handford-born-about-1828
+      - name: "Sarah Bond"
+        resident: resident/sarah-bond
+  - number: 52
+    page: 26
+    date: "13 October 1851"
+    year: 1851
+    groom:
+      name: "Thomas Birks"
+      resident: resident/thomas-birks-born-about-1829
+      age: 22
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "Jonathan Birks"
+      father_resident: resident/jonathan-birks
+      father_occupation: "Moulder"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Banks"
+      resident: resident/mary-banks-born-about-1831
+      age: 20
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "William Banks"
+      father_resident: resident/william-banks
+      father_occupation: "Waggoner"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Banks"
+        resident: resident/thomas-banks
+      - name: "Hannah Hancock"
+        resident: resident/hannah-hancock
+  - number: 53
+    page: 27
+    date: "29 October 1851"
+    year: 1851
+    groom:
+      name: "William Roper"
+      resident: resident/william-roper-born-about-1827
+      age: 26
+      condition: Bachelor
+      occupation: "Farmer"
+      residence: "Stanton-by-Dale"
+      father: "Joseph Chadwick"
+      father_resident: resident/joseph-chadwick-born-about-1804
+      father_occupation: "Farmer"
+    bride:
+      name: "Elizabeth Shelton"
+      resident: resident/elizabeth-shelton-born-about-1831
+      age: 20
+      condition: Spinster
+      occupation: "In service"
+      residence: "Stanton-by-Dale"
+      father: "Matthew Shelton"
+      father_resident: resident/matthew-shelton
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Richard Bishop"
+        resident: resident/richard-bishop
+      - name: "Mary Shelton"
+        resident: resident/mary-shelton
+  - number: 54
+    page: 27
+    date: "13 January 1852"
+    year: 1852
+    groom:
+      name: "Howard Kempson"
+      resident: resident/howard-kempson
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Clerk"
+      residence: "Hagley, Worcestershire"
+      father: "Peter Kempson"
+      father_resident: resident/peter-kempson
+      father_occupation: "Merchant"
+    bride:
+      name: "Sarah Sophia Pugh"
+      resident: resident/sarah-sophia-pugh
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Charles Pugh"
+      father_resident: resident/charles-pugh
+      father_occupation: "Clerk"
+    officiant:
+      name: "James B. Pugh"
+      title: "Officiating Minister"
+      resident: resident/rev-james-b-pugh
+    authority: "By licence"
+    witnesses:
+      - name: "Samuel Green Kempson"
+        resident: resident/samuel-green-kempson
+      - name: "Mary Jane Kempson"
+        resident: resident/mary-jane-kempson
+      - name: "Alicia M. G. Howard"
+        resident: resident/alicia-maria-greame-howard
+      - name: "Henry Everard Bullivant"
+        resident: resident/henry-everard-bullivant
+  - number: 55
+    page: 28
+    date: "2 June 1852"
+    year: 1852
+    groom:
+      name: "William Reed"
+      resident: resident/william-reed-born-about-1827
+      age: 25
+      condition: Bachelor
+      occupation: "Engineer"
+      residence: "Stanton-by-Dale"
+      father: "Richard Reed"
+      father_resident: resident/richard-reed
+      father_occupation: "Engineer"
+    bride:
+      name: "Sarah Sisson"
+      resident: resident/sarah-sisson-born-about-1832
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Luke Sisson"
+      father_resident: resident/luke-sisson-2
+      father_occupation: "Lace maker"
+    officiant:
+      name: "J. G. Howard"
+      title: "Vicar"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-5
+      - name: "Mary Birks"
+        resident: resident/mary-birks
+  - number: 56
+    page: 28
+    date: "5 July 1852"
+    year: 1852
+    groom:
+      name: "Edward Hancock"
+      resident: resident/edward-hancock-born-about-1833
+      age: 20
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "Matthew Hancock"
+      father_resident: resident/matthew-hancock-born-about-1792
+      father_occupation: "Carrier"
+    bride:
+      name: "Frances Kirkby"
+      resident: resident/frances-kirkby-born-about-1830
+      age: 22
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Kirkby"
+      father_resident: resident/john-kirkby
+      father_occupation: "Book keeper"
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-6
+      - name: "Elizabeth Hancock"
+        resident: resident/elizabeth-hancock-born-about-1831
+  - number: 57
+    page: 29
+    date: "28 December 1852"
+    year: 1852
+    groom:
+      name: "James Batty"
+      resident: resident/james-batty
+      age: 28
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Sandiacre"
+      father: "Isaac Batty"
+      father_resident: resident/isaac-batty
+      father_occupation: "Maltster"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Hunt"
+      resident: resident/ann-batty-born-about-1830
+      age: 23
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Hunt"
+      father_resident: resident/samuel-hunt
+      father_occupation: "Tailor"
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "John Hunt"
+        resident: resident/john-hunt
+      - name: "Mary Eliza Doar"
+        resident: resident/mary-eliza-doar
+  - number: 58
+    page: 29
+    date: "27 March 1853"
+    year: 1853
+    groom:
+      name: "Robert Hopewell"
+      resident: resident/robert-hopewell-born-about-1832
+      age: 21
+      condition: Bachelor
+      occupation: "Joiner"
+      residence: "Stanton-by-Dale"
+      father: "George Hopewell"
+      father_resident: resident/george-hopewell
+      father_occupation: "Butcher"
+    bride:
+      name: "Sarah Messam"
+      resident: resident/sarah-messam-born-about-1830
+      age: 23
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Francis Messam"
+      father_resident: resident/francis-messam
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Smedley"
+        resident: resident/joseph-smedley
+        note: "signed with a mark"
+      - name: "Matilda Jervis"
+        resident: resident/matilda-jervis-born-about-1830
+  - number: 59
+    page: 30
+    date: "16 May 1853"
+    year: 1853
+    groom:
+      name: "Robert Hallam"
+      resident: resident/robert-hallam-born-about-1830
+      age: 23
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Hallam"
+      father_resident: resident/samuel-hallam-born-about-1790
+      father_occupation: "Labourer"
+    bride:
+      name: "Elizabeth Durow"
+      resident: resident/elizabeth-durow-born-about-1832
+      age: 21
+      condition: Spinster
+      residence: "Mapperley"
+      father: "Joseph Durow"
+      father_resident: resident/joseph-durow
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Barber"
+        resident: resident/joseph-barber-born-about-1831
+      - name: "Samuel Barber"
+        resident: resident/samuel-barber
+  - number: 60
+    page: 30
+    date: "31 May 1853"
+    year: 1853
+    groom:
+      name: "Richard Seals"
+      resident: resident/richard-seals-born-about-1835
+      age: 17
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "John Seals"
+      father_resident: resident/john-seals
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Eyre"
+      resident: resident/mary-eyre-born-about-1832
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Joseph Eyre"
+      father_resident: resident/joseph-eyre
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "Charles Seales"
+        resident: resident/charles-seales
+      - name: "Ann Seals"
+        resident: resident/ann-seals
+        note: "signed with a mark"
+  - number: 61
+    page: 31
+    date: "1 June 1853"
+    year: 1853
+    groom:
+      name: "Joseph Leopold Longmire"
+      resident: resident/joseph-leopold-longmire
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Clerk"
+      residence: "Sandiacre"
+      father: "John Martyn Longmire"
+      father_resident: resident/john-martyn-longmire
+      father_occupation: "Clerk"
+    bride:
+      name: "Alicia Maria Greame Howard"
+      resident: resident/alicia-maria-greame-howard
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton Rectory"
+      father: "John Garton Howard"
+      father_resident: resident/rev-j-g-howard
+      father_occupation: "Clerk"
+    officiant:
+      name: "Garton Howard"
+      title: "Officiating Minister"
+      resident: resident/rev-garton-howard
+    authority: "By licence"
+    witnesses:
+      - name: "Mary Eulalia Longmire"
+        resident: resident/mary-eulalia-longmire
+      - name: "Christiana Jane Howard"
+        resident: resident/christiana-jane-howard-born-about-1812
+      - name: "Elizabeth Longmire"
+        resident: resident/elizabeth-longmire
+  - number: 62
+    page: 31
+    date: "11 July 1853"
+    year: 1853
+    groom:
+      name: "Joseph Barber"
+      resident: resident/joseph-barber-born-about-1831
+      age: 22
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "Henry Barber"
+      father_resident: resident/henry-barber-born-about-1806
+      father_occupation: "Labourer"
+    bride:
+      name: "Sarah Ann Clifford"
+      resident: resident/sarah-a-barber-born-about-1835
+      age: 19
+      condition: Spinster
+      residence: "Spondon"
+      father: "Thomas Clifford"
+      father_resident: resident/thomas-clifford-2
+      father_occupation: "Glove hand"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Robert Hallam"
+        resident: resident/robert-hallam-born-about-1830
+      - name: "Elizabeth Hallam"
+        resident: resident/elizabeth-hallam
+        note: "signed with a mark"
+  - number: 63
+    page: 32
+    date: "28 February 1854"
+    year: 1854
+    groom:
+      name: "Charles Bolsover"
+      resident: resident/charles-bolsover-born-about-1830
+      age: 24
+      condition: Bachelor
+      occupation: "Joiner"
+      residence: "Chesterfield"
+      father: "Mark Bolsover"
+      father_resident: resident/mark-bolsover
+      father_occupation: "Grocer"
+    bride:
+      name: "Patience Riley"
+      resident: resident/patience-riley-born-about-1831
+      age: 23
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Riley"
+      father_resident: resident/john-riley-born-about-1799
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Darling"
+      resident: resident/rev-j-g-darling
+    authority: "By licence"
+    witnesses:
+      - name: "Charles Riley"
+        resident: resident/charles-riley-born-about-1833
+      - name: "Selina Bennett"
+        resident: resident/selina-bennett-2
+        note: "surname is unclear"
+  - number: 64
+    page: 32
+    date: "29 June 1854"
+    year: 1854
+    groom:
+      name: "John Thrush"
+      resident: resident/john-thrush-born-about-1825
+      age: 29
+      condition: Bachelor
+      occupation: "Engine fitter"
+      residence: "Stanton-by-Dale"
+      father: "David Thrush"
+      father_resident: resident/david-thrush
+      father_occupation: "Engine smith"
+    bride:
+      name: "Hannah Stevens"
+      resident: resident/hannah-stevens-born-about-1826
+      age: 28
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "Matthew Stevens"
+      father_resident: resident/matthew-stevens
+      father_occupation: "Farmer"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "William Taylor"
+        resident: resident/william-taylor
+      - name: "Jane Riley"
+        resident: resident/jane-riley-born-about-1834
+  - number: 65
+    page: 33
+    date: "10 April 1855"
+    year: 1855
+    groom:
+      name: "Thomas Wright"
+      resident: resident/thomas-wright-born-about-1822
+      age: 33
+      condition: Widower
+      occupation: "Foundryman"
+      residence: "Stanton-by-Dale"
+      father: "Richard Wright"
+      father_resident: resident/richard-wright
+      father_occupation: "Framework knitter"
+    bride:
+      name: "Elizabeth Lakin"
+      resident: resident/elizabeth-laykin-born-about-1821
+      age: 34
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "John Lakin"
+      father_resident: resident/john-laykin-born-about-1794
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "James Lakin"
+        resident: resident/james-lakin
+      - name: "Mary Cotton"
+        resident: resident/mary-cotton
+  - number: 66
+    page: 33
+    date: "1 May 1855"
+    year: 1855
+    groom:
+      name: "John Sisson"
+      resident: resident/john-sisson-born-about-1834
+      age: 21
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Sisson"
+      father_resident: resident/samuel-sisson-2
+      father_occupation: "Lace worker"
+    bride:
+      name: "Ann Winfield"
+      resident: resident/ann-sisson-born-about-1834
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Robert Winfield"
+      father_resident: resident/robert-winfield-born-about-1810
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Darling"
+      title: "Curate"
+      resident: resident/rev-j-g-darling
+    authority: "After banns"
+    witnesses:
+      - name: "Charles Riley"
+        resident: resident/charles-riley-born-about-1833
+      - name: "Sarah Judith Sisson"
+        resident: resident/sarah-judith-tucker-born-about-1838
+  - number: 67
+    page: 34
+    date: "24 May 1855"
+    year: 1855
+    groom:
+      name: "Frederick Grueber Lugard"
+      resident: resident/frederick-grueber-lugard
+      age: "Full age"
+      condition: Widower
+      occupation: "Clerk"
+      residence: "Stanton-by-Dale"
+      father: "John Lugard"
+      father_resident: resident/john-lugard
+      father_occupation: "Officer in H.M. service"
+    bride:
+      name: "Mary Jane Howard"
+      resident: resident/mary-jane-howard
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "John Garton Howard"
+      father_resident: resident/rev-j-g-howard
+      father_occupation: "Clerk"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    witnesses:
+      - name: "G. Howard"
+        resident: resident/g-howard
+      - name: "C. J. Howard"
+        resident: resident/christiana-jane-howard-born-about-1812
+      - name: "Samuel Hey"
+        resident: resident/samuel-hey
+  - number: 68
+    page: 34
+    date: "30 May 1855"
+    year: 1855
+    groom:
+      name: "William Henson"
+      resident: resident/william-henson-born-about-1830
+      age: 25
+      condition: Bachelor
+      occupation: "Labourer"
+      residence: "Stanton-by-Dale"
+      father: "John Henson"
+      father_resident: resident/john-henson
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Handford"
+      resident: resident/elizabeth-handford-born-about-1830-2
+      age: 25
+      condition: Spinster
+      occupation: "In service"
+      residence: "Stanton-by-Dale"
+      father: "William Handford"
+      father_resident: resident/william-handford-born-about-1803
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    witnesses:
+      - name: "Hannah Hanford"
+        resident: resident/hannah-hanford
+        note: "signed with a mark"
+      - name: "William Handford"
+        resident: resident/william-handford-2
+  - number: 69
+    page: 35
+    date: "31 May 1855"
+    year: 1855
+    groom:
+      name: "James Plumb"
+      resident: resident/james-plumb-born-about-1834-2
+      age: 21
+      condition: Bachelor
+      occupation: "Moulder"
+      residence: "Stanton-by-Dale"
+      father: "William Plumb"
+      father_resident: resident/william-plumb
+      father_occupation: "Framework knitter"
+    bride:
+      name: "Mary Cotton"
+      resident: resident/mary-cotton-born-about-1825
+      age: 30
+      condition: Spinster
+      occupation: "Schoolmistress"
+      residence: "Stanton-by-Dale"
+      father: "George Cotton"
+      father_resident: resident/george-cotton
+      father_occupation: "Servant"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "By licence"
+    witnesses:
+      - name: "David Cotton"
+        resident: resident/david-cotton
+      - name: "Mary Barber"
+        resident: resident/mary-barber-5
+  - number: 70
+    page: 35
+    date: "16 July 1855"
+    year: 1855
+    groom:
+      name: "William Lane"
+      resident: resident/william-lane-born-about-1831
+      age: 24
+      condition: Bachelor
+      occupation: "Builder"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Lane"
+      father_resident: resident/samuel-lane
+      father_occupation: "Publican"
+    bride:
+      name: "Ann Smith"
+      resident: resident/ann-smith-born-about-1833
+      age: 22
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "Henry Smith"
+      father_resident: resident/henry-smith-4
+      father_occupation: "Stone mason"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "John Truman"
+        resident: resident/john-truman
+        note: "signed with a mark"
+      - name: "Mary Smith"
+        resident: resident/mary-smith
+  - number: 71
+    page: 36
+    date: "3 December 1855"
+    year: 1855
+    groom:
+      name: "John Kirk"
+      resident: resident/john-kirk-born-about-1823
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Breaston"
+      father: "John Kirk"
+      father_resident: resident/john-kirk
+      father_occupation: "Stocking maker"
+    bride:
+      name: "Hannah Abbott"
+      resident: resident/hannah-kirk-born-about-1823
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Thomas Abbott"
+      father_resident: resident/thomas-abbott-born-about-1793
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Stephen Eversfield"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Zadock Plackett"
+        resident: resident/zadock-plackett
+        note: "signed with a mark"
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-2
+  - number: 72
+    page: 36
+    date: "19 January 1856"
+    year: 1856
+    groom:
+      name: "William Dowman Haywood"
+      resident: resident/william-d-haywood
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Foundry manager"
+      residence: "St Alkmund's parish, Derby"
+      father: "Thomas Haywood"
+      father_resident: resident/thomas-haywood
+      father_occupation: "Plumber"
+    bride:
+      name: "Emma Meakin"
+      resident: resident/emma-haywood-born-about-1826
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "James Meakin"
+      father_resident: resident/james-meakin
+      father_occupation: "Farmer"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "By licence"
+    witnesses:
+      - name: "Joseph Wright Cade"
+        resident: resident/joseph-wright-cade
+      - name: "Sarah Anne Haywood"
+        resident: resident/sarah-anne-haywood
+  - number: 73
+    page: 37
+    date: "21 January 1856"
+    year: 1856
+    groom:
+      name: "Francis Beardsley"
+      resident: resident/francis-beardsley-born-about-1835
+      age: 21
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "John Beardsley"
+      father_resident: resident/john-beardsley
+      father_occupation: "Miner"
+      note: "Signed with a mark."
+    bride:
+      name: "Emma Barber"
+      resident: resident/emma-barber-born-about-1838
+      age: 19
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Job Barber"
+      father_resident: resident/job-barber-born-about-1814
+      father_occupation: "Miner"
+      note: "Signed with a mark."
+    officiant:
+      name: "Stephen Eversfield"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Charles Barber"
+        resident: resident/charles-barber
+      - name: "Ellen Beardsley"
+        resident: resident/ellen-beardsley
+        note: "signed with a mark"
+  - number: 74
+    page: 37
+    date: "9 February 1857"
+    year: 1857
+    groom:
+      name: "George Simpson"
+      resident: resident/george-simpson-born-about-1835
+      age: 22
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "Benjamin Simpson"
+      father_resident: resident/benjamin-simpson
+      father_occupation: "Boatman"
+      note: "Signed with a mark."
+    bride:
+      name: "Ruth Hallam"
+      resident: resident/ruth-hallam-born-about-1836
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Samuel Hallam"
+      father_resident: resident/samuel-hallam-born-about-1790
+      father_occupation: "Labourer"
+    officiant:
+      name: "Stephen Eversfield"
+      title: "Curate"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Barber"
+        resident: resident/samuel-barber-2
+      - name: "Rebecca Durow"
+        resident: resident/rebecca-durow
+        note: "signed with a mark"
+  - number: 75
+    page: 38
+    date: "23 February 1857"
+    year: 1857
+    groom:
+      name: "Enoch Chambers"
+      resident: resident/enoch-chambers-born-about-1833
+      age: 23
+      condition: Bachelor
+      occupation: "Engine tenter"
+      residence: "Stanton-by-Dale"
+      father: "John Chambers"
+      father_resident: resident/john-chambers
+      father_occupation: "Collier"
+    bride:
+      name: "Emma Williamson"
+      resident: resident/emma-williamson-born-about-1836
+      age: 21
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "George Williamson"
+      father_resident: resident/george-williamson
+      father_occupation: "Engine fitter"
+      note: "Signed with a mark."
+    officiant:
+      name: "Stephen Eversfield"
+      title: "Curate"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Kettley"
+        resident: resident/samuel-kettley
+        note: "surname is unclear"
+      - name: "Mary Ann Williamson"
+        resident: resident/mary-ann-williamson
+  - number: 76
+    page: 38
+    date: "23 February 1857"
+    year: 1857
+    groom:
+      name: "John White"
+      resident: resident/john-white-born-about-1835
+      age: 22
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Ilkeston"
+      father: "Thomas White"
+      father_resident: resident/thomas-white
+      father_occupation: "Stocking maker"
+      note: "Signed with a mark."
+    bride:
+      name: "Ellen Barber"
+      resident: resident/ellen-barber-born-about-1837
+      age: 19
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Henry Barber"
+      father_resident: resident/henry-barber-born-about-1806
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Stephen Eversfield"
+      title: "Curate"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Barber"
+        resident: resident/samuel-barber-born-about-1833
+      - name: "Mary Hobson"
+        resident: resident/mary-hobson
+        note: "signed with a mark"
+  - number: 77
+    page: 39
+    date: "23 February 1857"
+    year: 1857
+    groom:
+      name: "John Straw"
+      resident: resident/john-straw-born-about-1836
+      age: 21
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Ilkeston"
+      father: "Richard Straw"
+      father_resident: resident/richard-straw
+      father_occupation: "Engine tenter"
+    bride:
+      name: "Betsy Barber"
+      resident: resident/betsy-barber-born-about-1836
+      age: 22
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Henry Barber"
+      father_resident: resident/henry-barber-born-about-1806
+      father_occupation: "Labourer"
+      note: "Signed with a mark."
+    officiant:
+      name: "Stephen Eversfield"
+      title: "Curate"
+      resident: resident/rev-s-eversfield
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel Barber"
+        resident: resident/samuel-barber-born-about-1833
+      - name: "Mary Hobson"
+        resident: resident/mary-hobson
+        note: "signed with a mark"
+  - number: 78
+    page: 39
+    date: "1 June 1857"
+    year: 1857
+    groom:
+      name: "John Morral"
+      resident: resident/john-morrall-born-about-1831
+      age: 25
+      condition: Bachelor
+      occupation: "Saddler"
+      residence: "Stanton-by-Dale"
+      father: "William Morral"
+      father_resident: resident/william-morrall-born-about-1811
+      father_occupation: "Saddler"
+    bride:
+      name: "Sarah Tilforth"
+      resident: resident/sarah-tilford-born-about-1834
+      age: 23
+      condition: Spinster
+      occupation: "Dressmaker"
+      residence: "Stanton-by-Dale"
+      father: "William Tilford"
+      father_resident: resident/william-tilford
+      father_occupation: "Labourer"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    witnesses:
+      - name: "Samuel Barber"
+        resident: resident/samuel-barber-3
+      - name: "Hannah Morrall"
+        resident: resident/hannah-morral-born-about-1844
+  - number: 79
+    page: 40
+    date: "5 July 1857"
+    year: 1857
+    groom:
+      name: "John Tucker"
+      resident: resident/john-tucker-born-about-1837
+      age: 21
+      condition: Bachelor
+      occupation: "Miner"
+      residence: "Stanton-by-Dale"
+      father: "William Tucker"
+      father_resident: resident/william-tucker
+      father_occupation: "Labourer"
+    bride:
+      name: "Sarah Judith Sisson"
+      resident: resident/sarah-judith-tucker-born-about-1838
+      age: 19
+      condition: Spinster
+      occupation: "Servant"
+      residence: "Stanton-by-Dale"
+      father: "Samuel Sisson"
+      father_resident: resident/samuel-sisson-2
+      father_occupation: "Lace maker"
+    officiant:
+      name: "J. G. Howard"
+      resident: resident/rev-j-g-howard
+    authority: "After banns"
+    witnesses:
+      - name: "Isaiah Thomas Norman"
+        resident: resident/isaiah-thomas-norman
+      - name: "Hannah Mary Pearson"
+        resident: resident/hannah-mary-pearson
+  - number: 80
+    page: 40
+    date: "22 September 1857"
+    year: 1857
+    groom:
+      name: "John Yeomans"
+      resident: resident/john-yeomans
+      age: "Full age"
+      condition: Bachelor
+      occupation: "Gentleman"
+      residence: "Greasley, Nottinghamshire"
+      father: "Thomas Yeomans"
+      father_resident: resident/thomas-yeomans
+      father_occupation: "Painter"
+    bride:
+      name: "Anne Blunston"
+      resident: resident/anne-blunston
+      age: "Full age"
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "William Blunston"
+      father_resident: resident/william-blunston-2
+      father_occupation: "Farmer"
+    officiant:
+      name: "Stephen Eversfield"
+      title: "Curate"
+      resident: resident/rev-s-eversfield
+    authority: "By licence"
+    witnesses:
+      - name: "Humphrey Whitehead"
+        resident: resident/humphrey-whitehead
+      - name: "Mary Severn"
+        resident: resident/mary-severn
   - number: 81
     page: 41
     date: "16 November 1857"
@@ -10565,10 +13311,10 @@ entries:
         resident: resident/walter-lewis
 ---
 
-These 320 marriages are from the register of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, their fathers, the clergyman who married them and the people who signed as witnesses.
+These 400 marriages are from the register of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, their fathers, the clergyman who married them and the people who signed as witnesses.
 
 Names are spelled as they were written, so the same family can appear in different ways. Ages are the ages given on the day. A few signatures are hard to read, and those are marked as unclear.
 
-The register starts before 1857, but entries 1 to 80 have not been copied yet. Entries 305 and 306, from 1910 or 1911, are also still to come. Numbers 259 to 262 were never used.
+The register starts in September 1837. Entries 305 and 306, from 1910 or 1911, are still to come. Numbers 259 to 262 were never used.
 
 Each name links to that person's own page, which shows where else they appear. We matched people to the censuses by name, age and family.

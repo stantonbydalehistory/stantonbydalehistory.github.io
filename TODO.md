@@ -4,7 +4,7 @@
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
-| Marriage register | Pages 41 to 152 and 154 to 203 published: 320 marriages, 1857 to 1910 and 1911 to 1932. Pages 1 to 40 and 153 have no image yet | Below |
+| Marriage register | Pages 1 to 152 and 154 to 203 published: 400 marriages, 1837 to 1910 and 1911 to 1932. Page 153 has no image yet. An earlier register, 1813 to 1837, has images and is still to be copied | Below |
 
 ## Needs a decision or manual review
 
@@ -181,12 +181,20 @@ Each census household can have `home_lot` (the sale book or the house name settl
 
 ## Marriage register
 
-Published on one page, `content/marriage/_index.md`: entries 81 to 304, November 1857 to June 1910, and 307 to 406, April 1911 to September 1932. Numbers 259 to 262 were ruled out in the register.
+Published on one page, `content/marriage/_index.md`: entries 1 to 304, September 1837 to June 1910, and 307 to 406, April 1911 to September 1932. Numbers 259 to 262 were ruled out in the register.
 
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
 - [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet
-- [ ] Pages 1 to 40 (entries 1 to 80, up to November 1857) are still to be added. No images yet
+- [ ] Earlier register, February 1813 to February 1837 (82 entries, image names D2179 A/PI 3/1): images are in Downloads, still to be copied
+- [ ] Names to check, 1837 to 1857: 1 W. Hides (Cambridge student), 5 Robina Brown (first name), 16 Elizabeth Ward, 17 John Hamilton (clergyman) and the groom's age (22 or 32), 22 James Hannay, 32 Hewett or Hewell, 47 Anne Joynes, 61 Mary Eulalia Longmire, 63 Selina Bennett, 75 Samuel Kettley
+- [ ] Date to check: no. 72 (19 January 1856, possibly written over). No. 5 has no year; it sits between entries from June and December 1838
+- [ ] 1841 census, schedule 87: Elizabeth Smith, aged 20, was linked to William Smith's wife Eliza, but they only married in 1842 (no. 18). She now has her own page. Was she his sister?
+- [ ] No. 37 names Jesse Thompson's father as John Mee, but no. 108 names him as John Thompson
+- [ ] No. 43 names Philip Smith's father as William Walker, a farmer
+- [ ] No. 53 names William Roper's father as Joseph Chadwick. Joseph Chadwick married Ann Roper in February 1837, so he was probably the stepfather
+- [ ] The register signs James B. Pugh as curate, 1840 to 1844. Is he the Rev. J. H. Pugh in the 1860 newspaper report?
+- [ ] No. 67: find a source for the family of Frederick Grueber Lugard and Mary Jane Howard
 - [ ] Check the archive reference for the register, to add to the source line. The image names suggest D2179 A/PI 3/2
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
 - [ ] Other doubtful names are marked "unclear" on the page: 307, 322, 323 and 329, 349 residence, 350, 358 father, 361, 365, 368, 384, 388, 389 and 396

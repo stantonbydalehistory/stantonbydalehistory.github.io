@@ -4,6 +4,8 @@ role: ["Rector"]
 dates:
   birth: ""
   death: ""
+possibly_same:
+  - resident/rev-james-b-pugh
 ---
 
 Rev. J. H. Pugh was Rector of Westbury, Salop (Shropshire) in 1860, but had previously served as rector or curate in Stanton-by-Dale.
