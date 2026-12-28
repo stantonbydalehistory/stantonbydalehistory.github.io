@@ -611,6 +611,50 @@ def validate_marriages(file_path, content_dir, errors, warnings):
         if entry.get('marriage') and entry['marriage'] not in weddings:
             errors.append(f"{where}: marriage not found: {entry['marriage']}")
 
+EXPECTED_SOURCE_FIELDS = {
+    'title', 'date', 'record_kind', 'place', 'reference', 'seen_at', 'read_from', 'url_original', 'residents', 'draft'
+}
+
+def validate_source(file_path, content_dir, errors, warnings):
+    """Validate a record from elsewhere (content/source)."""
+    where = file_path.relative_to(content_dir)
+    data = extract_frontmatter(file_path)
+    if not data:
+        errors.append(f"{where}: No valid frontmatter found")
+        return
+    for field in data:
+        if field not in EXPECTED_SOURCE_FIELDS:
+            errors.append(f"{where}: Unexpected field '{field}'")
+    for field in ('title', 'date', 'record_kind', 'place', 'reference', 'seen_at'):
+        if not data.get(field):
+            errors.append(f"{where}: Missing '{field}'")
+    if data.get('read_from') not in ('page', 'index'):
+        errors.append(f"{where}: 'read_from' should be 'page' or 'index'")
+    for resident in data.get('residents') or []:
+        if not resident.startswith('resident/') or not file_exists(content_dir, resident):
+            errors.append(f"{where}: resident not found: {resident}")
+
+def validate_baptisms(file_path, content_dir, errors, warnings):
+    """Validate the baptism register page."""
+    where = file_path.relative_to(content_dir)
+    data = extract_frontmatter(file_path) or {}
+    seen = set()
+    for entry in data.get('entries') or []:
+        key = (entry.get('register'), entry.get('number'))
+        here = f"{where}: baptism {key[0]}-{key[1]}"
+        if key in seen:
+            errors.append(f"{here}: number used twice")
+        seen.add(key)
+        for field in ('number', 'register', 'page', 'date', 'year', 'child', 'surname', 'officiant'):
+            if not entry.get(field):
+                errors.append(f"{here}: missing '{field}'")
+        if str(entry.get('year')) not in str(entry.get('date')):
+            errors.append(f"{here}: year does not match date")
+        for role in ('child', 'father', 'mother', 'officiant'):
+            resident = (entry.get(role) or {}).get('resident')
+            if resident and not (resident.startswith('resident/') and file_exists(content_dir, resident)):
+                errors.append(f"{here}: resident not found: {resident}")
+
 def main():
     """Main validation routine."""
     # Get content directory
@@ -679,6 +723,16 @@ def main():
     print(f"Found {len(marriage_files)} marriage register pages to validate")
     for marriage_file in marriage_files:
         validate_marriages(marriage_file, content_dir, errors, warnings)
+
+    # Validate the baptism register
+    for baptism_file in (content_dir / 'baptism').glob('*.md'):
+        validate_baptisms(baptism_file, content_dir, errors, warnings)
+
+    # Validate each record from elsewhere
+    source_files = [f for f in (content_dir / 'source').glob('*.md') if f.name != '_index.md']
+    print(f"Found {len(source_files)} records from elsewhere to validate")
+    for source_file in source_files:
+        validate_source(source_file, content_dir, errors, warnings)
 
     # Validate each photograph
     for photograph_file in photograph_files:

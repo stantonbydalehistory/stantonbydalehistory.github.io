@@ -1,0 +1,43 @@
+{{ define "main" }}
+<article>
+  <h1>💧 {{ .Title }}</h1>
+  <div class="metadata">
+    <p><strong>📅 Dates:</strong> <span class="date">{{ .Params.period }}</span></p>
+    <p><strong>📜 Source:</strong> {{ .Params.source }}</p>
+  </div>
+  <div class="content-section">
+    {{ .Content }}
+  </div>
+  {{ $years := slice }}{{ range .Params.entries }}{{ $years = $years | append .year }}{{ end }}{{ $years = $years | uniq }}
+  {{ if gt (len $years) 1 }}<p><strong>Jump to:</strong> {{ range $i, $y := $years }}{{ if $i }} · {{ end }}<a href="#year-{{ $y }}">{{ $y }}</a>{{ end }}</p>{{ end }}
+  <div style="overflow-x: auto;">
+    <table class="baptisms">
+      <thead><tr><th>No.</th><th>Date</th><th>Baptised</th><th>Parents</th><th>Living at</th><th>Occupation</th><th>Baptised by</th></tr></thead>
+      {{ range $y := $years }}
+      <tbody id="year-{{ $y }}">
+        <tr><th colspan="7" class="baptism-year">{{ $y }}</th></tr>
+        {{ range where $.Params.entries "year" $y }}
+        <tr id="baptism-{{ .register }}-{{ .number }}">
+          <td>{{ .number }}<br><small>page {{ .page }}</small></td>
+          <td>{{ .date }}</td>
+          <td><strong>{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .child.name .surname) "resident" .child.resident) }}</strong>{{ with .child.margin }}<br><small>In the margin: "{{ . }}"</small>{{ end }}{{ with .notes }}<br><small><em>Note: {{ . }}</em></small>{{ end }}</td>
+          <td>{{ $s := .surname }}{{ $f := .father }}{{ with $f }}{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .name $s) "resident" .resident) }}{{ end }}{{ with .mother }}{{ if $f }}<br>and {{ end }}{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .name $s) "resident" .resident) }}{{ end }}</td>
+          <td>{{ .abode }}</td>
+          <td>{{ .occupation }}</td>
+          <td>{{ partial "marriage-name.html" (dict "name" .officiant.name "resident" .officiant.resident) }}</td>
+        </tr>
+        {{ end }}
+      </tbody>
+      {{ end }}
+    </table>
+  </div>
+</article>
+
+<style>
+  .baptisms { width: 100%; border-collapse: collapse; background: white; }
+  .baptisms th { background: #5d4e37; color: white; padding: 0.5rem; text-align: left; font-size: 0.85rem; border: 1px solid #d4c4b0; }
+  .baptisms .baptism-year { background: #f0e9dc; color: #5d4e37; font-size: 1rem; }
+  .baptisms td { padding: 0.5rem; vertical-align: top; border: 1px solid #e5ddd3; font-size: 0.9rem; }
+  .baptisms tr:target td { background: #fff9e6; }
+</style>
+{{ end }}

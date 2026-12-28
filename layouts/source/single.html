@@ -1,0 +1,28 @@
+{{ define "main" }}
+<style>
+  .source-text { overflow-x: auto; }
+  .source-text table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  .source-text th, .source-text td { padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #e5ddd3; }
+  .source-text p { margin-bottom: 1rem; }
+</style>
+<article>
+  <h1>🔎 {{ .Title }}</h1>
+  <div class="metadata">
+    <p><strong>Record:</strong> {{ .Params.record_kind }}</p>
+    <p><strong>Place:</strong> {{ .Params.place }}</p>
+    <p><strong>Reference:</strong> {{ with .Params.url_original }}<a href="{{ . }}">{{ $.Params.reference }}</a>{{ else }}{{ .Params.reference }}{{ end }}</p>
+    {{ if eq .Params.read_from "index" }}<p><strong>Note:</strong> Copied from an index. We haven't seen the original page.</p>{{ else }}<p>Transcribed from an image of the original page.</p>{{ end }}
+  </div>
+  <div class="content-section source-text">
+    {{ .Content }}
+  </div>
+  {{ with .Params.residents }}
+  <p>👤 <strong>People:</strong> {{ range $i, $r := . }}{{ with site.GetPage $r }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</p>
+  {{ end }}
+  {{ $link := .RelPermalink }}
+  {{ range where site.RegularPages "Section" "story" }}
+    {{ if in .RawContent $link }}<p>📖 <strong>Used in:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
+  {{ end }}
+  <p><a href="/source/">All other sources →</a></p>
+</article>
+{{ end }}

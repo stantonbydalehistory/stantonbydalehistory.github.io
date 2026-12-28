@@ -71,6 +71,34 @@
   </div>
   {{ end }}
 
+  {{/* Baptism register */}}
+  {{ $baptisms := slice }}{{ $baptised := slice }}
+  {{ range $people.Get (printf "baptism:%s" $personID) | default slice }}
+    {{ if eq .as "officiant" }}{{ $baptised = $baptised | append . }}{{ else }}{{ $baptisms = $baptisms | append . }}{{ end }}
+  {{ end }}
+  {{ if or $baptisms $baptised }}
+  <hr>
+
+  <div class="content-section">
+    <h2>💧 In the Baptism Register</h2>
+    <ul>
+      {{ range $baptisms }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #5b7a8c; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#baptism-{{ .b.register }}-{{ .b.number }}" style="border: none; font-weight: bold;">{{ .b.child.name }} {{ .b.surname }}</a>
+          <br><span class="date">{{ .b.date }}</span>
+          <br><small style="color: #7d6c5a;">{{ .as }}</small>
+        </li>
+      {{ end }}
+      {{ with $baptised }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #5b7a8c; border-radius: 4px;">
+          {{ $from := (index . 0).b.year }}{{ $to := (index (last 1 .) 0).b.year }}
+          Performed <a href="{{ (index . 0).page.RelPermalink }}">{{ len . }} baptism{{ if gt (len .) 1 }}s{{ end }}</a> in the pages we have, {{ if eq $from $to }}{{ $from }}{{ else }}{{ $from }} to {{ $to }}{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
   {{/* Parish marriage register */}}
   {{ $marriages := slice }}{{ $officiated := slice }}
   {{ range $people.Get (printf "marriage:%s" $personID) | default slice }}
@@ -119,6 +147,25 @@
         {{ $from := (index . 0).b.year }}{{ $to := (index (last 1 .) 0).b.year }}
         <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
           Read banns for {{ if gt (len .) 10 }}{{ len . }} couples, {{ $from }} to {{ $to }}{{ else }}{{ range $i, $o := . }}{{ if $i }}; {{ end }}<a href="{{ .page.RelPermalink }}#banns-{{ with .b.series }}{{ . }}-{{ end }}{{ .b.number }}">{{ .b.groom.name }} and {{ .b.bride.name }}</a> ({{ .b.year }}){{ end }}{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
+  {{/* Records from outside the village */}}
+  {{ $elsewhere := slice }}
+  {{ range where site.RegularPages "Section" "source" }}{{ if in .Params.residents $personID }}{{ $elsewhere = $elsewhere | append . }}{{ end }}{{ end }}
+  {{ with $elsewhere }}
+  <hr>
+
+  <div class="content-section">
+    <h2>🔎 Other Sources</h2>
+    <ul>
+      {{ range sort . "Date" }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #5b7a8c; border-radius: 4px;">
+          <a href="{{ .RelPermalink }}" style="border: none; font-weight: bold;">{{ .Title }}</a>
+          <br><small style="color: #7d6c5a;">{{ .Date.Format "2006" }} | {{ .Params.record_kind }} | {{ .Params.place }}</small>
         </li>
       {{ end }}
     </ul>

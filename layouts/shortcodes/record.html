@@ -1,0 +1,72 @@
+{{- /* Shows one record as a card inside a story. The details come from the record's own page.
+  {{< record baptism="1867-342" >}}            register and number; several with commas
+  {{< record marriage="170" >}}                or marriage="1813-5" for the first register
+  {{< record census="1881" schedule="134" >}}
+  {{< record source="1867-utah-militia-james-slater" >}}
+*/ -}}
+{{- $where := .Position -}}
+{{- $done := false -}}
+{{- with .Get "baptism" -}}
+  {{- $page := site.GetPage "/baptism" -}}
+  {{- $rows := slice -}}
+  {{- range split . "," -}}{{- $id := trim . " " -}}{{- $hit := false -}}
+    {{- range $page.Params.entries -}}{{- if eq (printf "%s-%v" .register .number) $id -}}{{- $rows = $rows | append . -}}{{- $hit = true -}}{{- end -}}{{- end -}}
+    {{- if not $hit -}}{{- errorf "record: no baptism %q (%s)" $id $where -}}{{- end -}}
+  {{- end -}}
+  {{- $done = true -}}
+<figure class="record-card">
+<figcaption>💧 Stanton-by-Dale baptism register</figcaption>
+<div class="record-scroll"><table>
+<thead><tr><th>No.</th><th>Date</th><th>Baptised</th><th>Parents</th><th>Living at</th><th>Occupation</th></tr></thead>
+<tbody>
+{{- range $rows }}{{ $s := .surname }}{{ $f := .father }}
+<tr><td><a href="{{ $page.RelPermalink }}#baptism-{{ .register }}-{{ .number }}">{{ .number }}</a></td><td>{{ .date }}</td><td>{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .child.name $s) "resident" .child.resident) }}{{ with .child.margin }}<br><small>In the margin: "{{ . }}"</small>{{ end }}</td><td>{{ with $f }}{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .name $s) "resident" .resident) }}{{ end }}{{ with .mother }}{{ if $f }} and {{ end }}{{ partial "marriage-name.html" (dict "name" (printf "%s %s" .name $s) "resident" .resident) }}{{ end }}</td><td>{{ .abode }}</td><td>{{ .occupation }}</td></tr>
+{{- end }}
+</tbody></table></div>
+</figure>
+{{- end -}}
+{{- with .Get "marriage" -}}
+  {{- $id := . -}}{{- $page := site.GetPage "/marriage" -}}
+  {{- range $page.Params.entries -}}
+    {{- $ref := printf "%v" .number -}}{{- with .register -}}{{- $ref = printf "%s-%s" . $ref -}}{{- end -}}
+    {{- if eq $ref $id -}}{{- $done = true -}}
+<figure class="record-card">
+<figcaption>💍 <a href="{{ $page.RelPermalink }}#marriage-{{ $ref }}">Stanton-by-Dale marriage register, no. {{ .number }}</a>, {{ .date }}</figcaption>
+<div class="record-scroll"><table>
+<thead><tr><th>Name</th><th>Age</th><th>Condition</th><th>Occupation</th><th>Living at</th><th>Father</th></tr></thead>
+<tbody>
+{{- range slice .groom .bride }}
+<tr><td>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</td><td>{{ .age }}</td><td>{{ .condition }}</td><td>{{ .occupation }}</td><td>{{ .residence }}</td><td>{{ with .father }}{{ . }}{{ end }}{{ with .father_occupation }}, {{ . }}{{ end }}</td></tr>
+{{- end }}
+</tbody></table></div>
+<p><small>Married by {{ .officiant.name }}. Witnesses: {{ range $i, $w := .witnesses }}{{ if $i }}, {{ end }}{{ $w.name }}{{ end }}</small></p>
+</figure>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Get "census" -}}
+  {{- $schedule := $.Get "schedule" -}}{{- $page := site.GetPage (printf "/census/%s" .) -}}
+  {{- with $page -}}{{- range .Params.entries -}}
+    {{- if eq (printf "%v" .schedule) $schedule -}}{{- $done = true -}}
+<figure class="record-card">
+<figcaption>📊 <a href="{{ $page.RelPermalink }}#schedule-{{ .schedule }}">{{ $page.Title }}</a>, {{ with .address }}{{ . }}{{ end }}{{ if and .address .street }}, {{ end }}{{ with .street }}{{ . }}{{ end }}</figcaption>
+<div class="record-scroll"><table>
+<thead><tr><th>Name</th><th>Relation</th><th>Age</th><th>Occupation</th><th>Where born</th></tr></thead>
+<tbody>
+{{- range .household }}
+<tr><td>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</td><td>{{ .relation }}</td><td>{{ .age }}</td><td>{{ .occupation }}</td><td>{{ .birthplace }}</td></tr>
+{{- end }}
+</tbody></table></div>
+</figure>
+    {{- end -}}
+  {{- end -}}{{- end -}}
+{{- end -}}
+{{- with .Get "source" -}}
+  {{- with site.GetPage (printf "/source/%s" .) -}}{{- $done = true -}}
+<figure class="record-card">
+<figcaption>🔎 <a href="{{ .RelPermalink }}">{{ .Title }}</a>, {{ .Date.Format "2006" }}</figcaption>
+<div class="record-scroll">{{ range findRE `(?s)<(?:table|blockquote)>.*?</(?:table|blockquote)>` .Content }}{{ . | safeHTML }}{{ end }}</div>
+</figure>
+  {{- end -}}
+{{- end -}}
+{{- if not $done -}}{{- errorf "record: nothing found (%s)" $where -}}{{- end -}}

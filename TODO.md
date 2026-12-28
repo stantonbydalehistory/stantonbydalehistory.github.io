@@ -244,17 +244,49 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Baptism of Mary Jane Howard, about 1819 to 1830, Stanton or St Michael's, Derby
 - [ ] Lucy Howard's marriage to a Rev. Ussher, and what became of their son or relative Arland Samuel Ussher, born at Renhold about 1859
 - [x] James and Sarah Slater in the 1870 US census: Council Bluffs, Iowa, page 22, family 186
-- [ ] 1860 US census, Cohoes, New York, page 129 (the page before image 4235205_00131): page 130 starts with a Sarah Slater, 20, born England, factory worker, married within the year. Is her husband James at the foot of page 129?
+- [x] 1860 US census, Cohoes, New York: James, 23, is on page 131 (family 982) and Sarah, 20, is first on page 130 (family 983). The pages are bound out of order
+- [x] Slaters in the 1851 census: Thomas, 53, and Betty, 49, with Thomas, 24, Joseph, 20, William, 18, Mary, 16, James, 13, and Mathew, 11 (1851 census, Peel Bridge, Walmersley, Lancashire, HO 107/2212, schedule 68)
+- [x] William, son of Thomas (a moulder) and Betty Slater of Bury, born December 1832: probably another family, as our William was born at Hyde and his father worked on the land
+- [x] Any Mormon record of James and Sarah Slater in Sanpete, about 1861 to 1870
+  - [x] Found: Thomas Slater, born 8 November 1864 at Moroni, blessed 5 January 1865, father James, mother's first name not given; and James Slater in the same ward (Record of Members, https://www.familysearch.org/ark:/61903/1:1:X9TP-JCJ5 and .../X9KZ-Q2MM; index only, the page image is not online)
+  - [x] Found: James Slater, trumpeter, 30, cavalry company of Captain James T. S. Allred, Springtown, 1 May 1867 (https://www.familysearch.org/ark:/61903/3:1:33S7-95XQ-99QB). Also in the index at Spring City, 1 April 1866, and as J Slater, Sanpete, 1 May 1867 (not read yet)
+  - [ ] Baptism of James or Sarah, and blessings of James W. (about 1862) and Eber (about 1868): not in the FamilySearch index under Slater for Moroni, Spring City or Sanpete. Next: browse the Moroni (1861 to 1874) and Spring City ward books, if they can be opened
+  - [x] Early Church Information File: no card for our James, James W., Betty, Eber or Vials; looked at the cards for those Slater names, as the index is incomplete
+  - [ ] Sanpete membership books listed at the FamilySearch Library: Manti 1849 to 1877, Ephraim 1856 to 1879, Mount Pleasant 1858 to 1907, Moroni 1861 to 1874, Fairview 1862 to 1906
+  - [x] Church History Biographical Database: no James, Sarah, Betty or Matthew of ours among the Slaters. Nothing found for a Mormon branch at Cohoes
+  - [x] Another Mormon mill family went the same way: Thomas Greenhalgh, a warper from Colne, was at Cohoes for a time in 1865, and reached Utah in October 1866 (https://wchsutah.org/people/thomas-greenhalgh1.pdf). No known link to the Slaters
+- [x] Mormon emigrant ship Emerald Isle, Liverpool to New York, 30 November to 29 December 1855: Thomas is the only Slater on the list (archived copy of https://saintsbysea.lib.byu.edu/mii/voyage/127)
+- [ ] Thomas Slater, about 1797 to October 1864, in the Church History Biographical Database (Emerald Isle, 1855): is he James's father?
+- [x] John Slater, 18 October 1822 to 23 October 1871, who went to Utah with the Daniel D. McArthur Company in 1868, was very likely a brother of James. The Church History Biographical Database and the FamilySearch tree (LCVH-Z9P) both give his wife as Jane Booth, married 12 July 1842, and the tree has him at Walmersley in 1851
+- [x] "John Slater conversion and immigration" on FamilySearch (LCVH-Z9P, written by another researcher, not a record): Jane Booth baptised into the Mormon church in 1852, John and two children in 1867; John, Jane and five children sailed Liverpool to New York on the Colorado, 14 to 28 July 1868, then crossed with the McArthur Company, 14 August to 2 September 1868. It does not mention James, Betty or Cohoes
+- [ ] Find a record of Jane Slater's 1852 baptism (which branch? any other Slaters in it?)
+- [x] John Slater and Jane Booth, both minors of Romiley, married at Stockport on 12 July 1842 (no. 170). His father was Thomas Slater, a carter. This fits James's family, who were at Romiley when James and Mathew were born
+- [x] John was James's brother. 1841 census, township of Romiley, HO 107/112, book 10, folio 14, page 23: Thomas, 40, carter; Betty, 35; John, 15, agricultural labourer; Thomas, 15, and Joseph, 13, in cotton; William, 9; Mary, 6; James, 4; Mathew, 1
+- [x] John and Jane Slater in the 1851 census: Walmersley, HO 107/2212, folio 382, page 14, schedule 48, with Eliza, 3; John born "Haste Grove" (Hazel Grove), Cheshire. From Ancestry's index, page not read yet
+- [ ] An Ancestry tree gives James other parents (Abraham Slater and Phoebe Lees). The 1870 and 1900 censuses, with Betty and Matthew, are against it
 - [x] The Slaters after 1881: in Cohoes, New York, in 1900 (sheet 8B, family 169)
 - [ ] Sarah Slater's death near Albany, New York, in 1912, from an Ancestry tree (record not seen yet)
-- [ ] Was Matthew Slater of 22 Walnut Street, Cohoes, born January 1840, a brother of James?
+- [x] Matthew Slater of 22 Walnut Street, Cohoes, was a brother of James (1851 census)
+- [x] Likely birth of that Matthew: March quarter 1840, Stockport, volume 19, page 258, mother's maiden name Handford. Thomas Slater married Betty Handford at Stockport on 20 March 1822. No John with a Handford mother in the index, 1838 to 1842
+- [ ] James Slater's birthplace: "Hadderton", Cheshire, in 1881, but Romiley in 1851. Could it be Hatherlow, near Romiley?
+- [ ] Who was John Slater, 21, in the Cohoes house in 1860? He is not with the family in 1851
 - [x] John Slater, born near Guide Bridge: found as John Harrold Slater, September quarter 1872, Ashton-under-Lyne, 8D 448, mother's maiden name Vials
 - [x] William Vials: December quarter 1871, Ashton-under-Lyne, 8D 427, no maiden name given for the mother
 - [x] The Vials family in 1851 (Barnetby le Wold, HO 107/2116, schedule 116) and 1871 (Audenshaw, RG 10/4075, schedule 111). The Slaters are not in the house in 1871
 - [ ] The Vials family in the 1861 census: is Sarah, about 20, still at home?
 - [x] Agnes Jamieson Vials, June quarter 1870, Ashton-under-Lyne, 8D 410: no maiden name given for her mother, the same as William
-- [ ] Who was the mother of Agnes and William Vials? Their birth certificates or baptisms should name her
-- [ ] Marriage of James Slater and Sarah Vials, about 1861. FreeBMD has no Sarah Vials marrying between 1851 and 1867, and the 1868 Leeds one is too late
+- [x] William Vials's mother was Emma Vials, machine hand, of Ashton-under-Lyne (Stanton baptism register, 24 April 1881, no. 337; the age in the margin is hard to read)
+- [ ] Was Emma also the mother of Agnes Vials, born 1870?
+- [ ] Marriage of James Slater and Sarah Vials, about August 1859 to July 1860, probably at or near Cohoes, New York
+- [ ] Sources section (`content/source/`): records from outside Stanton. Two census entries were copied from Ancestry's index, so check the pages: 1841 Romiley, and John Slater at Walmersley in 1851
+- [ ] Move the references in the three older stories into the Sources section
+- [ ] Did the Civil War send the Slaters west? Cohoes in July 1860, Utah by about 1862. The 1910 US census asked men whether they were Civil War veterans
+- [ ] Who was Mattie Slater, 6, born in New York, in the Cohoes house in 1860? If she was family, some of them were there by about 1854
+- [ ] When did James Slater become an engine fitter? Labourer in Iowa in August 1870, engine fitter in April 1881. Birth certificates should give his job: John Harrold (September quarter 1872, Ashton-under-Lyne, 8D 448), then Joseph (about 1875, Dale Abbey) and Sarah E. (about 1876, Stanton)
+- [x] The family's return to America: Sarah and seven children on the Persian Monarch, London to New York, 21 June 1882, passenger 317 (Ancestry collection 7488, image NYM237_453-0772). James and Eber not with them
+- [ ] Is James the "Jas Slater", 40, labourer, alone, City of Chester, Liverpool to New York, 2 May 1881? (NYM237_436-0159). Age is four years out, and it is a common name. Where was Eber?
+- [ ] Why the Slaters came to New Stanton: Mathew and Caroline's baptisms (1881) call James an "Engine Wright". Joseph (about 1875) and Sarah E. (about 1876) are not in Ancestry's index of Derbyshire Church of England baptisms with parents James and Sarah, nor are Thomas, Eber or John: only Mathew and Caroline. Also any Stanton Ironworks wages book, or Amalgamated Society of Engineers records
+- [ ] Abram Simpson, underviewer of coal mines, Lillock Road, 1881 (schedule 52), came from Denton, close to Audenshaw and Guide Bridge. Any link to the Slaters or Vialses?
 - [ ] James and Sarah Slater in the 1871 English census, perhaps near Guide Bridge, Lancashire
 - [ ] Birth at sea of John Knowles, about 1894
 - [ ] Robert Charles Ransome and other Ipswich men: any sign of them in Durham around 1850
@@ -269,7 +301,11 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 
 ### Gravestones
 
-- [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. There are no baptism or burial registers to work from
+- [ ] Baptisms section (`content/baptism/_index.md`): started with pages 42 and 43 of the 1867 to 1905 register (nos. 329 to 344, March to May 1881). Still to download from Ancestry, "Derbyshire, England, Church of England Births and Baptisms, 1813-1916" (collection 61408): 1813-1866, the rest of 1867-1905 (101 images, D2179 A/PI/2/2) and 1906-1916. The index also has eight children of Levi and Sarah Jane Slater, 1873 to 1892: Joseph, Henry, Sarah Ann (as Salter), Thomas, Anna Mary, Lucy Hannah, Arthur and John William
+- [ ] Hard to read: no. 332 "William Bridger" Carter; the age beside no. 337, William Vials; the day of no. 343, Ada Matchett (21 or 22 May 1881)
+- [ ] Families in the baptisms with no page yet, because they lived at Sandiacre: Hall of Barbados (no. 330) and Carter, licensed victualler (no. 332)
+- [ ] Look for Stanton burials in the matching Derbyshire burials collection on Ancestry
+- [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. Burial registers have not been found yet
 
 ## A page for everyone in the censuses and marriage register
 

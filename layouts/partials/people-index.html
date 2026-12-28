@@ -1,5 +1,5 @@
 {{- /* Everything known about each resident, gathered once for the whole site.
-Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:resident/x", "read:resident/x". Use with partialCached. */ -}}
+Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:resident/x", "read:resident/x", "baptism:resident/x". Use with partialCached. */ -}}
 {{- $s := newScratch -}}
 {{- range sort (where site.RegularPages "Section" "census") "Date" -}}
   {{- $page := . -}}
@@ -31,8 +31,19 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:re
     {{- range .readers -}}{{- $s.Add (printf "read:%s" .resident) (slice (dict "page" $page "b" $b)) -}}{{- end -}}
   {{- end -}}
 {{- end -}}
+{{- with site.GetPage "/baptism" -}}{{- $page := . -}}
+  {{- range $b := .Params.entries -}}
+    {{- $name := printf "%s %s" .child.name .surname -}}
+    {{- $roles := slice (dict "r" .child.resident "as" "Baptised") (dict "r" .officiant.resident "as" "officiant") -}}
+    {{- with .father -}}{{- $roles = $roles | append (dict "r" .resident "as" (printf "Father of %s" $name)) -}}{{- end -}}
+    {{- with .mother -}}{{- $roles = $roles | append (dict "r" .resident "as" (printf "Mother of %s" $name)) -}}{{- end -}}
+    {{- range $roles -}}{{- $as := .as -}}{{- with .r -}}
+      {{- $s.Add (printf "baptism:%s" .) (slice (dict "page" $page "b" $b "as" $as)) -}}
+    {{- end -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
 {{- range $page := site.RegularPages -}}
-  {{- if not (in (slice "resident" "building" "institution") .Section) -}}
+  {{- if not (in (slice "resident" "building" "institution" "story" "source") .Section) -}}
     {{- range .Params.residents -}}{{- $s.Add (printf "record:%s" .) (slice $page) -}}{{- end -}}
   {{- end -}}
 {{- end -}}
