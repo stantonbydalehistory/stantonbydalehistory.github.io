@@ -116,9 +116,10 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
 - [x] Dale Road: lots matched to today's numbers by laying Plans No. 5 and 6 over OpenStreetMap (`content/building/dale-road/_index.md`)
+- [x] Map: Lot 66 redrawn from one photo, so plots 537 and 538 no longer appear twice. Fences straight, areas within about 5% of the sale book. Outlines of Lots 48, 67, 76, 80 and 81 tidied to match
 - [x] Map: the back fence of Lots 61 to 65 moved up to 15 m along, so that the 1912 cottage sits on Rose Cottage and the rear building of plot 543 on No. 34 (local knowledge). Boundaries kept straight and areas compared with the sale book. Keep this when the map is rebuilt
 - [ ] Dale Road: Nos. 32 and 34 are probably the two detached houses of Lot 63. Which was Job Shimwell's and which Frank Wallace's? Was No. 32 (Old Barn Cottage) a barn in 1912?
-- [ ] Dale Road: Lot 66, the farmhouse is probably No. 60 (census order 1881 to 1911, and local knowledge). Which of Nos. 52, 56 and 58 are the Barber and Stafford cottages? Line the plan up here using No. 60 when the doubled plan is repaired
+- [ ] Dale Road: Lot 66, the farmhouse is probably No. 60 (census order 1881 to 1911, and local knowledge). Which of Nos. 52, 56 and 58 are the Barber and Stafford cottages?
 - [x] Dale Road: Nos. 48 and 50 were built in the 1950s (local knowledge), on the site of the Lot 65 cottages
 - [x] Dale Road: Lot 67 is Bird Watchers Cottage, No. 74 (local knowledge, and the building on the plan is in the same place)
 - [ ] Where was the thatched cottage in Lot 60, let to Robert Brown in 1912?
