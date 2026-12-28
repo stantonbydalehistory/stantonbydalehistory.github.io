@@ -11,11 +11,11 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with 
     {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- range $page := where site.RegularPages "Section" "marriage" -}}
+{{- range $page := sort (where site.RegularPages "Section" "marriage") "Date" -}}
   {{- range $m := .Params.entries -}}
     {{- $roles := slice (dict "r" .officiant.resident "as" "officiant") -}}
     {{- range (slice (dict "p" .groom "to" .bride) (dict "p" .bride "to" .groom)) -}}{{- $to := .to -}}{{- with .p -}}
-      {{- $roles = $roles | append (dict "r" .resident "as" (printf "Married, aged %v" .age) "to" $to) -}}
+      {{- $roles = $roles | append (dict "r" .resident "as" (cond (eq (printf "%v" .age) "Full age") "Married, of full age" (printf "Married, aged %v" .age)) "to" $to) -}}
       {{- $roles = $roles | append (dict "r" .father_resident "as" (printf "Father of %s" .name)) -}}
     {{- end -}}{{- end -}}
     {{- range .witnesses -}}{{- $roles = $roles | append (dict "r" .resident "as" "Witness") -}}{{- end -}}

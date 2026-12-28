@@ -5,6 +5,7 @@ dates:
   birth: "about 1824"
   death: ""
 possibly_same:
+  - resident/john-hickson-2
   - resident/john-hickson-born-about-1824
 ---
 

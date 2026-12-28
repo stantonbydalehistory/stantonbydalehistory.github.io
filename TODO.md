@@ -4,7 +4,7 @@
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
-| Marriage register | Pages 154 to 203 published: 100 marriages, 1911 to 1932. Pages 1 to 153 have no image yet | Below |
+| Marriage register | Pages 101 to 152 and 154 to 203 published: 200 marriages, 1883 to 1910 and 1911 to 1932. Pages 1 to 100 and 153 have no image yet | Below |
 
 ## Needs a decision or manual review
 
@@ -181,17 +181,25 @@ Each census household can have `home_lot` (the sale book or the house name settl
 
 ## Marriage register
 
-Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`).
+Published: entries 201 to 304, May 1883 to June 1910 (`content/marriage/1883-1910.md`), and 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`). Numbers 259 to 262 were ruled out in the register.
 
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
-- [ ] Pages 1 to 153 (entries 1 to 306, 1850s to 1911) are still to be added. No images yet
-- [ ] Find the archive reference for the register, to add to the source line
+- [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet
+- [ ] Pages 1 to 100 (entries 1 to 200, 1850s to 1883) are still to be added. No images yet
+- [ ] Check the archive reference for the register, to add to the source line. The image names suggest D2179 A/PI 3/2
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
 - [ ] Other doubtful names are marked "unclear" on the page: 307, 322, 323 and 329, 349 residence, 350, 358 father, 361, 365, 368, 384, 388, 389 and 396
 - [ ] Irene Peckworth (no. 355) is Irene Pickworth in the 1921 census. Check which spelling is right
 - [ ] 1901 census, schedule 124, New Stanton: the family is read as "Barker", but the names match the Barks family (George Newton, William Smith, Hilda and Lucy), who appear in the 1911 census and entry 335. Check the image and correct it
-- [ ] Eliza Salt (no. 401) was the daughter of James Batty, licensed victualler. Is he the James Batty of the Seven Oaks Inn? Linked as possible
+- [ ] Eliza Salt (no. 401) was the daughter of James Batty, licensed victualler. Is he the James Batty of the Seven Oaks Inn? Linked as possible. Her first marriage (no. 208, 1885) also names him, and she is in his home in 1871
+- [ ] Dates to check, 1883 to 1910: no. 205 (14 or 17 July 1884) and no. 290 (4 or 7 March 1905)
+- [ ] Names to check, 1883 to 1910, marked "unclear" on the page: 206 Annie Mary Moorley, 207 Mary Bertha Green and M. C. Shaw, 208 A. R. Goodman, 220 Jesse Brett (clergyman), 230 John H. Godber (clergyman), M. Longden and G. N. Charlton, 245 R. G. H. Barlow, 249 Lottie Goodwin, 271 Gertrude Dacy McGill, 299 John Alge Knighton, 301 Elizabeth Ann Cooke
+- [ ] Hugh E. Kewley signs as Rector on 27 December 1904 (no. 288), but his page says he was rector from 15 November 1905. Which is right?
+- [ ] 1901 census, schedule 96: "Jane Tapworth" is Jane Lapworth in the register (no. 269). Check the image
+- [ ] 1881 census, schedule 103: the "Hunt" family of Station Road are Hurt in the register (nos. 215 and 231). Check the image
+- [ ] 1881 census, schedule 13: Charles Riley's age makes him born about 1877, but his wife and daughters show he was born about 1833. Check the image
+- [ ] Witnesses who could be either of two people in one family (father or son, mother or daughter) have their own page marked "possibly the same person": John Sisson, John Crichley, Thomas Ankers, William Frost, Rachael Frost, William Matchett, Henry Adams, Edward Cross, Louisa Jane Cross, John Hickson, Betsey Hopwell, Elizabeth Riley
 
 ## A page for everyone in the censuses and marriage register
 

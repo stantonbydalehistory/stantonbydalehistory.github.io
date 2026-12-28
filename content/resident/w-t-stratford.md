@@ -1,0 +1,3 @@
+---
+title: "W. T. Stratford"
+---

@@ -15,9 +15,11 @@
   {{ range .Params.entries }}
     {{ $years = $years | append .year }}
     {{ $o := .officiant }}
-    {{ $label := $o.name }}{{ with $o.title }}{{ $label = printf "%s, %s" $label . }}{{ end }}
-    {{ $old := index $clergy $label | default (dict "o" $o "label" $label "numbers" slice) }}
-    {{ $clergy = merge $clergy (dict $label (dict "o" $o "label" $label "count" (add (len $old.numbers) 1) "numbers" ($old.numbers | append .number))) }}
+    {{ $key := $o.resident | default $o.name }}
+    {{ $old := index $clergy $key | default (dict "titles" slice "numbers" slice) }}
+    {{ $titles := $old.titles }}{{ with $o.title }}{{ $titles = $titles | append . | uniq }}{{ end }}
+    {{ $label := $o.name }}{{ with $titles }}{{ $label = printf "%s, %s" $label (delimit . " / ") }}{{ end }}
+    {{ $clergy = merge $clergy (dict $key (dict "o" $o "label" $label "titles" $titles "count" (add (len $old.numbers) 1) "numbers" ($old.numbers | append .number))) }}
   {{ end }}
   {{ $years = $years | uniq }}
 
