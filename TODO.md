@@ -199,7 +199,7 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 - [ ] No. 43 names Philip Smith's father as William Walker, a farmer
 - [ ] No. 53 names William Roper's father as Joseph Chadwick. Joseph Chadwick married Ann Roper in February 1837, so he was probably the stepfather
 - [ ] The register signs James B. Pugh as curate, 1840 to 1844. Is he the Rev. J. H. Pugh in the 1860 newspaper report?
-- [ ] No. 67: find a source for the family of Frederick Grueber Lugard and Mary Jane Howard
+- [x] No. 67: Frederick Grueber Lugard and Mary Jane Howard were the parents of Lord Lugard, the colonial governor. Source: Wikipedia, "Frederick Lugard, 1st Baron Lugard"
 - [ ] Check the archive reference for the register, to add to the source line. The image names suggest D2179 A/PI 3/2
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
 - [ ] Other doubtful names are marked "unclear" on the page: 307, 322, 323 and 329, 349 residence, 350, 358 father, 361, 365, 368, 384, 388, 389 and 396
