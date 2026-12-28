@@ -11,4 +11,4 @@ His obituary explains why he was here. Before he was 21, the firm put him in cha
 
 He later became Mayor of Ipswich and the first chairman of Ransomes, Sims and Jefferies.
 
-Source for his life and work: [Grace's Guide](https://www.gracesguide.co.uk/Robert_Charles_Ransome).
+Source for his life and work: [Grace's Guide to British Industrial History](https://www.gracesguide.co.uk/Robert_Charles_Ransome).

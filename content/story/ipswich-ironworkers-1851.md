@@ -53,7 +53,7 @@ They had not come to farm. Most worked in the foundry or at the furnaces, and th
 
 The answer starts with a lodger in Stanhope Street. [Robert Charles Ransome](/resident/robert-charles-ransome-born-about-1831/), aged 20, was staying with [Joseph Bacon](/resident/joseph-bacon-born-about-1805/), a foundry labourer. The census taker put him down as an iron founder, then squeezed in a note: "employ'd by Ransome & May" and "150 men & boys" ([1851 census](/census/1851/#schedule-53)).
 
-Ransome and May was a well-known engineering firm in Ipswich, and Robert was one of the family. When he died in 1886, an obituary looked back at his early career. It said that before he was 21 he had been given "the entire responsibility" for important contracts for railway chairs in Durham and Derbyshire, "which were made on the spot" ([Grace's Guide](https://www.gracesguide.co.uk/Robert_Charles_Ransome)).
+Ransome and May was a well-known engineering firm in Ipswich, and Robert was one of the family. When he died in 1886, an obituary looked back at his early career. It said that before he was 21 he had been given "the entire responsibility" for important contracts for railway chairs in Durham and Derbyshire, "which were made on the spot" ([Grace's Guide to British Industrial History](https://www.gracesguide.co.uk/Robert_Charles_Ransome)).
 
 The obituary doesn't name the place in Derbyshire, and the census doesn't explain why so many Suffolk people were here. Put the two together, and it looks very much as if the place was Stanton. Two of the lodgers, [Fredrick Read](/resident/fredrick-read-born-about-1828/) and [Joseph Sewell](/resident/joseph-sewell-born-about-1823/), even gave their job as "Railway Chair Fitter".
 
