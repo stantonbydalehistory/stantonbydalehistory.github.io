@@ -19,7 +19,7 @@ This table matches the houses on the 1912 Stanhope estate sale plans with today'
 | Rose Cottage | [64](/map/1912-estate/#lot-64) | [Rose Cottage](/building/dale-road/rose-cottage/), William Waller |
 | 36, 38, 40, 42 | [64](/map/1912-estate/#lot-64) | Garden and orchard. The row was built later |
 | 48, 50 | [65](/map/1912-estate/#lot-65) | Two cottages, William Collins and Slater. Today's houses were built in the 1950s |
-| 52, 56, 58, 60 | [66](/map/1912-estate/#lot-66) | Farmhouse and yard, Henry Morley, and two cottages, Mary Barber and Richard Stafford. Not yet matched house by house |
+| 52, 56, 58, 60 | [66](/map/1912-estate/#lot-66) | [Farmhouse and two cottages](/building/dale-road/52-to-60-dale-road/). Henry Morley's farmhouse was probably No. 60. Mary Barber and Richard Stafford had the cottages |
 | 74 | [67](/map/1912-estate/#lot-67) | [Bird Watchers Cottage](/building/dale-road/bird-watchers-cottage/), then two cottages, Fred Wheatley and Eliza Winfield |
 
 ## Manor Farm side (odd numbers)
