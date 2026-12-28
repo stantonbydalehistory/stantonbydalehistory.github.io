@@ -170,7 +170,7 @@ Readings to check:
 - [ ] Page 15, schedule 51, Mary Winfield: birthplace is "do" (ditto) under Staveley, but probably Stanton is meant
 - [ ] Page 15, schedule 53, Fanny Bacon: birthplace uncertain
 - [ ] Page 16, schedule 53, Catherine Mee: birthplace uncertain
-- [ ] Page 16, schedule 53, Robert Charles Ransome: note above the occupation is small and hard to read
+- [x] Page 16, schedule 53, Robert Charles Ransome: note above the occupation checked again on the image, "employ'd by Ransome & May 150 men & boys"
 - [ ] Page 16, schedule 60, Sarah Brown: age could be 79
 - [ ] Page 16, schedule 63, Charles Plevins: surname reads "Plevins"
 - [ ] Page 16, schedule 63, Hannah Plevins: birthplace uncertain
