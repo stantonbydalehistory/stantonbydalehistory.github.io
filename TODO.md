@@ -332,6 +332,9 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
   - [ ] The birth certificate would give the parents' names, the father's job and the address
   - [x] "Certified by" is the wording of the Burial Laws Amendment Act 1880, section 10, for a churchyard burial without the Church of England service. The name is the person in charge of the burial, who might be a priest, a relative or a friend
   - [ ] Ask at Our Lady and St Thomas's, Ilkeston: is there a list of past priests, who was there in 1916, and do the baptism and burial registers for 1914 to 1919 show Belgian names or Stanton addresses?
+  - [ ] Findmypast's list of Catholic marriages shows Ilkeston, Our Lady and St Thomas of Hereford, 1876 to 1916, 375 records (seen in a search result, page not opened). Search it for Verhoeven, late 1916. Check whether it has Ilkeston baptisms and burials too
+  - [ ] Derbyshire Record Office has Ilkeston Catholic registers on microfiche (F 9), but only baptisms 1858 to 1889 and deaths 1876 to 1905: too early
+  - [ ] Nottingham Diocesan Archives: access by arrangement. Findmypast says Catholic registers are closed for 110 years, so 1914 to 1916 should be open but 1917 and 1918 may not be
   - [ ] Who was L. Simon? No Ilkeston priest of 1916 found online by name. Try the Catholic Directory for 1916 and the Nottingham diocesan archives. Canon McCarthy of Ilkeston died in 1908, so is too early
   - [ ] No sister or brother found in the GRO index for Shardlow, 1914 to 1918
   - [ ] Belgian-looking names in the birth and marriage indexes, 1914 to 1919. None is linked to Stanton yet: the indexes give only the district. Certificates or the Catholic registers would give addresses
