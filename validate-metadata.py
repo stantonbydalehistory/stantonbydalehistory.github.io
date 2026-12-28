@@ -671,8 +671,6 @@ def validate_burials(file_path, content_dir, errors, warnings):
                 errors.append(f"{here}: missing '{field}'")
         if str(entry.get('year')) not in str(entry.get('date')):
             errors.append(f"{here}: year does not match date")
-        if (entry.get('year') or 0) >= 1970:
-            errors.append(f"{here}: burials from 1970 onwards are left out")
         person, officiant = entry.get('person') or {}, entry.get('officiant') or {}
         for resident in (person.get('resident'), person.get('possibly'), officiant.get('resident')):
             if resident and not (resident.startswith('resident/') and file_exists(content_dir, resident)):

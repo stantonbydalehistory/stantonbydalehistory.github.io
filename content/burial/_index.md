@@ -111,6 +111,6 @@ entries:
       resident: resident/rev-h-e-kewley
 ---
 
-We have started with one page of the parish burial registers, from 1924, and more will follow. Burials from 1970 onwards are left out.
+We have started with one page of the parish burial registers, from 1924, and more will follow.
 
 The dates are when people were buried, not when they died. The numbers on this page were corrected in the register, and we give the corrected ones.
