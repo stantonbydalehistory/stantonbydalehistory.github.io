@@ -11,4 +11,4 @@ He was born near Ipswich and studied at Oxford. The 1861 census found him farmin
 
 They later moved to Norway, where he served as an English clergyman. In 1880 they came to the farm of Tysse, near Dale in Fjaler. He studied the languages of the world there, and they had 11 children ([Kringom, "The Landmark and Lillingston families at Tysse"](https://kringom.no/en/fjaler/families-landmark-and-lillingston-tysse)).
 
-Their house, Lillingstonheimen, is now a museum. A daughter lived there until she died in 1968, and left it to the local council ([Fortidsminneforeningen](https://fortidsminneforeningen.no/en/museum/lillingstonheimen/)).
+Their house, Lillingstonheimen, is now a museum. His daughter Edith lived there until she died in 1967 ([NRK](https://www.nrk.no/vestland/i-den-vesle-bygda--bur-alexander-aleine-i-eit-britisk-herskapshus-1.15301861)), and left it to the local council ([Fortidsminneforeningen](https://fortidsminneforeningen.no/en/museum/lillingstonheimen/)).
