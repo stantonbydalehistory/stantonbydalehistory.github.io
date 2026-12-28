@@ -35,7 +35,7 @@ Things that only show up when several records are read side by side. Each one sa
 - **"Given up" (sure).** Levi Slater, a widower, and Ann Ward, a widow, had their banns read twice in 1871. In place of the third reading it says "Given up". *Banns no. 64.*
 - **Called off (sure).** The 1928 banns of Wilfred Fisher and Grace Ethel Bush are crossed out and marked "Cancelled". *Banns no. 157 (second numbering).*
 - **Two witnesses who paired up (likely).** John Sisson and Kate Abell signed as witnesses at Marian Sisson's wedding in 1890. In 1892 banns were read for John Sisson and Kate Abel. *Register no. 217; banns no. 178.*
-- **A lead on the missing page (likely).** Page 153 of the register, with weddings 305 and 306, is missing. Two couples whose brides lived here have banns from the right months and no wedding: Alfred James Taylor and Estha Newton (1910), and Arthur Haywood and Mary Ann Chattings (1911). *Banns nos. 61 and 63 (second numbering).*
+- **The missing page, half guessed (sure).** Page 153 of the register was missing. The banns suggested two couples for it, and one was right: Arthur Haywood and Mary Ann Chattings. The other wedding was by licence, so it had no banns. *Register nos. 305 and 306; banns no. 63 (second numbering).*
 
 ## Good stories from the newspapers
 

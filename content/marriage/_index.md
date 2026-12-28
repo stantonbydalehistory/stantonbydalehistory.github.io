@@ -2,7 +2,7 @@
 title: "Marriages and Banns 1813 to 1932"
 date: 1813-02-23
 period: "23 February 1813 to 10 September 1932"
-source: "Stanton-by-Dale parish church, registers of marriages: 1813 to 1837 (entries 1 to 82) and 1837 to 1932 (entries 1 to 304 and 307 to 406)"
+source: "Stanton-by-Dale parish church, registers of marriages: 1813 to 1837 (entries 1 to 82) and 1837 to 1932 (entries 1 to 406)"
 entries:
   - number: 1
     register: "1813"
@@ -12007,6 +12007,72 @@ entries:
         resident: resident/caleb-pearson-born-about-1881
       - name: "Amy Williams"
         resident: resident/amy-williams
+  - number: 305
+    page: 153
+    date: "5 October 1910"
+    year: 1910
+    groom:
+      name: "Alfred Swindell"
+      resident: resident/alfred-swindell-born-about-1885
+      age: 26
+      condition: Bachelor
+      occupation: "Inn Keeper"
+      residence: "Ilkeston"
+      father: "Benjamin Swindell"
+      father_resident: resident/benjamin-swindell
+      father_occupation: "Inn Keeper"
+    bride:
+      name: "Evelyn Mary Cross"
+      resident: resident/evelyn-mary-swindell-born-about-1891
+      age: 22
+      condition: Spinster
+      occupation: "School Teacher"
+      residence: "Stanton-by-Dale"
+      father: "James Gilbert Cross"
+      father_resident: resident/james-gilbert-cross
+      father_occupation: "Carrier"
+    officiant:
+      name: "Rev. Hugh E. Kewley"
+      resident: resident/rev-h-e-kewley
+      title: "Rector"
+    authority: "By licence"
+    witnesses:
+      - name: "Thomas Doar"
+        resident: resident/thomas-doar
+      - name: "Ida M. Cross"
+        resident: resident/ida-m-cross
+  - number: 306
+    page: 153
+    date: "17 April 1911"
+    year: 1911
+    groom:
+      name: "Arthur Haywood"
+      resident: resident/arthur-haywood-born-about-1884
+      age: 26
+      condition: Bachelor
+      occupation: "Pipe Moulder"
+      residence: "Stanton-by-Dale"
+      father: "George Haywood"
+      father_resident: resident/george-haywood
+      father_occupation: "Labourer"
+    bride:
+      name: "Mary Ann Chattings"
+      resident: resident/mary-ann-haywood-born-about-1886
+      age: 24
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+      father: "Cornelius Chattings"
+      father_resident: resident/cornelius-chattings-born-about-1862
+      father_occupation: "Furnaceman"
+    officiant:
+      name: "Rev. Hugh E. Kewley"
+      resident: resident/rev-h-e-kewley
+      title: "Rector"
+    witnesses:
+      - name: "James Chattings"
+        resident: resident/james-chattin-born-about-1886
+      - name: "Hannah Hall"
+        resident: resident/hannah-hall
   - number: 307
     page: 154
     date: "19 April 1911"
@@ -21345,6 +21411,7 @@ banns:
       - name: "W. S. Kilpack"
         resident: resident/rev-w-s-kilpack
         note: "3rd"
+    marriage: 306
     notes: "The first date is written as 28 March, which was a Tuesday; the Sunday was the 26th."
   - number: "64"
     series: 2
@@ -24080,10 +24147,10 @@ banns:
     notes: "A note reads \"20 August\"."
 ---
 
-These 482 marriages are from two registers of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, the clergyman who married them and the people who signed as witnesses. The first register, from 1813 to February 1837, does not give ages, occupations or fathers.
+These 484 marriages are from two registers of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, the clergyman who married them and the people who signed as witnesses. The first register, from 1813 to February 1837, does not give ages, occupations or fathers.
 
 Names are spelled as they were written, so the same family can appear in different ways. Ages are the ages given on the day. A few signatures are hard to read, and those are marked as unclear.
 
-The second register starts in September 1837, and its numbers start again from 1. Entries 305 and 306, from 1910 or 1911, are still to come. Numbers 259 to 262 were never used.
+The second register starts in September 1837, and its numbers start again from 1. Numbers 259 to 262 were never used.
 
 Each name links to that person's own page, which shows where else they appear. We matched people to the censuses by name, age and family.

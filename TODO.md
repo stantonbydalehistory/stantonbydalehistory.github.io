@@ -4,7 +4,7 @@
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
-| Marriage register | Pages 1 to 152 and 154 to 203 of the second register published, and all of the first (1813 to 1837): 482 marriages. Page 153 has no image yet | Below |
+| Marriage register | Both registers published in full, 1813 to 1932: 484 marriages | Below |
 
 Interesting things found along the way are kept in `FINDS.md`.
 
@@ -183,11 +183,12 @@ Each census household can have `home_lot` (the sale book or the house name settl
 
 ## Marriage register
 
-Published on one page, `content/marriage/_index.md`: entries 1 to 304, September 1837 to June 1910, and 307 to 406, April 1911 to September 1932. Numbers 259 to 262 were ruled out in the register.
+Published on one page, `content/marriage/_index.md`: entries 1 to 406, September 1837 to September 1932. Numbers 259 to 262 were ruled out in the register.
 
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
-- [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet. Likely couples, from the banns: Alfred James Taylor and Estha Riste Newton (September 1910), and Arthur Haywood and Mary Ann Chattings (April 1911)
+- [x] Page 153 (entries 305 and 306) added. Alfred James Taylor and Estha Riste Newton, whose banns were read in September 1910, did not marry here
+- [ ] Evelyn Mary Cross (no. 305) was probably related to Edith Doar, born Cross. Harold A. Cross, boarding with the Doars in 1921, was also born at Walthamstow. Ida M. Cross, the witness, may be another
 - [x] First register, February 1813 to February 1837: all 82 entries published (image names suggest D2179 A/PI 3/1). A crossed-out entry from 1954 or 1958, written in the wrong book, was left out
 - [ ] Names to check in the first register, marked "unclear" on the page: 1 Frances Frost, 2 Sarah Beton, 5 Mary Cotton and the month, 7 William Kings, 8 Thomas Hirst, 17 Samuel May, 21 M. Geo. Breay (clergyman), 23 Mary Freeman, 24 B. James Smith, 31 Lydia Pitchett, Pritchet or Fitchett, 39 Jane Hawksworth, 50 S. Scattergood, 59 John Beaighton, 62 Sophia Lord, 67 Ann Walley, 69 William Felton, 71 Elizabeth Bussford, 75 Bet Bowman
 - [ ] First register, nos. 3 and 5 are signed A. D. Flamstead, and nos. 4 and 7 to 9 R. D. Flamsteed. Are they one clergyman?
@@ -224,7 +225,7 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 
 ### Banns, 1857 to 1932
 
-All 435 entries are on the Marriages page, and 294 of them link to a wedding here. The rest are not in our registers. The image names suggest D2179 A/PI 5/1.
+All 435 entries are on the Marriages page, and 295 of them link to a wedding here. The rest are not in our registers. The image names suggest D2179 A/PI 5/1.
 
 - [ ] Doubtful names: 40 Mary Horton or Norton, 99 Fowler or Fosler, 193 Bradden or Bradder, 235 Hensbergh, 269 Newcombe, 280 Soutter, 282 Higham, 287 Blanchin (Blanchon in the 1901 census), 290 Babbs
 - [ ] Doubtful names, second numbering from 1910: 61 Estha Riste Newton, 63 Chattings or Chattin, 88 Mary Tharrett Timperley, 109 Bele or Bell, 116 Braed or Broad, 124 Emmens and Keightley, 143 Jarah or Zarah Towle, 170 Sumter

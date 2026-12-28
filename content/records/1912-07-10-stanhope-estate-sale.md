@@ -910,7 +910,7 @@ Mr. [Dick Richard Scattergood](/resident/d-r-scattergood/) occupies 5 acres 1 ro
 
 Mr. [John Henry Brown](/resident/john-henry-brown/) occupies 1 acre 2 roods 14 perches, or thereabouts, on yearly tenancy at an apportioned annual rent of £2 6s. 6d.
 
-Nos. 743 and 742, containing 3 acres and 27 perches or thereabouts, are Allotment Gardens, and are let with Cottages in Stanton Village on monthly tenancies to Messrs. [Frederick John Pickering](/resident/frederick-john-pickering/), [John Thornley](/resident/john-thornley/), George Winfield, [Arthur Haywood](/resident/arthur-haywood/ "Possibly this person. Not confirmed."), and [James Winfield](/resident/james-winfield/), and to Mr. [Thomas Barber](/resident/thomas-barber/) on yearly tenancy at apportioned rents amounting to £7 19s. 0d. per annum.
+Nos. 743 and 742, containing 3 acres and 27 perches or thereabouts, are Allotment Gardens, and are let with Cottages in Stanton Village on monthly tenancies to Messrs. [Frederick John Pickering](/resident/frederick-john-pickering/), [John Thornley](/resident/john-thornley/), George Winfield, [Arthur Haywood](/resident/arthur-haywood-born-about-1884/ "Possibly this person. Not confirmed."), and [James Winfield](/resident/james-winfield/), and to Mr. [Thomas Barber](/resident/thomas-barber/) on yearly tenancy at apportioned rents amounting to £7 19s. 0d. per annum.
 
 The remainder of the Lot (10 acres 1 rood and 19 perches) is in hand.
 
@@ -1199,7 +1199,7 @@ Tithe Rent Charge 9d.
 
 *(Coloured Yellow and numbered 574 on Plan No. 5.)*
 
-A COMPACT ROW OF **Five Well Built Brick and Slated Cottages, WITH GARDENS AND OUTBUILDINGS, KNOWN AS CHAPEL ROW,** Containing an area of 1 rood and 25 perches, and in the occupations of Messrs. [Arthur Haywood](/resident/arthur-haywood/ "Possibly this person. Not confirmed."), George Hall, [Henry Winfield](/resident/henry-winfield/), [Frank Teate](/resident/frank-teate/), and [Edwin Barber](/resident/edwin-barber/) on monthly tenancies at apportioned rents amounting in the whole to £36 8s. per annum.
+A COMPACT ROW OF **Five Well Built Brick and Slated Cottages, WITH GARDENS AND OUTBUILDINGS, KNOWN AS CHAPEL ROW,** Containing an area of 1 rood and 25 perches, and in the occupations of Messrs. [Arthur Haywood](/resident/arthur-haywood-born-about-1884/ "Possibly this person. Not confirmed."), George Hall, [Henry Winfield](/resident/henry-winfield/), [Frank Teate](/resident/frank-teate/), and [Edwin Barber](/resident/edwin-barber/) on monthly tenancies at apportioned rents amounting in the whole to £36 8s. per annum.
 
 Tithe Rent Charge 1s. 5d.
 

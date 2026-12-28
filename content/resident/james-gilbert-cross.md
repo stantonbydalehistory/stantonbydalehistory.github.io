@@ -1,0 +1,3 @@
+---
+title: "James Gilbert Cross"
+---
