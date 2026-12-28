@@ -16,8 +16,9 @@ This table matches the houses on the 1912 Stanhope estate sale plans with today'
 | 26 | [62](/map/1912-estate/#lot-62) | Garden of the house that is now No. 30 |
 | 30 | [62](/map/1912-estate/#lot-62) | [House](/building/dale-road/30-dale-road/), James Martin |
 | 32 | [63](/map/1912-estate/#lot-63) | One of the buildings in a lot with two detached houses, Job Shimwell and Frank Wallace. The plan does not show which buildings were the houses |
-| 34 and Rose Cottage | [64](/map/1912-estate/#lot-64) | [Rose Cottage](/building/dale-road/rose-cottage/), William Waller |
-| 36, 38, 40, 42 | [64](/map/1912-estate/#lot-64) | Garden and orchard of Rose Cottage. The row was built later |
+| 34 | [64](/map/1912-estate/#lot-64) | [Cottage](/building/dale-road/rose-cottage/), William Waller |
+| Rose Cottage | [64](/map/1912-estate/#lot-64) | Garden and orchard. No house on the plan |
+| 36, 38, 40, 42 | [64](/map/1912-estate/#lot-64) | Garden and orchard. The row was built later |
 | 48, 50 | [65](/map/1912-estate/#lot-65) | Two cottages, William Collins and Slater. Today's houses do not line up with the buildings on the plan |
 | 52, 56, 58, 60 | [66](/map/1912-estate/#lot-66) | Farmhouse and yard, Henry Morley, and two cottages, Mary Barber and Richard Stafford. Not yet matched house by house |
 

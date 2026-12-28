@@ -116,7 +116,7 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
 - [x] Dale Road: lots matched to today's numbers by laying Plans No. 5 and 6 over OpenStreetMap (`content/building/dale-road/_index.md`)
-- [ ] Dale Road, still to settle: which is Rose Cottage today? The cottage on the 1912 plan is where OpenStreetMap has No. 34, but it marks Rose Cottage as a separate house just behind
+- [ ] Dale Road, still to settle: today's Rose Cottage is next door to No. 36, set back (local knowledge), but the 1912 cottage is where No. 34 is. Is No. 34 the old cottage, and was today's Rose Cottage built later? Which one did Hannah Waller have in 1939?
 - [ ] Dale Road: were both houses in Lot 63 replaced, or is No. 32 (Old Barn Cottage) one of them? The other building on the plan is where OpenStreetMap shows a barn between Nos. 30 and 32
 - [ ] Dale Road: Lot 66, which of Nos. 52 to 60 are the old farmhouse and two cottages? Redo when the doubled plan there is repaired
 - [ ] Dale Road: are Nos. 48 and 50 newer than 1912? They do not line up with the Lot 65 cottages
