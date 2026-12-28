@@ -20,3 +20,5 @@ On 6 April 1930 he gave a [lecture at Balliol College, Oxford](/records/1930-04-
 He was instrumental in the company's gift of the playing field to Stanton-by-Dale village and officially opened it on May 14, 1937.
 
 In his opening speech, he referred to the old sporting stalwarts of Stanton-by-Dale and encouraged the children to live up to the example of their elders, while paying tribute to the Parish Council and Coronation Committee.
+
+He formed a works committee in 1921 and the Stanton Division of the St. John Ambulance Brigade in 1923. After his funeral at St Michael's on 23 January 1954 he was buried in the churchyard, with men of the brigade as his bearers.
