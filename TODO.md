@@ -209,4 +209,4 @@ These are published, and their claims come from newspaper property features.
 ## 1912 estate map repairs
 
 - [ ] Lot 30: plot 648 is split in two where two plan photos meet
-- [ ] Lot 66: the plan is doubled where two photos meet, and the outline needs redrawing
+- [x] Lot 66: the plan was doubled where two photos meet, and the outline needed redrawing
