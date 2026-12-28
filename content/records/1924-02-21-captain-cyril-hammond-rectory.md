@@ -19,6 +19,11 @@ sources:
     date: 1924-02-21
     page: 3
     notes: "Much of the inquest evidence is word for word the same."
+  - type: "newspaper"
+    title: "Derbyshire Advertiser and Journal"
+    date: 1924-02-23
+    page: 7
+    notes: "Appears to be the same report as the Derby Daily Telegraph."
 ---
 
 *[Two papers reported the inquest on the same day, and parts of the two reports are word for word the same. Both are given in full.]*
