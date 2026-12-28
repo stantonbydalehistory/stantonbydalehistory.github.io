@@ -331,9 +331,16 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
   - [x] Birth: registered at Shardlow, June quarter 1916, vol. 7b page 1008, mother's maiden name Peeters (indexed as "Declerg" by the GRO and "Decleroq" on Ancestry). Death registered at Shardlow the same quarter. Peeters is also a Belgian name
   - [ ] The birth certificate would give the parents' names, the father's job and the address
   - [x] "Certified by" is the wording of the Burial Laws Amendment Act 1880, section 10, for a churchyard burial without the Church of England service. The name is the person in charge of the burial, who might be a priest, a relative or a friend
+  - [ ] Ask at Our Lady and St Thomas's, Ilkeston: is there a list of past priests, who was there in 1916, and do the baptism and burial registers for 1914 to 1919 show Belgian names or Stanton addresses?
   - [ ] Who was L. Simon? No Ilkeston priest of 1916 found online by name. Try the Catholic Directory for 1916 and the Nottingham diocesan archives. Canon McCarthy of Ilkeston died in 1908, so is too early
   - [ ] No sister or brother found in the GRO index for Shardlow, 1914 to 1918
-  - [ ] Another family in the district with Belgian-looking names: Franscois D'Haese, born December quarter 1916, Shardlow, vol. 7b page 874, mother Vanden Brock. Where did they live?
+  - [ ] Belgian-looking names in the birth and marriage indexes, 1916 to 1919. None is linked to Stanton yet: the indexes give only the district. Certificates or the Catholic registers would give addresses
+    - Shardlow district: Franscois D'Haese, born Dec quarter 1916 (7b 874), mother Vanden Brock
+    - Shardlow district: Joseph Verhoeven and Cecilia Van Den Brock, married Dec quarter 1916. Was Cecilia related to Franscois's mother?
+    - Shardlow district: Henrie H. (Mar quarter 1916), Ramon L. (June quarter 1917) and Maria L. (June quarter 1918) Van Wolvelaer
+    - Basford district, which took in Ilkeston but also the edge of Nottingham: Joseph Van Unsel (Dec quarter 1916), Rita (Mar quarter 1917) and Doris (June quarter 1918) Van Herrewege, Julia Vanden Heuvel (June quarter 1918)
+    - Only names starting with Van and Ver, and mothers starting with Van, have been searched. Still to try: De, Declerc, Peeters, Janssens, Maes, Claes, Willems, and Basford marriages. The indexes searched start in 1916, so 1914 and 1915 need the GRO or FreeBMD
+    - Nothing under Van in the Derbyshire Church of England burials for 1915 to 1919 or baptisms to 1916 looks Belgian
   - [ ] Amandus Lifibori (Nottingham Evening Post, 6 January 1916): the surname looks like a reporter's guess. Nothing found for "Lefebure"
   - [ ] National Archives MH 8 history cards for Belgian refugees are filed by surname, on paper at Kew: De Clercq, Peeters, D'Haese
   - [ ] Newspapers, 1914 to 1919: "Belgian" with Stanton, Ilkeston, Sandiacre
