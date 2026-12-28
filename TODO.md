@@ -243,8 +243,11 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Marriage of Claude Augustus Lillingston and Edith Pares, autumn 1863, probably at Ockbrook
 - [ ] Baptism of Mary Jane Howard, about 1819 to 1830, Stanton or St Michael's, Derby
 - [ ] Lucy Howard's marriage to a Rev. Ussher, and what became of their son or relative Arland Samuel Ussher, born at Renhold about 1859
-- [ ] James and Sarah Slater in the 1870 US census: an Ancestry tree has them at Council Bluffs, Iowa (image not seen yet)
-- [ ] The Slaters after 1881: the same tree has them going back to America in 1882 and Sarah dying near Albany, New York, in 1912 (records not seen yet)
+- [x] James and Sarah Slater in the 1870 US census: Council Bluffs, Iowa, page 22, family 186
+- [ ] 1860 US census, Cohoes, New York, page 129 (the page before image 4235205_00131): page 130 starts with a Sarah Slater, 20, born England, factory worker, married within the year. Is her husband James at the foot of page 129?
+- [x] The Slaters after 1881: in Cohoes, New York, in 1900 (sheet 8B, family 169)
+- [ ] Sarah Slater's death near Albany, New York, in 1912, from an Ancestry tree (record not seen yet)
+- [ ] Was Matthew Slater of 22 Walnut Street, Cohoes, born January 1840, a brother of James?
 - [x] John Slater, born near Guide Bridge: found as John Harrold Slater, September quarter 1872, Ashton-under-Lyne, 8D 448, mother's maiden name Vials
 - [x] William Vials: December quarter 1871, Ashton-under-Lyne, 8D 427, no maiden name given for the mother
 - [x] The Vials family in 1851 (Barnetby le Wold, HO 107/2116, schedule 116) and 1871 (Audenshaw, RG 10/4075, schedule 111). The Slaters are not in the house in 1871
