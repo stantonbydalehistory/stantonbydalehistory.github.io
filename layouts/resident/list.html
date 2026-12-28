@@ -10,7 +10,7 @@
 {{ range (split "ABCDEFGHIJKLMNOPQRSTUVWXYZ" "") }}{{ if $groups.Get . }}{{ $letters = $letters | append . }}{{ end }}{{ end }}
 <h1>👤 Residents</h1>
 <p style="font-style: italic; color: #7d6c5a; font-size: 1.1rem;">
-  The {{ len $pages }} people named in the censuses, the marriage register and other village records. A few only visited, or came here to marry. ✍️ marks people with something written about them.
+  The {{ len $pages }} people named in the censuses, the marriage register and other village records. Some only visited, came here to marry, or lived nearby on the estate. ✍️ marks people with something written about them.
 </p>
 <p><label for="find-resident"><strong>Find a person:</strong></label> <input id="find-resident" type="search" placeholder="Type a name or birth year" autocomplete="off"> <span id="found-residents" aria-live="polite"></span></p>
 <p id="resident-letters">{{ range $letters }}<a href="#letter-{{ . }}">{{ . }}</a> {{ end }}</p>

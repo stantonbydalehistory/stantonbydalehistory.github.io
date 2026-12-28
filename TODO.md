@@ -203,6 +203,16 @@ People were matched between censuses by name, age, birthplace and family. Doubtf
 - [ ] George Holmes the butcher: his wife Elizabeth is 38 in 1851 and 40 in 1861. One wife or two?
 - [ ] People with no page because the name is missing or unread: William and Sarah (1841), Jane and an unnamed man in a barn (1861), and Alice Coe's unnamed grandson (1911)
 
+## Names in the 1912 sale book
+
+Tenants and leaseholders link to resident pages. People who only appear in old deeds, and the agents, do not.
+
+- [ ] John Smith, Lots 5, 12, 16 and 18: the gamekeeper or the landlord of the Seven Oaks? Not linked
+- [ ] George Winfield, allotment in Lot 45: born about 1844 or 1863? Not linked
+- [ ] James Winfield, garden in Lot 84 on the Dale Road: the Stanhope Street bricklayer or someone else? Not linked
+- [ ] Surnames only, not linked: Cook and Carver the butchers (Lot 51), Slater (Lot 65)
+- [ ] Joseph Wright of Lot 125 (let for life with William Wright): the Joseph Wright who lived near the Cat and Fiddle? Linked as possible
+
 ## Resident pages made from the 1911 census
 
 - [ ] Check the pages for people named in the 1912 sale book. They are published. Matches to other censuses use name, age and birthplace, and weaker ones are listed as "possibly the same person" on the resident page

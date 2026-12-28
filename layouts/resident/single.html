@@ -6,8 +6,9 @@
   {{ $personID := cond (eq $dir "") .File.BaseFileName (printf "%s/%s" $dir .File.BaseFileName) }}
   {{ $people := partialCached "people-index.html" . }}
 
+  {{ $dates := .Params.dates | default dict }}
+  {{ if or .Params.birth .Params.death $dates.birth $dates.death .Params.roles .Params.aliases .Params.notes }}
   <div class="metadata">
-    {{ $dates := .Params.dates | default dict }}
     {{ with .Params.birth | default $dates.birth }}<p><strong>📅 Born:</strong> {{ . }}</p>{{ end }}
     {{ with .Params.death | default $dates.death }}<p><strong>⚰️ Died:</strong> {{ . }}</p>{{ end }}
     {{ with .Params.roles }}<p><strong>💼 Roles:</strong> {{ delimit . ", " }}</p>{{ end }}
@@ -20,6 +21,7 @@
       <p style="margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e5ddd3;"><strong>ℹ️ Notes:</strong> {{ . }}</p>
     {{ end }}
   </div>
+  {{ end }}
 
   {{ with .Content }}
   <div class="content-section">
@@ -91,7 +93,7 @@
 
   {{/* Lots of the 1912 estate sale, from the census entries for this person */}}
   {{ $map := site.GetPage "map/1912-estate" }}
-  {{ $lots := slice }}{{ $maybeLots := slice }}
+  {{ $lots := .Params.lots | default slice }}{{ $maybeLots := .Params.lots_possible | default slice }}
   {{ range $censusAppearances }}
     {{ $lots = $lots | append (.person.lots | default slice) }}
     {{ $maybeLots = $maybeLots | append (.person.lots_possible | default slice) }}

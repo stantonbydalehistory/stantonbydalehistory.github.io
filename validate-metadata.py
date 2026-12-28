@@ -68,6 +68,7 @@ EXPECTED_INSTITUTION_FIELDS = {
 EXPECTED_RESIDENT_FIELDS = {
     'title', 'role', 'roles', 'dates', 'birth', 'death',
     'aliases', 'draft',
+    'lots', 'lots_possible',  # lots naming them in the 1912 sale book, if not on their census entry
     'possibly_same',  # other resident pages that may be the same person
     'buildings',  # deprecated, should be derived from records
     'institutions',  # deprecated, should be derived from records
@@ -315,6 +316,11 @@ def validate_resident(file_path, content_dir, errors, warnings):
         if field not in EXPECTED_RESIDENT_FIELDS:
             errors.append(f"{relative_path}: Unexpected field '{field}'")
     
+    for key in ('lots', 'lots_possible'):
+        for lot in frontmatter.get(key) or []:
+            if lot not in sale_lots(content_dir):
+                errors.append(f"{relative_path}: {key} '{lot}' is not a lot in the sale book")
+
     for other in frontmatter.get('possibly_same') or []:
         if not other.startswith('resident/') or not file_exists(content_dir, other):
             errors.append(f"{relative_path}: possibly_same '{other}' does not exist")
