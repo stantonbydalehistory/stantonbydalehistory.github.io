@@ -249,7 +249,8 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [x] William Vials: December quarter 1871, Ashton-under-Lyne, 8D 427, no maiden name given for the mother
 - [x] The Vials family in 1851 (Barnetby le Wold, HO 107/2116, schedule 116) and 1871 (Audenshaw, RG 10/4075, schedule 111). The Slaters are not in the house in 1871
 - [ ] The Vials family in the 1861 census: is Sarah, about 20, still at home?
-- [ ] Agnes Jamieson Vials, June quarter 1870, Ashton-under-Lyne, 8D 410: does the General Register Office index give a maiden name for her mother?
+- [x] Agnes Jamieson Vials, June quarter 1870, Ashton-under-Lyne, 8D 410: no maiden name given for her mother, the same as William
+- [ ] Who was the mother of Agnes and William Vials? Their birth certificates or baptisms should name her
 - [ ] Marriage of James Slater and Sarah Vials, about 1861. FreeBMD has no Sarah Vials marrying between 1851 and 1867, and the 1868 Leeds one is too late
 - [ ] James and Sarah Slater in the 1871 English census, perhaps near Guide Bridge, Lancashire
 - [ ] Birth at sea of John Knowles, about 1894
