@@ -15,11 +15,10 @@ This table matches the houses on the 1912 Stanhope estate sale plans with today'
 | 22, 24 | [61](/map/1912-estate/#lot-61) | [Two cottages](/building/dale-road/22-and-24-dale-road/), George Winfield and Frederick John Pickering |
 | 26 | [62](/map/1912-estate/#lot-62) | Garden of the house that is now No. 30 |
 | 30 | [62](/map/1912-estate/#lot-62) | [House](/building/dale-road/30-dale-road/), James Martin |
-| 32 | [63](/map/1912-estate/#lot-63) | One of the buildings in a lot with two detached houses, Job Shimwell and Frank Wallace. The plan does not show which buildings were the houses |
-| 34 | [64](/map/1912-estate/#lot-64) | [Cottage](/building/dale-road/rose-cottage/), William Waller |
-| Rose Cottage | [64](/map/1912-estate/#lot-64) | Garden and orchard. No house on the plan |
+| 32, 34 | [63](/map/1912-estate/#lot-63) | Two detached houses with outbuildings, Job Shimwell and Frank Wallace. Nos. 32 and 34 match two of the buildings on the plan, but it does not show which buildings were the houses |
+| Rose Cottage | [64](/map/1912-estate/#lot-64) | [Rose Cottage](/building/dale-road/rose-cottage/), William Waller |
 | 36, 38, 40, 42 | [64](/map/1912-estate/#lot-64) | Garden and orchard. The row was built later |
-| 48, 50 | [65](/map/1912-estate/#lot-65) | Two cottages, William Collins and Slater. Today's houses do not line up with the buildings on the plan |
+| 48, 50 | [65](/map/1912-estate/#lot-65) | Two cottages, William Collins and Slater. Today's houses were built in the 1950s |
 | 52, 56, 58, 60 | [66](/map/1912-estate/#lot-66) | Farmhouse and yard, Henry Morley, and two cottages, Mary Barber and Richard Stafford. Not yet matched house by house |
 
 ## Manor Farm side (odd numbers)
@@ -35,4 +34,4 @@ This table matches the houses on the 1912 Stanhope estate sale plans with today'
 | 43 | [80](/map/1912-estate/#lot-80) | [The Croft](/building/dale-road/the-croft/), Arthur Herbert Barber |
 | 45, 45a, 47, 49 | [81](/map/1912-estate/#lot-81) | Fields of [Lodge Farm](/building/dale-road/lodge-farm/). No houses on the plan |
 
-*Sources: particulars of sale of the Stanhope estate, 1912, with Plans No. 5 and 6; modern buildings and numbers from OpenStreetMap; local knowledge for No. 8, the Co-op shop at No. 23 and Rose Cottage.*
+*Sources: particulars of sale of the Stanhope estate, 1912, with Plans No. 5 and 6; modern buildings and numbers from OpenStreetMap; local knowledge for No. 8, the Co-op shop at No. 23 Rose Cottage and No. 34, and the date of Nos. 48 and 50.*
