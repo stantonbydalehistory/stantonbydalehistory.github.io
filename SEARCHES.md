@@ -27,6 +27,11 @@ Search the name in quotation marks **without** "Stanton". Most articles that nam
 | "Dr. Futers" or "Frances Futers" | 1925 to 1965 | Frances Teresa Futers, the rector's wife in 1939, was a doctor |
 | "Rev. S. R. Futers" | 1925 to 1965 | Rector here in 1939 |
 | "John Orr" pipe inspector | 1880 to 1910 | From County Down. Boarding at the Seven Oaks in 1901. A common name, so add "pipe" |
+| "Ransome and May" with Stanton or Derbyshire | 1849 to 1852 | The Ipswich firm had about 150 men and boys working under Robert Charles Ransome, 20, in 1851. Try the Ipswich Journal and Suffolk Chronicle |
+| "Wimbish" with Stanton, Ilkeston or Derbyshire | 1865 to 1900 | Savilles, Bushes and Coes moved here from this Essex village. Look for a reason, such as job adverts |
+| "John Knowles" born at sea | 1893 to 1895 | Aged 27 in 1921. Try Ancestry's births at sea first |
+| "Lilian Maude" Fox, born Rawalpindi | 1870 to 1900 | Wife of Edmund John Fox. Try British India baptisms for her maiden name |
+| "Annie Strong" | 1885 to 1900 | Housemaid at High-field House in 1891, a British subject born in Westphalia |
 | "Harold Curwen" | 1860 to 1890 | From Exeter. A lodger and ironworks labourer in 1881 |
 | "Laura Edith Cole" | 1888 to 1910 | Governess at the Hall in 1891, from London |
 
