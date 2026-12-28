@@ -15,7 +15,7 @@ He was born at Little Eaton, the son of John Henry Fox, a land agent in Russia. 
 
 At Stanton he worked on the spun process for making iron pipes.
 
-On 6 April 1930 he gave a [lecture at Balliol College, Oxford](https://rowntree.exeter.ac.uk/items/show/571), on how to win the co-operation of workers. He said his firm had eight ambulance houses, with twelve nurses under a head nurse, and seven "Safety First" committees.
+On 6 April 1930 he gave a [lecture at Balliol College, Oxford](/records/1930-04-06-edmund-john-fox-balliol-lecture/), on how to win the co-operation of workers. He said his firm had eight ambulance houses, with twelve nurses under a head nurse, and seven "Safety First" committees.
 
 He was instrumental in the company's gift of the playing field to Stanton-by-Dale village and officially opened it on May 14, 1937.
 
