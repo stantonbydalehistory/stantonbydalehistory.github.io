@@ -19,6 +19,11 @@ sources:
     title: "Derby and Chesterfield Reporter"
     date: 1862-07-25
     page: 7
+  - type: "newspaper"
+    title: "Codnor Park and Ironville Telegraph"
+    date: 1862-07-26
+    page: 4
+    notes: "Same report, slightly shortened, under the headline Committal of the Gipsy Woman for Attempted Murder. It gives the date of the hearing as 11 July, and has Sarah thrown against a gate, not a grate."
 ---
 
 **SERIOUS CASE OF STABBING.**
