@@ -234,6 +234,14 @@ All 435 entries are on the Marriages page, and 294 of them link to a wedding her
 - [ ] Look for the weddings that are not in our registers in the bride's parish
 - [ ] Handford C. Stevenson of the censuses is probably the Handford Walter Stevenson of no. 256
 
+### Clergy
+
+- [x] Claude Augustus Lillingston: sources on his later life in Norway are linked on his page
+- [ ] Look up the others in the Cambridge alumni database (venn.lib.cam.ac.uk, not working on 28 December 2026) and the Oxford lists: Freshfield, Fox, Kewley, Wawn, Pugh, Eversfield, Greenshields, Burton
+- [ ] Alfred Newdigate, who took a wedding here, may be the vicar of Kirk Hallam in "Parson to Printer: A Victorian Convert's Story" (British Catholic History). Check before adding
+- [ ] Is Jesse Brett of the registers the Rev. J. Brett, curate in 1889? They have separate pages
+- [ ] 1812 Association members: links to people in later records are marked possible, because the notice gives no ages
+
 ### Gravestones
 
 - [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. There are no baptism or burial registers to work from
