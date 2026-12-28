@@ -49,7 +49,7 @@ groups:
         building: building/main-street/stanton-hall
       - number: 9
         name: "Fox Edmund J"
-        resident: resident/edmund-john-fox-born-about-1875
+        resident: resident/e-j-fox
       - number: 10
         name: "Francis Mrs"
         possibly: resident/sarah-val-francis-born-about-1862

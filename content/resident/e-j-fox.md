@@ -1,5 +1,5 @@
 ---
-title: "E. J. Fox"
+title: "Edmund John Fox"
 aliases:
   - "Mr. E. J. Fox"
   - "Mr. Fox"
@@ -7,10 +7,12 @@ aliases:
 roles:
   - managing director
 birth: "21 April 1874"
-death: null
-possibly_same:
-  - resident/edmund-john-fox-born-about-1875
+death: "18 January 1954"
 ---
-E. J. Fox served as managing director of the Stanton Ironworks Co., Ltd. in the 1930s. He was instrumental in the company's gift of the playing field to Stanton-by-Dale village and officially opened it on May 14, 1937.
+Edmund John Fox was managing director of the Stanton Ironworks from 1917 to 1942 ([Graces Guide](https://www.gracesguide.co.uk/Edmund_John_Fox)).
+
+He was born at Little Eaton, the son of John Henry Fox, a land agent in Russia. In 1891, aged 16, he was staying at the rectory with his uncle, the Rev. W. Fox. He went to Rugby School and trained as an engineer. Around 1900 he gave his name to the Crompton-Fox electric iron.
+
+At Stanton he worked on the spun process for making iron pipes. He was instrumental in the company's gift of the playing field to Stanton-by-Dale village and officially opened it on May 14, 1937.
 
 In his opening speech, he referred to the old sporting stalwarts of Stanton-by-Dale and encouraged the children to live up to the example of their elders, while paying tribute to the Parish Council and Coronation Committee.

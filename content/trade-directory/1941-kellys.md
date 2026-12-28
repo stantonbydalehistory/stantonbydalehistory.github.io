@@ -33,7 +33,7 @@ groups:
       - number: 5
         name: "Fox Edmund J."
         detail: "The Manor house"
-        resident: resident/edmund-john-fox-born-about-1875
+        resident: resident/e-j-fox
       - number: 6
         name: "Francis Mrs."
         detail: "Lows lane"
