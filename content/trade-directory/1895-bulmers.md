@@ -97,7 +97,7 @@ groups:
       - number: 22
         name: "Hancock William"
         detail: "shopkeeper"
-        resident: resident/william-hancock-born-about-1851
+        resident: resident/william-hancock-born-about-1821
       - number: 23
         name: "Hopewell Samuel"
         detail: "foreman"
