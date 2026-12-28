@@ -116,7 +116,7 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
 - [x] Dale Road: lots matched to today's numbers by laying Plans No. 5 and 6 over OpenStreetMap (`content/building/dale-road/_index.md`)
-- [x] Map: the back of Lots 63 and 64 moved about 13 m, so that the 1912 cottage sits on Rose Cottage and the rear building of plot 543 on No. 34 (local knowledge). Keep this when the map is rebuilt
+- [x] Map: the back fence of Lots 61 to 65 moved up to 15 m along, so that the 1912 cottage sits on Rose Cottage and the rear building of plot 543 on No. 34 (local knowledge). Boundaries kept straight and areas compared with the sale book. Keep this when the map is rebuilt
 - [ ] Dale Road: Nos. 32 and 34 are probably the two detached houses of Lot 63. Which was Job Shimwell's and which Frank Wallace's? Was No. 32 (Old Barn Cottage) a barn in 1912?
 - [ ] Dale Road: Lot 66, which of Nos. 52 to 60 are the old farmhouse and two cottages? Redo when the doubled plan there is repaired
 - [x] Dale Road: Nos. 48 and 50 were built in the 1950s (local knowledge), on the site of the Lot 65 cottages
