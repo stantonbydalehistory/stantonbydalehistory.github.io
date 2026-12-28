@@ -648,18 +648,18 @@ Readings to check:
 - [ ] Page 24, schedule 132, William Matchett: birthplace is unclear
 - [ ] Page 24, schedule 132, James Brailsford: birthplace is unclear
 - [ ] Page 24, schedule 132, Ephraim Matchett: birthplace is unclear; first word of the occupation is crossed through
-- [ ] Page 24, schedule 134, James Slater: surname and birthplace are unclear
+- [ ] Page 24, schedule 134, James Slater: checked again on the image; reads Slater like Levi Slater on page 26, but Stater is possible. Birthplace reads Hadderton, perhaps Hatherton
 - [ ] Page 24, schedule 134, Sarah Slater: surname and birthplace are unclear
-- [ ] Page 24, schedule 134, Thomas Slater: birthplace is written Sanpeet; surname is unclear
-- [ ] Page 24, schedule 134, Eber Slater: surname is unclear
+- [x] Page 24, schedule 134, Thomas Slater: checked again on the image, reads "Sanpeet Utah", with "USA" added in the margin
+- [x] Page 24, schedule 134, Eber Slater: checked again on the image, reads Eber
 - [ ] Page 24, schedule 134, John Slater: surname is unclear
 - [ ] Page 24, schedule 134, Joseph Slater: surname is unclear
 - [ ] Page 24, schedule 134, Sarah E. Slater: surname is unclear
 - [ ] Page 24, schedule 134, Caroline A. Slater: surname is unclear
 - [ ] Page 24, schedule 134, Mathew Slater: surname is unclear; age is faint
-- [ ] Page 24, schedule 134, James Vials: written as head, with Father added above; surname is unclear
-- [ ] Page 24, schedule 134, Sarah Vials: written as wife, with Mother added above; surname is unclear
-- [ ] Page 24, schedule 134, William Vials: added below the last line of the page; surname is unclear
+- [x] Page 24, schedule 134, James Vials: written as head, with Father added above; surname is unclear (checked again on the image: reads Vials)
+- [x] Page 24, schedule 134, Sarah Vials: written as wife, with Mother added above; surname is unclear (checked again on the image: reads Vials)
+- [x] Page 24, schedule 134, William Vials: added below the last line of the page; surname is unclear (checked again on the image: reads Vials)
 - [ ] Page 25, schedule 135, John Stafford: age is crossed through
 - [ ] Page 25, schedule 136, Edward Cross: squeezed in between two lines; age is unclear and no birthplace is given
 - [ ] Page 25, schedule 137, James Stokes: surname is unclear
