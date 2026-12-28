@@ -1,5 +1,16 @@
 {{ define "main" }}
-<h1>🏛️ Buildings</h1>
+<h1>{{ if .Parent.IsHome }}🏛️ Buildings{{ else }}{{ .Title }}{{ end }}</h1>
+
+{{ if not .Parent.IsHome }}
+<div class="building-text">{{ .Content }}</div>
+<style>
+  .building-text { overflow-x: auto; }
+  .building-text p { margin: 0.75rem 0; }
+  .building-text table { border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+  .building-text th, .building-text td { padding: 0.4rem 0.6rem; border: 1px solid #e5ddd3; text-align: left; vertical-align: top; }
+  .building-text th { background: #f5f3f0; }
+</style>
+{{ else }}
 
 <div class="content-section">
   {{ $pages := where site.RegularPages "Section" "building" }}
@@ -7,6 +18,7 @@
   
   {{ range $pagesByStreet }}
     <h2 style="margin-top: 2rem;">{{ if .Key }}{{ .Key }}{{ else }}Location Unknown{{ end }}</h2>
+    {{ with .Key }}{{ with site.GetPage (printf "/building/%s" (urlize .)) }}<p><a href="{{ .RelPermalink }}">{{ .Title }}: which house is which</a></p>{{ end }}{{ end }}
     <ul>
       {{ range .Pages }}
         <li style="margin-bottom: 1rem;">
@@ -21,4 +33,5 @@
     <p style="font-style: italic; color: #999;">No buildings found yet.</p>
   {{ end }}
 </div>
+{{ end }}
 {{ end }}

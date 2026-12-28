@@ -115,8 +115,13 @@ Published: `content/records/1912-07-10-stanhope-estate-sale.md`
 For each house: match it to a 1912 sale lot, then follow the household order through the 1911, 1921 and 1939 lists. Say on the page when a house is identified by deduction.
 
 - [x] 42 Dale Road and Rose Cottage (Lot 64)
-- [ ] Dale Road, on Plans No. 5 and 6: which houses today are Lots 54, 55, 58 (Chapel Row), 60, 61, 62, 63, 65, 66, 67, 77, 78, 79 (the Co-op shop) and 80? Order on Plan No. 5, north side, from the corner by the Cross towards Dale: Lot 56 (Institute), part of 54, 57 (chapel, with 55 behind), 58, 59 (Chequers), 60, 61, 62, 63, 64 (Rose Cottage), 65, 66, 67
-- [ ] Confirm matches from a first overlay of Plan No. 6 on OpenStreetMap (typical road error about 3 m): Lot 77 = 13 Dale Road; Lot 78 = 15, 17, 19; Lot 79 (Co-op block) = the row at the Bowling Close corner, with the shop at 23 (local knowledge); Lot 80 residence = 43
+- [x] Dale Road: lots matched to today's numbers by laying Plans No. 5 and 6 over OpenStreetMap (`content/building/dale-road/_index.md`)
+- [ ] Dale Road, still to settle: which is Rose Cottage today? The cottage on the 1912 plan is where OpenStreetMap has No. 34, but it marks Rose Cottage as a separate house just behind
+- [ ] Dale Road: were both houses in Lot 63 replaced, or is No. 32 (Old Barn Cottage) one of them? The other building on the plan is where OpenStreetMap shows a barn between Nos. 30 and 32
+- [ ] Dale Road: Lot 66, which of Nos. 52 to 60 are the old farmhouse and two cottages? Redo when the doubled plan there is repaired
+- [ ] Dale Road: are Nos. 48 and 50 newer than 1912? They do not line up with the Lot 65 cottages
+- [ ] Dale Road: Lot 67 (two cottages) has one unnumbered house on OpenStreetMap. Is it Bird Watchers Cottage, No. 64?
+- [ ] Where was the thatched cottage in Lot 60, let to Robert Brown in 1912?
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] 1939 households on Lots 78 and 79, deduced from register order and later addresses: 139 Sisson = 19 Dale Road (address in 1963 and 1973), 140 Kerry = 17?, 141 Churchill = 15 (address in 1963), 142 Joseph Henry Pickering, grocery branch manager = 23, the Co-op?, 143 Smith = 25 or 27?, 144 Daykin = 21 (address in 1953). Was Robert Churchill related to William Churchill, tenant of Lot 78 in 1912?
 - [ ] Workhouse Croft (plot 367, Lot 83, beside Dale Moor Farm): is it the site of the workhouse in the 1907 note on 1738?

@@ -13,7 +13,7 @@
     {{ end }}
   {{ end }}
   {{ if $street }}
-    Street: {{ $street }}<br>
+    Street: {{ with site.GetPage (printf "/building/%s" (urlize $street)) }}<a href="{{ .RelPermalink }}">{{ $street }}</a>{{ else }}{{ $street }}{{ end }}<br>
   {{ end }}
   {{ if .Params.number }}Number: {{ .Params.number }}<br>{{ end }}
   {{ if .Params.name }}Name: {{ .Params.name }}<br>{{ end }}
