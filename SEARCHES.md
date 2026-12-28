@@ -55,7 +55,23 @@ Short searches that should give few wrong results.
 
 Eversfield, Freshfield, Greenshields, Kirsopp, Horsburgh, Kilpack, Segger, Glasspool, "Machell Cox", "Jowett Burton", "Homer Page" and Wawn. Look for appointments, farewell gifts and obituaries.
 
+## Children and family of the clergy
+
+| Search for | Years | What we know |
+|---|---|---|
+| "George Broadley Howard" or "G. B. Howard" chaplain | 1853 to 1913 | Son of Rev. J. G. Howard. Chaplain in India and Burma, and an author |
+| "Garton Howard" | 1840 to 1890 | Clergyman who took Alicia Howard's wedding in 1853. Leave out results for his father, John Garton Howard |
+| "Arland Samuel Ussher" or "Arland Ussher" | 1875 to 1930 | Rev. J. G. Howard's grandson, aged 2 at the rectory in 1861, born at Renhold in Bedfordshire. A writer of the same name was born in 1899 and is a different person |
+| "Leopold Longmire" | 1850 to 1890 | Clergyman, of Sandiacre. Married Alicia Maria Greame Howard here in 1853 |
+| "Felicia Maria Howard", "Christiana Jane Howard" | 1850 to 1900 | Daughters of Rev. J. G. Howard, at the rectory in 1851 |
+| "Agnes Cecilia Freshfield", "Euphemia Freda Freshfield", "Eva Mary Freshfield" | 1885 to 1940 | Daughters of Rev. J. M. Freshfield, all born here between about 1867 and 1870 |
+| "Linekar Eversfield" | 1860 to 1930 | Sarah, baby daughter of the curate in 1861. His sister had the same first names |
+| "Howard Kempson" | 1850 to 1890 | Clergyman, of Hagley. Married Sarah Sophia Pugh, a clergyman's daughter, here in 1852 |
+| "Harold Victor Hibbert" | 1915 to 1960 | Clergyman. Married Catherine Maud Doar of The Eyrie in 1919 |
+
 ## Found so far
 
 - **Frederick Arthur Barber**, cricketer: on his page
 - **Claude Augustus Lillingston**, curate, later in Norway: on his page
+- **George Broadley Howard**, the rector's son, chaplain in India and Burma: on his father's page
+- **John Minet Freshfield**, rector, later in London and Surrey: on his page
