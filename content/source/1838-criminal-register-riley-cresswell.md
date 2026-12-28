@@ -12,4 +12,4 @@ read_from: "page"
 | John Riley | 28 | Imperfectly | Administering poison, with intent to murder | Not guilty |
 | Joseph Cresswell | 24 | Imperfectly | The same | Not guilty |
 
-The [Derbyshire Courier](/records/1838-03-17-poison-charge-stanhope/) calls the second man John Preswell.
+In [the newspaper reports of the trial](/records/1838-03-17-poison-charge-stanhope/), the Derbyshire Courier calls the second man John Preswell and the Derby Mercury calls him Joseph Cresswell.

@@ -18,10 +18,17 @@ sources:
     title: "Derbyshire Courier"
     date: 1838-03-17
     page: 2
+  - type: "newspaper"
+    title: "Derby Mercury"
+    date: 1838-03-21
+    page: 2
+    notes: "A different report, given second. It has the cross-examination."
 
 ---
 
-*[From a report of the Derbyshire Spring Assizes. The other cases are not transcribed. The charge gives the date as 25 September, but Barber says the 26th. The [court's own register](/source/1838-criminal-register-riley-cresswell/) gives the second man's name as Joseph Cresswell, not John Preswell.]*
+*[Two reports of the same trial at the Derbyshire Spring Assizes. The other cases are not transcribed. The Courier calls the second man John Preswell, but the Mercury and the [court's own register](/source/1838-criminal-register-riley-cresswell/) call him Joseph Cresswell. The Mercury calls Riley James, but the Courier and the register say John. The reports give the date as 24, 25 or 26 September 1837.]*
+
+## Derbyshire Courier
 
 **CHARGE OF ADMINISTERING POISON.—**John Riley and John Preswell (who had been out on bail) were charged with having, on the 25th of September, administered to Benjamin Barber half an ounce of nitric acid, with the intent to kill him.
 
@@ -38,3 +45,7 @@ Dr. James Heygate, physician of Derby, had analyzed the stuff on the coat, and f
 Mr. Clarke said that he could not carry the evidence any further, nor could he prove that the prisoners had administered the poison with intent to commit murder.
 
 His lordship then ordered the jury to return a verdict of not guilty.
+
+## Derby Mercury
+
+*James Riley*, and *Joseph Cresswell*, charged with administering to Benjamin Barber, Stanton by Dale, nitric acid with intent to kill him.—Benjamin Barber was at the Stanhope Arms, at Stanton, on the 24th September; it was the wakes, and there was a dance there; went into the dancing room, where he found Riley, who shook hands with him in a friendly manner, and asked him to drink; Cresswell had a jug and glass in his hand—they gave him a glass but it tasted nasty; he asked them what they had put in it, they told him gin; he then drank it and afterwards another; it was very hot, and took the skin off his tongue and throat; it made him very sick and affected his bowels violently; [line partly missing: "Witness … either of the prisoners drink whil… them"]; went out to vomit, and when he returned Cresswell came to him, but on his wife coming to fetch him both the prisoners went; he saw a little bottle in the hand of one of them; witness and his wife went in search of them, but could not find them; while drinking it some of it spilled on his coat and burnt it; was ill for six weeks after; the second week kept his bed; was attended by a surgeon.—Cross-examined by the counsel for the prisoners.—Had some ale before; first in the cricket field, and afterwards at the Stanhope Arms, where he had been five hours; could not say whether he had drunk a gallon; drank every day after for the first week, sometimes ale, and sometimes spirits; though it was gin after drinking the first glass.—Mr. James Robb, surgeon, said, that he saw the prosecutor on the 1st of October, and found him labouring under an inflammation at the stomach; it might have been caused by taking any mineral acid, or excessive drinking; attended him for four or five weeks; it was a very serious inflammation, and considered him to be in great danger; saw his coat, which appeared to have been burnt with mineral acid, and sent it to be analyzed. There was a redness on the tongue.—Dr. Heygate, a physician at Derby; saw prosecutor on the 7th October; had no doubt but his illness was occasioned by having taken nitric acid; analyzed part of the coat and found it contained some; drinking, though it had increased the inflammation, could not have produced all the effects he saw; thinks it possible ignorant persons might have administered it without intending any serious injury.—Mr. Clarke said that he could not carry the evidence any further, nor could he prove that the prisoners had administered the poison with intent to commit murder.—His Lordship then ordered the jury to return a verdict of not guilty.
