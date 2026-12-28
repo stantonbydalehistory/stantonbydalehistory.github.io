@@ -181,7 +181,7 @@ Each census household can have `home_lot` (the sale book or the house name settl
 
 ## Marriage register
 
-Published: entries 81 to 200, November 1857 to April 1883 (`content/marriage/1857-1883.md`), 201 to 304, May 1883 to June 1910 (`content/marriage/1883-1910.md`), and 307 to 406, April 1911 to September 1932 (`content/marriage/1911-1932.md`). Numbers 259 to 262 were ruled out in the register.
+Published on one page, `content/marriage/_index.md`: entries 81 to 304, November 1857 to June 1910, and 307 to 406, April 1911 to September 1932. Numbers 259 to 262 were ruled out in the register.
 
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)

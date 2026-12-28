@@ -652,7 +652,7 @@ def main():
         validate_census(census_file, content_dir, errors, warnings)
 
     # Validate each marriage register page
-    marriage_files = [f for f in (content_dir / 'marriage').glob('*.md') if f.name != '_index.md']
+    marriage_files = list((content_dir / 'marriage').glob('*.md'))
     print(f"Found {len(marriage_files)} marriage register pages to validate")
     for marriage_file in marriage_files:
         validate_marriages(marriage_file, content_dir, errors, warnings)

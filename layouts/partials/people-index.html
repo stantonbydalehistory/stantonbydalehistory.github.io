@@ -11,7 +11,7 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with 
     {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- range $page := sort (where site.RegularPages "Section" "marriage") "Date" -}}
+{{- with site.GetPage "/marriage" -}}{{- $page := . -}}
   {{- range $m := .Params.entries -}}
     {{- $roles := slice (dict "r" .officiant.resident "as" "officiant") -}}
     {{- range (slice (dict "p" .groom "to" .bride) (dict "p" .bride "to" .groom)) -}}{{- $to := .to -}}{{- with .p -}}
