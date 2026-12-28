@@ -7,6 +7,28 @@ institutions:
   - institution/association-prosecution-felons
 residents:
   - resident/john-baguley
+  - resident/john-chadwick
+  - resident/anthony-chadwick
+  - resident/john-mee-5
+  - resident/matthew-stevens-3
+  - resident/john-winfield-5
+  - resident/michael-boot
+  - resident/john-brentnall
+  - resident/charles-grundy
+  - resident/john-hancock
+  - resident/elizabeth-hawkesworth
+  - resident/joseph-hollingsworth
+  - resident/samuel-hallam
+  - resident/william-lowe
+  - resident/thomas-porter
+  - resident/john-stevens-2
+  - resident/joseph-stevens
+  - resident/william-smith-6
+  - resident/john-stevenson-2
+  - resident/joseph-walker
+  - resident/william-wright-2
+  - resident/william-smith-7
+  - resident/john-porter
 sources:
   - type: "newspaper"
     title: "Derby Mercury"
@@ -37,31 +59,31 @@ Any Person convicted of robbing a Boat or Wharf, is out of the limits of this As
 
 **STANTON.**
 
-- Baguley John
-- Chadwick John
-- Chadwick Anthony
-- Mee John
-- Stevens Matthew
-- Winfield John
+- [Baguley John](/resident/john-baguley/)
+- [Chadwick John](/resident/john-chadwick/)
+- [Chadwick Anthony](/resident/anthony-chadwick/)
+- [Mee John](/resident/john-mee-5/)
+- [Stevens Matthew](/resident/matthew-stevens-3/)
+- [Winfield John](/resident/john-winfield-5/)
 
 **DALE ABBEY.**
 
-- Boot Michael
-- Brentnall John
-- Grundy Charles
-- Hancock John
-- Hawkesworth Elizabeth
-- Hollingsworth Joseph
-- Hallam Samuel
-- Lowe William
-- Porter Thomas
-- Stevens John
-- Stevens Joseph
-- Smith William
-- Stevenson John
-- Walker Joseph
-- Wright William
-- Smith William, OCKBROOK
-- Porter John, SPONDON
+- [Boot Michael](/resident/michael-boot/)
+- [Brentnall John](/resident/john-brentnall/)
+- [Grundy Charles](/resident/charles-grundy/)
+- [Hancock John](/resident/john-hancock/)
+- [Hawkesworth Elizabeth](/resident/elizabeth-hawkesworth/)
+- [Hollingsworth Joseph](/resident/joseph-hollingsworth/)
+- [Hallam Samuel](/resident/samuel-hallam/)
+- [Lowe William](/resident/william-lowe/)
+- [Porter Thomas](/resident/thomas-porter/)
+- [Stevens John](/resident/john-stevens-2/)
+- [Stevens Joseph](/resident/joseph-stevens/)
+- [Smith William](/resident/william-smith-6/)
+- [Stevenson John](/resident/john-stevenson-2/)
+- [Walker Joseph](/resident/joseph-walker/)
+- [Wright William](/resident/william-wright-2/)
+- [Smith William](/resident/william-smith-7/), OCKBROOK
+- [Porter John](/resident/john-porter/), SPONDON
 
 JOHN HANCOCK, Treasurer.
