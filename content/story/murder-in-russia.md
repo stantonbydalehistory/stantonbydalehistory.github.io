@@ -1,6 +1,8 @@
 ---
-title: "The Rector's Brother"
-summary: "John Henry Fox, brother of the rector of Stanton, managed estates in the Russian Empire. He was murdered there in 1892."
+title: "Murder in Russia: The Rector's Brother"
+aliases:
+  - /story/the-rectors-brother/
+summary: "John Henry Fox stayed at Stanton Rectory in 1891. The next year he was shot by a former policeman while out on his bicycle in Russia."
 period: "1873 to 1954"
 residents:
   - resident/john-henry-fox-born-about-1848
