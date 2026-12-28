@@ -11,7 +11,7 @@ death: "18 January 1954"
 ---
 Edmund John Fox was managing director of the Stanton Ironworks from 1917 to 1942 ([Grace's Guide to British Industrial History](https://www.gracesguide.co.uk/Edmund_John_Fox)).
 
-He was born at Little Eaton, the son of John Henry Fox, a land agent in Russia. In 1891, aged 16, he was staying at the rectory with his uncle, the Rev. W. Fox. He went to Rugby School and trained as an engineer. Around 1900 he gave his name to the Crompton-Fox electric iron.
+He was born at Little Eaton, the son of John Henry Fox, a land agent in Russia. In 1891, aged 16, he was staying at the rectory with his uncle, the Rev. W. Fox. The next year his father was [shot dead in Russia](/records/1892-07-22-john-henry-fox-shot-in-russia/). He went to Rugby School and trained as an engineer. Around 1900 he gave his name to the Crompton-Fox electric iron.
 
 At Stanton he worked on the spun process for making iron pipes.
 
