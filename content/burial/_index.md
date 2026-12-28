@@ -1,9 +1,424 @@
 ---
 title: "Burials"
-date: 1921-06-02
-period: "2 June 1921 to 11 June 1926, more to follow"
-source: "Stanton-by-Dale parish church, register of burials from 1891 (Derbyshire Record Office, D2179 A/PI/4/2), pages 39 to 43"
+date: 1918-01-19
+period: "19 January 1918 to 11 June 1926, more to follow"
+source: "Stanton-by-Dale parish church, register of burials from 1891 (Derbyshire Record Office, D2179 A/PI/4/2), pages 35 to 43"
 entries:
+  - number: 273
+    register: "1891"
+    page: 35
+    date: "19 January 1918"
+    year: 1918
+    person:
+      name: "Mary Slater"
+      resident: resident/mary-slater-born-about-1851
+    abode: "Stanton by Dale"
+    age: "67 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 274
+    register: "1891"
+    page: 35
+    date: "28 February 1918"
+    year: 1918
+    person:
+      name: "Ronald Vincent Martin"
+      resident: resident/ronald-vincent-martin-born-about-1916
+    abode: "Stanton by Dale"
+    age: "2 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 275
+    register: "1891"
+    page: 35
+    date: "5 April 1918"
+    year: 1918
+    person:
+      name: "Catherine Barker"
+      resident: resident/catherine-barker-born-about-1832
+    abode: "Stanton by Dale"
+    age: "87 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 276
+    register: "1891"
+    page: 35
+    date: "7 June 1918"
+    year: 1918
+    person:
+      name: "Florence Jane Greatorex"
+      resident: resident/florance-jane-greatorex-born-about-1878
+    abode: "Stanton by Dale, died in the General Hospital, Nottingham"
+    age: "41 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 277
+    register: "1891"
+    page: 35
+    date: "11 June 1918"
+    year: 1918
+    person:
+      name: "William Riley"
+    abode: "Mickleover Asylum"
+    age: "65 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 278
+    register: "1891"
+    page: 35
+    date: "31 August 1918"
+    year: 1918
+    person:
+      name: "Thomas Morrall"
+      possibly: resident/thomas-morrall-born-about-1856
+    abode: "53 Crompton Street, Ilkeston"
+    age: "62 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 279
+    register: "1891"
+    page: 35
+    date: "12 September 1918"
+    year: 1918
+    person:
+      name: "Mary Adams"
+      resident: resident/mary-adams-born-about-1842
+    abode: "Stanton by Dale"
+    age: "77 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 280
+    register: "1891"
+    page: 35
+    date: "9 November 1918"
+    year: 1918
+    person:
+      name: "Edith Ann Bacon"
+    abode: "10 Lawn Terrace, Ilkeston"
+    age: "39 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 281
+    register: "1891"
+    page: 36
+    date: "13 November 1918"
+    year: 1918
+    person:
+      name: "Frances Arbon"
+      resident: resident/francis-arbon-born-about-1898
+    abode: "Stanton by Dale"
+    age: "20 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 282
+    register: "1891"
+    page: 36
+    date: "25 January 1919"
+    year: 1919
+    person:
+      name: "Mary Saville"
+      resident: resident/mary-saville-born-about-1841
+    abode: "Nottingham Workhouse Infirmary, Bagthorpe"
+    age: "78 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 283
+    register: "1891"
+    page: 36
+    date: "31 March 1919"
+    year: 1919
+    person:
+      name: "Fred Barber"
+      possibly: resident/frederick-barber-born-about-1852
+    abode: "Moorbridge Lane, Stapleford"
+    age: "68 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 284
+    register: "1891"
+    page: 36
+    date: "15 April 1919"
+    year: 1919
+    person:
+      name: "Elias John Nadin"
+    abode: "Barbados Cottages, Sandiacre"
+    age: "65 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 285
+    register: "1891"
+    page: 36
+    date: "23 April 1919"
+    year: 1919
+    person:
+      name: "Caleb Pearson"
+      resident: resident/caleb-pearson-born-about-1836
+    abode: "Jacksdale, Selston"
+    age: "84 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 286
+    register: "1891"
+    page: 36
+    date: "15 May 1919"
+    year: 1919
+    person:
+      name: "James Alfred Collins"
+      resident: resident/james-alfred-collins-born-about-1885
+    abode: "231 Nottingham Road, Ilkeston"
+    age: "34 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+    notes: "The house number is hard to read."
+  - number: 287
+    register: "1891"
+    page: 36
+    date: "12 June 1919"
+    year: 1919
+    person:
+      name: "George Edward Birch"
+      resident: resident/george-edward-birch-born-about-1902
+    abode: "10 Moorbridge Lane, Stapleford"
+    age: "18 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 288
+    register: "1891"
+    page: 36
+    date: "30 August 1919"
+    year: 1919
+    person:
+      name: "Mary Matilda Sadler"
+    abode: "Barbados, Sandiacre"
+    age: "74 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 289
+    register: "1891"
+    page: 37
+    date: "16 October 1919"
+    year: 1919
+    person:
+      name: "Catherine Crompton"
+    abode: "22 Albert Road, Regent's Park, London"
+    age: "82 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 290
+    register: "1891"
+    page: 37
+    date: "18 November 1919"
+    year: 1919
+    person:
+      name: "Thomas Farnsworth"
+    abode: "44 The Triangle, Ilkeston"
+    age: "71 years"
+    officiant:
+      name: "E. M. Cox"
+      resident: resident/rev-e-e-machell-cox
+    notes: "The surname is hard to read. It could be Tarnsworth."
+  - number: 291
+    register: "1891"
+    page: 37
+    date: "14 February 1920"
+    year: 1920
+    person:
+      name: "William Matchett"
+      resident: resident/william-matchett-born-about-1855
+    abode: "Stanton by Dale"
+    age: "65 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 292
+    register: "1891"
+    page: 37
+    date: "18 February 1920"
+    year: 1920
+    person:
+      name: "Mary Arbon"
+      resident: resident/mary-arbon-born-about-1862
+    abode: "Stanton by Dale"
+    age: "58 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 293
+    register: "1891"
+    page: 37
+    date: "13 April 1920"
+    year: 1920
+    person:
+      name: "Henry Adams"
+      resident: resident/henry-adams
+    abode: "Stanton by Dale"
+    age: "79 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 294
+    register: "1891"
+    page: 37
+    date: "29 June 1920"
+    year: 1920
+    person:
+      name: "Jessie Margaret Cross"
+      resident: resident/jessie-margaret-waller-born-about-1884
+    abode: "Stanton by Dale"
+    age: "37 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 295
+    register: "1891"
+    page: 37
+    date: "29 June 1920"
+    year: 1920
+    person:
+      name: "Mary Cross"
+      resident: resident/mary-cross-born-about-1920
+    abode: "Stanton by Dale"
+    age: "2 days"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+    notes: "In the margin: daughter of above. She was the daughter of Jessie Margaret Cross, no. 294."
+  - number: 296
+    register: "1891"
+    page: 37
+    date: "14 August 1920"
+    year: 1920
+    person:
+      name: "Sarah Annie Pearson"
+      resident: resident/sarah-ann-pearson-born-about-1893
+    abode: "Stanton Gate, Stanton by Dale"
+    age: "27 years"
+    officiant:
+      name: "F. A. Page"
+    notes: "The clergyman's surname is hard to read."
+  - number: 297
+    register: "1891"
+    page: 38
+    date: "21 August 1920"
+    year: 1920
+    person:
+      name: "George Hall"
+      resident: resident/george-hall
+    abode: "Stanton by Dale"
+    age: "62 years"
+    officiant:
+      name: "C. Leeper"
+      resident: resident/rev-c-leeper
+    notes: "The clergyman signed as Vicar of Holy Trinity, Ilkeston."
+  - number: 298
+    register: "1891"
+    page: 38
+    date: "11 September 1920"
+    year: 1920
+    person:
+      name: "Elizabeth Winfield"
+      resident: resident/elizabeth-winfield-born-about-1845
+    abode: "Stanton by Dale"
+    age: "74 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 299
+    register: "1891"
+    page: 38
+    date: "4 October 1920"
+    year: 1920
+    person:
+      name: "Sydney Buxton"
+      resident: resident/sydney-buxton-born-about-1886
+    abode: "Stanton by Dale"
+    age: "34 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 300
+    register: "1891"
+    page: 38
+    date: "17 December 1920"
+    year: 1920
+    person:
+      name: "Roger Slater"
+      resident: resident/roger-slater-born-about-1848
+    abode: "Stanton by Dale"
+    age: "73 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 301
+    register: "1891"
+    page: 38
+    date: "19 February 1921"
+    year: 1921
+    person:
+      name: "Henry Searson Jepson"
+      resident: resident/henry-searson-jepson-born-about-1866
+    abode: "Stanton by Dale"
+    age: "55 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+    notes: "The middle name and surname are hard to read."
+  - number: 302
+    register: "1891"
+    page: 38
+    date: "26 February 1921"
+    year: 1921
+    person:
+      name: "Annie Pleasant"
+      resident: resident/annie-pleasant-born-about-1899
+    abode: "Stanton by Dale"
+    age: "22 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 303
+    register: "1891"
+    page: 38
+    date: "2 March 1921"
+    year: 1921
+    person:
+      name: "Aubrey Matchett"
+      resident: resident/aubrey-matchett-born-about-1920
+    abode: "Stanton by Dale"
+    age: "5 months"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
+  - number: 304
+    register: "1891"
+    page: 38
+    date: "20 April 1921"
+    year: 1921
+    person:
+      name: "Joseph Wright"
+      resident: resident/joseph-wright
+    abode: "Stanton by Dale"
+    age: "94 years"
+    officiant:
+      name: "H. E. Kewley"
+      resident: resident/rev-h-e-kewley
   - number: 305
     register: "1891"
     page: 39
@@ -526,6 +941,6 @@ entries:
     notes: "The minister signed as a Wesleyan minister."
 ---
 
-We have started with five pages of the parish burial registers, from 1921 to 1926, and more will follow.
+We have started with nine pages of the parish burial registers, from 1918 to 1926, and more will follow.
 
 The dates are when people were buried, not when they died. Some people had moved away and were brought back here to be buried. Most of the numbers on these pages were corrected in the register, and we give the corrected ones.
