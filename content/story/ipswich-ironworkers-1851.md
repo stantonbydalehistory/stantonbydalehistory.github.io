@@ -130,9 +130,3 @@ About half of them were married, but only five men seem to have had their wives 
 They seem to have moved on. None of these lodgers appears in our copy of the 1861 census, although some of its pages are missing.
 
 Robert Ransome became a partner in the family firm. He was elected Mayor of Ipswich at 37, and in 1884 became the first chairman of Ransomes, Sims and Jefferies. He travelled to Egypt, America, Australia and New Zealand.
-
-## What we don't know
-
-- **Which railway the chairs were for.** The firm's display at the Great Exhibition included track from the Great Northern Railway, but nothing yet links that to Stanton.
-- **How many of the "150 men & boys" were here.** The census note doesn't say. We can only count the 40 who gave Suffolk as their birthplace.
-- **How long they stayed.** So far, the only record we have of them here is the census.

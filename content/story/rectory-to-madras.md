@@ -60,10 +60,3 @@ The preacher that morning was Dr Spencer, a former **Bishop of Madras** ([report
 At the lunch afterwards, Earl Stanhope praised Howard's "anxious and unwearied exertions". It was met with "loud and prolonged applause".
 
 Howard died in 1862. That November, [the contents of the Rectory](/records/1862-11-07-rectory-auction-sale/) were put up for auction.
-
-## What we don't know
-
-- **When Mary Jane was born.** Wikipedia says 1819, and also that she was the youngest daughter. Both can't be right, because the census shows that Felicia was born in about 1827.
-- **Whether Lord Lugard ever came to Stanton.** We have found nothing to say he did.
-- **What became of Arland Samuel Ussher,** the little boy at the Rectory.
-- **Why Francis Johnson attacked the rector.**

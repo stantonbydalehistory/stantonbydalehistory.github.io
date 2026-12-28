@@ -53,9 +53,3 @@ Claude, the former curate of Stanton, died in 1905.
 The National Trust of Norway has owned Lillingstonheimen since 2018, and it is now [a museum](https://fortidsminneforeningen.no/en/museum/lillingstonheimen/).
 
 In 2021 an 81-year-old neighbour told Norwegian radio and television that he could still remember Claude junior as an old man, walking very slowly with his stick. The family were much grander than the village people, he said, but very kind ([NRK](https://www.nrk.no/vestland/i-den-vesle-bygda--bur-alexander-aleine-i-eit-britisk-herskapshus-1.15301861), in Norwegian).
-
-## What we don't know
-
-- **Whether Harriette was Claude's sister.** Her marriage entry would name her father. If he was Charles Lillingston of Ipswich, that would settle it.
-- **Why he left Stanton, and why he chose Norway.**
-- **Whether anyone at the museum knows he was once a curate here.**

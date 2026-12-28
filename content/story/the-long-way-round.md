@@ -107,13 +107,6 @@ In 1900 James and Sarah were living in Walnut Street, Cohoes, the town where the
 
 Sarah had had ten children, and six were still alive ([1900 US census, Cohoes, 5th Ward, sheet 8B, families 169 and 173](/source/1900-census-cohoes-slater/)).
 
-## What we don't know
-
-- **Why they went to Utah, and why they left.** They were in the Mormon church by 1865, and the war was still going on when they moved away. Either may be part of the answer. They also seem to have gone west at about the time the American Civil War began, in April 1861, but nothing we have found says that was the reason.
-- **How James heard of Stanton.** It is a long way from Guide Bridge, and we don't know who or what sent him here. Nor do we know where he learned to be an engine fitter. He was a labourer in Iowa in August 1870, so it was probably after that.
-- **How Sarah came to be in Cohoes before she was 20,** when her parents were later living in England.
-- **What became of the eldest son, James W.** He isn't with the family in 1881.
-
 ## Full circle
 
 The Slaters lived in Stanton for only about six years. By the time they left, James had crossed the Atlantic twice, and he was about to do it again. He had worked in cotton and laboured in Iowa. He had almost certainly ridden with the cavalry in Utah. Here, he fitted engines.
