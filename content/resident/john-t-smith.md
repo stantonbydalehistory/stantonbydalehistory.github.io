@@ -2,7 +2,7 @@
 title: "John T. Smith"
 roles: []
 dates:
-  birth: ""
+  birth: "6 January 1885"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Edward Adams"
 roles: ["Ironworks agent"]
 dates:
-  birth: ""
+  birth: "about 1811"
   death: ""
 ---
 

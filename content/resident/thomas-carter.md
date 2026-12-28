@@ -2,7 +2,7 @@
 title: "Thomas Carter"
 roles: ["Blast Furnace Filler"]
 dates:
-  birth: ""
+  birth: "about 1855"
   death: ""
 ---
 

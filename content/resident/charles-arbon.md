@@ -2,7 +2,7 @@
 title: "Charles Arbon"
 roles: ["Gardener, Domestic"]
 dates:
-  birth: ""
+  birth: "about 1862"
   death: ""
 ---
 

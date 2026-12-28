@@ -2,7 +2,7 @@
 title: "John Henry Brown"
 roles: ["Blast Furnace Labourer"]
 dates:
-  birth: ""
+  birth: "about 1872"
   death: ""
 ---
 

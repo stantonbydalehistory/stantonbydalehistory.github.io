@@ -30,10 +30,9 @@
 {{ range where site.RegularPages "Section" "census" }}{{ $c := . }}{{ range $e := .Params.entries }}{{ range $i, $p := $e.household }}
   {{ if or $p.lots $p.lots_possible }}
     {{ $where := $e.street }}{{ with $e.address }}{{ $where = printf "%s, %s" . $e.street }}{{ end }}
-    {{ $url := printf "%s#schedule-%v-person-%d" $c.RelPermalink $e.schedule $i }}{{ $guess := "" }}
-    {{ with $p.resident_possible }}{{ with site.GetPage . }}{{ $url = .RelPermalink }}{{ $guess = .Title }}{{ end }}{{ end }}
-    {{ with $p.resident }}{{ with site.GetPage . }}{{ $url = .RelPermalink }}{{ $guess = "" }}{{ end }}{{ end }}
-    {{ $ten = $ten | append (dict "name" $p.name "age" $p.age "occ" $p.occupation "where" $where "lots" ($p.lots | default slice) "maybe" ($p.lots_possible | default slice) "url" $url "guess" $guess) }}
+    {{ $url := printf "%s#schedule-%v-person-%d" $c.RelPermalink $e.schedule $i }}
+    {{ with $p.resident }}{{ with site.GetPage . }}{{ $url = .RelPermalink }}{{ end }}{{ end }}
+    {{ $ten = $ten | append (dict "name" $p.name "age" $p.age "occ" $p.occupation "where" $where "lots" ($p.lots | default slice) "maybe" ($p.lots_possible | default slice) "url" $url) }}
   {{ end }}
 {{ end }}{{ end }}{{ end }}
 <script src="/map-1912/leaflet.js"></script>
@@ -57,7 +56,7 @@
     for(const [k,label] of [['lots','People named in this lot'],['maybe','Possibly also this lot (not confirmed)']]){
       const m=TEN.filter(x=>x[k].includes(l.n+''));if(!m.length)continue;
       const ul=document.createElement('ul');
-      for(const x of m){const li=document.createElement('li'),a=h('a',x.name);a.href=x.url;li.append(a,` (${x.age}${x.occ?', '+x.occ:''}), ${x.where}${x.guess?'. Possibly the same person as '+x.guess+' (not confirmed)':''}`);ul.append(li)}
+      for(const x of m){const li=document.createElement('li'),a=h('a',x.name);a.href=x.url;li.append(a,` (${x.age}${x.occ?', '+x.occ:''}), ${x.where}`);ul.append(li)}
       p.append(h('h3',label),ul);
       const s=document.createElement('small');s.textContent='Ages, jobs and homes are from the 1911 census.';p.append(s);
     }

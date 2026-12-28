@@ -2,7 +2,7 @@
 title: "John Thomas Barber"
 roles: ["Blast Furnace Labourer"]
 dates:
-  birth: ""
+  birth: "about 1875"
   death: ""
 ---
 

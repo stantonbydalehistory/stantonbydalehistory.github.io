@@ -2,7 +2,7 @@
 title: "George William Turner"
 roles: ["Confidential Clerk (Ironworks)"]
 dates:
-  birth: ""
+  birth: "about 1873"
   death: ""
 ---
 

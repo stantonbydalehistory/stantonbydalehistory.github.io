@@ -2,7 +2,7 @@
 title: "Thomas Chadwick"
 roles: ["Farmer", "Overseer"]
 dates:
-  birth: ""
+  birth: "about 1821"
   death: ""
 ---
 

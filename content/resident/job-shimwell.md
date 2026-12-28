@@ -2,7 +2,7 @@
 title: "Job Shimwell"
 roles: ["Box Fitter, Iron Foundry"]
 dates:
-  birth: ""
+  birth: "about 1840"
   death: ""
 ---
 

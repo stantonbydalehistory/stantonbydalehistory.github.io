@@ -2,7 +2,7 @@
 title: "Robert Fredk Brown"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1852"
   death: ""
 ---
 

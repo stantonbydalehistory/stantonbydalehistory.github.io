@@ -1,0 +1,3 @@
+---
+title: "Ernest Arthur Everley"
+---

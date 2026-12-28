@@ -2,7 +2,7 @@
 title: "Mrs. V. Stevens"
 role: ["Farmer"]
 dates:
-  birth: ""
+  birth: "18 January 1894"
   death: ""
 ---
 

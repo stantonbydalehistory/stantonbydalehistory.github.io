@@ -2,7 +2,7 @@
 title: "Enoch Repton"
 roles: ["Cashier", "Overseer", "Parish councillor", "Musician"]
 dates:
-  birth: ""
+  birth: "about 1835"
   death: ""
 ---
 

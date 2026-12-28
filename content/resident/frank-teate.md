@@ -2,7 +2,7 @@
 title: "Frank Teate"
 roles: ["Foundry Cupola Labourer"]
 dates:
-  birth: ""
+  birth: "about 1879"
   death: ""
 ---
 

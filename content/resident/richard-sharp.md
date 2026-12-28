@@ -2,7 +2,7 @@
 title: "Richard A. Sharp"
 roles: ["manager"]
 dates:
-  birth: ""
+  birth: "8 June 1886"
   death: ""
 ---
 

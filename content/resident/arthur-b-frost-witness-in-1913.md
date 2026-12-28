@@ -1,0 +1,3 @@
+---
+title: "Arthur B. Frost"
+---

@@ -2,7 +2,7 @@
 title: "Joseph Henry Hanson"
 roles: ["Coal Miner (Hewer)"]
 dates:
-  birth: ""
+  birth: "about 1871"
   death: ""
 ---
 

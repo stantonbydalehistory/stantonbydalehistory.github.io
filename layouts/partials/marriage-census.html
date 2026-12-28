@@ -1,2 +1,0 @@
-{{- /* Links from a name in the marriage register to that person's census entries */ -}}
-{{- range $k, $label := dict "sure" "census" "possible" "possibly census" }}{{ with index $ $k }} <small>({{ $label }} {{ range $i, $c := . }}{{ if $i }}, {{ end }}{{ with site.GetPage (printf "census/%v" $c.year) }}<a href="{{ .RelPermalink }}#schedule-{{ $c.schedule }}-person-{{ $c.person }}">{{ $c.year }}</a>{{ end }}{{ end }})</small>{{ end }}{{ end -}}

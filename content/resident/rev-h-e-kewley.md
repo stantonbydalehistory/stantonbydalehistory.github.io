@@ -2,7 +2,7 @@
 title: "Rev. H. E. Kewley"
 role: ["Rector"]
 dates:
-  birth: ""
+  birth: "about 1861"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Amos Edward Riley"
 roles: ["Blacksmith, Iron Works"]
 dates:
-  birth: ""
+  birth: "about 1860"
   death: ""
 ---
 

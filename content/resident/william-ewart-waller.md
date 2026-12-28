@@ -2,7 +2,7 @@
 title: "William Ewart Waller"
 roles: ["Bricklayer's Labourer"]
 dates:
-  birth: ""
+  birth: "12 June 1884"
   death: ""
 ---
 

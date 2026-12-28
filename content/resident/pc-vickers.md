@@ -7,7 +7,7 @@ aliases:
   - "Constable Vickers"
 roles:
   - police officer
-birth: null
+birth: "5 January 1892"
 death: null
 ---
 Police Constable Vickers served the Stanton-by-Dale area in the 1930s.

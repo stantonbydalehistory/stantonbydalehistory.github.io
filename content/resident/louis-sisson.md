@@ -2,7 +2,7 @@
 title: "Louis Sisson"
 roles: ["Farmer & Sexton at Church"]
 dates:
-  birth: ""
+  birth: "about 1859"
   death: ""
 ---
 

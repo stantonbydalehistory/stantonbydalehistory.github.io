@@ -2,7 +2,7 @@
 title: "Luther John Barber"
 roles: ["Platelayer, Railway"]
 dates:
-  birth: ""
+  birth: "about 1856"
   death: ""
 ---
 

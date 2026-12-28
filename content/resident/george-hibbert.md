@@ -4,6 +4,8 @@ role: ["Special Constable"]
 dates:
   birth: ""
   death: ""
+possibly_same:
+  - resident/george-william-hibbert-born-about-1861
 ---
 
 George Hibbert was a special constable on the Stanton-by-Dale beat.

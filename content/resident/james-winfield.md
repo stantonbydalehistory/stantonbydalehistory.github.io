@@ -2,7 +2,7 @@
 title: "James Winfield"
 roles: ["Bricklayer"]
 dates:
-  birth: ""
+  birth: "about 1845"
   death: ""
 ---
 

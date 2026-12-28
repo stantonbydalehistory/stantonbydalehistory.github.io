@@ -2,7 +2,7 @@
 title: "N. Stevens"
 roles: ["farmer"]
 dates:
-  birth: ""
+  birth: "16 August 1921"
   death: ""
 ---
 

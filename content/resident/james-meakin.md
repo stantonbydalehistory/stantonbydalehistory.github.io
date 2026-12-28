@@ -2,7 +2,7 @@
 title: "James Meakin"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1796"
   death: ""
 ---
 

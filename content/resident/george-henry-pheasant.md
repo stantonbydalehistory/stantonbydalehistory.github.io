@@ -2,7 +2,7 @@
 title: "George Henry Pheasant"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1861"
   death: ""
 ---
 

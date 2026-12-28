@@ -2,7 +2,7 @@
 title: "William Waller"
 roles: ["Joiner"]
 dates:
-  birth: ""
+  birth: "about 1859"
   death: ""
 ---
 

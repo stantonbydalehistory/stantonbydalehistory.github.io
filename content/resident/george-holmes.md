@@ -2,7 +2,7 @@
 title: "George Holmes"
 roles: ["Butcher"]
 dates:
-  birth: ""
+  birth: "about 1818"
   death: ""
 ---
 

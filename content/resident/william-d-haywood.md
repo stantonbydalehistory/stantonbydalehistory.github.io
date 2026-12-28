@@ -2,7 +2,7 @@
 title: "William D. Haywood"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1829"
   death: ""
 ---
 

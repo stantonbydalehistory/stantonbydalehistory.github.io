@@ -2,7 +2,7 @@
 title: "George Toplis"
 roles: ["Blacksmith"]
 dates:
-  birth: ""
+  birth: "about 1858"
   death: ""
 ---
 

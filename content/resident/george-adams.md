@@ -2,7 +2,7 @@
 title: "George Adams"
 roles: ["Stationary Engineman, Seedsman"]
 dates:
-  birth: ""
+  birth: "about 1866"
   death: ""
 ---
 

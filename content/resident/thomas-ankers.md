@@ -2,7 +2,7 @@
 title: "Thomas Ankers"
 roles: ["Iron Pipe Moulder, Core Maker"]
 dates:
-  birth: ""
+  birth: "about 1871"
   death: ""
 ---
 

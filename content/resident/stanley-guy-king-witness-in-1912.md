@@ -1,0 +1,3 @@
+---
+title: "Stanley Guy King"
+---

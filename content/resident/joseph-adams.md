@@ -4,6 +4,8 @@ role: ["Special Constable"]
 dates:
   birth: ""
   death: ""
+possibly_same:
+  - resident/joseph-thomas-adams-born-about-1872
 ---
 
 Joseph Adams was a special constable on the Stanton-by-Dale beat.

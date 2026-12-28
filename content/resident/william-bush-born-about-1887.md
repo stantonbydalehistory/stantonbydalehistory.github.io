@@ -1,0 +1,4 @@
+---
+title: "William Bush (born about 1887)"
+birth: "about 1887"
+---

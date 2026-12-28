@@ -2,7 +2,7 @@
 title: "Edward Severn"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1805"
   death: ""
 ---
 

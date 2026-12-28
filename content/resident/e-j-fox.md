@@ -6,8 +6,10 @@ aliases:
   - "E.J. Fox"
 roles:
   - managing director
-birth: null
+birth: "21 April 1874"
 death: null
+possibly_same:
+  - resident/edmund-john-fox-born-about-1875
 ---
 E. J. Fox served as managing director of the Stanton Ironworks Co., Ltd. in the 1930s. He was instrumental in the company's gift of the playing field to Stanton-by-Dale village and officially opened it on May 14, 1937.
 

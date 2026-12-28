@@ -2,7 +2,7 @@
 title: "Charles Severn"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1839"
   death: ""
 ---
 

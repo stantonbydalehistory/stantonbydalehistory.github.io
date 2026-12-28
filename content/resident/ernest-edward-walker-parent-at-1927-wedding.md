@@ -1,0 +1,3 @@
+---
+title: "Ernest Edward Walker"
+---

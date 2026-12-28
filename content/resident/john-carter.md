@@ -2,7 +2,7 @@
 title: "John Carter"
 role: []
 dates:
-  birth: ""
+  birth: "about 1789"
   death: "1862-03-13"
 ---
 

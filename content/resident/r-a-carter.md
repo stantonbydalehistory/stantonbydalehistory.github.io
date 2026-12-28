@@ -2,7 +2,7 @@
 title: "R. A. Carter"
 roles: ["Parish Councillor"]
 dates:
-  birth: ""
+  birth: "3 May 1915"
   death: ""
 ---
 

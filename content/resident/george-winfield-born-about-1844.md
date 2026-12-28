@@ -2,7 +2,7 @@
 title: "George Winfield (born about 1844)"
 roles: ["Fitter's Labourer"]
 dates:
-  birth: ""
+  birth: "about 1844"
   death: ""
 ---
 

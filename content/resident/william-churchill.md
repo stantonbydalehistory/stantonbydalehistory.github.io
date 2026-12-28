@@ -2,7 +2,7 @@
 title: "William Churchill"
 roles: ["Iron Foundry Labourer"]
 dates:
-  birth: ""
+  birth: "about 1852"
   death: ""
 ---
 

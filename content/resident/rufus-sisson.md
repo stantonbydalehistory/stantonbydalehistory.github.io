@@ -2,7 +2,7 @@
 title: "Rufus Sisson"
 roles: ["Pattern Maker, Iron Foundry"]
 dates:
-  birth: ""
+  birth: "10 June 1872"
   death: ""
 ---
 

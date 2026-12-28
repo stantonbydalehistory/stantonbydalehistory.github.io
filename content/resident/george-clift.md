@@ -2,7 +2,7 @@
 title: "George Clift"
 roles: ["Horse Driver at Stanton Iron Works, Cinder Drawing"]
 dates:
-  birth: ""
+  birth: "about 1878"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "William Saville"
 roles: ["Shopkeeper, Boots & Shoes"]
 dates:
-  birth: ""
+  birth: "about 1851"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Samuel Vickers"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1881"
   death: ""
 ---
 

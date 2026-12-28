@@ -1,5 +1,4 @@
 {{- /* A name from the marriage register, linked to a resident page where there is one */ -}}
 {{- $r := "" }}{{ with .resident }}{{ $r = site.GetPage . }}{{ end -}}
 {{- if $r }}<a href="{{ $r.RelPermalink }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end -}}
-{{- with .possible }}{{ with site.GetPage . }} <small>(possibly <a href="{{ .RelPermalink }}">{{ .Title }}</a>)</small>{{ end }}{{ end -}}
 {{- with .note }} <small><em>({{ . }})</em></small>{{ end -}}

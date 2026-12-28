@@ -2,7 +2,7 @@
 title: "Ada Scattergood"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1859"
   death: ""
 ---
 

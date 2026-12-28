@@ -8,7 +8,7 @@ roles:
   - engineer
   - manager
   - home-guard
-birth: null
+birth: "11 March 1889"
 death: null
 ---
 

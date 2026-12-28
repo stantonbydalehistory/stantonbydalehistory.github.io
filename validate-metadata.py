@@ -68,6 +68,7 @@ EXPECTED_INSTITUTION_FIELDS = {
 EXPECTED_RESIDENT_FIELDS = {
     'title', 'role', 'roles', 'dates', 'birth', 'death',
     'aliases', 'draft',
+    'possibly_same',  # other resident pages that may be the same person
     'buildings',  # deprecated, should be derived from records
     'institutions',  # deprecated, should be derived from records
     'businesses',  # deprecated, was renamed to institutions
@@ -314,6 +315,10 @@ def validate_resident(file_path, content_dir, errors, warnings):
         if field not in EXPECTED_RESIDENT_FIELDS:
             errors.append(f"{relative_path}: Unexpected field '{field}'")
     
+    for other in frontmatter.get('possibly_same') or []:
+        if not other.startswith('resident/') or not file_exists(content_dir, other):
+            errors.append(f"{relative_path}: possibly_same '{other}' does not exist")
+
     # Check for deprecated 'notes' field
     if 'notes' in frontmatter:
         errors.append(

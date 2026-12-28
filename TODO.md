@@ -193,9 +193,19 @@ Published: entries 307 to 406, April 1911 to September 1932 (`content/marriage/1
 - [ ] 1901 census, schedule 124, New Stanton: the family is read as "Barker", but the names match the Barks family (George Newton, William Smith, Hilda and Lucy), who appear in the 1911 census and entry 335. Check the image and correct it
 - [ ] Eliza Salt (no. 401) was the daughter of James Batty, licensed victualler. Is he the James Batty of the Seven Oaks Inn? Linked as possible
 
+## A page for everyone in the censuses and marriage register
+
+People were matched between censuses by name, age, birthplace and family. Doubtful matches keep separate pages that say "possibly the same person".
+
+- [ ] Go through the pages with a "possibly the same person" link (`grep -l possibly_same content/resident/*.md`). Join the ones that are right by giving both census rows the same `resident`
+- [ ] John George Barkes (1891) and George Newton Barks (1911), both born about 1885: one son or two?
+- [ ] John Grundy's wife is Mary or Mary Ann up to 1871 and Maria from 1881, with a different birthplace. She has one page (`mary-ann-grundy-born-about-1822`): is it one woman or two?
+- [ ] George Holmes the butcher: his wife Elizabeth is 38 in 1851 and 40 in 1861. One wife or two?
+- [ ] People with no page because the name is missing or unread: William and Sarah (1841), Jane and an unnamed man in a barn (1861), and Alice Coe's unnamed grandson (1911)
+
 ## Resident pages made from the 1911 census
 
-- [ ] Check the pages for people named in the 1912 sale book. They are published. Matches to other censuses use name, age and birthplace, and weaker ones are marked "resident_possible"
+- [ ] Check the pages for people named in the 1912 sale book. They are published. Matches to other censuses use name, age and birthplace, and weaker ones are listed as "possibly the same person" on the resident page
 - [ ] Thomas Doar: the 1891 census gives his age as 36, but he should have been about 40.
 
 ## Dale Road cottage pages to check

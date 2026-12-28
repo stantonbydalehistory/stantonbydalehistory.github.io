@@ -2,7 +2,7 @@
 title: "Elizabeth Pegg"
 role: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1855"
   death: ""
 ---
 

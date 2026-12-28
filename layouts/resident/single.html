@@ -2,12 +2,15 @@
 <article>
   <h1>👤 {{ .Title }}</h1>
 
+  {{ $dir := trim .File.Dir "/" }}
+  {{ $personID := cond (eq $dir "") .File.BaseFileName (printf "%s/%s" $dir .File.BaseFileName) }}
+  {{ $people := partialCached "people-index.html" . }}
+
   <div class="metadata">
-    {{ if or .Params.birth .Params.death .Params.roles }}
-      {{ if .Params.birth }}<p><strong>📅 Born:</strong> {{ .Params.birth }}</p>{{ end }}
-      {{ if .Params.death }}<p><strong>⚰️ Died:</strong> {{ .Params.death }}</p>{{ end }}
-      {{ if .Params.roles }}<p><strong>💼 Roles:</strong> {{ delimit .Params.roles ", " }}</p>{{ end }}
-    {{ end }}
+    {{ $dates := .Params.dates | default dict }}
+    {{ with .Params.birth | default $dates.birth }}<p><strong>📅 Born:</strong> {{ . }}</p>{{ end }}
+    {{ with .Params.death | default $dates.death }}<p><strong>⚰️ Died:</strong> {{ . }}</p>{{ end }}
+    {{ with .Params.roles }}<p><strong>💼 Roles:</strong> {{ delimit . ", " }}</p>{{ end }}
     
     {{ with .Params.aliases }}
       <p><strong>Also known as:</strong> <em>{{ delimit . ", " }}</em></p>
@@ -18,34 +21,100 @@
     {{ end }}
   </div>
 
+  {{ with .Content }}
   <div class="content-section">
-    {{ .Content }}
+    {{ . }}
   </div>
+  {{ end }}
 
+  {{ with .Params.possibly_same }}
+  <p><strong>Possibly the same person as</strong> {{ range $i, $r := . }}{{ if $i }}, {{ end }}{{ with site.GetPage $r }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}. <small>This has not been confirmed.</small></p>
+  {{ end }}
+
+  {{ $censusAppearances := $people.Get (printf "census:%s" $personID) | default slice }}
+  {{ if $censusAppearances }}
   <hr>
 
   <div class="content-section">
-    <h2>📜 Historical Records</h2>
-    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Records mentioning {{ .Title }}</p>
+    <h2>📊 In the Census</h2>
+    {{ if gt (len $censusAppearances) 1 }}<p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Entries from different years were matched by name, age, birthplace and family, so a few could be wrong.</p>{{ end }}
+    <ul>
+      {{ range $a := $censusAppearances }}
+        <li style="padding: 0.75rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #6b8e23; border-radius: 4px;">
+          <a href="{{ .census.RelPermalink }}#schedule-{{ .entry.schedule }}-person-{{ .personIndex }}" style="border: none; font-weight: bold;">{{ .census.Title }}</a>:
+          {{ .person.name }}{{ with .person.age }}, aged {{ . }}{{ end }}{{ with .person.birth_date }}, born {{ . }}{{ end }}
+          <br><small style="color: #7d6c5a;">
+            {{ $bits := slice }}
+            {{ range (slice .person.relation .person.condition .person.occupation) }}{{ with . }}{{ $bits = $bits | append . }}{{ end }}{{ end }}
+            {{ with .person.birthplace }}{{ $bits = $bits | append (printf "Born at %s" .) }}{{ end }}
+            {{ delimit $bits " | " }}
+          </small>
+          {{ if or .entry.street .entry.address }}<br><small style="color: #7d6c5a;">🏠 {{ with .entry.address }}{{ . }}{{ if $a.entry.street }}, {{ end }}{{ end }}{{ .entry.street }}</small>{{ end }}
+          {{ $others := slice }}
+          {{ range $i, $p := .entry.household }}{{ if ne $i $a.personIndex }}{{ $others = $others | append $p }}{{ end }}{{ end }}
+          {{ with $others }}
+          <br><small>With {{ range $i, $p := . }}{{ if $i }}, {{ end }}{{ $r := "" }}{{ with $p.resident }}{{ $r = site.GetPage . }}{{ end }}{{ if $r }}<a href="{{ $r.RelPermalink }}">{{ $p.name }}</a>{{ else }}{{ $p.name }}{{ end }}{{ with $p.relation }} ({{ . | lower }}){{ end }}{{ end }}</small>
+          {{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
+  {{/* Parish marriage register */}}
+  {{ $marriages := slice }}{{ $officiated := slice }}
+  {{ range $people.Get (printf "marriage:%s" $personID) | default slice }}
+    {{ if eq .as "officiant" }}{{ $officiated = $officiated | append . }}{{ else }}{{ $marriages = $marriages | append . }}{{ end }}
+  {{ end }}
+  {{ if or $marriages $officiated }}
+  <hr>
+
+  <div class="content-section">
+    <h2>💍 In the Marriage Register</h2>
+    <ul>
+      {{ range $marriages }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}" style="border: none; font-weight: bold;">{{ .m.groom.name }} and {{ .m.bride.name }}</a>
+          <br><span class="date">{{ .m.date }}</span>
+          <br><small style="color: #7d6c5a;">{{ .as }}</small>
+        </li>
+      {{ end }}
+      {{ with $officiated }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          Conducted {{ len . }} marriage{{ if gt (len .) 1 }}s{{ end }}:
+          {{ range $i, $o := . }}{{ if $i }}; {{ end }}<a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}">{{ .m.groom.name }} and {{ .m.bride.name }}</a> ({{ .m.year }}){{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
+  {{/* Lots of the 1912 estate sale, from the census entries for this person */}}
+  {{ $map := site.GetPage "map/1912-estate" }}
+  {{ $lots := slice }}{{ $maybeLots := slice }}
+  {{ range $censusAppearances }}
+    {{ $lots = $lots | append (.person.lots | default slice) }}
+    {{ $maybeLots = $maybeLots | append (.person.lots_possible | default slice) }}
+  {{ end }}
+  {{ if and $map (or $lots $maybeLots) }}
+  <hr>
+
+  <div class="content-section">
+    <h2>🗺️ 1912 Estate Sale</h2>
+    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Lots in the sale of Earl Stanhope's estate that name {{ .Title }}. They open on the 1912 map.</p>
+    {{ with $lots }}<p>{{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
+    {{ with $maybeLots }}<p>Possibly also (not confirmed): {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
+  </div>
+  {{ end }}
+
     
-    {{/* Resident ID from file path */}}
-    {{ $dir := trim .File.Dir "/" }}
-    {{ $personID := cond (eq $dir "") .File.BaseFileName (printf "%s/%s" $dir .File.BaseFileName) }}
-
-    {{/* All regular pages except residents/buildings/institutions */}}
-    {{ $pages := site.RegularPages }}
-    {{ $pages = where $pages "Section" "ne" "resident" }}
-    {{ $pages = where $pages "Section" "ne" "building" }}
-    {{ $pages = where $pages "Section" "ne" "institution" }}
-
-    {{ $foundRecords := false }}
     {{ $relatedBuildings := slice }}
     {{ $relatedInstitutions := slice }}
     {{ $announcements := slice }}
     {{ $regularRecords := slice }}
     
     {{/* Separate announcements from regular records */}}
-    {{ range sort (where $pages "Params.residents" "intersect" (slice $personID)) "Date" }}
+    {{ range sort ($people.Get (printf "record:%s" $personID) | default slice) "Date" }}
       {{ if eq .Params.record_type "announcement" }}
         {{ $announcements = $announcements | append . }}
       {{ else }}
@@ -75,9 +144,13 @@
       {{ end }}
     {{ end }}
     
+  {{ if $regularRecords }}
+  <hr>
+  <div class="content-section">
+    <h2>📜 Historical Records</h2>
+    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Records mentioning {{ .Title }}</p>
     <ul>
       {{ range $regularRecords }}
-        {{ $foundRecords = true }}
         <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #8b7355; border-radius: 4px;">
           <a href="{{ .RelPermalink }}" style="border: none; font-weight: bold;">{{ .Title }}</a>
           {{ with .Date }}<br><span class="date">{{ .Format "2 January 2006" }}</span>{{ end }}
@@ -85,10 +158,8 @@
       {{ end }}
     </ul>
     
-    {{ if not $foundRecords }}
-      <p style="font-style: italic; color: #999;">No records found yet.</p>
-    {{ end }}
   </div>
+  {{ end }}
 
   {{/* Announcements Section */}}
   {{ if gt (len $announcements) 0 }}
@@ -106,112 +177,6 @@
           {{ end }}
           <a href="{{ .RelPermalink }}" style="border: none;">{{ .Title }}</a>
           {{ with .Date }}<br><span class="date" style="font-size: 0.85rem;">{{ .Format "2 January 2006" }}</span>{{ end }}
-        </li>
-      {{ end }}
-    </ul>
-  </div>
-  {{ end }}
-
-  {{/* Census Appearances */}}
-  {{ $censusAppearances := slice }}
-  {{ range where site.RegularPages "Section" "census" }}
-    {{ $censusPage := . }}
-    {{ range $entryIndex, $entry := .Params.entries }}
-      {{ range $personIndex, $person := $entry.household }}
-        {{ if or (eq $person.resident $personID) (eq $person.resident_possible $personID) }}
-          {{ $censusAppearances = $censusAppearances | append (dict "census" $censusPage "entry" $entry "person" $person "personIndex" $personIndex "possible" (ne $person.resident $personID)) }}
-        {{ end }}
-      {{ end }}
-    {{ end }}
-  {{ end }}
-
-  {{/* Lots of the 1912 estate sale, from the census entries for this person */}}
-  {{ $map := site.GetPage "map/1912-estate" }}
-  {{ $lots := slice }}{{ $maybeLots := slice }}
-  {{ range $censusAppearances }}
-    {{ if .possible }}
-      {{ $maybeLots = $maybeLots | append (.person.lots | default slice) }}
-    {{ else }}
-      {{ $lots = $lots | append (.person.lots | default slice) }}
-    {{ end }}
-    {{ $maybeLots = $maybeLots | append (.person.lots_possible | default slice) }}
-  {{ end }}
-  {{ if and $map (or $lots $maybeLots) }}
-  <hr>
-
-  <div class="content-section">
-    <h2>🗺️ 1912 Estate Sale</h2>
-    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Lots in the sale of Earl Stanhope's estate that name {{ .Title }}. They open on the 1912 map.</p>
-    {{ with $lots }}<p>{{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
-    {{ with $maybeLots }}<p>Possibly also (not confirmed): {{ range $i, $l := . }}{{ if $i }}, {{ end }}<a href="{{ $map.RelPermalink }}#lot-{{ $l }}">Lot {{ $l }}</a>{{ end }}</p>{{ end }}
-  </div>
-  {{ end }}
-
-  {{ if $censusAppearances }}
-  <hr>
-  
-  <div class="content-section">
-    <h2>📊 Census Appearances</h2>
-    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Census records mentioning {{ .Title }}</p>
-    
-    <ul>
-      {{ range $censusAppearances }}
-        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #6b8e23; border-radius: 4px;">
-          <a href="{{ .census.RelPermalink }}#schedule-{{ .entry.schedule }}-person-{{ .personIndex }}" style="border: none; font-weight: bold;">
-            {{ .census.Title }}
-          </a>
-          {{ if .possible }}<br><small><em>Possibly the same person, recorded as {{ .person.name }}. This has not been confirmed.</em></small>{{ end }}
-          <br><span class="date">{{ .census.Params.census_date }}</span>
-          {{ if .entry.street }}<br><small style="color: #7d6c5a;">{{ .entry.street }}{{ if .entry.address }}, {{ .entry.address }}{{ end }}</small>{{ end }}
-          <br><small style="color: #7d6c5a;">
-            <strong>{{ .person.relation }}</strong>
-            {{ if .person.age }} | Age: {{ .person.age }}{{ end }}
-            {{ if .person.occupation }} | {{ .person.occupation }}{{ end }}
-          </small>
-        </li>
-      {{ end }}
-    </ul>
-  </div>
-  {{ end }}
-
-  {{/* Parish marriage register */}}
-  {{ $marriages := slice }}{{ $officiated := dict }}
-  {{ range $page := where site.RegularPages "Section" "marriage" }}
-    {{ range $m := .Params.entries }}
-      {{ $as := slice }}
-      {{ range (slice $m.groom $m.bride) }}
-        {{ if eq .resident $personID }}{{ $as = $as | append (printf "Married, aged %v" .age) }}{{ end }}
-        {{ if eq .father_resident $personID }}{{ $as = $as | append (printf "Father of %s" .name) }}{{ end }}
-        {{ if eq .father_resident_possible $personID }}{{ $as = $as | append (printf "Possibly the father of %s. This has not been confirmed" .name) }}{{ end }}
-      {{ end }}
-      {{ range $m.witnesses }}
-        {{ if eq .resident $personID }}{{ $as = $as | append "Witness" }}{{ end }}
-        {{ if eq .resident_possible $personID }}{{ $as = $as | append (printf "Possibly a witness, signing as %s. This has not been confirmed" .name) }}{{ end }}
-      {{ end }}
-      {{ if $as }}{{ $marriages = $marriages | append (dict "page" $page "m" $m "as" (delimit $as ". ")) }}{{ end }}
-      {{ if eq $m.officiant.resident $personID }}
-        {{ $n := add (index $officiated $page.RelPermalink | default (dict "count" 0)).count 1 }}
-        {{ $officiated = merge $officiated (dict $page.RelPermalink (dict "page" $page "count" $n)) }}
-      {{ end }}
-    {{ end }}
-  {{ end }}
-  {{ if or $marriages $officiated }}
-  <hr>
-
-  <div class="content-section">
-    <h2>💍 Marriage Register</h2>
-    <p style="font-style: italic; color: #7d6c5a; margin-bottom: 1rem;">Marriages at the parish church involving {{ .Title }}</p>
-    <ul>
-      {{ range $officiated }}
-        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
-          Conducted {{ .count }} marriages in <a href="{{ .page.RelPermalink }}" style="border: none; font-weight: bold;">{{ .page.Title }}</a>
-        </li>
-      {{ end }}
-      {{ range $marriages }}
-        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
-          <a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}" style="border: none; font-weight: bold;">{{ .m.groom.name }} and {{ .m.bride.name }}</a>
-          <br><span class="date">{{ .m.date }}</span>
-          <br><small style="color: #7d6c5a;">{{ .as }}</small>
         </li>
       {{ end }}
     </ul>

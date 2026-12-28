@@ -112,7 +112,7 @@
     <h2>👤 Residents</h2>
     <ul id="residents-list">
       {{ range (where site.RegularPages "Section" "resident") }}
-        {{ if .Title }}
+        {{ if and .Title .RawContent }}
           <li style="display: none;"><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
         {{ end }}
       {{ end }}

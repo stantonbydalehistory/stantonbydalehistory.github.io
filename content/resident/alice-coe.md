@@ -2,7 +2,7 @@
 title: "Alice Coe"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1854"
   death: ""
 ---
 

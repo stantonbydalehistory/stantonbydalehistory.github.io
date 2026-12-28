@@ -2,7 +2,7 @@
 title: "William Greatorex"
 roles: ["Horse Driver"]
 dates:
-  birth: ""
+  birth: "about 1877"
   death: ""
 ---
 

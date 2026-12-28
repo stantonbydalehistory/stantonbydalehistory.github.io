@@ -4,6 +4,10 @@ roles: ["Gamekeeper"]
 dates:
   birth: ""
   death: ""
+possibly_same:
+  - resident/eli-winfield-born-about-1813
+  - resident/eli-winfield-born-about-1814
+  - resident/elias-winfield-born-about-1812
 ---
 
 Eli Winfield was a gamekeeper employed by G. Crompton in Stanton-by-Dale in the 1850s.

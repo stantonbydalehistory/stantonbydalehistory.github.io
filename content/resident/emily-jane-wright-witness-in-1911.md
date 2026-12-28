@@ -1,0 +1,3 @@
+---
+title: "Emily Jane Wright"
+---

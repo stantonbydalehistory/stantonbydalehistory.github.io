@@ -2,7 +2,7 @@
 title: "George Hudson Goodwin"
 roles: ["Hay Dealer"]
 dates:
-  birth: ""
+  birth: "about 1837"
   death: ""
 ---
 

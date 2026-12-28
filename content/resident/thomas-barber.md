@@ -2,7 +2,7 @@
 title: "Thomas Barber"
 roles: ["Sand Quarry Carter, Contractor & General Carter"]
 dates:
-  birth: ""
+  birth: "about 1856"
   death: ""
 ---
 

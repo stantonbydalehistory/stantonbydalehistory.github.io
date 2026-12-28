@@ -2,7 +2,7 @@
 title: "William Bower"
 roles: ["Blacksmith"]
 dates:
-  birth: ""
+  birth: "about 1849"
   death: ""
 ---
 

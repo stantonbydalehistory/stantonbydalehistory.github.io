@@ -2,7 +2,7 @@
 title: "Rev. J. G. Howard"
 role: ["Rector"]
 dates:
-  birth: ""
+  birth: "about 1786"
   death: "1862"
 ---
 

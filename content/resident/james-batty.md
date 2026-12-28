@@ -2,7 +2,7 @@
 title: "James Batty"
 role: ["Landlord"]
 dates:
-  birth: ""
+  birth: "about 1825"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Joseph Pickering"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1845"
   death: ""
 ---
 

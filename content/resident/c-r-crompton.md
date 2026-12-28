@@ -2,7 +2,7 @@
 title: "C. R. Crompton"
 role: ["Gentleman"]
 dates:
-  birth: ""
+  birth: "1 February 1869"
   death: ""
 ---
 

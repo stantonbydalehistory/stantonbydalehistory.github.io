@@ -2,7 +2,7 @@
 title: "Elijah Stevenson"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1838"
   death: ""
 ---
 

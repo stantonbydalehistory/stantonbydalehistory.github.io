@@ -2,7 +2,7 @@
 title: "George Crompton"
 roles: ["Landowner"]
 dates:
-  birth: ""
+  birth: "about 1824"
   death: ""
 aliases:
   - "G. Crompton"

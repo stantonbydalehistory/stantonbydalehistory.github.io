@@ -2,7 +2,7 @@
 title: "John Thornley"
 roles: ["Furnace Tenter"]
 dates:
-  birth: ""
+  birth: "22 July 1868"
   death: ""
 ---
 

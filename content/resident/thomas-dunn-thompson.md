@@ -2,7 +2,7 @@
 title: "Thomas Dunn Thompson"
 roles: ["Iron Turner"]
 dates:
-  birth: ""
+  birth: "about 1871"
   death: ""
 ---
 

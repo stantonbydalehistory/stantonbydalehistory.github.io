@@ -2,7 +2,7 @@
 title: "Charles William Bown"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1864"
   death: ""
 ---
 

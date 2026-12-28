@@ -1,0 +1,3 @@
+---
+title: "Edgar Cecil Baker"
+---

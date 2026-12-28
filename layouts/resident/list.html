@@ -1,36 +1,51 @@
 {{ define "main" }}
+{{ $pages := where site.RegularPages "Section" "resident" }}
+{{ $groups := newScratch }}
+{{ range $pages.ByTitle }}
+  {{ $name := replaceRE `\s*(\(|,).*$` "" .Title }}
+  {{ $surname := index (last 1 (split $name " ")) 0 }}
+  {{ $groups.Add (upper (substr $surname 0 1)) (slice (dict "sort" (printf "%s %s" (lower $surname) (lower .Title)) "surname" $surname "page" .)) }}
+{{ end }}
+{{ $letters := slice }}
+{{ range (split "ABCDEFGHIJKLMNOPQRSTUVWXYZ" "") }}{{ if $groups.Get . }}{{ $letters = $letters | append . }}{{ end }}{{ end }}
 <h1>👤 Residents</h1>
-<p style="font-style: italic; color: #7d6c5a; font-size: 1.1rem; margin-bottom: 2rem;">
-  The people who lived, worked, and contributed to the life of Stanton-by-Dale through the ages.
+<p style="font-style: italic; color: #7d6c5a; font-size: 1.1rem;">
+  The {{ len $pages }} people named in the censuses, the marriage register and other village records. A few only visited, or came here to marry. ✍️ marks people with something written about them.
 </p>
+<p><label for="find-resident"><strong>Find a person:</strong></label> <input id="find-resident" type="search" placeholder="Type a name or birth year" autocomplete="off"> <span id="found-residents" aria-live="polite"></span></p>
+<p id="resident-letters">{{ range $letters }}<a href="#letter-{{ . }}">{{ . }}</a> {{ end }}</p>
 
-<div class="content-section">
-  {{ $pages := where site.RegularPages "Section" "resident" }}
-  
-  <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 0.75rem;">
-    {{ range $pages.ByTitle }}
-      <div style="background: #f9f7f4; padding: 0.75rem; border-radius: 3px; border-left: 3px solid #8b7355;">
-        <h3 style="margin: 0 0 0.25rem 0; font-size: 1rem;">
-          <a href="{{ .RelPermalink }}" style="border: none;">{{ .Title }}</a>
-        </h3>
-        
-        {{ with .Params.roles }}
-          <p style="margin: 0; font-size: 0.85rem; color: #7d6c5a;">
-            {{ delimit . ", " }}
-          </p>
-        {{ end }}
-        
-        {{ if or .Params.birth .Params.death }}
-          <p style="color: #999; font-size: 0.8rem; margin: 0.25rem 0 0 0;">
-            {{ if .Params.birth }}{{ .Params.birth }}{{ end }}{{ if and .Params.birth .Params.death }}–{{ end }}{{ if .Params.death }}{{ .Params.death }}{{ end }}
-          </p>
-        {{ end }}
-      </div>
-    {{ end }}
-  </div>
-  
-  {{ if eq (len $pages) 0 }}
-    <p style="font-style: italic; color: #999;">No residents found yet.</p>
-  {{ end }}
-</div>
+{{ range $letters }}
+<section class="letter">
+  <h2 id="letter-{{ . }}">{{ . }}</h2>
+  <ul>
+    {{- range sort ($groups.Get .) "sort" -}}
+      {{- $d := .page.Params.dates | default dict -}}{{- $b := .page.Params.birth | default $d.birth -}}
+      <li><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>{{ if .page.RawContent }} ✍️{{ end }}{{ if and $b (not (in .page.Title "born about")) }} <small>{{ $b }}</small>{{ end }}</li>
+    {{- end -}}
+  </ul>
+</section>
+{{ end }}
+
+<style>
+  .letter ul { list-style: none; padding: 0; margin: 0; columns: 260px; column-gap: 1.5rem; }
+  .letter li { padding: 0.15rem 0; break-inside: avoid; }
+  .letter small { color: #7d6c5a; }
+  #resident-letters a { display: inline-block; padding: 0.2rem 0.4rem; }
+  #find-resident { padding: 0.5rem; font-size: 1rem; width: min(100%, 320px); }
+</style>
+<script>
+(() => {
+  const box = document.getElementById('find-resident'), found = document.getElementById('found-residents');
+  const people = [...document.querySelectorAll('.letter li')].map(li => [li, li.textContent.toLowerCase()]);
+  const find = () => {
+    const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    for (const [li, text] of people) { li.hidden = !words.every(w => text.includes(w)); if (!li.hidden) n++; }
+    for (const s of document.querySelectorAll('.letter')) s.hidden = !s.querySelector('li:not([hidden])');
+    found.textContent = words.length ? n + ' found' : '';
+  };
+  box.addEventListener('input', find); find();
+})();
+</script>
 {{ end }}

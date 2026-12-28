@@ -2,7 +2,7 @@
 title: "John Smith (gamekeeper)"
 roles: ["Under Game Keeper, Domestic"]
 dates:
-  birth: ""
+  birth: "15 June 1862"
   death: ""
 ---
 

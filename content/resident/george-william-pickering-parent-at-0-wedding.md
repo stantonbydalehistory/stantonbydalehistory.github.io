@@ -1,0 +1,3 @@
+---
+title: "George William Pickering"
+---

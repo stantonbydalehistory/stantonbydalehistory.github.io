@@ -2,7 +2,7 @@
 title: "Edwin Harry Francis"
 roles: ["Iron Foundry Manager"]
 dates:
-  birth: ""
+  birth: "about 1847"
   death: ""
 ---
 

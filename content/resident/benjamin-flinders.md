@@ -2,7 +2,7 @@
 title: "Benjamin Flinders"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1814"
   death: ""
 ---
 

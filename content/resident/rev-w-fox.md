@@ -2,7 +2,7 @@
 title: "Rev. W. Fox"
 role: ["Curate", "Vicar"]
 dates:
-  birth: ""
+  birth: "about 1840"
   death: ""
 ---
 

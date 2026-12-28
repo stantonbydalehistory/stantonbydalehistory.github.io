@@ -2,7 +2,7 @@
 title: "James Martin"
 roles: ["Bricklayer"]
 dates:
-  birth: ""
+  birth: "about 1865"
   death: ""
 ---
 

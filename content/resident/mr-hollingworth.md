@@ -2,7 +2,7 @@
 title: "Mr. Hollingworth"
 role: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1842"
   death: ""
 ---
 

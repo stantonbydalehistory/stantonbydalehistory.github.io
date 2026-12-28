@@ -2,7 +2,7 @@
 title: "Edwin Barber"
 roles: ["Bricklayer's Labourer"]
 dates:
-  birth: ""
+  birth: "19 September 1877"
   death: ""
 ---
 

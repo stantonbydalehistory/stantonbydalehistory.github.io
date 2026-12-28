@@ -2,7 +2,7 @@
 title: "Rev. J. M. Freshfield"
 role: ["Vicar", "Surrogate"]
 dates:
-  birth: ""
+  birth: "about 1837"
   death: ""
 ---
 

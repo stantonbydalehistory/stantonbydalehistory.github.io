@@ -2,7 +2,7 @@
 title: "Moses Holmes"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1794"
   death: ""
 ---
 

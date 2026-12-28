@@ -2,7 +2,7 @@
 title: "John Coe"
 roles: ["foreman"]
 dates:
-  birth: ""
+  birth: "29 October 1883"
   death: ""
 ---
 

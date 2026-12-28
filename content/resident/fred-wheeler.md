@@ -2,7 +2,7 @@
 title: "F. G. Wheeler"
 roles: ["Parish Council Clerk"]
 dates:
-  birth: ""
+  birth: "4 December 1918"
   death: ""
 ---
 

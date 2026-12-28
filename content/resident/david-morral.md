@@ -2,7 +2,7 @@
 title: "David Morral"
 roles: ["Sub Postmaster & Rural Postman"]
 dates:
-  birth: ""
+  birth: "about 1862"
   death: ""
 ---
 

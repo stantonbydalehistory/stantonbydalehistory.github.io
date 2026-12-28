@@ -2,7 +2,7 @@
 title: "James Whall"
 roles: ["Accountant"]
 dates:
-  birth: ""
+  birth: "about 1856"
   death: ""
 ---
 

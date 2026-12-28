@@ -2,7 +2,7 @@
 title: "C. B. Palmer"
 role: []
 dates:
-  birth: ""
+  birth: "about 1850"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Amos Smith"
 roles: ["Farm Bailiff & Gamekeeper, Domestic"]
 dates:
-  birth: ""
+  birth: "about 1857"
   death: ""
 ---
 

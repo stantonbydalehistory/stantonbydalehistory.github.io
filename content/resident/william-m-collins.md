@@ -2,7 +2,7 @@
 title: "William M. Collins"
 roles: ["Farm Labourer"]
 dates:
-  birth: ""
+  birth: "22 May 1876"
   death: ""
 ---
 

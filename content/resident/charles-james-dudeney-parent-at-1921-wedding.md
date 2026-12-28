@@ -1,0 +1,3 @@
+---
+title: "Charles James Dudeney"
+---

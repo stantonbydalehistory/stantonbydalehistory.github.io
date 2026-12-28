@@ -2,7 +2,7 @@
 title: "John Alfred Longden"
 roles: ["Mining Engineer"]
 dates:
-  birth: ""
+  birth: "about 1847"
   death: ""
 ---
 

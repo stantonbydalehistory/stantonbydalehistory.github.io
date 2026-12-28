@@ -2,7 +2,7 @@
 title: "Charles Bottom"
 roles: ["Police Constable"]
 dates:
-  birth: ""
+  birth: "about 1882"
   death: ""
 ---
 

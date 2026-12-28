@@ -2,7 +2,7 @@
 title: "Henry Adams"
 roles: ["Labourer at Ironworks, Watchman"]
 dates:
-  birth: ""
+  birth: "about 1841"
   death: ""
 ---
 

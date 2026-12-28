@@ -2,7 +2,7 @@
 title: "Thomas Fawcett"
 roles: ["Gardener, Domestic"]
 dates:
-  birth: ""
+  birth: "3 January 1852"
   death: ""
 ---
 

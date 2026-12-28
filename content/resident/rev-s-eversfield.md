@@ -2,7 +2,7 @@
 title: "Rev. S. Eversfield"
 role: ["Curate"]
 dates:
-  birth: ""
+  birth: "about 1827"
   death: ""
 ---
 

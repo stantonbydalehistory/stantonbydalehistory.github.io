@@ -2,7 +2,7 @@
 title: "John Salt"
 roles: ["Farmer", "Parish surveyor", "Gamekeeper", "Overseer"]
 dates:
-  birth: ""
+  birth: "about 1823"
   death: "1889-12-27"
 ---
 

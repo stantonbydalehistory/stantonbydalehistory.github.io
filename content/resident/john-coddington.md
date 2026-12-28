@@ -2,7 +2,7 @@
 title: "John Coddington"
 roles: ["Labourer, General"]
 dates:
-  birth: ""
+  birth: "about 1849"
   death: ""
 ---
 

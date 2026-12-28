@@ -2,7 +2,7 @@
 title: "Lucy Chambers"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1853"
   death: ""
 ---
 

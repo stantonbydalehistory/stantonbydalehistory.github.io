@@ -2,7 +2,7 @@
 title: "Henry Moorley"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1822"
   death: ""
 ---
 

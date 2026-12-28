@@ -2,7 +2,7 @@
 title: "John Arthur Salt"
 roles: ["Commercial Clerk"]
 dates:
-  birth: ""
+  birth: "about 1857"
   death: ""
 ---
 

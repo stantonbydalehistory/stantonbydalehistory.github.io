@@ -2,7 +2,7 @@
 title: "Henry Towle"
 roles: ["Colliery Blacksmith"]
 dates:
-  birth: ""
+  birth: "about 1874"
   death: ""
 ---
 

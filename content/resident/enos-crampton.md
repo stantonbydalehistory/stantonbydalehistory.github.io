@@ -2,7 +2,7 @@
 title: "Enos Crampton"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1835"
   death: ""
 ---
 

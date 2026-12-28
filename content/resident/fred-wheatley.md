@@ -2,7 +2,7 @@
 title: "Fred Wheatley"
 roles: ["Blast Furnace Filler"]
 dates:
-  birth: ""
+  birth: "2 June 1883"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Frederick John Pickering"
 roles: ["Horse Stableman at Ironworks"]
 dates:
-  birth: ""
+  birth: "30 March 1882"
   death: ""
 ---
 

@@ -2,7 +2,7 @@
 title: "Thomas Bower"
 roles: ["Blacksmith"]
 dates:
-  birth: ""
+  birth: "about 1870"
   death: ""
 ---
 

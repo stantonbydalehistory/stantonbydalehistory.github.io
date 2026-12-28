@@ -1,0 +1,32 @@
+{{- /* Everything known about each resident, gathered once for the whole site.
+Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with partialCached. */ -}}
+{{- $s := newScratch -}}
+{{- range sort (where site.RegularPages "Section" "census") "Date" -}}
+  {{- $page := . -}}
+  {{- range $entry := .Params.entries -}}
+    {{- range $i, $p := $entry.household -}}
+      {{- with $p.resident -}}
+        {{- $s.Add (printf "census:%s" .) (slice (dict "census" $page "entry" $entry "person" $p "personIndex" $i)) -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range $page := where site.RegularPages "Section" "marriage" -}}
+  {{- range $m := .Params.entries -}}
+    {{- $roles := slice (dict "r" .officiant.resident "as" "officiant") -}}
+    {{- range (slice .groom .bride) -}}
+      {{- $roles = $roles | append (dict "r" .resident "as" (printf "Married, aged %v" .age)) -}}
+      {{- $roles = $roles | append (dict "r" .father_resident "as" (printf "Father of %s" .name)) -}}
+    {{- end -}}
+    {{- range .witnesses -}}{{- $roles = $roles | append (dict "r" .resident "as" "Witness") -}}{{- end -}}
+    {{- range $roles -}}{{- $as := .as -}}{{- with .r -}}
+      {{- $s.Add (printf "marriage:%s" .) (slice (dict "page" $page "m" $m "as" $as)) -}}
+    {{- end -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- range $page := site.RegularPages -}}
+  {{- if not (in (slice "resident" "building" "institution") .Section) -}}
+    {{- range .Params.residents -}}{{- $s.Add (printf "record:%s" .) (slice $page) -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $s -}}

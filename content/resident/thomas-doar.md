@@ -2,7 +2,7 @@
 title: "Thomas Doar"
 roles: ["Farmer"]
 dates:
-  birth: ""
+  birth: "about 1851"
   death: ""
 ---
 

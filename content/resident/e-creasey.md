@@ -2,7 +2,7 @@
 title: "Mr. E. Creasey"
 roles: ["Grocer"]
 dates:
-  birth: ""
+  birth: "13 January 1905"
   death: ""
 ---
 

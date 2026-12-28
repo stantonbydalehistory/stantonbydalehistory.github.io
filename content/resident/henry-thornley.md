@@ -2,7 +2,7 @@
 title: "Henry Thornley"
 roles: ["Publican"]
 dates:
-  birth: ""
+  birth: "20 February 1883"
   death: "1963"
 ---
 

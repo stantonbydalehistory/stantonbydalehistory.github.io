@@ -1,0 +1,3 @@
+---
+title: "Walter S. Smith"
+---

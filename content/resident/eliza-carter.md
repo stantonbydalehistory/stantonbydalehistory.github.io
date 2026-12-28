@@ -2,7 +2,7 @@
 title: "Eliza Carter"
 roles: []
 dates:
-  birth: ""
+  birth: "about 1831"
   death: ""
 ---
 
