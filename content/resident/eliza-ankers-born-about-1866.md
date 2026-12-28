@@ -1,4 +1,4 @@
 ---
-title: "Eliza Ankers (born about 1866)"
+title: "Eliza Ankers"
 birth: "about 1866"
 ---

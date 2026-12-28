@@ -1,4 +1,4 @@
 ---
-title: "Richard Smith (born about 1836, in the 1841 census, house 26)"
+title: "Richard Smith"
 birth: "about 1836"
 ---

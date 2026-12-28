@@ -1,4 +1,4 @@
 ---
-title: "Frederick Barber (born about 1852)"
+title: "Frederick Barber"
 birth: "about 1852"
 ---

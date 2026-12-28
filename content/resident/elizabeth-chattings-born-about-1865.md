@@ -1,6 +1,6 @@
 ---
-title: "Elizabeth Chattings (born about 1865)"
+title: "Elizabeth Chattings"
 birth: "about 1865"
 possibly_same:
-  - resident/elizabeth-chattings-witness-in-1925
+  - resident/elizabeth-chattings
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Samuel Taylor (born about 1917)"
+title: "Samuel Taylor"
 birth: "about 1917"
 ---

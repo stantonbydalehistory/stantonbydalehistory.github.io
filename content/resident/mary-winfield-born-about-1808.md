@@ -1,4 +1,4 @@
 ---
-title: "Mary Winfield (born about 1808)"
+title: "Mary Winfield"
 birth: "about 1808"
 ---

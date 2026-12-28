@@ -1,4 +1,4 @@
 ---
-title: "Annie Hall (born about 1883)"
+title: "Annie Hall"
 birth: "about 1883"
 ---

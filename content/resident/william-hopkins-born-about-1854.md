@@ -1,4 +1,4 @@
 ---
-title: "William Hopkins (born about 1854)"
+title: "William Hopkins"
 birth: "about 1854"
 ---

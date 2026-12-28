@@ -1,4 +1,4 @@
 ---
-title: "Frank Sisson (born about 1900)"
+title: "Frank Sisson"
 birth: "31 March 1900"
 ---

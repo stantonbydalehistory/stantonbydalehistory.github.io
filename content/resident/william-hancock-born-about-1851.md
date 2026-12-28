@@ -1,4 +1,4 @@
 ---
-title: "William Hancock (born about 1851)"
+title: "William Hancock"
 birth: "about 1851"
 ---

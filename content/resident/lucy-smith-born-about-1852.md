@@ -1,4 +1,4 @@
 ---
-title: "Lucy Smith (born about 1852)"
+title: "Lucy Smith"
 birth: "about 1852"
 ---

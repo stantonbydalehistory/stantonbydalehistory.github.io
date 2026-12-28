@@ -1,4 +1,4 @@
 ---
-title: "Lizziebeth Chattin (born about 1865)"
+title: "Lizziebeth Chattin"
 birth: "about 1865"
 ---

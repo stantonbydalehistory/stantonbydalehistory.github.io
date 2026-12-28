@@ -1,4 +1,4 @@
 ---
-title: "Samuel Smedley (born about 1809)"
+title: "Samuel Smedley"
 birth: "about 1809"
 ---

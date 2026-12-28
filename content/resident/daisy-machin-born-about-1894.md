@@ -1,4 +1,5 @@
 ---
-title: "Daisy Machin (born Gaskill)"
+title: "Daisy Machin"
+maiden_name: "Gaskill"
 birth: "about 1894"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "John Newton (born about 1867)"
+title: "John Newton"
 birth: "about 1867"
 ---

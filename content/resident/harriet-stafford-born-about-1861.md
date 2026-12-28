@@ -1,4 +1,4 @@
 ---
-title: "Harriet Stafford (born about 1861)"
+title: "Harriet Stafford"
 birth: "about 1861"
 ---

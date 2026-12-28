@@ -1,4 +1,4 @@
 ---
-title: "Alice Hancock (born about 1798)"
+title: "Alice Hancock"
 birth: "about 1798"
 ---

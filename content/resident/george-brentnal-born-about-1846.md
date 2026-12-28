@@ -1,4 +1,4 @@
 ---
-title: "George Brentnal (born about 1846)"
+title: "George Brentnal"
 birth: "about 1846"
 ---

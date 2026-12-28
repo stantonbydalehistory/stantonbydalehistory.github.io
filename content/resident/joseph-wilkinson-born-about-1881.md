@@ -1,4 +1,4 @@
 ---
-title: "Joseph Wilkinson (born about 1881)"
+title: "Joseph Wilkinson"
 birth: "about 1881"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "William Smith (born about 1814)"
+title: "William Smith"
 birth: "about 1814"
 ---

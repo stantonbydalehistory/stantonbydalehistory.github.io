@@ -1,4 +1,4 @@
 ---
-title: "John Crichley (born about 1841)"
+title: "John Crichley"
 birth: "about 1841"
 ---

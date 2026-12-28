@@ -1,8 +1,8 @@
 ---
-title: "Frederick Coe (born about 1857)"
+title: "Frederick Coe"
 birth: "about 1857"
 possibly_same:
-  - resident/frederick-coe-parent-at-1911-wedding
+  - resident/frederick-coe
 lots: ["41"]
 death: "before July 1912"
 ---

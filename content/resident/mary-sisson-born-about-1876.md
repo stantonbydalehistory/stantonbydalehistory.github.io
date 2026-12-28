@@ -1,4 +1,4 @@
 ---
-title: "Mary Sisson (born about 1876)"
+title: "Mary Sisson"
 birth: "about 1876"
 ---

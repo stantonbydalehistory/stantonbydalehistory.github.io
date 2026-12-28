@@ -1,4 +1,4 @@
 ---
-title: "James Batty (born about 1866)"
+title: "James Batty"
 birth: "about 1866"
 ---

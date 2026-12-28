@@ -1,4 +1,4 @@
 ---
-title: "Ann Thraves (born about 1846)"
+title: "Ann Thraves"
 birth: "about 1846"
 ---

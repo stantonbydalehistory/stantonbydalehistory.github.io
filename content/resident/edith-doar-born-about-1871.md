@@ -1,4 +1,4 @@
 ---
-title: "Edith Doar (born about 1871)"
+title: "Edith Doar"
 birth: "about 1871"
 ---

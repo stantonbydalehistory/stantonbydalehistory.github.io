@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Sharman (born about 1843)"
+title: "Elizabeth Sharman"
 birth: "about 1843"
 ---

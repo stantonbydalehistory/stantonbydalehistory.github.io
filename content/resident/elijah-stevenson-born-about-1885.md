@@ -1,4 +1,4 @@
 ---
-title: "Elijah Stevenson (born about 1885)"
+title: "Elijah Stevenson"
 birth: "about 1885"
 ---

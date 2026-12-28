@@ -1,4 +1,4 @@
 ---
-title: "Eliza Fletcher (born about 1875)"
+title: "Eliza Fletcher"
 birth: "about 1875"
 ---

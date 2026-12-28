@@ -1,4 +1,4 @@
 ---
-title: "John White (born about 1850)"
+title: "John White"
 birth: "about 1850"
 ---

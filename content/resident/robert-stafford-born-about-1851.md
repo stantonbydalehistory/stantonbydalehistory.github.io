@@ -1,4 +1,4 @@
 ---
-title: "Robert Stafford (born about 1851)"
+title: "Robert Stafford"
 birth: "about 1851"
 ---

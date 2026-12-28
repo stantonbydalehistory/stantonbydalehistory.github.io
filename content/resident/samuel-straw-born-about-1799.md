@@ -1,4 +1,4 @@
 ---
-title: "Samuel Straw (born about 1799)"
+title: "Samuel Straw"
 birth: "about 1799"
 ---

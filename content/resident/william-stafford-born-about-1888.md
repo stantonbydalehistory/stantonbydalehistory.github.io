@@ -1,4 +1,4 @@
 ---
-title: "William Stafford (born about 1888)"
+title: "William Stafford"
 birth: "16 September 1888"
 ---

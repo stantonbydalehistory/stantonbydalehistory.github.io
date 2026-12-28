@@ -1,4 +1,4 @@
 ---
-title: "Eliza Hopewell (born about 1869)"
+title: "Eliza Hopewell"
 birth: "about 1869"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "George Riley (born about 1860)"
+title: "George Riley"
 birth: "about 1860"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Thomas Hall (born about 1828)"
+title: "Thomas Hall"
 birth: "about 1828"
 possibly_same:
   - resident/thomas-hall-born-about-1826

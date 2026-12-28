@@ -1,4 +1,4 @@
 ---
-title: "Mary Stevens (born about 1786)"
+title: "Mary Stevens"
 birth: "about 1786"
 ---

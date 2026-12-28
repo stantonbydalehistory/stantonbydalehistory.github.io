@@ -1,4 +1,4 @@
 ---
-title: "Hannah Winfield (born about 1869)"
+title: "Hannah Winfield"
 birth: "about 1869"
 ---

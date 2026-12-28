@@ -1,4 +1,4 @@
 ---
-title: "Joseph Cook (born about 1799)"
+title: "Joseph Cook"
 birth: "about 1799"
 ---

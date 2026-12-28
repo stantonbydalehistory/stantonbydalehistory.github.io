@@ -14,13 +14,13 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with 
 {{- range $page := where site.RegularPages "Section" "marriage" -}}
   {{- range $m := .Params.entries -}}
     {{- $roles := slice (dict "r" .officiant.resident "as" "officiant") -}}
-    {{- range (slice .groom .bride) -}}
-      {{- $roles = $roles | append (dict "r" .resident "as" (printf "Married, aged %v" .age)) -}}
+    {{- range (slice (dict "p" .groom "to" .bride) (dict "p" .bride "to" .groom)) -}}{{- $to := .to -}}{{- with .p -}}
+      {{- $roles = $roles | append (dict "r" .resident "as" (printf "Married, aged %v" .age) "to" $to) -}}
       {{- $roles = $roles | append (dict "r" .father_resident "as" (printf "Father of %s" .name)) -}}
-    {{- end -}}
+    {{- end -}}{{- end -}}
     {{- range .witnesses -}}{{- $roles = $roles | append (dict "r" .resident "as" "Witness") -}}{{- end -}}
-    {{- range $roles -}}{{- $as := .as -}}{{- with .r -}}
-      {{- $s.Add (printf "marriage:%s" .) (slice (dict "page" $page "m" $m "as" $as)) -}}
+    {{- range $roles -}}{{- $as := .as -}}{{- $to := .to -}}{{- with .r -}}
+      {{- $s.Add (printf "marriage:%s" .) (slice (dict "page" $page "m" $m "as" $as "to" $to)) -}}
     {{- end -}}{{- end -}}
   {{- end -}}
 {{- end -}}

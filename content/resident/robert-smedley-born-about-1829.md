@@ -1,4 +1,4 @@
 ---
-title: "Robert Smedley (born about 1829)"
+title: "Robert Smedley"
 birth: "about 1829"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Isaac Cordon (born about 1845)"
+title: "Isaac Cordon"
 birth: "about 1845"
 ---

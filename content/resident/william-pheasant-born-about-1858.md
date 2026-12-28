@@ -1,4 +1,4 @@
 ---
-title: "William Pheasant (born about 1858)"
+title: "William Pheasant"
 birth: "about 1858"
 ---

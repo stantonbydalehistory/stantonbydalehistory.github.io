@@ -1,6 +1,6 @@
 ---
-title: "William Smith (born about 1897)"
+title: "William Smith"
 birth: "about 1897"
 possibly_same:
-  - resident/william-p-smith-witness-in-1931
+  - resident/william-p-smith
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Rebecca Kirk (born about 1861)"
+title: "Rebecca Kirk"
 birth: "about 1861"
 ---

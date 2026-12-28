@@ -1,4 +1,4 @@
 ---
-title: "Jane Riley (born about 1836)"
+title: "Jane Riley"
 birth: "about 1836"
 ---

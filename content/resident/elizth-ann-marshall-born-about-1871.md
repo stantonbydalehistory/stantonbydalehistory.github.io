@@ -1,4 +1,5 @@
 ---
-title: "Elizth. Ann Marshall (born Winfield)"
+title: "Elizth. Ann Marshall"
+maiden_name: "Winfield"
 birth: "about 1871"
 ---

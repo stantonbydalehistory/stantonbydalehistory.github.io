@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Baguley (born about 1793)"
+title: "Elizabeth Baguley"
 birth: "about 1793"
 ---

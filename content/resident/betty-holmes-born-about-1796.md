@@ -1,4 +1,4 @@
 ---
-title: "Betty Holmes (born about 1796)"
+title: "Betty Holmes"
 birth: "about 1796"
 ---

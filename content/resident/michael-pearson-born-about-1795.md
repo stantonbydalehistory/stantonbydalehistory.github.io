@@ -1,4 +1,4 @@
 ---
-title: "Michael Pearson (born about 1795)"
+title: "Michael Pearson"
 birth: "about 1795"
 ---

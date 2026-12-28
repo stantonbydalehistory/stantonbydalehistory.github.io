@@ -1,5 +1,5 @@
 ---
-title: "George Winfield (born about 1844)"
+title: "George Winfield"
 roles: ["Fitter's Labourer"]
 dates:
   birth: "about 1844"

@@ -1,4 +1,4 @@
 ---
-title: "Evelyn Mary Swindell (born about 1912)"
+title: "Evelyn Mary Swindell"
 birth: "about 1912"
 ---

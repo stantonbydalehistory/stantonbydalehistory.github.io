@@ -1,4 +1,4 @@
 ---
-title: "Mary Hall (born about 1853)"
+title: "Mary Hall"
 birth: "about 1853"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Elizabeth Grundy (born about 1814)"
+title: "Elizabeth Grundy"
 birth: "about 1814"
 possibly_same:
   - resident/eliza-grundy-born-about-1819

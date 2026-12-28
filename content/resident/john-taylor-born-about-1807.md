@@ -1,4 +1,4 @@
 ---
-title: "John Taylor (born about 1807)"
+title: "John Taylor"
 birth: "about 1807"
 ---

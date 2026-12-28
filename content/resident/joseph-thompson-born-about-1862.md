@@ -1,4 +1,4 @@
 ---
-title: "Joseph Thompson (born about 1862)"
+title: "Joseph Thompson"
 birth: "about 1862"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Mary Carter (born about 1792)"
+title: "Mary Carter"
 birth: "about 1792"
 ---

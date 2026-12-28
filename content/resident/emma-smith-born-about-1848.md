@@ -1,4 +1,4 @@
 ---
-title: "Emma Smith (born about 1848)"
+title: "Emma Smith"
 birth: "about 1848"
 ---

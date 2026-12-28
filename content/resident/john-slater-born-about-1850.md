@@ -1,4 +1,4 @@
 ---
-title: "John Slater (born about 1850)"
+title: "John Slater"
 birth: "about 1850"
 ---

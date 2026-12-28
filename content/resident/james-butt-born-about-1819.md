@@ -1,4 +1,4 @@
 ---
-title: "James Butt (born about 1819)"
+title: "James Butt"
 birth: "about 1819"
 ---

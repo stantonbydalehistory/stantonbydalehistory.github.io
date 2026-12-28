@@ -1,4 +1,4 @@
 ---
-title: "Phoebe Bembridge (born about 1872)"
+title: "Phoebe Bembridge"
 birth: "about 1872"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "John Barber (born about 1865)"
+title: "John Barber"
 birth: "about 1865"
 ---

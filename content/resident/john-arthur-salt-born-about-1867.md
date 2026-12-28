@@ -1,4 +1,4 @@
 ---
-title: "John Arthur Salt (born about 1867)"
+title: "John Arthur Salt"
 birth: "about 1867"
 ---

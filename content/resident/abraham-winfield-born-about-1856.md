@@ -1,4 +1,4 @@
 ---
-title: "Abraham Winfield (born about 1856)"
+title: "Abraham Winfield"
 birth: "about 1856"
 ---

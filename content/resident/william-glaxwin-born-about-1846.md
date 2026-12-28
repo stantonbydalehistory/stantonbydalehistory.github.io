@@ -1,4 +1,4 @@
 ---
-title: "William Glaxwin (born about 1846)"
+title: "William Glaxwin"
 birth: "about 1846"
 ---

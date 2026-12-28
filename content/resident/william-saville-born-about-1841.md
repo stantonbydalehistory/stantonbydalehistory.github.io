@@ -1,4 +1,4 @@
 ---
-title: "William Saville (born about 1841)"
+title: "William Saville"
 birth: "about 1841"
 ---

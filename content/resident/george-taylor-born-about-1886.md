@@ -1,4 +1,4 @@
 ---
-title: "George Taylor (born about 1886)"
+title: "George Taylor"
 birth: "about 1886"
 ---

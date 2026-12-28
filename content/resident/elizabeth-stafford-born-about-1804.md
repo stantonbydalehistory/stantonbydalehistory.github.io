@@ -1,5 +1,5 @@
 ---
-title: "Elizabeth Stafford (born about 1804)"
+title: "Elizabeth Stafford"
 birth: "about 1804"
 possibly_same:
   - resident/elizabeth-stafford-born-about-1802

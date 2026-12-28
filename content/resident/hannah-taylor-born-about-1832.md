@@ -1,4 +1,4 @@
 ---
-title: "Hannah Taylor (born about 1832)"
+title: "Hannah Taylor"
 birth: "about 1832"
 ---

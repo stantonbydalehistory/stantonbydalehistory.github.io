@@ -1,4 +1,4 @@
 ---
-title: "George Smith (born about 1899)"
+title: "George Smith"
 birth: "about 1899"
 ---

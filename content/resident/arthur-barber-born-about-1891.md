@@ -1,6 +1,6 @@
 ---
-title: "Arthur Barber (born about 1891)"
+title: "Arthur Barber"
 birth: "about 1891"
 possibly_same:
-  - resident/arthur-h-barber-witness-in-1916
+  - resident/arthur-h-barber
 ---

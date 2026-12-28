@@ -1,4 +1,4 @@
 ---
-title: "Joseph Cooper (born about 1841)"
+title: "Joseph Cooper"
 birth: "about 1841"
 ---

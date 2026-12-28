@@ -1,4 +1,4 @@
 ---
-title: "Edwin Robinson (born about 1874)"
+title: "Edwin Robinson"
 birth: "about 1874"
 ---

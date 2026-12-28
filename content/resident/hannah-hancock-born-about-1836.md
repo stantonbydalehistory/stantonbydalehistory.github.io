@@ -1,4 +1,4 @@
 ---
-title: "Hannah Hancock (born about 1836)"
+title: "Hannah Hancock"
 birth: "about 1836"
 ---

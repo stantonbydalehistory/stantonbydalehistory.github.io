@@ -1,4 +1,5 @@
 ---
-title: "Catherine Dalley (formerly Dalby)"
+title: "Catherine Dalley"
+former_name: "Dalby"
 birth: "about 1847"
 ---

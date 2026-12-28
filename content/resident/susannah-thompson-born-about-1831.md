@@ -1,4 +1,4 @@
 ---
-title: "Susannah Thompson (born about 1831)"
+title: "Susannah Thompson"
 birth: "about 1831"
 ---

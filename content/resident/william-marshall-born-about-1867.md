@@ -1,4 +1,4 @@
 ---
-title: "William Marshall (born about 1867)"
+title: "William Marshall"
 birth: "about 1867"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "James Arthur Hickson (born about 1869)"
+title: "James Arthur Hickson"
 birth: "about 1869"
 possibly_same:
   - resident/james-hickson

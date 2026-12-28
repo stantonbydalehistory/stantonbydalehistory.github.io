@@ -1,4 +1,4 @@
 ---
-title: "Ruth Smith (born about 1827)"
+title: "Ruth Smith"
 birth: "about 1827"
 ---

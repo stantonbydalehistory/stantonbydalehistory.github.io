@@ -1,4 +1,4 @@
 ---
-title: "William Doar (born about 1816)"
+title: "William Doar"
 birth: "about 1816"
 ---

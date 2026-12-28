@@ -1,4 +1,4 @@
 ---
-title: "Eliza Ankers (born about 1837)"
+title: "Eliza Ankers"
 birth: "about 1837"
 ---

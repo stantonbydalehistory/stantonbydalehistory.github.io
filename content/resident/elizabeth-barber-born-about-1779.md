@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Barber (born about 1779)"
+title: "Elizabeth Barber"
 birth: "about 1779"
 ---

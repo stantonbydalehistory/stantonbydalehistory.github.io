@@ -1,4 +1,4 @@
 ---
-title: "Richard Seals (born about 1835)"
+title: "Richard Seals"
 birth: "about 1835"
 ---

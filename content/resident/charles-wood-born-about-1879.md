@@ -1,4 +1,4 @@
 ---
-title: "Charles Wood (born about 1879)"
+title: "Charles Wood"
 birth: "about 1879"
 ---

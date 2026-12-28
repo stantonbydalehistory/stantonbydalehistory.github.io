@@ -1,4 +1,4 @@
 ---
-title: "Caleb Pearson (born about 1881)"
+title: "Caleb Pearson"
 birth: "about 1881"
 ---

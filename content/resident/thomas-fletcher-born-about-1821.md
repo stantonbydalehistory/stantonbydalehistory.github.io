@@ -1,4 +1,4 @@
 ---
-title: "Thomas Fletcher (born about 1821)"
+title: "Thomas Fletcher"
 birth: "about 1821"
 ---

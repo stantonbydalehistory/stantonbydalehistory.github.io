@@ -1,4 +1,4 @@
 ---
-title: "William Riley (born about 1849)"
+title: "William Riley"
 birth: "about 1849"
 ---

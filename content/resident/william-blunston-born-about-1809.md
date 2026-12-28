@@ -1,4 +1,4 @@
 ---
-title: "William Blunston (born about 1809)"
+title: "William Blunston"
 birth: "about 1809"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "John Gervis (born about 1840)"
+title: "John Gervis"
 birth: "about 1840"
 ---

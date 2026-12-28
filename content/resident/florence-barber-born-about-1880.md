@@ -1,4 +1,4 @@
 ---
-title: "Florence Barber (born about 1880)"
+title: "Florence Barber"
 birth: "about 1880"
 ---

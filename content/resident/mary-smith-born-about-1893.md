@@ -1,4 +1,4 @@
 ---
-title: "Mary Smith (born about 1893)"
+title: "Mary Smith"
 birth: "about 1893"
 ---

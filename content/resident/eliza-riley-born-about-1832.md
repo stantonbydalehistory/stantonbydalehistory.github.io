@@ -1,4 +1,4 @@
 ---
-title: "Eliza Riley (born about 1832)"
+title: "Eliza Riley"
 birth: "about 1832"
 ---

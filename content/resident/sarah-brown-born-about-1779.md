@@ -1,4 +1,4 @@
 ---
-title: "Sarah Brown (born about 1779)"
+title: "Sarah Brown"
 birth: "about 1779"
 ---

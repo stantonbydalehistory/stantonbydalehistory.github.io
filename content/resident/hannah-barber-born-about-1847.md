@@ -1,4 +1,4 @@
 ---
-title: "Hannah Barber (born about 1847)"
+title: "Hannah Barber"
 birth: "about 1847"
 ---

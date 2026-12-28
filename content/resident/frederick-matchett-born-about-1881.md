@@ -1,6 +1,6 @@
 ---
-title: "Frederick Matchett (born about 1881)"
+title: "Frederick Matchett"
 birth: "1 February 1881"
 possibly_same:
-  - resident/frederick-matchett-parent-at-1929-wedding
+  - resident/frederick-matchett
 ---

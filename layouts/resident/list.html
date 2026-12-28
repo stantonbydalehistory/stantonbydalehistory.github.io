@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $pages := where site.RegularPages "Section" "resident" }}
+{{ $people := partialCached "people-index.html" . }}
 {{ $groups := newScratch }}
 {{ range $pages.ByTitle }}
   {{ $name := replaceRE `\s*(\(|,).*$` "" .Title }}
@@ -20,8 +21,11 @@
   <h2 id="letter-{{ . }}">{{ . }}</h2>
   <ul>
     {{- range sort ($groups.Get .) "sort" -}}
-      {{- $d := .page.Params.dates | default dict -}}{{- $b := .page.Params.birth | default $d.birth -}}
-      <li><a href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>{{ if .page.RawContent }} ✍️{{ end }}{{ if and $b (not (in .page.Title "born about")) }} <small>{{ $b }}</small>{{ end }}</li>
+      {{- $p := .page -}}{{- $d := $p.Params.dates | default dict -}}{{- $bits := slice -}}
+      {{- with $p.Params.birth | default $d.birth -}}{{- $bits = $bits | append (printf "born %v" .) -}}{{- end -}}
+      {{- range where ($people.Get (printf "marriage:resident/%s" $p.File.BaseFileName) | default slice) "to" "ne" nil -}}{{- $bits = $bits | append (printf "married %v" .m.year) -}}{{- end -}}
+      {{- with $p.Params.death | default $d.death -}}{{- $bits = $bits | append (printf "died %v" .) -}}{{- end -}}
+      <li><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ if $p.RawContent }} ✍️{{ end }}{{ with $p.Params.maiden_name }} <small>née {{ . }}</small>{{ end }}{{ with $bits }} <small>{{ delimit . ", " }}</small>{{ end }}</li>
     {{- end -}}
   </ul>
 </section>

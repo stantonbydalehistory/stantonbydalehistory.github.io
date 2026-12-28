@@ -1,4 +1,4 @@
 ---
-title: "Edward Scattergood (born about 1838)"
+title: "Edward Scattergood"
 birth: "about 1838"
 ---

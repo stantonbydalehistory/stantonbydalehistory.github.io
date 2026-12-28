@@ -1,4 +1,4 @@
 ---
-title: "William Greasley (born about 1774)"
+title: "William Greasley"
 birth: "about 1774"
 ---

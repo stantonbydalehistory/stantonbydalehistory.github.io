@@ -1,4 +1,4 @@
 ---
-title: "John Cooper (born about 1857)"
+title: "John Cooper"
 birth: "about 1857"
 ---

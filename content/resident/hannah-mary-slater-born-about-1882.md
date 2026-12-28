@@ -1,4 +1,4 @@
 ---
-title: "Hannah Mary Slater (born about 1882)"
+title: "Hannah Mary Slater"
 birth: "about 1882"
 ---

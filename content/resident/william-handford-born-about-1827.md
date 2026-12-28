@@ -1,4 +1,4 @@
 ---
-title: "William Handford (born about 1827)"
+title: "William Handford"
 birth: "about 1827"
 ---

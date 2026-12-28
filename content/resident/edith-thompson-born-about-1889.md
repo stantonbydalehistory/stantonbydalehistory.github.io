@@ -1,6 +1,6 @@
 ---
-title: "Edith Thompson (born about 1889)"
+title: "Edith Thompson"
 birth: "about 1889"
 possibly_same:
-  - resident/edith-thompson-witness-in-1929
+  - resident/edith-thompson
 ---

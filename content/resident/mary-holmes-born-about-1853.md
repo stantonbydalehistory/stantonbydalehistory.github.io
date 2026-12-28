@@ -1,4 +1,4 @@
 ---
-title: "Mary Holmes (born about 1853)"
+title: "Mary Holmes"
 birth: "about 1853"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Eliza Brown (born about 1874)"
+title: "Eliza Brown"
 birth: "about 1874"
 ---

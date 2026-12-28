@@ -1,4 +1,4 @@
 ---
-title: "John Seals (born about 1839)"
+title: "John Seals"
 birth: "about 1839"
 ---

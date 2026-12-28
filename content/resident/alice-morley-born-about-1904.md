@@ -1,4 +1,4 @@
 ---
-title: "Alice Morley (born about 1904)"
+title: "Alice Morley"
 birth: "about 1904"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Ann Salt (born about 1824)"
+title: "Ann Salt"
 birth: "about 1824"
 ---

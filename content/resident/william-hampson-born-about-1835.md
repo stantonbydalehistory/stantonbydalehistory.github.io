@@ -1,4 +1,4 @@
 ---
-title: "William Hampson (born about 1835)"
+title: "William Hampson"
 birth: "about 1835"
 ---

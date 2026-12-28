@@ -1,4 +1,4 @@
 ---
-title: "John Henry Barber (born about 1920)"
+title: "John Henry Barber"
 birth: "8 May 1920"
 ---

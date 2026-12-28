@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Slater (born about 1828)"
+title: "Elizabeth Slater"
 birth: "about 1828"
 ---

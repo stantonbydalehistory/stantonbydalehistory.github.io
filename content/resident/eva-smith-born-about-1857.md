@@ -1,4 +1,4 @@
 ---
-title: "Eva Smith (born about 1857)"
+title: "Eva Smith"
 birth: "about 1857"
 ---

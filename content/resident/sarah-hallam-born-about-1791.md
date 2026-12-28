@@ -1,4 +1,4 @@
 ---
-title: "Sarah Hallam (born about 1791)"
+title: "Sarah Hallam"
 birth: "about 1791"
 ---

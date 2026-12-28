@@ -1,4 +1,4 @@
 ---
-title: "Moses Holmes (born about 1824)"
+title: "Moses Holmes"
 birth: "about 1824"
 ---

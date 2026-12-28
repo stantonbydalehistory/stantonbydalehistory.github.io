@@ -1,4 +1,4 @@
 ---
-title: "Mary Brown (born about 1850)"
+title: "Mary Brown"
 birth: "about 1850"
 ---

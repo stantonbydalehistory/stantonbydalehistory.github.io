@@ -1,4 +1,4 @@
 ---
-title: "William Hall (born about 1849)"
+title: "William Hall"
 birth: "about 1849"
 ---

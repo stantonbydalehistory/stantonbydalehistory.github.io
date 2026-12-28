@@ -1,6 +1,6 @@
 ---
-title: "Annie Rice (born about 1894)"
+title: "Annie Rice"
 birth: "about 1894"
 possibly_same:
-  - resident/annie-rice-witness-in-1922
+  - resident/annie-rice
 ---

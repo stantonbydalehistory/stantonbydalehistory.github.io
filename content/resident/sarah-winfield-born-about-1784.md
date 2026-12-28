@@ -1,4 +1,4 @@
 ---
-title: "Sarah Winfield (born about 1784)"
+title: "Sarah Winfield"
 birth: "about 1784"
 ---

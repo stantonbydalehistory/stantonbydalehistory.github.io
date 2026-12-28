@@ -1,4 +1,4 @@
 ---
-title: "Edward Goodman (born about 1900)"
+title: "Edward Goodman"
 birth: "about 1900"
 ---

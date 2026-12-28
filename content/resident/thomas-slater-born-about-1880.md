@@ -1,4 +1,4 @@
 ---
-title: "Thomas Slater (born about 1880)"
+title: "Thomas Slater"
 birth: "about 1880"
 ---

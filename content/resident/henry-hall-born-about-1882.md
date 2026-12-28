@@ -1,4 +1,4 @@
 ---
-title: "Henry Hall (born about 1882)"
+title: "Henry Hall"
 birth: "about 1882"
 ---

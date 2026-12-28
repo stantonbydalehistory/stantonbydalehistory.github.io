@@ -1,4 +1,4 @@
 ---
-title: "Edward Severn (born about 1843)"
+title: "Edward Severn"
 birth: "about 1843"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Michael Pearson (born about 1889)"
+title: "Michael Pearson"
 birth: "about 1889"
 possibly_same:
-  - resident/micheal-pearson-witness-in-1924
+  - resident/micheal-pearson
 ---

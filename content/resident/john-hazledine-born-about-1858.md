@@ -1,4 +1,4 @@
 ---
-title: "John Hazledine (born about 1858)"
+title: "John Hazledine"
 birth: "about 1858"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Mary Ann Barber (born about 1843)"
+title: "Mary Ann Barber"
 birth: "about 1843"
 ---

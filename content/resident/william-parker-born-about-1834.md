@@ -1,4 +1,4 @@
 ---
-title: "William Parker (born about 1834)"
+title: "William Parker"
 birth: "about 1834"
 ---

@@ -1,4 +1,5 @@
 ---
-title: "Alice Ann Pegge (born Pickering)"
+title: "Alice Ann Pegge"
+maiden_name: "Pickering"
 birth: "about 1888"
 ---

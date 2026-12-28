@@ -1,6 +1,6 @@
 ---
-title: "William Massey (born about 1874)"
+title: "William Massey"
 birth: "about 1874"
 possibly_same:
-  - resident/william-massey-witness-in-1928
+  - resident/william-massey
 ---

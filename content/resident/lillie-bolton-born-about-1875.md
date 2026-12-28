@@ -1,4 +1,4 @@
 ---
-title: "Lillie Bolton (born about 1875)"
+title: "Lillie Bolton"
 birth: "about 1875"
 ---

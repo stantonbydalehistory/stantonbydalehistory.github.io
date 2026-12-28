@@ -1,0 +1,3 @@
+---
+title: "Frederick Newton Barber"
+---

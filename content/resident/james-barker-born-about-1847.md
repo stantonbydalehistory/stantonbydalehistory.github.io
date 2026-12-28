@@ -1,4 +1,4 @@
 ---
-title: "James Barker (born about 1847)"
+title: "James Barker"
 birth: "about 1847"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "George Williamson (born about 1812)"
+title: "George Williamson"
 birth: "about 1812"
 ---

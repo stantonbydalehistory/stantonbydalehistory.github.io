@@ -1,4 +1,4 @@
 ---
-title: "William Riley (born about 1870, in the 1871 census, house 73)"
+title: "William Riley"
 birth: "about 1870"
 ---

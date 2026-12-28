@@ -1,4 +1,4 @@
 ---
-title: "Thomas Mee (born about 1842)"
+title: "Thomas Mee"
 birth: "about 1842"
 ---

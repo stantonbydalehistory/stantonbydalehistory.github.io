@@ -1,4 +1,4 @@
 ---
-title: "William Jarvis (born about 1814)"
+title: "William Jarvis"
 birth: "about 1814"
 ---

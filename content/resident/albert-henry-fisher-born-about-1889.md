@@ -1,4 +1,4 @@
 ---
-title: "Albert Henry Fisher (born about 1889)"
+title: "Albert Henry Fisher"
 birth: "27 June 1889"
 ---

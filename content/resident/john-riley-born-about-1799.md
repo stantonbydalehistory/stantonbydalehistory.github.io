@@ -1,4 +1,4 @@
 ---
-title: "John Riley (born about 1799)"
+title: "John Riley"
 birth: "about 1799"
 ---

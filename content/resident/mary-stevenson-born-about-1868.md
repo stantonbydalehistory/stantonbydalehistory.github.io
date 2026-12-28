@@ -1,4 +1,4 @@
 ---
-title: "Mary Stevenson (born about 1868)"
+title: "Mary Stevenson"
 birth: "about 1868"
 ---

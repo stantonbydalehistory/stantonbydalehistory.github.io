@@ -7,9 +7,13 @@
   {{ $people := partialCached "people-index.html" . }}
 
   {{ $dates := .Params.dates | default dict }}
-  {{ if or .Params.birth .Params.death $dates.birth $dates.death .Params.roles .Params.aliases .Params.notes }}
+  {{ $weddings := where ($people.Get (printf "marriage:%s" $personID) | default slice) "to" "ne" nil }}
+  {{ if or $weddings .Params.maiden_name .Params.former_name .Params.birth .Params.death $dates.birth $dates.death .Params.roles .Params.aliases .Params.notes }}
   <div class="metadata">
     {{ with .Params.birth | default $dates.birth }}<p><strong>📅 Born:</strong> {{ . }}</p>{{ end }}
+    {{ with .Params.maiden_name }}<p><strong>Maiden name:</strong> {{ . }}</p>{{ end }}
+    {{ with .Params.former_name }}<p><strong>Previous surname:</strong> {{ . }}</p>{{ end }}
+    {{ range $weddings }}<p><strong>💍 Married:</strong> {{ .m.date }}, to {{ partial "marriage-name.html" (dict "name" .to.name "resident" .to.resident) }}</p>{{ end }}
     {{ with .Params.death | default $dates.death }}<p><strong>⚰️ Died:</strong> {{ . }}</p>{{ end }}
     {{ with .Params.roles }}<p><strong>💼 Roles:</strong> {{ delimit . ", " }}</p>{{ end }}
     
@@ -30,7 +34,7 @@
   {{ end }}
 
   {{ with .Params.possibly_same }}
-  <p><strong>Possibly the same person as</strong> {{ range $i, $r := . }}{{ if $i }}, {{ end }}{{ with site.GetPage $r }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}. <small>This has not been confirmed.</small></p>
+  <p><strong>Possibly the same person as</strong> {{ range $i, $r := . }}{{ if $i }}, {{ end }}{{ with site.GetPage $r }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ $d := .Params.dates | default dict }}{{ with .Params.birth | default $d.birth }} (born {{ . }}){{ end }}{{ end }}{{ end }}. <small>This has not been confirmed.</small></p>
   {{ end }}
 
   {{ $censusAppearances := $people.Get (printf "census:%s" $personID) | default slice }}

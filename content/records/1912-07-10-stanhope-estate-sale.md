@@ -239,7 +239,7 @@ Tithe Rent Charge £2 3s. 1d.
 
 *(Coloured Dark Blue on Plan No. 1.)*
 
-**A Most Desirable Small Holding,** consisting of Good Cottage Gardens and Buildings, and Five Fields of Excellent Pasture Land, the whole containing an area of 17 acres, 2 roods, 5 perches or thereabouts, and now in the occupation of The Stanton Ironworks Company, Ltd. and Mr. [Albert Harry Thompson](/resident/harry-thompson/ "Possibly this person. Not confirmed.") on yearly tenancy and of Mr. [Henry Dyson](/resident/henry-dyson-in-1912/) on monthly tenancy at apportioned annual rents respectively of £19, £6, and 2s. 6d.
+**A Most Desirable Small Holding,** consisting of Good Cottage Gardens and Buildings, and Five Fields of Excellent Pasture Land, the whole containing an area of 17 acres, 2 roods, 5 perches or thereabouts, and now in the occupation of The Stanton Ironworks Company, Ltd. and Mr. [Albert Harry Thompson](/resident/harry-thompson/ "Possibly this person. Not confirmed.") on yearly tenancy and of Mr. [Henry Dyson](/resident/henry-dyson/) on monthly tenancy at apportioned annual rents respectively of £19, £6, and 2s. 6d.
 
 | No. on Plan No. 1 | Description | Cultivation | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|---|
@@ -250,7 +250,7 @@ Tithe Rent Charge £2 3s. 1d.
 | Part 782 | Bridge Close | Ditto | Ditto | 5 | 1 | 11 |
 | 790 | Little Moor Bridge Close | Ditto | Ditto | 4 | 0 | 33 |
 | 791 | Gorsey's Field | Ditto | [A. H. Thompson](/resident/harry-thompson/ "Possibly this person. Not confirmed.") | 4 | 3 | 4 |
-| 792 | Garden | Ditto | [Henry Dyson](/resident/henry-dyson-in-1912/) | 0 | 0 | 14 |
+| 792 | Garden | Ditto | [Henry Dyson](/resident/henry-dyson/) | 0 | 0 | 14 |
 | | | | **Acres** | **17** | **2** | **5** |
 
 Tithe Rent Charge £3 7s. 1d.
@@ -1365,7 +1365,7 @@ The Vendor pays rates on the garden occupied by the Derbyshire Police.
 
 **THE "GROVE FARM."** A Valuable and Attractive Farm In the Parishes of Stanton-by-Dale and Dale Abbey, with an **Excellent Stone Built House & Commodious Buildings, Yards, Garden and Orchard,** IN A HIGH STATE OF CULTIVATION, and containing a total area of 183 acres, 3 roods, 11 perches or thereabouts, of which 145 acres and 38 perches or thereabouts are in the occupation of Mr. [Samuel Vickers](/resident/samuel-vickers/) on yearly tenancy at the apportioned annual rent of £175; 3 acres 1 rood and 24 perches or thereabouts are in the occupation of Mr. [Henry Morley](/resident/henry-moorley/) on yearly tenancy at an apportioned annual rent of £5; 10 acres 3 roods and 38 perches or thereabouts, are in the occupation of Mr. [Charles Wm. Bown](/resident/charles-william-bown/) on yearly tenancy at an apportioned annual rent of £13; and 8 acres 2 roods 30 perches or thereabouts, are in the occupation of the Stanton Ironworks Co., Ltd., under the provisions of the Mineral Lease at the apportioned annual rent of £23 13s. 4d.
 
-Four Cottages and Gardens (No. 325 on Plan) are included in this Lot, two of which are let on monthly tenancies to Mr. [Joseph Hardy](/resident/joseph-hardy-in-1912/) and another, at the apportioned annual rent of £11 11s. 0d. The remaining two which were lately let at a rent of £12 5s. 0d. are in hand.
+Four Cottages and Gardens (No. 325 on Plan) are included in this Lot, two of which are let on monthly tenancies to Mr. [Joseph Hardy](/resident/joseph-hardy/) and another, at the apportioned annual rent of £11 11s. 0d. The remaining two which were lately let at a rent of £12 5s. 0d. are in hand.
 
 The remainder, consisting of well grown Woods and young Plantations, is in hand and contains an area of 15 acres and 37 perches or thereabouts.
 
@@ -1421,7 +1421,7 @@ The remainder, consisting of well grown Woods and young Plantations, is in hand 
 |  |  | *Total* | *10* | *3* | *38* |
 |  | *THE STANTON IRONWORKS CO., LTD., Tenants.* |  |  |  |  |
 | Part 397 | Old Coal Pit and Waste |  | 8 | 2 | 30 |
-|  | *[JOSEPH HARDY](/resident/joseph-hardy-in-1912/) and other Tenants.* |  |  |  |  |
+|  | *[JOSEPH HARDY](/resident/joseph-hardy/) and other Tenants.* |  |  |  |  |
 | 325 | Four Cottages and Gardens |  | 0 | 1 | 4 |
 |  | *IN HAND.* |  |  |  |  |
 | 470 | Thacker Wood |  | 4 | 1 | 30 |
@@ -1448,7 +1448,7 @@ Tithe Free.
 | No. on Plan No. 5 | Description | A. | R. | P. |
 |---|---|---|---|---|
 | 334 | Allotment Gardens (in Dale Parish) | 2 | 1 | 4 |
-| 335 | Garden (in Dale Parish—[Martha Wheatley](/resident/martha-wheatley-in-1912/), Tenant) | 0 | 0 | 24 |
+| 335 | Garden (in Dale Parish—[Martha Wheatley](/resident/martha-wheatley/), Tenant) | 0 | 0 | 24 |
 | 358 | Ditto (in Stanton Parish) | 0 | 0 | 22 |
 |  | **Acres** | **2** | **2** | **10** |
 
@@ -1496,7 +1496,7 @@ Parts of this Lot are occupied by The Stanton Ironworks Co., Ltd., under the pro
 
 *(Coloured Orange on Plan No. 5.)*
 
-**A Small Holding of Excellent Grass Land** situated at the Furnace Pond and well watered, Containing 15 acres, 2 roods and 12 perches, or thereabouts, and in the occupations of Mr. [Robert Wimbush](/resident/robert-wimbush-in-1912/) and the Exors. of Mr. [James Wood](/resident/james-wood-in-1912/) on yearly tenancies at the apportioned annual rents of £19 and £6 respectively.
+**A Small Holding of Excellent Grass Land** situated at the Furnace Pond and well watered, Containing 15 acres, 2 roods and 12 perches, or thereabouts, and in the occupations of Mr. [Robert Wimbush](/resident/robert-wimbush/) and the Exors. of Mr. [James Wood](/resident/james-wood/) on yearly tenancies at the apportioned annual rents of £19 and £6 respectively.
 
 | No. on Plan No. 5 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -1506,7 +1506,7 @@ Parts of this Lot are occupied by The Stanton Ironworks Co., Ltd., under the pro
 | 340 | Ditto | Ditto | 1 | 1 | 6 |
 |  | *STANTON-BY-DALE.* |  |  |  |  |
 | 353 | Far Sleck Hills | Grass | 3 | 3 | 23 |
-| 352 | Near do. (Exors. of [James Wood](/resident/james-wood-in-1912/), Tenants) | Ditto | 5 | 1 | 28 |
+| 352 | Near do. (Exors. of [James Wood](/resident/james-wood/), Tenants) | Ditto | 5 | 1 | 28 |
 |  |  | *Total* | *9* | *1* | *11* |
 |  |  | **Acres** | **15** | **2** | **12** |
 
@@ -1749,7 +1749,7 @@ Tithe Rent Charge £5 11s. 4d.
 
 *(Coloured Yellow on Plan No. 6.)*
 
-**A Compact Dwelling-house** with Outbuildings, Garden, Orchard and **TWO CLOSES OF GRASS LAND** SITUATE NEAR DALE MOOR FARM, **Containing 2 acres, 2 roods and 22 perches** and in the occupation of Mr. [Thomas Lynam](/resident/thomas-lynam-in-1912/) on yearly tenancy at the apportioned annual rent of £15 3s. 0d.
+**A Compact Dwelling-house** with Outbuildings, Garden, Orchard and **TWO CLOSES OF GRASS LAND** SITUATE NEAR DALE MOOR FARM, **Containing 2 acres, 2 roods and 22 perches** and in the occupation of Mr. [Thomas Lynam](/resident/thomas-lynam/) on yearly tenancy at the apportioned annual rent of £15 3s. 0d.
 
 | No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -1767,7 +1767,7 @@ Tithe Rent Charge 8s. 3d.
 
 **A Conveniently Situated Farmhouse, WITH GOOD BUILDINGS AND LAND,** forming a very desirable Small Holding, **Containing an area of 26 acres, 1 rood and 18 perches or thereabouts,** in the occupation of the Representatives of Mrs. [Elizabeth Hickson](/resident/elizabeth-hickson-born-about-1825/) on yearly tenancy at an apportioned yearly rent of £34 6s. 6d.
 
-**Together with Three Gardens** adjoining the Dale Road, in the occupations of Messrs. [Thomas Lynam](/resident/thomas-lynam-in-1912/) on yearly tenancy, and of [John James Edwards](/resident/john-james-edwards-in-1912/) and James Winfield on monthly tenancies at apportioned annual rents amounting to 13s. 0d.
+**Together with Three Gardens** adjoining the Dale Road, in the occupations of Messrs. [Thomas Lynam](/resident/thomas-lynam/) on yearly tenancy, and of [John James Edwards](/resident/john-james-edwards/) and James Winfield on monthly tenancies at apportioned annual rents amounting to 13s. 0d.
 
 | No. on Plan No. 6 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -1784,8 +1784,8 @@ Tithe Rent Charge 8s. 3d.
 | 337 | Cundy Field | Grass | 7 | 3 | 5 |
 |  |  | *Total* | *26* | *0* | *14* |
 |  | *IN STANTON-BY-DALE PARISH.* |  |  |  |  |
-| 355 | Garden ([Thomas Lynam](/resident/thomas-lynam-in-1912/), Tenant) |  | 0 | 0 | 17 |
-| 356 | Ditto ([John James Edwards](/resident/john-james-edwards-in-1912/), Tenant) |  | 0 | 0 | 17 |
+| 355 | Garden ([Thomas Lynam](/resident/thomas-lynam/), Tenant) |  | 0 | 0 | 17 |
+| 356 | Ditto ([John James Edwards](/resident/john-james-edwards/), Tenant) |  | 0 | 0 | 17 |
 | 357 | Ditto (James Winfield, Tenant) |  | 0 | 0 | 10 |
 |  |  | **Acres** | **26** | **1** | **18** |
 
@@ -1807,11 +1807,11 @@ Tithe Rent Charge, Nil.
 
 *(Edged Yellow on Plan No. 7.)*
 
-**A Beautifully Situated & Highly Productive Dairy Farm** NEAR "BOYAH GRANGE," at the junction of the Sandiacre and Dale Roads running up to the Parish Boundary **Containing an area of 133 acres, 1 rood and 26 perches, or thereabouts** and now in the occupation of Mr. [Caleb Allen Clowes](/resident/caleb-allen-clowes-in-1912/) on yearly tenancy at the annual rent of £175.
+**A Beautifully Situated & Highly Productive Dairy Farm** NEAR "BOYAH GRANGE," at the junction of the Sandiacre and Dale Roads running up to the Parish Boundary **Containing an area of 133 acres, 1 rood and 26 perches, or thereabouts** and now in the occupation of Mr. [Caleb Allen Clowes](/resident/caleb-allen-clowes/) on yearly tenancy at the annual rent of £175.
 
-**ALSO FIVE GARDENS** Situate on Dale Road, **Containing an area of 1 rood, 14 perches, or thereabouts,** in the occupation of Messrs. [Robert Morris](/resident/robert-morris-in-1912/), [Esau Lynam](/resident/esau-lynam-in-1912/) and [George Moon](/resident/george-moon-in-1912/), on monthly tenancies, and the Representatives of the late Mrs. [Elizabeth Hickson](/resident/elizabeth-hickson-born-about-1825/) and Mr. [Thomas Lynam](/resident/thomas-lynam-in-1912/) on yearly tenancies, at total apportioned annual rents of £1.
+**ALSO FIVE GARDENS** Situate on Dale Road, **Containing an area of 1 rood, 14 perches, or thereabouts,** in the occupation of Messrs. [Robert Morris](/resident/robert-morris/), [Esau Lynam](/resident/esau-lynam/) and [George Moon](/resident/george-moon/), on monthly tenancies, and the Representatives of the late Mrs. [Elizabeth Hickson](/resident/elizabeth-hickson-born-about-1825/) and Mr. [Thomas Lynam](/resident/thomas-lynam/) on yearly tenancies, at total apportioned annual rents of £1.
 
-Also the ARABLE FIELD No. 215, containing an area of 8 acres 2 roods 4 perches or thereabouts, and in the occupation of Mr. [Charles Just](/resident/charles-just-in-1912/) at the apportioned annual rent of £8.
+Also the ARABLE FIELD No. 215, containing an area of 8 acres 2 roods 4 perches or thereabouts, and in the occupation of Mr. [Charles Just](/resident/charles-just/) at the apportioned annual rent of £8.
 
 | No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -1842,14 +1842,14 @@ Also the ARABLE FIELD No. 215, containing an area of 8 acres 2 roods 4 perches o
 |  |  | *Total* | *14* | *1* | *6* |
 |  |  | *Total* | *133* | *1* | *26* |
 |  | *IN DALE ABBEY PARISH.* |  |  |  |  |
-| 238 | Garden ([Robert Morris](/resident/robert-morris-in-1912/), Tenant) |  | 0 | 0 | 11 |
-| 239 | Ditto ([Thos. Lynam](/resident/thomas-lynam-in-1912/), Tenant) |  | 0 | 0 | 8 |
-| 240 | Ditto ([George Moon](/resident/george-moon-in-1912/), Tenant) |  | 0 | 0 | 8 |
+| 238 | Garden ([Robert Morris](/resident/robert-morris/), Tenant) |  | 0 | 0 | 11 |
+| 239 | Ditto ([Thos. Lynam](/resident/thomas-lynam/), Tenant) |  | 0 | 0 | 8 |
+| 240 | Ditto ([George Moon](/resident/george-moon/), Tenant) |  | 0 | 0 | 8 |
 | 241 | Ditto (Reps. of [E. Hickson](/resident/elizabeth-hickson-born-about-1825/), Tenant) |  | 0 | 0 | 11 |
-| 242 | Ditto ([Esau Lynam](/resident/esau-lynam-in-1912/), Tenant) |  | 0 | 0 | 16 |
+| 242 | Ditto ([Esau Lynam](/resident/esau-lynam/), Tenant) |  | 0 | 0 | 16 |
 |  |  | *Total* | *0* | *1* | *14* |
 |  |  | *Total* | *133* | *3* | *0* |
-|  | *[CHARLES JUST](/resident/charles-just-in-1912/), Tenant.* |  |  |  |  |
+|  | *[CHARLES JUST](/resident/charles-just/), Tenant.* |  |  |  |  |
 | 215 | Three Square Close | Arable | 8 | 2 | 4 |
 |  |  | **Acres** | **142** | **1** | **4** |
 
@@ -1861,9 +1861,9 @@ This Lot will be sold subject to a right of way for all proper and accustomed pu
 
 *(Edged Light Blue on Plan No. 7.)*
 
-**"BOYAH GRANGE"** A Choice and old-established Dairy Farm, known as above, situate adjoining Lot 86 WITH Farmhouse, Cottage & Garden, Old Maltrooms, Outbuildings, &c., **Containing in all an area of 101 acres, 0 roods, 18 perches or thereabouts,** and now in the occupation of Mr. [Charles Just](/resident/charles-just-in-1912/) on yearly tenancy at an apportioned annual rent of £132 of which £10 has been returned to the Tenant for some years.
+**"BOYAH GRANGE"** A Choice and old-established Dairy Farm, known as above, situate adjoining Lot 86 WITH Farmhouse, Cottage & Garden, Old Maltrooms, Outbuildings, &c., **Containing in all an area of 101 acres, 0 roods, 18 perches or thereabouts,** and now in the occupation of Mr. [Charles Just](/resident/charles-just/) on yearly tenancy at an apportioned annual rent of £132 of which £10 has been returned to the Tenant for some years.
 
-ALSO **A Close of Grass Land, Containing 2 acres, 2 roods and 13 perches,** in the occupation of the Executors of the late [James Wood](/resident/james-wood-in-1912/) on yearly tenancy at the apportioned annual rent of £3.
+ALSO **A Close of Grass Land, Containing 2 acres, 2 roods and 13 perches,** in the occupation of the Executors of the late [James Wood](/resident/james-wood/) on yearly tenancy at the apportioned annual rent of £3.
 
 ALSO **A CHOICE YOUNG COPPICE, Containing 2 acres, 3 roods and 29 perches,** which is in hand.
 
@@ -1911,26 +1911,26 @@ This Lot will be sold (1) subject to and with the benefit of an Agreement dated 
 
 *(Coloured Dark Blue and numbered 187 on Plan No. 7.)*
 
-**A Detached Cottage Brick Built and Tiled with Good Garden and Outbuildings** Situate adjoining the Abbey Ruins at Dale, **Containing 19 perches,** and now in the occupation of Mr. [Charles Wheatley](/resident/charles-wheatley-in-1912/) on monthly tenancy at the apportioned annual rent of £7 16s.
+**A Detached Cottage Brick Built and Tiled with Good Garden and Outbuildings** Situate adjoining the Abbey Ruins at Dale, **Containing 19 perches,** and now in the occupation of Mr. [Charles Wheatley](/resident/charles-wheatley/) on monthly tenancy at the apportioned annual rent of £7 16s.
 
 ### Lot 89
 
 *(Coloured Purple on Plan No. 7.)*
 
-**A Pair of Substantially Stone Built Cottages with Outbuildings, Orchard and Gardens** ADJOINING, Situate in Dale Abbey Village adjacent to the Abbey Ruins, **Containing 3 roods and 16 perches,** and now in the occupation of Mrs. [Martha Wheatley](/resident/martha-wheatley-in-1912/) on yearly tenancy, and Mr. [Esau Lynam](/resident/esau-lynam-in-1912/) on monthly tenancy, at the apportioned annual rents of £4 10s. and £8 18s. respectively.
+**A Pair of Substantially Stone Built Cottages with Outbuildings, Orchard and Gardens** ADJOINING, Situate in Dale Abbey Village adjacent to the Abbey Ruins, **Containing 3 roods and 16 perches,** and now in the occupation of Mrs. [Martha Wheatley](/resident/martha-wheatley/) on yearly tenancy, and Mr. [Esau Lynam](/resident/esau-lynam/) on monthly tenancy, at the apportioned annual rents of £4 10s. and £8 18s. respectively.
 
-**Also A Choice Piece of Grass Land Containing 3 roods or thereabouts,** in the occupation of Mr. [Thomas Jaques](/resident/thomas-jaques-in-1912/) on yearly tenancy at the apportioned annual rent of £1 15s. 0d.
+**Also A Choice Piece of Grass Land Containing 3 roods or thereabouts,** in the occupation of Mr. [Thomas Jaques](/resident/thomas-jaques/) on yearly tenancy at the apportioned annual rent of £1 15s. 0d.
 
 | No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-|  | *[MARTHA WHEATLEY](/resident/martha-wheatley-in-1912/) (Tenant).* |  |  |  |  |
+|  | *[MARTHA WHEATLEY](/resident/martha-wheatley/) (Tenant).* |  |  |  |  |
 | Part 186 | Cottage Garden & Outbuildings |  | 0 | 0 | 23 |
-|  | *[ESAU LYNAM](/resident/esau-lynam-in-1912/) (Tenant.)* |  |  |  |  |
+|  | *[ESAU LYNAM](/resident/esau-lynam/) (Tenant.)* |  |  |  |  |
 | 185 | Garden and Orchard |  | 0 | 2 | 1 |
 | Part 186 | Cottage, &c. |  | 0 | 0 | 2 |
 | 171 | Garden |  | 0 | 0 | 30 |
 |  |  | *Total* | *0* | *2* | *33* |
-|  | *[THOMAS JAQUES](/resident/thomas-jaques-in-1912/) (Tenant.)* |  |  |  |  |
+|  | *[THOMAS JAQUES](/resident/thomas-jaques/) (Tenant.)* |  |  |  |  |
 | 170 | Hop Yard | Grass | 0 | 3 | 0 |
 |  |  | **Acres** | **1** | **2** | **16** |
 
@@ -1944,23 +1944,23 @@ This Lot will be sold (1) subject to and with the benefit of an Agreement dated 
 
 *(Coloured Pink and numbered Pt. 183a on Plan No. 7.)*
 
-**A Well Built and Compact Small Residence With Outbuildings and Garden** Situate in Dale Abbey Village, **Containing 30 perches,** and let to Miss [Elizabeth Sarah Malin](/resident/elizabeth-sarah-malin-in-1912/) on lease for her life at an annual rent of Six Shillings. The gross assessment to Poor Rate is £5 15s. 0d.
+**A Well Built and Compact Small Residence With Outbuildings and Garden** Situate in Dale Abbey Village, **Containing 30 perches,** and let to Miss [Elizabeth Sarah Malin](/resident/elizabeth-sarah-malin/) on lease for her life at an annual rent of Six Shillings. The gross assessment to Poor Rate is £5 15s. 0d.
 
 ### Lot 92
 
 *(Coloured Red on Plan No. 7.)*
 
-A **Very Attractive & Convenient Small Holding** COMPRISING A **Detached Dwelling-house, with Outbuildings, Gardens, & Six Closes of Valuable Grass Land** adjoining, situate in the Village of Dale, **Containing 12 acres, 0 roods, and 10 perches, or thereabouts,** of which 3 acres 1 rood 7 perches are now in the occupation of Mr. [Thomas Jaques](/resident/thomas-jaques-in-1912/) on yearly tenancy at the apportioned annual rent of £10 9s. and 8 acres 3 roods 3 perches are in the occupation of the Executors of the late Mr. [James Wood](/resident/james-wood-in-1912/) on yearly tenancy at the apportioned annual rent of £11.
+A **Very Attractive & Convenient Small Holding** COMPRISING A **Detached Dwelling-house, with Outbuildings, Gardens, & Six Closes of Valuable Grass Land** adjoining, situate in the Village of Dale, **Containing 12 acres, 0 roods, and 10 perches, or thereabouts,** of which 3 acres 1 rood 7 perches are now in the occupation of Mr. [Thomas Jaques](/resident/thomas-jaques/) on yearly tenancy at the apportioned annual rent of £10 9s. and 8 acres 3 roods 3 perches are in the occupation of the Executors of the late Mr. [James Wood](/resident/james-wood/) on yearly tenancy at the apportioned annual rent of £11.
 
 | No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-| 175 | House and Garden ([Thomas Jaques](/resident/thomas-jaques-in-1912/), Tenant) |  | 0 | 0 | 35 |
+| 175 | House and Garden ([Thomas Jaques](/resident/thomas-jaques/), Tenant) |  | 0 | 0 | 35 |
 | 176 | Pingle .. Ditto | Grass | 0 | 1 | 2 |
 | 177 | Garden .. Ditto |  | 0 | 0 | 24 |
 | 164 | Pool Close .. Ditto | Grass | 0 | 3 | 16 |
 | 165 | Smithy Pool and Shed .. Ditto | Ditto | 0 | 2 | 14 |
 | 166 | Hop Yard .. Ditto | Ditto | 1 | 0 | 36 |
-| 199 | Pool Close (Exors. of [J. Wood](/resident/james-wood-in-1912/), Tenants) | Ditto | 2 | 1 | 9 |
+| 199 | Pool Close (Exors. of [J. Wood](/resident/james-wood/), Tenants) | Ditto | 2 | 1 | 9 |
 | 200 | Ditto .. Ditto | Ditto | 2 | 2 | 8 |
 | 198 | The Pasture .. Ditto | Ditto | 2 | 0 | 3 |
 | 201 | Ditto .. Ditto | Ditto | 1 | 3 | 23 |
@@ -1970,15 +1970,15 @@ A **Very Attractive & Convenient Small Holding** COMPRISING A **Detached Dwellin
 
 *(Coloured Orange on Plan No. 7.)*
 
-A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDENS,** situate adjoining Lot 92 in the Village of Dale, **Containing an area of 27 perches or thereabouts,** and now in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby-in-1912/) (or his under tenant) on yearly tenancy, and of Mr. [John Edwards](/resident/john-edwards-in-1912/) on monthly tenancy at apportioned annual rents of £4 and £4 16s. respectively.
+A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDENS,** situate adjoining Lot 92 in the Village of Dale, **Containing an area of 27 perches or thereabouts,** and now in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby/) (or his under tenant) on yearly tenancy, and of Mr. [John Edwards](/resident/john-edwards/) on monthly tenancy at apportioned annual rents of £4 and £4 16s. respectively.
 
 | No. on Plan No. 7 | Description | A. | R. | P. |
 |---|---|---|---|---|
-|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby-in-1912/), Tenant.* |  |  |  |
+|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby/), Tenant.* |  |  |  |
 | Part 174 | Cottage and Garden | 0 | 0 | 7 |
 | 167 | Garden | 0 | 0 | 6 |
 |  | *Total* | *0* | *0* | *13* |
-|  | *[JOHN EDWARDS](/resident/john-edwards-in-1912/), Tenant.* |  |  |  |
+|  | *[JOHN EDWARDS](/resident/john-edwards/), Tenant.* |  |  |  |
 | Part 174 | Cottage and Garden | 0 | 0 | 7 |
 | 168 | Garden | 0 | 0 | 7 |
 |  | *Total* | *0* | *0* | *14* |
@@ -1988,7 +1988,7 @@ A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDE
 
 *(Coloured Yellow on Plan No. 7.)*
 
-**A DETACHED COTTAGE** adjoining Lot 93 in the Village of Dale, WITH **Gardens and Outbuildings** ADJOINING, **Containing an area of 37 perches or thereabouts,** and let on lease to [John Bacon](/resident/john-bacon-in-1912/) and [Emily Bacon](/resident/emily-bacon-in-1912/) his wife for their lives, and the life of the survivor of them at an annual rent of £4.
+**A DETACHED COTTAGE** adjoining Lot 93 in the Village of Dale, WITH **Gardens and Outbuildings** ADJOINING, **Containing an area of 37 perches or thereabouts,** and let on lease to [John Bacon](/resident/john-bacon/) and [Emily Bacon](/resident/emily-bacon/) his wife for their lives, and the life of the survivor of them at an annual rent of £4.
 
 | No. on Plan No. 7 | Description | A. | R. | P. |
 |---|---|---|---|---|
@@ -2002,7 +2002,7 @@ A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDE
 
 *(Coloured Light Blue and numbered 178 on Plan No. 7.)*
 
-**A DETACHED COTTAGE** adjoining Lot 94 in the Village of Dale, **With Good Garden and Outbuildings adjoining Containing 1 rood, 11 perches, or thereabouts,** and in the occupation of Mr. [Robert Wheatley](/resident/robert-wheatley-in-1912/) on a monthly tenancy at the apportioned annual rent of £3 8s. 0d.
+**A DETACHED COTTAGE** adjoining Lot 94 in the Village of Dale, **With Good Garden and Outbuildings adjoining Containing 1 rood, 11 perches, or thereabouts,** and in the occupation of Mr. [Robert Wheatley](/resident/robert-wheatley/) on a monthly tenancy at the apportioned annual rent of £3 8s. 0d.
 
 ### Lot 96
 
@@ -2020,9 +2020,9 @@ A BLOCK OF **Two Well Built and Comfortable Cottages WITH OUTBUILDINGS AND GARDE
 
 *(Edged Dark Green on Plan No. 7.)*
 
-**A DESIRABLE SMALL FARM with Good House and Excellent Buildings known as The "CLOSES FARM,"** pleasantly situated above Dale Village, with frontage to the main road between Derby and Ilkeston, and with a hard private road leading therefrom to the farm, **Containing 60 acres, 1 rood, 3 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) on yearly tenancy at the apportioned annual rent of £74 10s.
+**A DESIRABLE SMALL FARM with Good House and Excellent Buildings known as The "CLOSES FARM,"** pleasantly situated above Dale Village, with frontage to the main road between Derby and Ilkeston, and with a hard private road leading therefrom to the farm, **Containing 60 acres, 1 rood, 3 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams/) on yearly tenancy at the apportioned annual rent of £74 10s.
 
-Also a GARDEN, No. 142 in the Schedule, containing 16 perches, and occupied by Mr. [John Fletcher](/resident/john-fletcher-in-1912/) on a monthly tenancy at the apportioned annual rent of 4/-.
+Also a GARDEN, No. 142 in the Schedule, containing 16 perches, and occupied by Mr. [John Fletcher](/resident/john-fletcher/) on a monthly tenancy at the apportioned annual rent of 4/-.
 
 | No. on Plan No. 7 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2050,7 +2050,7 @@ Also a GARDEN, No. 142 in the Schedule, containing 16 perches, and occupied by M
 | 156 | Wood Close | Arable | 4 | 1 | 37 |
 | 157 | Ditto | Grass | 3 | 1 | 6 |
 |  |  | *Total* | *60* | *1* | *3* |
-|  | *[JOHN FLETCHER](/resident/john-fletcher-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOHN FLETCHER](/resident/john-fletcher/), Tenant.* |  |  |  |  |
 | 142 | Garden |  | 0 | 0 | 16 |
 |  |  | **Acres** | **60** | **1** | **19** |
 
@@ -2060,7 +2060,7 @@ Portions of this Lot are occupied by The Stanton Ironworks Co., Ltd., under the 
 
 *(Edged Red on Plan No. 7.)*
 
-**"WATERLOG FARM." A Well-situated and Very Valuable Farm** known as above, with **SAND QUARRY** situate on the Derby Road, Dale Abbey, looking on to Dale Hills, **Containing 44 acres, 2 roods and 39 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) on yearly tenancy at the apportioned annual rent of £52.
+**"WATERLOG FARM." A Well-situated and Very Valuable Farm** known as above, with **SAND QUARRY** situate on the Derby Road, Dale Abbey, looking on to Dale Hills, **Containing 44 acres, 2 roods and 39 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams/) on yearly tenancy at the apportioned annual rent of £52.
 
 The Sand Quarry is a very profitable adjunct to this Farm, and produces the finest class of moulding sand. The average annual amount received as royalty by the Vendor during the last five years has been £135 9s. 2d.
 
@@ -2082,19 +2082,19 @@ The Sand Quarry is a very profitable adjunct to this Farm, and produces the fine
 
 *(Coloured Orange and numbered 128 on Plan No. 7.)*
 
-**A Detached Cottage, Brick Built and Tiled With Garden adjoining** having a good frontage to the Derby Road, Dale Abbey, **Containing 19 perches or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) (or his under tenant) on yearly tenancy at the apportioned annual rent of £4.
+**A Detached Cottage, Brick Built and Tiled With Garden adjoining** having a good frontage to the Derby Road, Dale Abbey, **Containing 19 perches or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams/) (or his under tenant) on yearly tenancy at the apportioned annual rent of £4.
 
 ### Lot 101
 
 *(Coloured Dark Blue and numbered 127 on Plan No. 7.)*
 
-A VALUABLE **Piece of Building or Accommodation Land** situate adjoining Lot 100, with a long frontage to the Derby Road, Dale Abbey, **Containing 2 roods and 24 perches or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) on yearly tenancy at the apportioned annual rent of £1.
+A VALUABLE **Piece of Building or Accommodation Land** situate adjoining Lot 100, with a long frontage to the Derby Road, Dale Abbey, **Containing 2 roods and 24 perches or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams/) on yearly tenancy at the apportioned annual rent of £1.
 
 ### Lot 102
 
 *(Coloured Yellow on Plan No. 7.)*
 
-A Valuable Piece of **Building or Accommodation Land with Two Cottages, Outbuildings and Gardens,** adjoining Lot 101, and having a good frontage to the Derby Road, Dale Abbey, the whole **Containing 1 rood and 30 perches or thereabouts,** and as to Nos. 124 and 126 now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) (or his under tenant) on a yearly tenancy at the apportioned annual rent of £4; and as to No. 125 in the occupation of Mr. [John Wheatley](/resident/john-wheatley-in-1912/) on a monthly tenancy at the rent of 1s. 6d. per week.
+A Valuable Piece of **Building or Accommodation Land with Two Cottages, Outbuildings and Gardens,** adjoining Lot 101, and having a good frontage to the Derby Road, Dale Abbey, the whole **Containing 1 rood and 30 perches or thereabouts,** and as to Nos. 124 and 126 now in the occupation of Mr. [John Williams](/resident/john-williams/) (or his under tenant) on a yearly tenancy at the apportioned annual rent of £4; and as to No. 125 in the occupation of Mr. [John Wheatley](/resident/john-wheatley/) on a monthly tenancy at the rent of 1s. 6d. per week.
 
 | No. on Plan No. 7 | Description | A. | R. | P. |
 |---|---|---|---|---|
@@ -2107,7 +2107,7 @@ A Valuable Piece of **Building or Accommodation Land with Two Cottages, Outbuild
 
 *(Coloured Purple and numbered 123 on Plan No. 7.)*
 
-Another Piece of Valuable **Building or Accommodation Land,** with a long frontage to the Derby Road, Dale Abbey, **Containing 1 rood and 23 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) on yearly tenancy at the apportioned annual rent of 12s.
+Another Piece of Valuable **Building or Accommodation Land,** with a long frontage to the Derby Road, Dale Abbey, **Containing 1 rood and 23 perches, or thereabouts,** and now in the occupation of Mr. [John Williams](/resident/john-williams/) on yearly tenancy at the apportioned annual rent of 12s.
 
 END OF SECOND DAY'S SALE.
 
@@ -2119,11 +2119,11 @@ FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
 
 *(Edged Dark Blue on Plan No. 8.)*
 
-**Five Closes of Valuable Grass Land** adjoining the Dale Road, with a good frontage thereto on two sides, **Containing 12 acres, 3 roods, 36 perches, or thereabouts,** of which 8 acres 1 rood and 1 perch are in the occupation of Mr. [William Newton](/resident/william-newton-in-1912/) on yearly tenancy at the apportioned annual rent of £17, and 4 acres 2 roods 35 perches are in the occupation of the Executors of the late Mr. [James Wood](/resident/james-wood-in-1912/) on yearly tenancy at the apportioned annual rent of £5.
+**Five Closes of Valuable Grass Land** adjoining the Dale Road, with a good frontage thereto on two sides, **Containing 12 acres, 3 roods, 36 perches, or thereabouts,** of which 8 acres 1 rood and 1 perch are in the occupation of Mr. [William Newton](/resident/william-newton/) on yearly tenancy at the apportioned annual rent of £17, and 4 acres 2 roods 35 perches are in the occupation of the Executors of the late Mr. [James Wood](/resident/james-wood/) on yearly tenancy at the apportioned annual rent of £5.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-|  | *[WILLIAM NEWTON](/resident/william-newton-in-1912/), Tenant.* |  |  |  |  |
+|  | *[WILLIAM NEWTON](/resident/william-newton/), Tenant.* |  |  |  |  |
 | 346 | Far Common | Grass | 2 | 0 | 3 |
 | 348 | Ditto | Ditto | 1 | 3 | 21 |
 | 349 | Bunker's Hill | Ditto | 1 | 3 | 30 |
@@ -2137,20 +2137,20 @@ FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
 
 *(Coloured Red on Plan No. 8.)*
 
-**A Block of Three Well Built Cottages with Outbuildings and Large Gardens adjoining,** pleasantly situated on Woodpecker Hill, Dale Road, **Containing 3 roods and 20 perches,** and now in the occupation of the Representatives of the late Mr. [Joseph Redgate](/resident/joseph-redgate-in-1912/), Mr. [Robert Morris](/resident/robert-morris-in-1912/) and Mr. [George Moon](/resident/george-moon-in-1912/) respectively, on monthly tenancies at apportioned annual rents amounting to £14 12s. 0d.
+**A Block of Three Well Built Cottages with Outbuildings and Large Gardens adjoining,** pleasantly situated on Woodpecker Hill, Dale Road, **Containing 3 roods and 20 perches,** and now in the occupation of the Representatives of the late Mr. [Joseph Redgate](/resident/joseph-redgate/), Mr. [Robert Morris](/resident/robert-morris/) and Mr. [George Moon](/resident/george-moon/) respectively, on monthly tenancies at apportioned annual rents amounting to £14 12s. 0d.
 
 | No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|
-| 243a | Cottage and Garden | Reps. of the late [Joseph Redgate](/resident/joseph-redgate-in-1912/) | 0 | 1 | 7 |
-| 243b | Ditto | [Robert Morris](/resident/robert-morris-in-1912/) | 0 | 1 | 2 |
-| 243c | Ditto | [George Moon](/resident/george-moon-in-1912/) | 0 | 1 | 11 |
+| 243a | Cottage and Garden | Reps. of the late [Joseph Redgate](/resident/joseph-redgate/) | 0 | 1 | 7 |
+| 243b | Ditto | [Robert Morris](/resident/robert-morris/) | 0 | 1 | 2 |
+| 243c | Ditto | [George Moon](/resident/george-moon/) | 0 | 1 | 11 |
 |  |  | **Acres** | **0** | **3** | **20** |
 
 ### Lot 106
 
 *(Coloured Orange on Plan No. 8.)*
 
-**An Attractive Small Holding** Situate on Woodpecker Hill, Dale Road, CONSISTING OF **A Comfortable House with Good Outbuildings, Garden, Orchard, and Four Enclosures of Capital Grass Land** the whole **Containing 8 acres and 14 perches or thereabouts,** for many years in the occupation of Mr. [William Newton](/resident/william-newton-in-1912/), on a yearly tenancy at the apportioned annual rent of £12.
+**An Attractive Small Holding** Situate on Woodpecker Hill, Dale Road, CONSISTING OF **A Comfortable House with Good Outbuildings, Garden, Orchard, and Four Enclosures of Capital Grass Land** the whole **Containing 8 acres and 14 perches or thereabouts,** for many years in the occupation of Mr. [William Newton](/resident/william-newton/), on a yearly tenancy at the apportioned annual rent of £12.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2167,14 +2167,14 @@ FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
 
 *(Coloured Pink on Plan No. 8.)*
 
-**Three Useful Cottages Brick Built and Tiled** having good frontages to the Main Road near Dale Colliery, WITH THE **OUTBUILDINGS AND GARDENS ADJOINING, Containing 1 rood and 14 perches or thereabouts,** and now in the occupation of Mrs. [Elizabeth Stevens](/resident/elizabeth-stevens-in-1912/) and Mr. [James Brighouse](/resident/james-brighouse-in-1912/) respectively, on monthly tenancies and of Mr. [Caleb Allen Clowes](/resident/caleb-allen-clowes-in-1912/) on yearly tenancy at apportioned annual rents amounting to £10 10s. 0d.
+**Three Useful Cottages Brick Built and Tiled** having good frontages to the Main Road near Dale Colliery, WITH THE **OUTBUILDINGS AND GARDENS ADJOINING, Containing 1 rood and 14 perches or thereabouts,** and now in the occupation of Mrs. [Elizabeth Stevens](/resident/elizabeth-stevens/) and Mr. [James Brighouse](/resident/james-brighouse/) respectively, on monthly tenancies and of Mr. [Caleb Allen Clowes](/resident/caleb-allen-clowes/) on yearly tenancy at apportioned annual rents amounting to £10 10s. 0d.
 
 | No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|
-| Part 255 | Cottage and Garden | [Elizabeth Stevens](/resident/elizabeth-stevens-in-1912/) | 0 | 0 | 12 |
-| Part 255 | Ditto | [Caleb Allen Clowes](/resident/caleb-allen-clowes-in-1912/) | 0 | 0 | 8 |
+| Part 255 | Cottage and Garden | [Elizabeth Stevens](/resident/elizabeth-stevens/) | 0 | 0 | 12 |
+| Part 255 | Ditto | [Caleb Allen Clowes](/resident/caleb-allen-clowes/) | 0 | 0 | 8 |
 | 256 | Garden | Ditto | 0 | 0 | 12 |
-| 257 | Ditto | [James Brighouse](/resident/james-brighouse-in-1912/) | 0 | 0 | 14 |
+| 257 | Ditto | [James Brighouse](/resident/james-brighouse/) | 0 | 0 | 14 |
 |  |  | *Total* | *0* | *1* | *6* |
 | 251 | Cottage and Garden | Ditto | 0 | 0 | 8 |
 |  |  | **Acres** | **0** | **1** | **14** |
@@ -2183,22 +2183,22 @@ FRIDAY, JULY 12th, 1912, 2 O'CLOCK.
 
 *(Coloured Dark Blue on Plan No. 8.)*
 
-**A BLOCK OF THREE BRICK BUILT AND TILED COTTAGES with Outbuildings and Gardens adjoining,** SITUATE NEAR DALE COLLIERY, **Containing 2 roods, and 26 perches,** and now in the occupation of Messrs. [Thomas Hitchman](/resident/thomas-hitchman-in-1912/), [John James Edwards](/resident/john-james-edwards-in-1912/) and [Albert Brighouse](/resident/albert-brighouse-in-1912/) respectively on monthly tenancies at apportioned annual rents amounting to £21 4s. 0d.
+**A BLOCK OF THREE BRICK BUILT AND TILED COTTAGES with Outbuildings and Gardens adjoining,** SITUATE NEAR DALE COLLIERY, **Containing 2 roods, and 26 perches,** and now in the occupation of Messrs. [Thomas Hitchman](/resident/thomas-hitchman/), [John James Edwards](/resident/john-james-edwards/) and [Albert Brighouse](/resident/albert-brighouse/) respectively on monthly tenancies at apportioned annual rents amounting to £21 4s. 0d.
 
 | No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|
-| Part 344 | Cottage and Garden | [Thomas Hitchman](/resident/thomas-hitchman-in-1912/) | 0 | 0 | 16 |
-| Part 344 | Ditto | [John James Edwards](/resident/john-james-edwards-in-1912/) | 0 | 0 | 13 |
-| Part 344 | Ditto | [Albert Brighouse](/resident/albert-brighouse-in-1912/) | 0 | 0 | 2 |
+| Part 344 | Cottage and Garden | [Thomas Hitchman](/resident/thomas-hitchman/) | 0 | 0 | 16 |
+| Part 344 | Ditto | [John James Edwards](/resident/john-james-edwards/) | 0 | 0 | 13 |
+| Part 344 | Ditto | [Albert Brighouse](/resident/albert-brighouse/) | 0 | 0 | 2 |
 | 253 | Garden | Ditto | 0 | 1 | 0 |
-| 254 | Ditto | [Thomas Hitchman](/resident/thomas-hitchman-in-1912/) | 0 | 0 | 35 |
+| 254 | Ditto | [Thomas Hitchman](/resident/thomas-hitchman/) | 0 | 0 | 35 |
 |  |  | **Acres** | **0** | **2** | **26** |
 
 ### Lot 109
 
 *(Edged Red on Plan No. 8.)*
 
-**A COMPACT SMALL FARM,** KNOWN AS THE "BASSETT FARM" with **Well Built Farm House and Convenient Buildings, Containing 58 acres, 1 rood, and 19 perches, or thereabouts,** and now in the occupation of the Executors of the late Mr. [John Cliffe](/resident/john-cliffe-in-1912/) on yearly tenancy at an annual rent of £60.
+**A COMPACT SMALL FARM,** KNOWN AS THE "BASSETT FARM" with **Well Built Farm House and Convenient Buildings, Containing 58 acres, 1 rood, and 19 perches, or thereabouts,** and now in the occupation of the Executors of the late Mr. [John Cliffe](/resident/john-cliffe/) on yearly tenancy at an annual rent of £60.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2227,19 +2227,19 @@ Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the 
 
 *(Edged Dark Green on Plan No. 8.)*
 
-**AN EXCELLENT FARM, with Delightful Old Fashioned Thatched Farm House very good Buildings, Orchards and Gardens, Containing 116 acres, 2 roods, and 20 perches, and forming in the whole a very convenient Dairy Farm** as now in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby-in-1912/) on yearly tenancy at the apportioned annual rent of £110.
+**AN EXCELLENT FARM, with Delightful Old Fashioned Thatched Farm House very good Buildings, Orchards and Gardens, Containing 116 acres, 2 roods, and 20 perches, and forming in the whole a very convenient Dairy Farm** as now in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby/) on yearly tenancy at the apportioned annual rent of £110.
 
-Also part of the Orchard (No. Part 144) containing 1 acre 1 rood 26 perches or thereabouts, now in the occupation of Mr. [John Williams](/resident/john-williams-in-1912/) as yearly tenant, at the apportioned annual rent of £2.
+Also part of the Orchard (No. Part 144) containing 1 acre 1 rood 26 perches or thereabouts, now in the occupation of Mr. [John Williams](/resident/john-williams/) as yearly tenant, at the apportioned annual rent of £2.
 
 Also No. Part 261b containing 1 acre 3 roods 9 perches or thereabouts, and in the occupation of the Stanton Ironworks Co., Limited, at the annual rent of £4 10s. 4d. under the provisions of the Mineral Lease.
 
-Also No. 300, containing 1 rood and 1 perch, is in the occupation of Mr. [Robert Sisson](/resident/robert-sisson-in-1912/) as yearly tenant, at the apportioned annual rent of 5s. 0d.
+Also No. 300, containing 1 rood and 1 perch, is in the occupation of Mr. [Robert Sisson](/resident/robert-sisson/) as yearly tenant, at the apportioned annual rent of 5s. 0d.
 
-Also No. 252 (Garden containing 27 perches) is in the occupation of Mr. [James Brighouse](/resident/james-brighouse-in-1912/) on a monthly tenancy at the apportioned annual rent of 8s. 0d.
+Also No. 252 (Garden containing 27 perches) is in the occupation of Mr. [James Brighouse](/resident/james-brighouse/) on a monthly tenancy at the apportioned annual rent of 8s. 0d.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby/), Tenant.* |  |  |  |  |
 | Part 179 | Farmhouse, Garden, Farm Buildings & Stackyard |  | 0 | 3 | 37 |
 | 180 | Garden |  | 0 | 0 | 27 |
 | 182 | Rase Croft and Hovel | Grass | 4 | 0 | 23 |
@@ -2263,13 +2263,13 @@ Also No. 252 (Garden containing 27 perches) is in the occupation of Mr. [James B
 | 347 | Far Common | Arable | 6 | 1 | 20 |
 | 345 | Fisher's Hill | Ditto | 7 | 0 | 31 |
 |  |  | *Total* | *116* | *2* | *20* |
-|  | *[JOHN WILLIAMS](/resident/john-williams-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOHN WILLIAMS](/resident/john-williams/), Tenant.* |  |  |  |  |
 | Part 144 | Orchard |  | 1 | 1 | 26 |
 |  | *THE STANTON IRONWORKS Co., Ltd., Tenants.* |  |  |  |  |
 | Part 261b | Part of Coal Pit Bank, &c. |  | 1 | 3 | 9 |
-|  | *[ROBERT SISSON](/resident/robert-sisson-in-1912/), Tenant.* |  |  |  |  |
+|  | *[ROBERT SISSON](/resident/robert-sisson/), Tenant.* |  |  |  |  |
 | 300 | Part of Coal Tip and Siding |  | 0 | 1 | 1 |
-|  | *[JAMES BRIGHOUSE](/resident/james-brighouse-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JAMES BRIGHOUSE](/resident/james-brighouse/), Tenant.* |  |  |  |  |
 | 252 | Garden |  | 0 | 0 | 27 |
 |  |  | **Acres** | **120** | **1** | **3** |
 
@@ -2291,24 +2291,24 @@ This Lot will be sold with the benefit of a right of way for all proper and accu
 
 *(Coloured Purple and numbered 266 on Plan No. 8.)*
 
-**A Brick Built and Tiled Detached Cottage With GARDEN adjoining** situate in the Village of Dale, with good frontage to the road between the School and the "Carpenter's Arms" Inn **Containing 12 perches or thereabouts,** and in the occupation of Mr. [John Wm. Bloor](/resident/john-william-bloor-in-1912/) on a monthly tenancy at the apportioned annual rent of £6.
+**A Brick Built and Tiled Detached Cottage With GARDEN adjoining** situate in the Village of Dale, with good frontage to the road between the School and the "Carpenter's Arms" Inn **Containing 12 perches or thereabouts,** and in the occupation of Mr. [John Wm. Bloor](/resident/john-william-bloor/) on a monthly tenancy at the apportioned annual rent of £6.
 
 ### Lot 112
 
 *(Coloured Light Blue on Plan No. 8.)*
 
-**A Well-built and Convenient Old-established Fully-licensed and well-accustomed Inn (with Six Days' License)** KNOWN AS **"The Carpenter's Arms" With the Yard, Buildings, Grass Croft, and Garden** situate in the Village of Dale, **The whole containing 1 acre and 9 perches,** and having every facility for catering for the numerous visitors to the Dale Abbey Ruins and the Hermit's Cave. Now and for many years in the occupation of Mr. [Henry Fryer](/resident/henry-fryer-in-1912/) on a yearly tenancy at the apportioned annual rent of £19 1s. 0d.
+**A Well-built and Convenient Old-established Fully-licensed and well-accustomed Inn (with Six Days' License)** KNOWN AS **"The Carpenter's Arms" With the Yard, Buildings, Grass Croft, and Garden** situate in the Village of Dale, **The whole containing 1 acre and 9 perches,** and having every facility for catering for the numerous visitors to the Dale Abbey Ruins and the Hermit's Cave. Now and for many years in the occupation of Mr. [Henry Fryer](/resident/henry-fryer/) on a yearly tenancy at the apportioned annual rent of £19 1s. 0d.
 
-Included in this Lot is a very useful Close of Grass Land, containing 7 acres and 21 perches or thereabouts, in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby-in-1912/) on a yearly tenancy at the apportioned annual rent of £6 14s. 0d.
+Included in this Lot is a very useful Close of Grass Land, containing 7 acres and 21 perches or thereabouts, in the occupation of Mr. [John Edward Soresby](/resident/john-edward-soresby/) on a yearly tenancy at the apportioned annual rent of £6 14s. 0d.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-|  | *[HENRY FRYER](/resident/henry-fryer-in-1912/), Tenant.* |  |  |  |  |
+|  | *[HENRY FRYER](/resident/henry-fryer/), Tenant.* |  |  |  |  |
 | 268 | Inn Buildings, Yard and Garden |  | 0 | 0 | 27 |
 | 267 | Garden |  | 0 | 0 | 11 |
 | Part 265 | Near Cow Pasture | Grass | 0 | 3 | 11 |
 |  |  | *Total* | *1* | *0* | *9* |
-|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOHN EDWARD SORESBY](/resident/john-edward-soresby/), Tenant.* |  |  |  |  |
 | Part 265 | Near Cow Pasture | Grass | 7 | 0 | 21 |
 |  |  | **Acres** | **8** | **0** | **30** |
 
@@ -2316,9 +2316,9 @@ Included in this Lot is a very useful Close of Grass Land, containing 7 acres an
 
 *(Edged Yellow on Plan No. 8.)*
 
-**"The ABBEY FARM" A Very Desirable Dairy Farm,** KNOWN AS ABOVE, WITH **Well-built Farmhouse, Yards, Excellent Farm Buildings, Garden and Orchard thereto,** IN THE VILLAGE OF DALE, **The whole containing 112 acres, 2 roods, 28 perches or thereabouts,** and now in the occupation of Mr. [Robert Sisson](/resident/robert-sisson-in-1912/) on a yearly tenancy at the apportioned annual rent of £114 15s 0d.
+**"The ABBEY FARM" A Very Desirable Dairy Farm,** KNOWN AS ABOVE, WITH **Well-built Farmhouse, Yards, Excellent Farm Buildings, Garden and Orchard thereto,** IN THE VILLAGE OF DALE, **The whole containing 112 acres, 2 roods, 28 perches or thereabouts,** and now in the occupation of Mr. [Robert Sisson](/resident/robert-sisson/) on a yearly tenancy at the apportioned annual rent of £114 15s 0d.
 
-Also No. Pt. 291, containing an area of 22 perches or thereabouts, now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley-in-1912/) on a yearly tenancy at the apportioned annual rent of 5s.
+Also No. Pt. 291, containing an area of 22 perches or thereabouts, now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley/) on a yearly tenancy at the apportioned annual rent of 5s.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2359,7 +2359,7 @@ This Lot will be sold subject to and with the benefit of an Agreement as to wate
 
 *(Egded [sic] Red on Plan No. 8.)*
 
-**Two Closes of Excellent Grass Land** abutting on the road between Ilkeston and Derby, valuable for accommodation and building purposes, **Containing 5 acres, 3 roods, 1 perch, or thereabouts,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley-in-1912/) on a yearly tenancy at the apportioned annual rent of £8.
+**Two Closes of Excellent Grass Land** abutting on the road between Ilkeston and Derby, valuable for accommodation and building purposes, **Containing 5 acres, 3 roods, 1 perch, or thereabouts,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley/) on a yearly tenancy at the apportioned annual rent of £8.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2371,26 +2371,26 @@ This Lot will be sold subject to and with the benefit of an Agreement as to wate
 
 *(Coloured Red on Plan No. 8.)*
 
-**A Very Desirable Pair of Brick and Tiled Cottages with Outbuildings and Excellent Gardens** attached thereto, situate in the Village of Dale, **Containing 1 rood, 16 perches, or thereabouts,** and now in the occupation of Messrs. [Joseph Wheatley](/resident/joseph-wheatley-in-1912/) and [Reuben Stevens](/resident/reuben-stevens-in-1912/) on monthly tenancies at apportioned annual rents of £6 10s. and £6 10s. respectively.
+**A Very Desirable Pair of Brick and Tiled Cottages with Outbuildings and Excellent Gardens** attached thereto, situate in the Village of Dale, **Containing 1 rood, 16 perches, or thereabouts,** and now in the occupation of Messrs. [Joseph Wheatley](/resident/joseph-wheatley/) and [Reuben Stevens](/resident/reuben-stevens/) on monthly tenancies at apportioned annual rents of £6 10s. and £6 10s. respectively.
 
 | No. on Plan No. 8 | Description | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|
-| 270 | Cottage and Garden | [Joseph Wheatley](/resident/joseph-wheatley-in-1912/) | 0 | 0 | 31 |
-| 271 | Ditto | [Reuben Stevens](/resident/reuben-stevens-in-1912/) | 0 | 0 | 25 |
+| 270 | Cottage and Garden | [Joseph Wheatley](/resident/joseph-wheatley/) | 0 | 0 | 31 |
+| 271 | Ditto | [Reuben Stevens](/resident/reuben-stevens/) | 0 | 0 | 25 |
 |  |  | **Acres** | **0** | **1** | **16** |
 
 ### Lot 116
 
 *(Coloured Dark Blue on Plan No. 8.)*
 
-**AN ATTRACTIVE SMALL HOLDING** consisting of **A GOOD DWELLING-HOUSE AND OUTBUILDINGS, WITH GARDEN AND ORCHARD,** situate opposite Arbour Hill, in Dale Village, **Containing 3 roods, 19 perches,** as now in the occupation of Mr. [Joseph James Smedley](/resident/joseph-james-smedley-in-1912/) on a yearly tenancy at the apportioned annual rent of £8 12s. 0d.
+**AN ATTRACTIVE SMALL HOLDING** consisting of **A GOOD DWELLING-HOUSE AND OUTBUILDINGS, WITH GARDEN AND ORCHARD,** situate opposite Arbour Hill, in Dale Village, **Containing 3 roods, 19 perches,** as now in the occupation of Mr. [Joseph James Smedley](/resident/joseph-james-smedley/) on a yearly tenancy at the apportioned annual rent of £8 12s. 0d.
 
-ALSO **Two Closes of Good Grass Land Containing 4 acres, 1 rood, 26 perches,** and in the occupation of Mrs. [Martha Wheatley](/resident/martha-wheatley-in-1912/) on a yearly tenancy at the apportioned annual rent of £6 5s. 0d.
+ALSO **Two Closes of Good Grass Land Containing 4 acres, 1 rood, 26 perches,** and in the occupation of Mrs. [Martha Wheatley](/resident/martha-wheatley/) on a yearly tenancy at the apportioned annual rent of £6 5s. 0d.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-| 273 | Cottage Garden and Orchard ([Joseph James Smedley](/resident/joseph-james-smedley-in-1912/), Tenant) |  | 0 | 3 | 19 |
-| 274 | Nether Pingle ([Martha Wheatley](/resident/martha-wheatley-in-1912/), Tenant) | Grass | 2 | 0 | 21 |
+| 273 | Cottage Garden and Orchard ([Joseph James Smedley](/resident/joseph-james-smedley/), Tenant) |  | 0 | 3 | 19 |
+| 274 | Nether Pingle ([Martha Wheatley](/resident/martha-wheatley/), Tenant) | Grass | 2 | 0 | 21 |
 | 277 | Ditto (ditto ditto) | Grass | 2 | 1 | 5 |
 |  |  | **Acres** | **5** | **1** | **5** |
 
@@ -2400,7 +2400,7 @@ Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the 
 
 *(Coloured Pink on Plan No. 8.)*
 
-**Two Closes of Excellent Grass Land** situate opposite Arbour Hill, Dale Abbey, **Containing 4 acres and 1 perch or thereabouts,** and now in the occupation of Mr. [Henry Fryer](/resident/henry-fryer-in-1912/) on a yearly tenancy at the apportioned annual rent of £13.
+**Two Closes of Excellent Grass Land** situate opposite Arbour Hill, Dale Abbey, **Containing 4 acres and 1 perch or thereabouts,** and now in the occupation of Mr. [Henry Fryer](/resident/henry-fryer/) on a yearly tenancy at the apportioned annual rent of £13.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2412,21 +2412,21 @@ Portions of this Lot are occupied by the Stanton Ironworks Co., Ltd., under the 
 
 *(Coloured Orange on Plan No. 8.)*
 
-ANOTHER **Attractive Small Holding** CONSISTING OF **A Comfortable Dwelling-house with Outbuildings, Garden, Orchard, and a Close of Choice Grass Land** situate at the Hagg Gate, Dale Abbey, on the main Road from Derby to Ilkeston, **Containing 5 acres and 39 perches,** and now in the occupation of Messrs. [John Fletcher](/resident/john-fletcher-in-1912/) (monthly tenancy), and [Thomas Jaques](/resident/thomas-jaques-in-1912/) (yearly tenancy), at apportioned annual rents of £7 12s. 0d. and £7 respectively.
+ANOTHER **Attractive Small Holding** CONSISTING OF **A Comfortable Dwelling-house with Outbuildings, Garden, Orchard, and a Close of Choice Grass Land** situate at the Hagg Gate, Dale Abbey, on the main Road from Derby to Ilkeston, **Containing 5 acres and 39 perches,** and now in the occupation of Messrs. [John Fletcher](/resident/john-fletcher/) (monthly tenancy), and [Thomas Jaques](/resident/thomas-jaques/) (yearly tenancy), at apportioned annual rents of £7 12s. 0d. and £7 respectively.
 
 | No. on Plan No. 8 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-| 281 | Cottage & Garden ([John Fletcher](/resident/john-fletcher-in-1912/), Tenant) |  | 0 | 0 | 21 |
+| 281 | Cottage & Garden ([John Fletcher](/resident/john-fletcher/), Tenant) |  | 0 | 0 | 21 |
 | 280 | Garden & Orchard (ditto) |  | 0 | 2 | 31 |
 |  |  | *Total* | *0* | *3* | *12* |
-| 282 | Upper Pingle ([Thomas Jaques](/resident/thomas-jaques-in-1912/), Tenant) | Grass | 4 | 1 | 27 |
+| 282 | Upper Pingle ([Thomas Jaques](/resident/thomas-jaques/), Tenant) | Grass | 4 | 1 | 27 |
 |  |  | **Acres** | **5** | **0** | **39** |
 
 ### Lot 119
 
 *(Edged Dark Blue on Plan No. 9.)*
 
-**The Old-established and Fully-licensed Inn known as "The Stanhope Arms"** (WITH SIX DAYS' LICENSE.) situate at the "Flourish," Dale Abbey, on the main road between Derby and Ilkeston, WITH THE **Farm Buildings, Yard, Garden and Orchard, and a very Useful mixed Farm The whole containing 43 acres, 0 roods and 19 perches, or thereabouts,** and (except Part No. 96) now and for many years in the occupation of Mr. [Robert Shelton](/resident/robert-shelton-in-1912/) on a yearly tenancy at the annual rent of £63. Part No. 96 is in the occupation of Mr. [Edward Smith](/resident/edward-smith-in-1912/) on a yearly tenancy at the apportioned annual rent of Five Shillings.
+**The Old-established and Fully-licensed Inn known as "The Stanhope Arms"** (WITH SIX DAYS' LICENSE.) situate at the "Flourish," Dale Abbey, on the main road between Derby and Ilkeston, WITH THE **Farm Buildings, Yard, Garden and Orchard, and a very Useful mixed Farm The whole containing 43 acres, 0 roods and 19 perches, or thereabouts,** and (except Part No. 96) now and for many years in the occupation of Mr. [Robert Shelton](/resident/robert-shelton/) on a yearly tenancy at the annual rent of £63. Part No. 96 is in the occupation of Mr. [Edward Smith](/resident/edward-smith/) on a yearly tenancy at the apportioned annual rent of Five Shillings.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2454,7 +2454,7 @@ This Lot will be sold subject to a right of way for all proper and accustomed pu
 
 ALSO **The Substantial Pair of Dwelling-houses with Outbuildings and Gardens** ADJOINING, **Containing 1 rood, 23 perches, or thereabouts,** and let on lease for a term of 99 years expiring on the 25th March, 1985, at a Ground Rent of £1 per annum.
 
-The two Dwelling-houses and Garden are in the occupation of Mr. [Edward Keeling](/resident/edward-keeling-in-1912/) and Mrs. [Elizabeth Fancourt](/resident/elizabeth-fancourt-in-1912/), and the gross annual assessment to Poor Rate is £20 10s. 0d.
+The two Dwelling-houses and Garden are in the occupation of Mr. [Edward Keeling](/resident/edward-keeling/) and Mrs. [Elizabeth Fancourt](/resident/elizabeth-fancourt/), and the gross annual assessment to Poor Rate is £20 10s. 0d.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2471,7 +2471,7 @@ The two Dwelling-houses and Garden are in the occupation of Mr. [Edward Keeling]
 
 *(Coloured Purple on Plan No. 9.)*
 
-**Two Valuable Enclosures of Accommodation Land suitable for Building purposes** situate opposite to the Hagg Gate, Dale Abbey, with a frontage to the Derby and Ilkeston Road, **Containing 2 acres, 2 roods, and 26 perches,** and now in the occupation of Mr. [Joseph James Smedley](/resident/joseph-james-smedley-in-1912/) on a yearly tenancy at the apportioned annual rent of £5.
+**Two Valuable Enclosures of Accommodation Land suitable for Building purposes** situate opposite to the Hagg Gate, Dale Abbey, with a frontage to the Derby and Ilkeston Road, **Containing 2 acres, 2 roods, and 26 perches,** and now in the occupation of Mr. [Joseph James Smedley](/resident/joseph-james-smedley/) on a yearly tenancy at the apportioned annual rent of £5.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2485,7 +2485,7 @@ The two Dwelling-houses and Garden are in the occupation of Mr. [Edward Keeling]
 
 **A VERY USEFUL FARM Known as "THE HOLLIES,"** AT DALE ABBEY, adjoining Lot 119, situate on the Western boundary of the Estate, and overlooking the Locko Estate, **Containing 84 acres, 2 roods and 21 perches, or thereabouts,** AND COMPRISING **A Capital Dwelling-house with ample Buildings** for the requirements of the farm, and a **Cottage and Garden called "Cuckoo House"** on the outskirts of the Farm.
 
-The Farm is in the occupation of Mr. [Edward Smith](/resident/edward-smith-in-1912/) on a yearly tenancy at the apportioned annual rent of £84 15s. and the Cottage is in the occupation of Mr. [Benjamin Causer](/resident/benjamin-causer-in-1912/) on a monthly tenancy at the rent of 2s. per week
+The Farm is in the occupation of Mr. [Edward Smith](/resident/edward-smith/) on a yearly tenancy at the apportioned annual rent of £84 15s. and the Cottage is in the occupation of Mr. [Benjamin Causer](/resident/benjamin-causer/) on a monthly tenancy at the rent of 2s. per week
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2519,13 +2519,13 @@ This Lot will be sold with the benefit of a right of way for all proper and accu
 
 *(Edged Red on Plan No. 9.)*
 
-**A Very Desirable Dairy Farm,** KNOWN AS "THE NETHER HAGG FARM" DALE ABBEY, running up to the North-west corner of the Estate, and within half-a-mile of the West Hallam Station on the Great Northern Railway, **Containing 115 acres, 2 roods, and 1 perch or thereabouts** AND COMPRISING **SUBSTANTIAL FARMHOUSE with Excellent Buildings, Garden, and Orchard,** as now in the occupation (except Nos. 15 and Part 79) of Mr. [John Faulkner](/resident/john-faulkner-in-1912/) on a yearly tenancy at the annual rent of £112.
+**A Very Desirable Dairy Farm,** KNOWN AS "THE NETHER HAGG FARM" DALE ABBEY, running up to the North-west corner of the Estate, and within half-a-mile of the West Hallam Station on the Great Northern Railway, **Containing 115 acres, 2 roods, and 1 perch or thereabouts** AND COMPRISING **SUBSTANTIAL FARMHOUSE with Excellent Buildings, Garden, and Orchard,** as now in the occupation (except Nos. 15 and Part 79) of Mr. [John Faulkner](/resident/john-faulkner/) on a yearly tenancy at the annual rent of £112.
 
-Nos. 15 and Part 79, containing 3 acres 1 rood and 25 perches, are in the occupation of Mr. [Joseph Beeston](/resident/joseph-beeston-in-1912/) on a yearly tenancy at the apportioned annual rent of £4.
+Nos. 15 and Part 79, containing 3 acres 1 rood and 25 perches, are in the occupation of Mr. [Joseph Beeston](/resident/joseph-beeston/) on a yearly tenancy at the apportioned annual rent of £4.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-|  | *[JOHN FAULKNER](/resident/john-faulkner-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOHN FAULKNER](/resident/john-faulkner/), Tenant.* |  |  |  |  |
 | 11 | Farm House Garden, Stackyard and Buildings |  | 1 | 1 | 14 |
 | 85 | Leys | Grass | 12 | 0 | 11 |
 | 10 | Bakers Meadow | Ditto | 2 | 3 | 18 |
@@ -2547,7 +2547,7 @@ Nos. 15 and Part 79, containing 3 acres 1 rood and 25 perches, are in the occupa
 | 24 | Upper ditto | Ditto | 11 | 3 | 2 |
 | 23 | Bunting Close | Ditto | 4 | 3 | 2 |
 |  |  | *Total* | *112* | *0* | *16* |
-|  | *[JOSEPH BEESTON](/resident/joseph-beeston-in-1912/), Tenant.* |  |  |  |  |
+|  | *[JOSEPH BEESTON](/resident/joseph-beeston/), Tenant.* |  |  |  |  |
 | Part 79 | Part Occupation Road |  | 1 | 0 | 23 |
 | 15 | Little Farmer Croft | Grass | 2 | 1 | 2 |
 |  |  | *Total* | *3* | *1* | *25* |
@@ -2569,7 +2569,7 @@ This Coal with all rights and liberties held therewith, was surrendered to the V
 
 *(Edged Orange on Plan No. 9.)*
 
-**A Conveniently Situated & Attractive Dairy Farm KNOWN AS "THE UPPER HAGG FARM"** adjoining Lot 123, with a frontage to the Derby and Ilkeston Road, and within easy reach of West Hallam Station (G.N.R.) **containing 69 acres, 3 roods, 33 perches,** AND COMPRISING **A Well Built and Comfortable Farmhouse, WITH CAPITAL BUILDINGS, GARDEN AND ORCHARD** as now in the occupation of Mr. [Joseph Beeston](/resident/joseph-beeston-in-1912/) on a yearly tenancy at the apportioned annual rent of £90.
+**A Conveniently Situated & Attractive Dairy Farm KNOWN AS "THE UPPER HAGG FARM"** adjoining Lot 123, with a frontage to the Derby and Ilkeston Road, and within easy reach of West Hallam Station (G.N.R.) **containing 69 acres, 3 roods, 33 perches,** AND COMPRISING **A Well Built and Comfortable Farmhouse, WITH CAPITAL BUILDINGS, GARDEN AND ORCHARD** as now in the occupation of Mr. [Joseph Beeston](/resident/joseph-beeston/) on a yearly tenancy at the apportioned annual rent of £90.
 
 **ALSO THE SAND PIT** in No. 78, included in the area of that field, as now let to Mr. [Thomas Birch Brown](/resident/thomas-birch-brown-born-about-1878/) on a yearly tenancy at the annual rent of £6.
 
@@ -2599,13 +2599,13 @@ This Lot will be sold (1) subject to a right of way for all proper and accustome
 
 **A Very Attractive Small Holding** situate at the junction of Derby Road with the Cat and Fiddle Lane, Dale Abbey, and within a mile of West Hallam (G.N.R.) Station, COMPRISING **A FARMHOUSE with Very Good Buildings, Yard, Garden, Orchard, &c. The whole containing 25 acres and 5 perches.**
 
-The House, Garden and Orchard are in the occupation of Messrs. [Joseph](/resident/joseph-wright/ "Possibly this person. Not confirmed.") and [William Wright](/resident/william-wright-in-1912/), and are let to them on lease for their lives, and for the life of the survivor at the nominal rent of Two Shillings per annum.
+The House, Garden and Orchard are in the occupation of Messrs. [Joseph](/resident/joseph-wright/ "Possibly this person. Not confirmed.") and [William Wright](/resident/william-wright/), and are let to them on lease for their lives, and for the life of the survivor at the nominal rent of Two Shillings per annum.
 
-The remainder of the Holding is in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley-in-1912/) as yearly tenant at the apportioned annual rent of £35 15s. 0d.
+The remainder of the Holding is in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley/) as yearly tenant at the apportioned annual rent of £35 15s. 0d.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-| Part 70 | Farmhouse (J. & [W. Wright](/resident/william-wright-in-1912/), Tenants) |  | 0 | 0 | 4 |
+| Part 70 | Farmhouse (J. & [W. Wright](/resident/william-wright/), Tenants) |  | 0 | 0 | 4 |
 | 71 | Garden and Orchard Ditto |  | 0 | 0 | 23 |
 |  |  | *Total* | *0* | *0* | *27* |
 | Part 70 | Farm Buildings, Yard & Stackyard |  | 0 | 0 | 30 |
@@ -2622,7 +2622,7 @@ The remainder of the Holding is in the occupation of Mr. [Stephen Shephardson Sm
 
 *(Coloured Pink on Plan No. 9.)*
 
-**Another Very Desirable Small Holding Comprising Dwelling-house, Outbuildings, Garden, Orchard and Windmill** situate on the Hill at the junction of Derby Road with "Cat and Fiddle" Lane, Dale Abbey. **The whole containing 7 acres, 0 rood, and 13 perches,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley-in-1912/), on a yearly tenancy at the apportioned annual rent of £17
+**Another Very Desirable Small Holding Comprising Dwelling-house, Outbuildings, Garden, Orchard and Windmill** situate on the Hill at the junction of Derby Road with "Cat and Fiddle" Lane, Dale Abbey. **The whole containing 7 acres, 0 rood, and 13 perches,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley/), on a yearly tenancy at the apportioned annual rent of £17
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2643,7 +2643,7 @@ The Purchaser of this Lot will have the right the *[sic]* use the Well in Lot 12
 
 *(Coloured Orange on Plan No. 9.)*
 
-**Two Closes of Choice Grass Land** with frontage to Cat and Fiddle Lane, Dale Abbey, TOGETHER WITH **The Well Built Dwelling-house opposite, Outbuildings, Garden, &c., The whole containing 3 acres, 1 rood, and 22 perches,** and now in the occupation of Mrs. [Sarah Bacon](/resident/sarah-bacon-in-1912/) on a yearly tenancy at the apportioned annual rent of £9.
+**Two Closes of Choice Grass Land** with frontage to Cat and Fiddle Lane, Dale Abbey, TOGETHER WITH **The Well Built Dwelling-house opposite, Outbuildings, Garden, &c., The whole containing 3 acres, 1 rood, and 22 perches,** and now in the occupation of Mrs. [Sarah Bacon](/resident/sarah-bacon/) on a yearly tenancy at the apportioned annual rent of £9.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2658,13 +2658,13 @@ This Lot will be sold subject to (1) the right of the purchaser of Lot 126 and h
 
 *(Coloured Dark Blue and numbered 57 on Plan No. 9.)*
 
-**A Detached Cottage and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 29 perches or thereabouts,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley-in-1912/) (or his under tenant) on a yearly tenancy at an apportioned annual rent of £3.
+**A Detached Cottage and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 29 perches or thereabouts,** and now in the occupation of Mr. [Stephen Shephardson Smedley](/resident/stephen-shephardson-smedley/) (or his under tenant) on a yearly tenancy at an apportioned annual rent of £3.
 
 ### Lot 129
 
 *(Edged Dark Green on Plan No. 9.)*
 
-**A Very Attractive Small Holding** situate in Cat and Fiddle Lane, Dale Abbey, COMPRISING **A NEW FARMHOUSE With ample Outbuildings for the requirements of the Land Containing 38 acres and 26 perches or thereabouts,** and now in the occupation of Mrs. [Rachel Love](/resident/rachel-love-in-1912/) and Mr. [George Love](/resident/george-love-in-1912/) on a yearly tenancy at the apportioned annual rent of £63.
+**A Very Attractive Small Holding** situate in Cat and Fiddle Lane, Dale Abbey, COMPRISING **A NEW FARMHOUSE With ample Outbuildings for the requirements of the Land Containing 38 acres and 26 perches or thereabouts,** and now in the occupation of Mrs. [Rachel Love](/resident/rachel-love/) and Mr. [George Love](/resident/george-love/) on a yearly tenancy at the apportioned annual rent of £63.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
@@ -2687,7 +2687,7 @@ This Lot will be sold (1) with the benefit of a right of way for all proper and 
 
 *(Coloured Purple on Plan No. 9.)*
 
-**A Valuable Piece of Building Land** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 3 roods, 5 perches,** of which 1 rood 9 perches or thereabouts are in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt-in-1912/) on a monthly tenancy at the apportioned annual rent of 10/-, and the remaining 1 rood 36 perches are in the occupation of Mrs. [Rachel Love](/resident/rachel-love-in-1912/) and Mr. [George Love](/resident/george-love-in-1912/) on a yearly tenancy at the apportioned annual rent of £1.
+**A Valuable Piece of Building Land** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 3 roods, 5 perches,** of which 1 rood 9 perches or thereabouts are in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt/) on a monthly tenancy at the apportioned annual rent of 10/-, and the remaining 1 rood 36 perches are in the occupation of Mrs. [Rachel Love](/resident/rachel-love/) and Mr. [George Love](/resident/george-love/) on a yearly tenancy at the apportioned annual rent of £1.
 
 | No. on Plan No. 9 | Description | A. | R. | P. |
 |---|---|---|---|---|
@@ -2699,16 +2699,16 @@ This Lot will be sold (1) with the benefit of a right of way for all proper and 
 
 *(Coloured Red on Plan No. 9.)*
 
-A WELL BUILT **Cottage with Outbuildings and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 32 perches,** and in the occupation of Mrs. [Mary Agnes Bacon](/resident/mary-agnes-bacon-in-1912/) on a monthly tenancy at the weekly rental of 2s. 6d.
+A WELL BUILT **Cottage with Outbuildings and Garden** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 32 perches,** and in the occupation of Mrs. [Mary Agnes Bacon](/resident/mary-agnes-bacon/) on a monthly tenancy at the weekly rental of 2s. 6d.
 
-ALSO **Garden and part of Orchard** ADJOINING, **Containing 1 rood, 22 perches, or thereabouts,** in the occupation of Mrs. [Rachel Love](/resident/rachel-love-in-1912/) and Mr. [George Love](/resident/george-love-in-1912/) on a yearly tenancy at the apportioned annual rent of £1.
+ALSO **Garden and part of Orchard** ADJOINING, **Containing 1 rood, 22 perches, or thereabouts,** in the occupation of Mrs. [Rachel Love](/resident/rachel-love/) and Mr. [George Love](/resident/george-love/) on a yearly tenancy at the apportioned annual rent of £1.
 
 | No. on Plan No. 9 | Description | A. | R. | P. |
 |---|---|---|---|---|
-| 62 | Cottage and Garden ([Agnes Bacon](/resident/mary-agnes-bacon-in-1912/), Tenant) | 0 | 0 | 7 |
+| 62 | Cottage and Garden ([Agnes Bacon](/resident/mary-agnes-bacon/), Tenant) | 0 | 0 | 7 |
 | 61 | Garden (Ditto) | 0 | 0 | 25 |
 |  | *Total* | *0* | *0* | *32* |
-| 63 | Garden ([Rachel Love](/resident/rachel-love-in-1912/) and [G. Love](/resident/george-love-in-1912/), Tenants) | 0 | 0 | 30 |
+| 63 | Garden ([Rachel Love](/resident/rachel-love/) and [G. Love](/resident/george-love/), Tenants) | 0 | 0 | 30 |
 | Part 60 | Orchard (Ditto) | 0 | 0 | 32 |
 |  | *Total* | *0* | *1* | *22* |
 |  | **Acres** | **0** | **2** | **14** |
@@ -2717,19 +2717,19 @@ ALSO **Garden and part of Orchard** ADJOINING, **Containing 1 rood, 22 perches, 
 
 *(Coloured Pink and numbered 40 and 41 on Plan No. 9.)*
 
-A Very Pleasantly Situated **Cottage with Outbuildings and Gardens,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 37 perches** and in the occupation of Mr. [William Keeling](/resident/william-keeling-in-1912/) on a monthly tenancy at the apportioned annual rent of £6 5s.
+A Very Pleasantly Situated **Cottage with Outbuildings and Gardens,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 37 perches** and in the occupation of Mr. [William Keeling](/resident/william-keeling/) on a monthly tenancy at the apportioned annual rent of £6 5s.
 
 ### Lot 133
 
 *(Coloured Dark Blue and numbered 39 on Plan No. 9.)*
 
-Another Pleasantly Situated **Cottage with Outbuildings and Garden,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 34 perches,** and in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt-in-1912/) on a monthly tenancy at the apportioned rent of 2s. 0d. per week.
+Another Pleasantly Situated **Cottage with Outbuildings and Garden,** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 34 perches,** and in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt/) on a monthly tenancy at the apportioned rent of 2s. 0d. per week.
 
 ### Lot 134
 
 *(Coloured Orange on Plan No. 9.)*
 
-**A PAIR OF COTTAGES WITH OUTBUILDINGS, GARDENS AND ORCHARD Containing 2 roods, 29 perches,** Nos. Pt. 38 and 37 are in the occupation of Mr. [Henry Bacon](/resident/henry-bacon-in-1912/) on monthly tenancy at the apportioned annual rent of £6, and Nos. Pt. 38 and 44 are let on lease to Mr. [Robert Keeling](/resident/robert-keeling-in-1912/) and [Hannah Keeling](/resident/hannah-keeling-in-1912/) his wife for their lives and the life of the survivor of them at the annual rent of £5.
+**A PAIR OF COTTAGES WITH OUTBUILDINGS, GARDENS AND ORCHARD Containing 2 roods, 29 perches,** Nos. Pt. 38 and 37 are in the occupation of Mr. [Henry Bacon](/resident/henry-bacon/) on monthly tenancy at the apportioned annual rent of £6, and Nos. Pt. 38 and 44 are let on lease to Mr. [Robert Keeling](/resident/robert-keeling/) and [Hannah Keeling](/resident/hannah-keeling-2/) his wife for their lives and the life of the survivor of them at the annual rent of £5.
 
 | No. on Plan No. 9 | Description | A. | R. | P. |
 |---|---|---|---|---|
@@ -2745,7 +2745,7 @@ This Lot will be sold with the benefit of a right of way for all proper and accu
 
 *(Coloured Yellow on Plan No. 9.)*
 
-**Two Pieces of Garden Ground** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 24 perches,** and now in the occupation of Mr. [William Keeling](/resident/william-keeling-in-1912/) and Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt-in-1912/) on monthly tenancies at the apportioned annual rents of 3s. and 3s. respectively.
+**Two Pieces of Garden Ground** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 24 perches,** and now in the occupation of Mr. [William Keeling](/resident/william-keeling/) and Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt/) on monthly tenancies at the apportioned annual rents of 3s. and 3s. respectively.
 
 | No. on Plan No. 9 | Description | A. | R. | P. |
 |---|---|---|---|---|
@@ -2757,17 +2757,17 @@ This Lot will be sold with the benefit of a right of way for all proper and accu
 
 *(Coloured Purple on Plan No. 9.)*
 
-**A GOOD COTTAGE AND GARDEN** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 1 rood and 38 perches,** and now in the occupation of Mr. [William Purdy](/resident/william-purdy-in-1912/) on a yearly tenancy.
+**A GOOD COTTAGE AND GARDEN** situate in Cat and Fiddle Lane, Dale Abbey, **Containing 1 rood and 38 perches,** and now in the occupation of Mr. [William Purdy](/resident/william-purdy/) on a yearly tenancy.
 
-ALSO A **GARDEN** in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt-in-1912/) as monthly tenant.
+ALSO A **GARDEN** in the occupation of Mrs. [Elizabeth Hunt](/resident/elizabeth-hunt/) as monthly tenant.
 
 Apportioned rents £4 10s. 0d. and 3s. 0d. per annum respectively.
 
 | No. on Plan No. 9 | Description | Tenant | A. | R. | P. |
 |---|---|---|---|---|---|
-| 34 | Cottage and Garden | [Wm. Purdy](/resident/william-purdy-in-1912/) | 0 | 0 | 39 |
-| 33 | Garden | [Elizabeth Hunt](/resident/elizabeth-hunt-in-1912/) | 0 | 0 | 15 |
-| 32 | Garden | [Wm. Purdy](/resident/william-purdy-in-1912/) | 0 | 0 | 24 |
+| 34 | Cottage and Garden | [Wm. Purdy](/resident/william-purdy/) | 0 | 0 | 39 |
+| 33 | Garden | [Elizabeth Hunt](/resident/elizabeth-hunt/) | 0 | 0 | 15 |
+| 32 | Garden | [Wm. Purdy](/resident/william-purdy/) | 0 | 0 | 24 |
 |  |  | **Acres** | **0** | **1** | **38** |
 
 ### Lot 137
@@ -2776,18 +2776,18 @@ Apportioned rents £4 10s. 0d. and 3s. 0d. per annum respectively.
 
 **A Good Brick and Tiled Dwelling-house** TOGETHER WITH **Two Gardens and Two Closes of Rich Grass Land Containing 3 acres, 2 roods and 22 perches, or thereabouts,** at the bottom of Cat and Fiddle Lane, Dale Abbey, near Baldock Mill, less than half a mile from West Hallam Station, and divided into the following occupations:
 
-Mr. [James Stevens](/resident/james-stevens-in-1912/) (House and Garden, containing 1 rood and 30 perches) on a yearly tenancy at the weekly rent of 2s.
+Mr. [James Stevens](/resident/james-stevens/) (House and Garden, containing 1 rood and 30 perches) on a yearly tenancy at the weekly rent of 2s.
 
-Mr. [William Keeling](/resident/william-keeling-in-1912/) (Garden, containing 13 perches) on a monthly tenancy at the apportioned annual rent of 3s.
+Mr. [William Keeling](/resident/william-keeling/) (Garden, containing 13 perches) on a monthly tenancy at the apportioned annual rent of 3s.
 
-Mr. [William Purdy](/resident/william-purdy-in-1912/) (Grass Land, containing 3 acres 0 roods 19 perches) on a yearly tenancy at the apportioned annual rent of £5 10s. 0d.
+Mr. [William Purdy](/resident/william-purdy/) (Grass Land, containing 3 acres 0 roods 19 perches) on a yearly tenancy at the apportioned annual rent of £5 10s. 0d.
 
 | No. on Plan No. 9 | Description | Cultivation | A. | R. | P. |
 |---|---|---|---|---|---|
-| 30 | House and Garden ([James Stevens](/resident/james-stevens-in-1912/), Tenant) |  | 0 | 1 | 8 |
+| 30 | House and Garden ([James Stevens](/resident/james-stevens/), Tenant) |  | 0 | 1 | 8 |
 | 29 | Garden (Ditto) |  | 0 | 0 | 22 |
 |  |  | *Total* | *0* | *1* | *30* |
-| 31 | Garden ([Wm. Keeling](/resident/william-keeling-in-1912/), Tenant) |  | 0 | 0 | 13 |
+| 31 | Garden ([Wm. Keeling](/resident/william-keeling/), Tenant) |  | 0 | 0 | 13 |
 |  | *WM. PURDY, Tenant.* |  |  |  |  |
 | 28 | Dirty Bottom | Grass | 1 | 2 | 4 |
 | 27 | Ditto | Ditto | 1 | 2 | 15 |

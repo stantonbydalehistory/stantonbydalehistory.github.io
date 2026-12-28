@@ -1,4 +1,4 @@
 ---
-title: "Alfred Sprigs (born about 1833)"
+title: "Alfred Sprigs"
 birth: "about 1833"
 ---

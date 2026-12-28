@@ -1,4 +1,5 @@
 ---
-title: "Mary Maria Adams (born Hall)"
+title: "Mary Maria Adams"
+maiden_name: "Hall"
 birth: "about 1867"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Henry Adams (born about 1868)"
+title: "Henry Adams"
 birth: "about 1868"
 ---

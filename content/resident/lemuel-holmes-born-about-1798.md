@@ -1,4 +1,4 @@
 ---
-title: "Lemuel Holmes (born about 1798)"
+title: "Lemuel Holmes"
 birth: "about 1798"
 ---

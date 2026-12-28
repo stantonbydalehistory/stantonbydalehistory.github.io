@@ -1,4 +1,4 @@
 ---
-title: "William Betts (born about 1811)"
+title: "William Betts"
 birth: "about 1811"
 ---

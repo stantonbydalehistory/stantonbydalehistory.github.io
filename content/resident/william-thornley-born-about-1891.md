@@ -1,4 +1,4 @@
 ---
-title: "William Thornley (born about 1891)"
+title: "William Thornley"
 birth: "about 1891"
 ---

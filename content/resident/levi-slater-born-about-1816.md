@@ -1,4 +1,4 @@
 ---
-title: "Levi Slater (born about 1816)"
+title: "Levi Slater"
 birth: "about 1816"
 ---

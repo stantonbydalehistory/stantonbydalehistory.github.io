@@ -1,4 +1,4 @@
 ---
-title: "Emma Thompson (born about 1843)"
+title: "Emma Thompson"
 birth: "about 1843"
 ---

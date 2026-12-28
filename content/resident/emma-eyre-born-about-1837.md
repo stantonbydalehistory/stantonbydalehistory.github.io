@@ -1,4 +1,4 @@
 ---
-title: "Emma Eyre (born about 1837)"
+title: "Emma Eyre"
 birth: "about 1837"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Agnes Alice Bull (born about 1897)"
+title: "Agnes Alice Bull"
 birth: "about 1897"
 ---

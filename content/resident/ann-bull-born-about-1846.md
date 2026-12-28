@@ -1,4 +1,4 @@
 ---
-title: "Ann Bull (born about 1846)"
+title: "Ann Bull"
 birth: "about 1846"
 ---

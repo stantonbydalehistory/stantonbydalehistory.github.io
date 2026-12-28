@@ -1,4 +1,4 @@
 ---
-title: "William Baguley (born about 1789)"
+title: "William Baguley"
 birth: "about 1789"
 ---

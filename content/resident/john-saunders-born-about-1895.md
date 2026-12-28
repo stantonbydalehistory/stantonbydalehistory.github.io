@@ -1,4 +1,4 @@
 ---
-title: "John Saunders (born about 1895)"
+title: "John Saunders"
 birth: "about 1895"
 ---

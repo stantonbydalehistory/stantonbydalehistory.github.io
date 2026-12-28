@@ -1,6 +1,6 @@
 ---
-title: "Walter Henry Thompson (born about 1902)"
+title: "Walter Henry Thompson"
 birth: "about 1902"
 possibly_same:
-  - resident/walter-henry-thompson-parent-at-1929-wedding
+  - resident/walter-henry-thompson
 ---

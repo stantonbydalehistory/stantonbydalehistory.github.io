@@ -1,4 +1,4 @@
 ---
-title: "Thomas Waters (born about 1766)"
+title: "Thomas Waters"
 birth: "about 1766"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Hannah Scattergood (born about 1896)"
+title: "Hannah Scattergood"
 birth: "about 1896"
 ---

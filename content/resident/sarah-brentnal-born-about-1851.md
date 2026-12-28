@@ -1,4 +1,4 @@
 ---
-title: "Sarah Brentnal (born about 1851)"
+title: "Sarah Brentnal"
 birth: "about 1851"
 ---

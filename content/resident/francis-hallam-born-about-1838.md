@@ -1,4 +1,4 @@
 ---
-title: "Francis Hallam (born about 1838)"
+title: "Francis Hallam"
 birth: "about 1838"
 ---

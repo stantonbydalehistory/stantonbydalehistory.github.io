@@ -1,4 +1,4 @@
 ---
-title: "John Harrison (born about 1890)"
+title: "John Harrison"
 birth: "19 October 1890"
 ---

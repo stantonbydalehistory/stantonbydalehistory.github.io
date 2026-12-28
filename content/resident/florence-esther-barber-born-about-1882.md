@@ -1,4 +1,5 @@
 ---
-title: "Florence Esther Barber (born Scattergood)"
+title: "Florence Esther Barber"
+maiden_name: "Scattergood"
 birth: "9 May 1882"
 ---

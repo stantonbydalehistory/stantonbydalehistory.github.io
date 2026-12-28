@@ -1,4 +1,4 @@
 ---
-title: "John Stevens (born about 1862)"
+title: "John Stevens"
 birth: "about 1862"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Jane Abbott (born about 1824)"
+title: "Jane Abbott"
 birth: "about 1824"
 ---

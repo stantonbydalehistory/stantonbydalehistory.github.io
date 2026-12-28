@@ -1,7 +1,7 @@
 ---
-title: "William Henry Betts (born about 1899)"
+title: "William Henry Betts"
 birth: "20 September 1899"
 possibly_same:
-  - resident/william-betts-parent-at-1925-wedding
+  - resident/william-betts
   - resident/william-henry-betts-born-about-1900
 ---

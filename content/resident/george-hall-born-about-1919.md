@@ -1,4 +1,4 @@
 ---
-title: "George Hall (born about 1919)"
+title: "George Hall"
 birth: "12 August 1919"
 ---

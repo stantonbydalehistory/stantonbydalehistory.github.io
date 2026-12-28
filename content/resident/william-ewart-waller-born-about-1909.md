@@ -1,4 +1,4 @@
 ---
-title: "William Ewart Waller (born about 1909)"
+title: "William Ewart Waller"
 birth: "about 1909"
 ---

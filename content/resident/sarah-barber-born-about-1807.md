@@ -1,4 +1,4 @@
 ---
-title: "Sarah Barber (born about 1807)"
+title: "Sarah Barber"
 birth: "about 1807"
 ---

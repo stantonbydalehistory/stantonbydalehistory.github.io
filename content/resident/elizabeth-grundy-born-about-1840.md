@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Grundy (born about 1840)"
+title: "Elizabeth Grundy"
 birth: "about 1840"
 ---

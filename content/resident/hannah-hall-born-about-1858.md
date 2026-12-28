@@ -1,4 +1,4 @@
 ---
-title: "Hannah Hall (born about 1858)"
+title: "Hannah Hall"
 birth: "about 1858"
 ---

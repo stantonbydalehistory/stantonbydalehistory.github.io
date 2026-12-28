@@ -1,4 +1,4 @@
 ---
-title: "Thomas Starbuck (born about 1827)"
+title: "Thomas Starbuck"
 birth: "about 1827"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "William Thomas Durose (born about 1875)"
+title: "William Thomas Durose"
 birth: "about 1875"
 possibly_same:
-  - resident/william-durose-witness-in-1923
+  - resident/william-durose
 ---

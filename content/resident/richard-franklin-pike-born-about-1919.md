@@ -1,4 +1,4 @@
 ---
-title: "Richard Franklin Pike (born about 1919)"
+title: "Richard Franklin Pike"
 birth: "about 1919"
 ---

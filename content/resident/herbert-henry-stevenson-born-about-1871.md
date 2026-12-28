@@ -1,4 +1,4 @@
 ---
-title: "Herbert Henry Stevenson (born about 1871)"
+title: "Herbert Henry Stevenson"
 birth: "about 1871"
 ---

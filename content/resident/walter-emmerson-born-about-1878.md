@@ -1,6 +1,6 @@
 ---
-title: "Walter Emmerson (born about 1878)"
+title: "Walter Emmerson"
 birth: "about 1878"
 possibly_same:
-  - resident/walter-emmerson-witness-in-1919
+  - resident/walter-emmerson
 ---

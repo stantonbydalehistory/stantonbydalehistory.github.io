@@ -1,4 +1,4 @@
 ---
-title: "Hannah Robinson (born about 1842)"
+title: "Hannah Robinson"
 birth: "about 1842"
 ---

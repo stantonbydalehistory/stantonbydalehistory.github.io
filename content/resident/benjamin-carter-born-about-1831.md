@@ -1,4 +1,4 @@
 ---
-title: "Benjamin Carter (born about 1831)"
+title: "Benjamin Carter"
 birth: "about 1831"
 ---

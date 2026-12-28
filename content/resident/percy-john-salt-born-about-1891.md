@@ -1,4 +1,4 @@
 ---
-title: "Percy John Salt (born about 1891)"
+title: "Percy John Salt"
 birth: "about 1891"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Emma Hickson (born about 1855)"
+title: "Emma Hickson"
 birth: "about 1855"
 ---

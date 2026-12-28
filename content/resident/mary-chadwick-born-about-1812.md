@@ -1,4 +1,4 @@
 ---
-title: "Mary Chadwick (born about 1812)"
+title: "Mary Chadwick"
 birth: "about 1812"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "John Hancock (born about 1881)"
+title: "John Hancock"
 birth: "about 1881"
 ---

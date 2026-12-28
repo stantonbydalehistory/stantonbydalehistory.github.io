@@ -1,4 +1,4 @@
 ---
-title: "Harry Slater (born about 1877)"
+title: "Harry Slater"
 birth: "about 1877"
 ---

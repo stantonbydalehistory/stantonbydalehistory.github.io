@@ -1,4 +1,4 @@
 ---
-title: "Samuel Sisson (born about 1827)"
+title: "Samuel Sisson"
 birth: "about 1827"
 ---

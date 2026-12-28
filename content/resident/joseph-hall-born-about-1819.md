@@ -1,4 +1,4 @@
 ---
-title: "Joseph Hall (born about 1819)"
+title: "Joseph Hall"
 birth: "about 1819"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "George Phillips (born about 1804)"
+title: "George Phillips"
 birth: "about 1804"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Selina Riley (born about 1861)"
+title: "Selina Riley"
 birth: "about 1861"
 ---

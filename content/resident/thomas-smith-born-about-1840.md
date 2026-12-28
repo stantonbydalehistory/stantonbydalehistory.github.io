@@ -1,4 +1,4 @@
 ---
-title: "Thomas Smith (born about 1840)"
+title: "Thomas Smith"
 birth: "about 1840"
 ---

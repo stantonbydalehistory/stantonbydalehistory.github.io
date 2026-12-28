@@ -1,4 +1,4 @@
 ---
-title: "Ann Stafford (born about 1843)"
+title: "Ann Stafford"
 birth: "about 1843"
 ---

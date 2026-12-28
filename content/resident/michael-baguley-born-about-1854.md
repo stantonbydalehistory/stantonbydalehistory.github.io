@@ -1,4 +1,4 @@
 ---
-title: "Michael Baguley (born about 1854)"
+title: "Michael Baguley"
 birth: "about 1854"
 ---

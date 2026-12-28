@@ -1,4 +1,4 @@
 ---
-title: "George Toplis (born about 1902)"
+title: "George Toplis"
 birth: "9 May 1902"
 ---

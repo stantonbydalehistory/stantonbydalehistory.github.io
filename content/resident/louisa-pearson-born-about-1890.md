@@ -1,4 +1,4 @@
 ---
-title: "Louisa Pearson (born about 1890)"
+title: "Louisa Pearson"
 birth: "about 1890"
 ---

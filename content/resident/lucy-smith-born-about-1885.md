@@ -1,4 +1,4 @@
 ---
-title: "Lucy Smith (born about 1885)"
+title: "Lucy Smith"
 birth: "about 1885"
 ---

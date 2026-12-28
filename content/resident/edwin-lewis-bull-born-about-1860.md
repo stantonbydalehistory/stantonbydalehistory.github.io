@@ -1,6 +1,6 @@
 ---
-title: "Edwin Lewis Bull (born about 1860)"
+title: "Edwin Lewis Bull"
 birth: "about 1860"
 possibly_same:
-  - resident/edwin-lewis-bull-parent-at-1915-wedding
+  - resident/edwin-lewis-bull
 ---

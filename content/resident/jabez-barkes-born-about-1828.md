@@ -1,4 +1,4 @@
 ---
-title: "Jabez Barkes (born about 1828)"
+title: "Jabez Barkes"
 birth: "about 1828"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Louisa Jane Cross (born about 1873)"
+title: "Louisa Jane Cross"
 birth: "about 1873"
 ---

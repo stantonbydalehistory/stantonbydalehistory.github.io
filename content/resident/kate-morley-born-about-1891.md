@@ -1,4 +1,5 @@
 ---
-title: "Kate Morley (born Coe)"
+title: "Kate Morley"
+maiden_name: "Coe"
 birth: "22 March 1891"
 ---

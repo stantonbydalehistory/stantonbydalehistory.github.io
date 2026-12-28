@@ -1,4 +1,4 @@
 ---
-title: "Sarah Ann Simpson (born about 1803)"
+title: "Sarah Ann Simpson"
 birth: "about 1803"
 ---

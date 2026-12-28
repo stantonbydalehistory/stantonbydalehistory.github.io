@@ -1,4 +1,4 @@
 ---
-title: "William Wright (born about 1838)"
+title: "William Wright"
 birth: "about 1838"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Louisa Barber (born about 1863)"
+title: "Louisa Barber"
 birth: "about 1863"
 ---

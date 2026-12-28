@@ -1,4 +1,4 @@
 ---
-title: "Mary Stafford (born about 1781)"
+title: "Mary Stafford"
 birth: "about 1781"
 ---

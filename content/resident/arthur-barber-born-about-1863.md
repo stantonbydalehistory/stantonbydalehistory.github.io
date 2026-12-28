@@ -1,4 +1,4 @@
 ---
-title: "Arthur Barber (born about 1863)"
+title: "Arthur Barber"
 birth: "about 1863"
 ---

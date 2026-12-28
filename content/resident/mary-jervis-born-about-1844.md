@@ -1,4 +1,4 @@
 ---
-title: "Mary Jervis (born about 1844)"
+title: "Mary Jervis"
 birth: "about 1844"
 ---

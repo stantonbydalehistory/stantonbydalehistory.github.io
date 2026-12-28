@@ -1,4 +1,4 @@
 ---
-title: "Mary Frost (born about 1880)"
+title: "Mary Frost"
 birth: "about 1880"
 ---

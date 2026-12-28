@@ -1,4 +1,4 @@
 ---
-title: "John Baguley (born about 1859)"
+title: "John Baguley"
 birth: "about 1859"
 ---

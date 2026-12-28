@@ -1,4 +1,4 @@
 ---
-title: "Fanny Morrall (born about 1810)"
+title: "Fanny Morrall"
 birth: "about 1810"
 ---

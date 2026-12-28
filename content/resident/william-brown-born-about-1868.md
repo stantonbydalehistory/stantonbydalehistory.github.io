@@ -1,4 +1,4 @@
 ---
-title: "William Brown (born about 1868)"
+title: "William Brown"
 birth: "about 1868"
 ---

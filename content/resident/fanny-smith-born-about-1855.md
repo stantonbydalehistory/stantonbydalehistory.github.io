@@ -1,4 +1,4 @@
 ---
-title: "Fanny Smith (born about 1855)"
+title: "Fanny Smith"
 birth: "about 1855"
 ---

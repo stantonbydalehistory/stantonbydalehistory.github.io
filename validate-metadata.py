@@ -68,6 +68,7 @@ EXPECTED_INSTITUTION_FIELDS = {
 EXPECTED_RESIDENT_FIELDS = {
     'title', 'role', 'roles', 'dates', 'birth', 'death',
     'aliases', 'draft',
+    'maiden_name', 'former_name',
     'lots', 'lots_possible',  # lots naming them in the 1912 sale book, if not on their census entry
     'possibly_same',  # other resident pages that may be the same person
     'buildings',  # deprecated, should be derived from records

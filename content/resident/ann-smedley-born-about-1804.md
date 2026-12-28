@@ -1,4 +1,4 @@
 ---
-title: "Ann Smedley (born about 1804)"
+title: "Ann Smedley"
 birth: "about 1804"
 ---

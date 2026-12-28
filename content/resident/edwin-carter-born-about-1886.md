@@ -1,4 +1,4 @@
 ---
-title: "Edwin Carter (born about 1886)"
+title: "Edwin Carter"
 birth: "about 1886"
 ---

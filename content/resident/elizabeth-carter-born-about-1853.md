@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Carter (born about 1853)"
+title: "Elizabeth Carter"
 birth: "about 1853"
 ---

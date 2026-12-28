@@ -1,5 +1,5 @@
 ---
-title: "Joseph Thompson (born about 1845)"
+title: "Joseph Thompson"
 birth: "about 1845"
 possibly_same:
   - resident/joseph-tomson-born-about-1851

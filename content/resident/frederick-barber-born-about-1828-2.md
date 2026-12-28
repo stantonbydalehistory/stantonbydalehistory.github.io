@@ -1,5 +1,5 @@
 ---
-title: "Frederick Barber (born about 1828, in the 1871 census, house 59)"
+title: "Frederick Barber"
 birth: "about 1828"
 possibly_same:
   - resident/frederick-barber-born-about-1828

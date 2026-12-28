@@ -1,4 +1,4 @@
 ---
-title: "Samuel Higgott (born about 1815)"
+title: "Samuel Higgott"
 birth: "about 1815"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "William Winfield (born about 1798)"
+title: "William Winfield"
 birth: "about 1798"
 ---

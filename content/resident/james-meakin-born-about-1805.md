@@ -1,4 +1,4 @@
 ---
-title: "James Meakin (born about 1805)"
+title: "James Meakin"
 birth: "about 1805"
 ---

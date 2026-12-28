@@ -1,4 +1,4 @@
 ---
-title: "John Walker (born about 1883)"
+title: "John Walker"
 birth: "about 1883"
 ---

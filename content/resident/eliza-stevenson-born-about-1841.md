@@ -1,4 +1,4 @@
 ---
-title: "Eliza Stevenson (born about 1841)"
+title: "Eliza Stevenson"
 birth: "about 1841"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Samuel Hallam (born about 1790)"
+title: "Samuel Hallam"
 birth: "about 1790"
 possibly_same:
   - resident/samuel-hallam-born-about-1791

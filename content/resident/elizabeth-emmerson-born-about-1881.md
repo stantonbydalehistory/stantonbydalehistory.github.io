@@ -1,6 +1,6 @@
 ---
-title: "Elizabeth Emmerson (born about 1881)"
+title: "Elizabeth Emmerson"
 birth: "about 1881"
 possibly_same:
-  - resident/elizabeth-emmerson-witness-in-1919
+  - resident/elizabeth-emmerson
 ---

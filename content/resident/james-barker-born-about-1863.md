@@ -1,4 +1,4 @@
 ---
-title: "James Barker (born about 1863)"
+title: "James Barker"
 birth: "12 July 1863"
 ---

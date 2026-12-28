@@ -1,4 +1,4 @@
 ---
-title: "Mary Walker (born about 1848)"
+title: "Mary Walker"
 birth: "about 1848"
 ---

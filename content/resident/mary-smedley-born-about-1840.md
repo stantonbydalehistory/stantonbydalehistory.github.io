@@ -1,4 +1,4 @@
 ---
-title: "Mary Smedley (born about 1840)"
+title: "Mary Smedley"
 birth: "about 1840"
 ---

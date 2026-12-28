@@ -1,4 +1,4 @@
 ---
-title: "Annie Simpson (born about 1826)"
+title: "Annie Simpson"
 birth: "about 1826"
 ---

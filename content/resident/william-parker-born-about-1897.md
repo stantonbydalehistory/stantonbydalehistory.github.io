@@ -1,4 +1,4 @@
 ---
-title: "William Parker (born about 1897)"
+title: "William Parker"
 birth: "7 March 1897"
 ---

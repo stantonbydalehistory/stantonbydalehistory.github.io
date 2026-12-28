@@ -1,4 +1,4 @@
 ---
-title: "Mary Handford (born about 1803)"
+title: "Mary Handford"
 birth: "about 1803"
 ---

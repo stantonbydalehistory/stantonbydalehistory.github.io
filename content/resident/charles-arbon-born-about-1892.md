@@ -1,4 +1,4 @@
 ---
-title: "Charles Arbon (born about 1892)"
+title: "Charles Arbon"
 birth: "about 1892"
 ---

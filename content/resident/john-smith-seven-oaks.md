@@ -1,5 +1,5 @@
 ---
-title: "John Smith (Seven Oaks Inn)"
+title: "John Smith"
 roles: ["Hotel Keeper"]
 dates:
   birth: "about 1857"

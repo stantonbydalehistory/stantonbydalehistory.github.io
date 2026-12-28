@@ -1,4 +1,4 @@
 ---
-title: "Rachael Frost (born about 1835)"
+title: "Rachael Frost"
 birth: "about 1835"
 ---

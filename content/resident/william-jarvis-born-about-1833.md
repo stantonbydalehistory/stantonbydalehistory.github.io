@@ -1,5 +1,5 @@
 ---
-title: "William Jarvis (born about 1833)"
+title: "William Jarvis"
 birth: "about 1833"
 possibly_same:
   - resident/william-jarvis

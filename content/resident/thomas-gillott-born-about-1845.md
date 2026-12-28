@@ -1,4 +1,4 @@
 ---
-title: "Thomas Gillott (born about 1845)"
+title: "Thomas Gillott"
 birth: "about 1845"
 ---

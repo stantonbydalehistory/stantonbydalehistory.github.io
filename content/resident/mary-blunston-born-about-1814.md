@@ -1,4 +1,4 @@
 ---
-title: "Mary Blunston (born about 1814)"
+title: "Mary Blunston"
 birth: "about 1814"
 ---

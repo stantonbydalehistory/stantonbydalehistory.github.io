@@ -1,4 +1,4 @@
 ---
-title: "Charles Riley (born about 1886)"
+title: "Charles Riley"
 birth: "about 1886"
 ---

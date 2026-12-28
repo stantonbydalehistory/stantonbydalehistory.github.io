@@ -1,5 +1,5 @@
 ---
-title: "Eli Winfield (born about 1814)"
+title: "Eli Winfield"
 birth: "about 1814"
 possibly_same:
   - resident/eli-winfield

@@ -1,4 +1,4 @@
 ---
-title: "Fred Goodman (born about 1897)"
+title: "Fred Goodman"
 birth: "about 1897"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Henry Lee (born about 1854)"
+title: "Henry Lee"
 birth: "about 1854"
 ---

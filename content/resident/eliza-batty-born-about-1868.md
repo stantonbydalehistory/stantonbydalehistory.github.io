@@ -1,4 +1,4 @@
 ---
-title: "Eliza Batty (born about 1868)"
+title: "Eliza Batty"
 birth: "about 1868"
 ---

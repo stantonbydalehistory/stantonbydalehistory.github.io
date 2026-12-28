@@ -1,4 +1,4 @@
 ---
-title: "William Fred Scattergood (born about 1879)"
+title: "William Fred Scattergood"
 birth: "about 1879"
 ---

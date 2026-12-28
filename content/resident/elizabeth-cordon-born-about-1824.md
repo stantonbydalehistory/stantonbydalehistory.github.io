@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Cordon (born about 1824)"
+title: "Elizabeth Cordon"
 birth: "about 1824"
 ---

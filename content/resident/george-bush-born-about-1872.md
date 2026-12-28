@@ -1,4 +1,4 @@
 ---
-title: "George Bush (born about 1872)"
+title: "George Bush"
 birth: "about 1872"
 ---

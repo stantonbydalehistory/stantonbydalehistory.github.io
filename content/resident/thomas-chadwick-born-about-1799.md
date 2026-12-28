@@ -1,4 +1,4 @@
 ---
-title: "Thomas Chadwick (born about 1799)"
+title: "Thomas Chadwick"
 birth: "about 1799"
 ---

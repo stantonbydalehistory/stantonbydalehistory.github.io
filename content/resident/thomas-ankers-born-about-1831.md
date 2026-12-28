@@ -1,4 +1,4 @@
 ---
-title: "Thomas Ankers (born about 1831)"
+title: "Thomas Ankers"
 birth: "about 1831"
 ---

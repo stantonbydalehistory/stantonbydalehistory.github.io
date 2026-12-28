@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Hickson (born about 1793)"
+title: "Elizabeth Hickson"
 birth: "about 1793"
 ---

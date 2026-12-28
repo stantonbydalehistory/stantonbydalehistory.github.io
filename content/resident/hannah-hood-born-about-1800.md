@@ -1,4 +1,4 @@
 ---
-title: "Hannah Hood (born about 1800)"
+title: "Hannah Hood"
 birth: "about 1800"
 ---

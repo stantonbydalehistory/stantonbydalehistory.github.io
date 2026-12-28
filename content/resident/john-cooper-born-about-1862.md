@@ -1,5 +1,5 @@
 ---
-title: "John Cooper (born about 1862)"
+title: "John Cooper"
 birth: "about 1862"
 possibly_same:
   - resident/john-cooper-born-about-1863

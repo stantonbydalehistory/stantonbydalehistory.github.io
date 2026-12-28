@@ -1,6 +1,6 @@
 ---
-title: "Joseph Hodgson (born about 1898)"
+title: "Joseph Hodgson"
 birth: "about 1898"
 possibly_same:
-  - resident/joseph-hodgson-parent-at-1922-wedding
+  - resident/joseph-hodgson
 ---

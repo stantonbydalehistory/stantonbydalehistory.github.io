@@ -1,4 +1,4 @@
 ---
-title: "Frederick Newton Barber (born about 1853)"
+title: "Frederick Newton Barber"
 birth: "about 1853"
 ---

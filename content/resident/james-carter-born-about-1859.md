@@ -1,4 +1,4 @@
 ---
-title: "James Carter (born about 1859)"
+title: "James Carter"
 birth: "about 1859"
 ---

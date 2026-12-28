@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Hood (born about 1837)"
+title: "Elizabeth Hood"
 birth: "about 1837"
 ---

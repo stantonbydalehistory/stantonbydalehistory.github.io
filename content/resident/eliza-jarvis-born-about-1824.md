@@ -1,4 +1,4 @@
 ---
-title: "Eliza Jarvis (born about 1824)"
+title: "Eliza Jarvis"
 birth: "about 1824"
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Robert Sisson (born about 1876)"
+title: "Robert Sisson"
 birth: "about 1876"
 possibly_same:
-  - resident/robert-sisson-in-1912
+  - resident/robert-sisson
 ---

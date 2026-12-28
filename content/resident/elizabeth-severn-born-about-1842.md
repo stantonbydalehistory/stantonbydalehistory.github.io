@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Severn (born about 1842)"
+title: "Elizabeth Severn"
 birth: "about 1842"
 ---

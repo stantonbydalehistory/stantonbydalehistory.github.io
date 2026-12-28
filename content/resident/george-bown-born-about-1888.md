@@ -1,4 +1,4 @@
 ---
-title: "George Bown (born about 1888)"
+title: "George Bown"
 birth: "about 1888"
 ---

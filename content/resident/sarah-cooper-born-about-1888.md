@@ -1,4 +1,4 @@
 ---
-title: "Sarah Cooper (born about 1888)"
+title: "Sarah Cooper"
 birth: "about 1888"
 ---

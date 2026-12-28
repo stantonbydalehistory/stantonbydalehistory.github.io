@@ -1,4 +1,4 @@
 ---
-title: "William Frost (born about 1857)"
+title: "William Frost"
 birth: "about 1857"
 ---

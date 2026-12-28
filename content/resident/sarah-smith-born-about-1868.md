@@ -1,4 +1,4 @@
 ---
-title: "Sarah Smith (born about 1868)"
+title: "Sarah Smith"
 birth: "about 1868"
 ---

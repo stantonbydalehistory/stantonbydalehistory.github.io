@@ -1,4 +1,4 @@
 ---
-title: "Eliza Scattergood (born about 1852)"
+title: "Eliza Scattergood"
 birth: "about 1852"
 ---

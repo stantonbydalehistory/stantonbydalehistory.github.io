@@ -1,4 +1,4 @@
 ---
-title: "William Adams (born about 1848)"
+title: "William Adams"
 birth: "about 1848"
 ---

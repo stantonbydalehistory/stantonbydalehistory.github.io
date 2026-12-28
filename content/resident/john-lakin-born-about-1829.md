@@ -1,4 +1,4 @@
 ---
-title: "John Lakin (born about 1829)"
+title: "John Lakin"
 birth: "about 1829"
 ---

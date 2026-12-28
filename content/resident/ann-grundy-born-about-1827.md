@@ -1,4 +1,4 @@
 ---
-title: "Ann Grundy (born about 1827)"
+title: "Ann Grundy"
 birth: "about 1827"
 ---

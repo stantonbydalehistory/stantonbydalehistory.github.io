@@ -1,6 +1,6 @@
 ---
-title: "Joseph Smith (born about 1867)"
+title: "Joseph Smith"
 birth: "about 1867"
 possibly_same:
-  - resident/joseph-thompson-smith-parent-at-1918-wedding
+  - resident/joseph-thompson-smith
 ---

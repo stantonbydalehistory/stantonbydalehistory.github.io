@@ -1,4 +1,4 @@
 ---
-title: "Joseph Chadwick (born about 1846)"
+title: "Joseph Chadwick"
 birth: "about 1846"
 ---

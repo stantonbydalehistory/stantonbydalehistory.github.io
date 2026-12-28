@@ -1,4 +1,4 @@
 ---
-title: "James William Hay (born about 1863)"
+title: "James William Hay"
 birth: "about 1863"
 ---

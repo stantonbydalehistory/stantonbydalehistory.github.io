@@ -1,4 +1,4 @@
 ---
-title: "Catherine Mee (born about 1850)"
+title: "Catherine Mee"
 birth: "about 1850"
 ---

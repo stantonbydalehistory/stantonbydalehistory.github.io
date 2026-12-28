@@ -1,4 +1,4 @@
 ---
-title: "William Matchett (born about 1875)"
+title: "William Matchett"
 birth: "about 1875"
 ---

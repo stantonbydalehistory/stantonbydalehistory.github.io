@@ -1,4 +1,4 @@
 ---
-title: "John Smith (born about 1833)"
+title: "John Smith"
 birth: "about 1833"
 ---

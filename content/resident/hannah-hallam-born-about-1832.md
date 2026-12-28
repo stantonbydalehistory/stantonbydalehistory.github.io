@@ -1,4 +1,4 @@
 ---
-title: "Hannah Hallam (born about 1832)"
+title: "Hannah Hallam"
 birth: "about 1832"
 ---

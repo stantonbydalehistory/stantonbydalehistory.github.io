@@ -1,4 +1,4 @@
 ---
-title: "Mary Cook (born about 1829)"
+title: "Mary Cook"
 birth: "about 1829"
 ---

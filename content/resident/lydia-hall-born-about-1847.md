@@ -1,4 +1,4 @@
 ---
-title: "Lydia Hall (born about 1847)"
+title: "Lydia Hall"
 birth: "about 1847"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Samuel Hopewell (born about 1861)"
+title: "Samuel Hopewell"
 birth: "about 1861"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Morral (born about 1785)"
+title: "Elizabeth Morral"
 birth: "about 1785"
 ---

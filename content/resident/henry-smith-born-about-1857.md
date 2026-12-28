@@ -1,4 +1,4 @@
 ---
-title: "Henry Smith (born about 1857)"
+title: "Henry Smith"
 birth: "about 1857"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Rufus Sisson (born about 1842)"
+title: "Rufus Sisson"
 birth: "about 1842"
 ---

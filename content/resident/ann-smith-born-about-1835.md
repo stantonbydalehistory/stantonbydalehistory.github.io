@@ -1,4 +1,4 @@
 ---
-title: "Ann Smith (born about 1835)"
+title: "Ann Smith"
 birth: "about 1835"
 ---

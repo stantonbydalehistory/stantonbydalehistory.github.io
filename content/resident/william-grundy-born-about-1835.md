@@ -1,4 +1,4 @@
 ---
-title: "William Grundy (born about 1835)"
+title: "William Grundy"
 birth: "about 1835"
 ---

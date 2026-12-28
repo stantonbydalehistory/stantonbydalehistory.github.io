@@ -1,6 +1,6 @@
 ---
-title: "George Augustus Repton (born about 1867)"
+title: "George Augustus Repton"
 birth: "about 1867"
 possibly_same:
-  - resident/george-augustus-repton-parent-at-1920-wedding
+  - resident/george-augustus-repton
 ---

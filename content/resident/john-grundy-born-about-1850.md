@@ -1,4 +1,4 @@
 ---
-title: "John Grundy (born about 1850)"
+title: "John Grundy"
 birth: "about 1850"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Hardy (born about 1875)"
+title: "Elizabeth Hardy"
 birth: "about 1875"
 ---

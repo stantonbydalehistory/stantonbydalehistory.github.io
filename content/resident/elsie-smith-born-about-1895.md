@@ -1,6 +1,6 @@
 ---
-title: "Elsie Smith (born about 1895)"
+title: "Elsie Smith"
 birth: "about 1895"
 possibly_same:
-  - resident/elsie-smith-witness-in-1928
+  - resident/elsie-smith
 ---

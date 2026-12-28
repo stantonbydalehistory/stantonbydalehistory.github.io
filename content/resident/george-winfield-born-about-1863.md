@@ -1,5 +1,5 @@
 ---
-title: "George Winfield (born about 1863)"
+title: "George Winfield"
 roles: ["Blast Furnace Labourer, Filler"]
 dates:
   birth: "31 March 1863"

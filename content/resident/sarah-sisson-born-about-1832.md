@@ -1,4 +1,4 @@
 ---
-title: "Sarah Sisson (born about 1832)"
+title: "Sarah Sisson"
 birth: "about 1832"
 ---

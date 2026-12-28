@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Cook (born about 1836)"
+title: "Elizabeth Cook"
 birth: "about 1836"
 ---

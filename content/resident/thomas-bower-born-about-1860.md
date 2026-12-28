@@ -1,4 +1,4 @@
 ---
-title: "Thomas Bower (born about 1860)"
+title: "Thomas Bower"
 birth: "about 1860"
 ---

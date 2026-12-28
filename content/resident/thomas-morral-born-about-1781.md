@@ -1,4 +1,4 @@
 ---
-title: "Thomas Morral (born about 1781)"
+title: "Thomas Morral"
 birth: "about 1781"
 ---

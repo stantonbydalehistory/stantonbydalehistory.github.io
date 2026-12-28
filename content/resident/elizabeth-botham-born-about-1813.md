@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Botham (born about 1813)"
+title: "Elizabeth Botham"
 birth: "about 1813"
 ---

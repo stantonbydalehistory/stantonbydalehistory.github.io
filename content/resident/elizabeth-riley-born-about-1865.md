@@ -1,5 +1,5 @@
 ---
-title: "Elizabeth Riley (born about 1865)"
+title: "Elizabeth Riley"
 birth: "about 1865"
 possibly_same:
   - resident/elizabeth-riley-born-about-1864

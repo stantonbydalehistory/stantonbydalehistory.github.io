@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Stafford (born about 1829)"
+title: "Elizabeth Stafford"
 birth: "about 1829"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Clara Barber (born about 1881)"
+title: "Clara Barber"
 birth: "about 1881"
 ---

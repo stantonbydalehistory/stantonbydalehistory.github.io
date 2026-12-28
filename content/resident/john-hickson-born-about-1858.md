@@ -1,4 +1,4 @@
 ---
-title: "John Hickson (born about 1858)"
+title: "John Hickson"
 birth: "about 1858"
 ---

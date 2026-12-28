@@ -1,4 +1,4 @@
 ---
-title: "James Pearson (born about 1862)"
+title: "James Pearson"
 birth: "about 1862"
 ---

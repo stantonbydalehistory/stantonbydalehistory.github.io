@@ -1,4 +1,4 @@
 ---
-title: "Edward Stevenson (born about 1887)"
+title: "Edward Stevenson"
 birth: "about 1887"
 ---

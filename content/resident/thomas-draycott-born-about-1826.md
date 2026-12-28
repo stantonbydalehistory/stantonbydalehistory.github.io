@@ -1,4 +1,4 @@
 ---
-title: "Thomas Draycott (born about 1826)"
+title: "Thomas Draycott"
 birth: "about 1826"
 ---

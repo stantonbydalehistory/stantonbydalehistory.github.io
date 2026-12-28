@@ -1,4 +1,4 @@
 ---
-title: "Elizabeth Severn (born about 1874)"
+title: "Elizabeth Severn"
 birth: "25 December 1874"
 ---

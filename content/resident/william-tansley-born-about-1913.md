@@ -1,4 +1,4 @@
 ---
-title: "William Tansley (born about 1913)"
+title: "William Tansley"
 birth: "about 1913"
 ---
