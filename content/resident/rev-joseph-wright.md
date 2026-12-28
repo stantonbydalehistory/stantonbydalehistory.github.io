@@ -1,0 +1,3 @@
+---
+title: "Rev. Joseph Wright"
+---

@@ -80,7 +80,7 @@
     <ul>
       {{ range $marriages }}
         <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
-          <a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}" style="border: none; font-weight: bold;">{{ .m.groom.name }} and {{ .m.bride.name }}</a>
+          <a href="{{ .page.RelPermalink }}#marriage-{{ with .m.register }}{{ . }}-{{ end }}{{ .m.number }}" style="border: none; font-weight: bold;">{{ .m.groom.name }} and {{ .m.bride.name }}</a>
           <br><span class="date">{{ .m.date }}</span>
           <br><small style="color: #7d6c5a;">{{ .as }}</small>
         </li>
@@ -88,7 +88,7 @@
       {{ with $officiated }}
         <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
           Conducted {{ len . }} marriage{{ if gt (len .) 1 }}s{{ end }}:
-          {{ range $i, $o := . }}{{ if $i }}; {{ end }}<a href="{{ .page.RelPermalink }}#marriage-{{ .m.number }}">{{ .m.groom.name }} and {{ .m.bride.name }}</a> ({{ .m.year }}){{ end }}
+          {{ range $i, $o := . }}{{ if $i }}; {{ end }}<a href="{{ .page.RelPermalink }}#marriage-{{ with .m.register }}{{ . }}-{{ end }}{{ .m.number }}">{{ .m.groom.name }} and {{ .m.bride.name }}</a> ({{ .m.year }}){{ end }}
         </li>
       {{ end }}
     </ul>

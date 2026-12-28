@@ -4,7 +4,7 @@
 |---|---|---|
 | Newspaper clippings | 576 of 668 done, 84 left out on purpose, 8 unresolved | [TRANSCRIPTION.md](TRANSCRIPTION.md) |
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
-| Marriage register | Pages 1 to 152 and 154 to 203 published: 400 marriages, 1837 to 1910 and 1911 to 1932. Page 153 has no image yet. An earlier register, 1813 to 1837, has images and is still to be copied | Below |
+| Marriage register | Pages 1 to 152 and 154 to 203 of the second register published, and all of the first (1813 to 1837): 482 marriages. Page 153 has no image yet | Below |
 
 ## Needs a decision or manual review
 
@@ -186,7 +186,12 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
 - [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet
-- [ ] Earlier register, February 1813 to February 1837 (82 entries, image names D2179 A/PI 3/1): images are in Downloads, still to be copied
+- [x] First register, February 1813 to February 1837: all 82 entries published (image names suggest D2179 A/PI 3/1). A crossed-out entry from 1954 or 1958, written in the wrong book, was left out
+- [ ] Names to check in the first register, marked "unclear" on the page: 1 Frances Frost, 2 Sarah Beton, 5 Mary Cotton and the month, 7 William Kings, 8 Thomas Hirst, 17 Samuel May, 21 M. Geo. Breay (clergyman), 23 Mary Freeman, 24 B. James Smith, 31 Lydia Pitchett, Pritchet or Fitchett, 39 Jane Hawksworth, 50 S. Scattergood, 59 John Beaighton, 62 Sophia Lord, 67 Ann Walley, 69 William Felton, 71 Elizabeth Bussford, 75 Bet Bowman
+- [ ] First register, nos. 3 and 5 are signed A. D. Flamstead, and nos. 4 and 7 to 9 R. D. Flamsteed. Are they one clergyman?
+- [ ] First register, no. 51 (1827): John Worner and Elizabeth Clarke. The John and Elizabeth Warner in the censuses would have been only about 16, so they are not linked. Check their ages
+- [ ] First register, matches marked possible: 4 Robert Lakin, 6 William and Martha Winfield, 37 Thomas Winfield, 45 Richard Winfield, 57 Joseph Stafford, 58 Richard Mee, 66 Sarah Hallam
+- [ ] Is Samuel Hey, who took marriages from 1817 to 1831, the Samuel Hey who witnessed no. 67 in 1855?
 - [ ] Names to check, 1837 to 1857: 1 W. Hides (Cambridge student), 5 Robina Brown (first name), 16 Elizabeth Ward, 17 John Hamilton (clergyman) and the groom's age (22 or 32), 22 James Hannay, 32 Hewett or Hewell, 47 Anne Joynes, 61 Mary Eulalia Longmire, 63 Selina Bennett, 75 Samuel Kettley
 - [ ] Date to check: no. 72 (19 January 1856, possibly written over). No. 5 has no year; it sits between entries from June and December 1838
 - [ ] 1841 census, schedule 87: Elizabeth Smith, aged 20, was linked to William Smith's wife Eliza, but they only married in 1842 (no. 18). She now has her own page. Was she his sister?

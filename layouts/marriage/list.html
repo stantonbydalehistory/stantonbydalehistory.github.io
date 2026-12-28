@@ -16,10 +16,11 @@
     {{ $years = $years | append .year }}
     {{ $o := .officiant }}
     {{ $key := $o.resident | default $o.name }}
+    {{ $ref := .number }}{{ with .register }}{{ $ref = printf "%s-%v" . $ref }}{{ end }}
     {{ $old := index $clergy $key | default (dict "titles" slice "numbers" slice) }}
     {{ $titles := $old.titles }}{{ with $o.title }}{{ $titles = $titles | append . | uniq }}{{ end }}
     {{ $label := $o.name }}{{ with $titles }}{{ $label = printf "%s, %s" $label (delimit . " / ") }}{{ end }}
-    {{ $clergy = merge $clergy (dict $key (dict "o" $o "label" $label "titles" $titles "count" (add (len $old.numbers) 1) "numbers" ($old.numbers | append .number))) }}
+    {{ $clergy = merge $clergy (dict $key (dict "o" $o "label" $label "titles" $titles "count" (add (len $old.numbers) 1) "numbers" ($old.numbers | append (dict "ref" $ref "label" (cond (isset . "register") (printf "no. %v (%v)" .number .year) (printf "no. %v" .number)))))) }}
   {{ end }}
   {{ $years = $years | uniq }}
 
@@ -29,7 +30,7 @@
       {{ range sort $clergy "count" "desc" }}
         <li>
           {{ partial "marriage-name.html" (dict "name" .label "resident" .o.resident "note" .o.note) }}:
-          {{ if gt .count 5 }}{{ .count }} marriages{{ else }}{{ range $i, $n := .numbers }}{{ if $i }}, {{ end }}<a href="#marriage-{{ $n }}">no. {{ $n }}</a>{{ end }}{{ end }}
+          {{ if gt .count 5 }}{{ .count }} marriages{{ else }}{{ range $i, $n := .numbers }}{{ if $i }}, {{ end }}<a href="#marriage-{{ $n.ref }}">{{ $n.label }}</a>{{ end }}{{ end }}
         </li>
       {{ end }}
     </ul>
@@ -40,12 +41,13 @@
   {{ range $y := $years }}
   <h2 id="year-{{ $y }}">{{ $y }}</h2>
   {{ range where $.Params.entries "year" $y }}
-    <div id="marriage-{{ .number }}" class="marriage">
+    {{ $early := .register }}
+    <div id="marriage-{{ with .register }}{{ . }}-{{ end }}{{ .number }}" class="marriage">
       <h3>{{ .groom.name }} and {{ .bride.name }}</h3>
-      <p><strong>📅</strong> <span class="date">{{ .date }}</span> <small>(entry {{ .number }}, page {{ .page }})</small></p>
+      <p><strong>📅</strong> <span class="date">{{ .date }}</span> <small>({{ if .register }}first register, {{ end }}entry {{ .number }}, page {{ .page }})</small></p>
       <div style="overflow-x: auto;">
         <table>
-          <thead><tr><th>Name</th><th>Age</th><th>Condition</th><th>Occupation</th><th>Living at</th><th>Father</th><th>Father's occupation</th></tr></thead>
+          <thead><tr><th>Name</th>{{ if not $early }}<th>Age</th>{{ end }}<th>Condition</th>{{ if not $early }}<th>Occupation</th>{{ end }}<th>Living at</th>{{ if not $early }}<th>Father</th><th>Father's occupation</th>{{ end }}</tr></thead>
           <tbody>
             {{ range (slice .groom .bride) }}
             <tr>
@@ -53,8 +55,8 @@
                 <strong>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</strong>
                 {{ with .note }}<br><small><em>Note: {{ . }}</em></small>{{ end }}
               </td>
-              <td>{{ .age }}</td><td>{{ .condition }}</td><td>{{ .occupation }}</td><td>{{ .residence }}</td>
-              <td>{{ if .father }}{{ partial "marriage-name.html" (dict "name" .father "resident" .father_resident) }}{{ end }}</td><td>{{ .father_occupation }}</td>
+              {{ if not $early }}<td>{{ .age }}</td>{{ end }}<td>{{ .condition }}</td>{{ if not $early }}<td>{{ .occupation }}</td>{{ end }}<td>{{ .residence }}</td>
+              {{ if not $early }}<td>{{ if .father }}{{ partial "marriage-name.html" (dict "name" .father "resident" .father_resident) }}{{ end }}</td><td>{{ .father_occupation }}</td>{{ end }}
             </tr>
             {{ end }}
           </tbody>

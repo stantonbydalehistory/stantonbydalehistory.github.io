@@ -1,9 +1,2041 @@
 ---
-title: "Marriages 1837 to 1932"
-date: 1837-09-26
-period: "26 September 1837 to 10 September 1932"
-source: "Stanton-by-Dale parish church, register of marriages, pages 1 to 152 and 154 to 203 (entries 1 to 304 and 307 to 406)"
+title: "Marriages 1813 to 1932"
+date: 1813-02-23
+period: "23 February 1813 to 10 September 1932"
+source: "Stanton-by-Dale parish church, registers of marriages: 1813 to 1837 (entries 1 to 82) and 1837 to 1932 (entries 1 to 304 and 307 to 406)"
 entries:
+  - number: 1
+    register: "1813"
+    page: 1
+    date: "23 February 1813"
+    year: 1813
+    groom:
+      name: "Richard Sutton"
+      resident: resident/richard-sutton
+      condition: Bachelor
+      residence: "St Mary's, Nottingham"
+    bride:
+      name: "Sarah Salt"
+      resident: resident/sarah-salt
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Thomas Martin"
+      title: "Curate"
+      resident: resident/rev-thomas-martin
+    authority: "By licence"
+    witnesses:
+      - name: "Eliza Sutton"
+        resident: resident/eliza-sutton
+      - name: "Charles Sutton"
+        resident: resident/charles-sutton
+      - name: "Jane Posnet"
+        resident: resident/jane-posnet-2
+      - name: "William Posnet"
+        resident: resident/william-posnet
+      - name: "Samuel Newham"
+        resident: resident/samuel-newham
+      - name: "Frances Frost"
+        resident: resident/frances-frost
+        note: "first name is unclear"
+    notes: "With the consent of parents."
+  - number: 2
+    register: "1813"
+    page: 1
+    date: "27 February 1813"
+    year: 1813
+    groom:
+      name: "William Lee"
+      resident: resident/william-lee
+      condition: Bachelor
+      residence: "West Hallam"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Jerram"
+      resident: resident/ann-jerram
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Thomas Martin"
+      title: "Curate"
+      resident: resident/rev-thomas-martin
+    authority: "After banns"
+    witnesses:
+      - name: "Nathaniel Pheasant"
+        resident: resident/nathanial-pheasant-born-about-1788
+      - name: "Sarah Beton"
+        resident: resident/sarah-beton
+        note: "surname is unclear"
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+        note: "parish clerk"
+    notes: "With the consent of parents."
+  - number: 3
+    register: "1813"
+    page: 1
+    date: "1 December 1813"
+    year: 1813
+    groom:
+      name: "Thomas Thorp"
+      resident: resident/thomas-thorp
+      residence: "Sandiacre"
+      note: "Signed with a mark."
+    bride:
+      name: "Dorothy Mee"
+      resident: resident/dorothy-mee
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "A. D. Flamstead"
+      resident: resident/rev-a-d-flamstead
+    authority: "After banns"
+    witnesses:
+      - name: "John Mee"
+        resident: resident/john-mee-3
+      - name: "Mary Mee"
+        resident: resident/mary-mee
+  - number: 4
+    register: "1813"
+    page: 2
+    date: "27 December 1813"
+    year: 1813
+    groom:
+      name: "Robert Lakin"
+      resident: resident/robert-lakin-2
+      condition: Bachelor
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Frost"
+      resident: resident/ann-frost
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "R. D. Flamsteed"
+      title: "Officiating Minister"
+      resident: resident/rev-r-d-flamsteed
+    authority: "After banns"
+    witnesses:
+      - name: "John Laken"
+        resident: resident/john-laken
+      - name: "Elizabeth Lakin"
+        resident: resident/elizabeth-lakin
+      - name: "John Grundy"
+        resident: resident/john-grundy-3
+  - number: 5
+    register: "1813"
+    page: 2
+    date: "7 November 1814"
+    year: 1814
+    groom:
+      name: "Joseph Manners"
+      resident: resident/joseph-manners
+      residence: "Sheffield"
+    bride:
+      name: "Jane Posnet"
+      resident: resident/jane-posnet
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "A. D. Flamstead"
+      resident: resident/rev-a-d-flamstead
+    authority: "By licence"
+    witnesses:
+      - name: "Mary Cotton"
+        resident: resident/mary-cotton-2
+        note: "surname is unclear"
+      - name: "Ruth Baguley"
+        resident: resident/ruth-baguley-2
+    notes: "The month and the signatures are faint. With the consent of parents."
+  - number: 6
+    register: "1813"
+    page: 2
+    date: "17 May 1815"
+    year: 1815
+    groom:
+      name: "William Winfield"
+      resident: resident/william-winfield-6
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Martha Wallis"
+      resident: resident/martha-wallis
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Christopher Dodsley"
+      title: "Officiating Minister"
+      resident: resident/rev-christopher-dodsley
+    authority: "After banns"
+    witnesses:
+      - name: "John Waters"
+        resident: resident/john-waters
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 7
+    register: "1813"
+    page: 3
+    date: "16 June 1815"
+    year: 1815
+    groom:
+      name: "John Brown"
+      resident: resident/john-brown-4
+      residence: "Kirk Hallam"
+    bride:
+      name: "Mary Frost"
+      resident: resident/mary-frost
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "R. D. Flamsteed"
+      title: "Officiating Minister"
+      resident: resident/rev-r-d-flamsteed
+    authority: "After banns"
+    witnesses:
+      - name: "William Kings"
+        resident: resident/william-kings
+        note: "surname is unclear"
+      - name: "Sarah Brown"
+        resident: resident/sarah-brown
+  - number: 8
+    register: "1813"
+    page: 3
+    date: "17 July 1815"
+    year: 1815
+    groom:
+      name: "Gervas Matthews"
+      resident: resident/gervas-matthews
+      residence: "Eastwood, Nottinghamshire"
+    bride:
+      name: "Elizabeth Morral"
+      resident: resident/elizabeth-morral
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "R. D. Flamsteed"
+      title: "Officiating Minister"
+      resident: resident/rev-r-d-flamsteed
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Jervis"
+        resident: resident/mary-jervis
+      - name: "Thomas Hirst"
+        resident: resident/thomas-hirst
+        note: "surname is unclear"
+      - name: "George Matthews"
+        resident: resident/george-matthews
+  - number: 9
+    register: "1813"
+    page: 3
+    date: "31 July 1815"
+    year: 1815
+    groom:
+      name: "Thomas Whitehead"
+      resident: resident/thomas-whitehead
+      residence: "Trowell"
+    bride:
+      name: "Alice Philips"
+      resident: resident/alice-philips
+      residence: "Stanton-by-Dale"
+      note: "Signed as Phillips."
+    officiant:
+      name: "R. D. Flamsteed"
+      title: "Officiating Minister"
+      resident: resident/rev-r-d-flamsteed
+    authority: "After banns"
+    witnesses:
+      - name: "William Creswell"
+        resident: resident/william-creswell
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+      - name: "Matthew Stevens"
+        resident: resident/matthew-stevens-2
+  - number: 10
+    register: "1813"
+    page: 4
+    date: "13 November 1815"
+    year: 1815
+    groom:
+      name: "Thomas Sneap"
+      resident: resident/thomas-sneap
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Frost"
+      resident: resident/sarah-frost
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Henry L. Biden"
+      title: "Officiating Minister"
+      resident: resident/rev-henry-l-biden
+    authority: "After banns"
+    witnesses:
+      - name: "John Mee"
+        resident: resident/john-mee-4
+      - name: "Martha Pickering"
+        resident: resident/martha-pickering
+      - name: "Thomas White"
+        resident: resident/thomas-white-2
+    notes: "With the consent of parents."
+  - number: 11
+    register: "1813"
+    page: 4
+    date: "26 December 1815"
+    year: 1815
+    groom:
+      name: "Timothy Dilks"
+      resident: resident/timothy-dilks
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Catherine Winfield"
+      resident: resident/catherine-winfield
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Henry L. Biden"
+      title: "Officiating Minister"
+      resident: resident/rev-henry-l-biden
+    authority: "After banns"
+    witnesses:
+      - name: "John Brown"
+        resident: resident/john-brown-5
+        note: "signed with a mark"
+      - name: "Tabitha Winfield"
+        resident: resident/tabitha-winfield
+    notes: "With the consent of parents."
+  - number: 12
+    register: "1813"
+    page: 4
+    date: "16 April 1816"
+    year: 1816
+    groom:
+      name: "William Abbot"
+      resident: resident/william-abbot
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Theobald"
+      resident: resident/mary-theobald
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Joseph Wright"
+      title: "Officiating Minister"
+      resident: resident/rev-joseph-wright
+    authority: "After banns"
+    witnesses:
+      - name: "William Theobald"
+        resident: resident/william-theobald
+      - name: "Mary Fisher"
+        resident: resident/mary-fisher
+        note: "signed with a mark"
+    notes: "With the consent of parents."
+  - number: 13
+    register: "1813"
+    page: 5
+    date: "11 August 1816"
+    year: 1816
+    groom:
+      name: "John Starbuck"
+      resident: resident/john-starbuck
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Ann Winfield"
+      resident: resident/ann-winfield-2
+      residence: "Stanton-by-Dale"
+      note: "Signed as Winfield; the curate wrote Whinfield."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "John Bacon"
+        resident: resident/john-bacon-3
+      - name: "Elizabeth Winfield"
+        resident: resident/elizabeth-winfield-3
+  - number: 14
+    register: "1813"
+    page: 5
+    date: "6 October 1816"
+    year: 1816
+    groom:
+      name: "Nathaniel Pheasant"
+      resident: resident/nathanial-pheasant-born-about-1788
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Elizabeth Waters"
+      resident: resident/elizabeth-waters
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "John Waters"
+        resident: resident/john-waters
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 15
+    register: "1813"
+    page: 5
+    date: "7 April 1817"
+    year: 1817
+    groom:
+      name: "James Whitehead"
+      resident: resident/james-whitehead
+      residence: "Trowell"
+    bride:
+      name: "Ann Smedley"
+      resident: resident/ann-smedley
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "James Hooley"
+        resident: resident/james-hooley
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 16
+    register: "1813"
+    page: 6
+    date: "12 August 1817"
+    year: 1817
+    groom:
+      name: "Joseph Butler"
+      resident: resident/joseph-butler
+      residence: "Woodhouse"
+    bride:
+      name: "Sarah Theobald"
+      resident: resident/sarah-theobald
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Hampson"
+        resident: resident/mary-hampson-2
+      - name: "Henery Whauterhous"
+        resident: resident/henery-whauterhous
+  - number: 17
+    register: "1813"
+    page: 6
+    date: "17 March 1818"
+    year: 1818
+    groom:
+      name: "John Chadburne"
+      resident: resident/john-chadburne
+      residence: "Stapleford"
+      note: "Signed with a mark."
+    bride:
+      name: "Lovicey Abbott"
+      resident: resident/lovicey-abbott
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Samuel May"
+        resident: resident/samuel-may
+        note: "surname is unclear"
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 18
+    register: "1813"
+    page: 6
+    date: "24 March 1818"
+    year: 1818
+    groom:
+      name: "Thomas Rogers"
+      resident: resident/thomas-rogers
+      residence: "Dale Abbey"
+      note: "Signed with a mark."
+    bride:
+      name: "Hannah Handford"
+      resident: resident/hannah-handford
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Matthew Stevens"
+        resident: resident/matthew-stevens-2
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 19
+    register: "1813"
+    page: 7
+    date: "22 February 1819"
+    year: 1819
+    groom:
+      name: "Samuel Hallam"
+      resident: resident/samuel-hallam-born-about-1790
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Hunt"
+      resident: resident/sarah-hallam-born-about-1791
+      residence: "Dale Abbey"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+      - name: "Mary Jarvis"
+        resident: resident/mary-jarvis-2
+  - number: 20
+    register: "1813"
+    page: 7
+    date: "28 June 1819"
+    year: 1819
+    groom:
+      name: "James Moore"
+      resident: resident/james-moore
+      residence: "Normanton upon Soar"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Grundy"
+      resident: resident/elizabeth-grundy
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Robert Grundy"
+        resident: resident/robert-grundy
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 21
+    register: "1813"
+    page: 7
+    date: "4 December 1820"
+    year: 1820
+    groom:
+      name: "Samuel Grace"
+      resident: resident/samuel-grace
+      residence: "Stapleford"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Hanford"
+      resident: resident/elizabeth-hanford
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "M. Geo. Breay"
+      title: "Officiating Minister"
+      resident: resident/rev-m-geo-breay
+      note: "surname is unclear"
+    authority: "After banns"
+    witnesses:
+      - name: "Sarah Flinders"
+        resident: resident/sarah-flinders
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 22
+    register: "1813"
+    page: 8
+    date: "26 February 1821"
+    year: 1821
+    groom:
+      name: "John Lee"
+      resident: resident/john-lee-2
+      residence: "West Hallam"
+      note: "Signed with a mark."
+    bride:
+      name: "Hannah Laken"
+      resident: resident/hannah-laken
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "William Harding"
+      title: "Officiating Minister"
+      resident: resident/rev-william-harding
+    authority: "After banns"
+    witnesses:
+      - name: "Robard Lakin"
+        resident: resident/robard-lakin
+      - name: "Frances Winfield"
+        resident: resident/frances-winfield
+    notes: "With the consent of parents."
+  - number: 23
+    register: "1813"
+    page: 8
+    date: "7 May 1821"
+    year: 1821
+    groom:
+      name: "Thomas Smith"
+      resident: resident/thomas-smith-4
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Ann Worner"
+      resident: resident/mary-ann-worner
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "William Doar"
+        resident: resident/william-doar
+      - name: "Mary Freeman"
+        resident: resident/mary-freeman
+        note: "surname is unclear"
+      - name: "Ruth Baguley"
+        resident: resident/ruth-baguley-2
+  - number: 24
+    register: "1813"
+    page: 8
+    date: "12 June 1821"
+    year: 1821
+    groom:
+      name: "Thomas Chadwick"
+      resident: resident/thomas-chadwick-born-about-1799
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Hollingsworth"
+      resident: resident/mary-chadwick-born-about-1789
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+      - name: "B. James Smith"
+        resident: resident/b-james-smith
+        note: "first initial is unclear; signed with a mark"
+  - number: 25
+    register: "1813"
+    page: 9
+    date: "14 August 1821"
+    year: 1821
+    groom:
+      name: "John Riley"
+      resident: resident/john-riley-born-about-1799
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Dorothy Cook"
+      resident: resident/dorothy-riley-born-about-1801
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Cook"
+        resident: resident/joseph-cook-born-about-1799
+      - name: "Martha Cook"
+        resident: resident/martha-cook
+      - name: "Henry Waters"
+        resident: resident/henry-waters
+  - number: 26
+    register: "1813"
+    page: 9
+    date: "14 May 1822"
+    year: 1822
+    groom:
+      name: "Daniel Smedley"
+      resident: resident/daniel-smedley
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Clark"
+      resident: resident/mary-clark
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-3
+      - name: "Thomas Titterton"
+        resident: resident/thomas-titterton
+        note: "signed with a mark"
+  - number: 27
+    register: "1813"
+    page: 9
+    date: "9 July 1822"
+    year: 1822
+    groom:
+      name: "William Rigby"
+      resident: resident/william-rigby
+      residence: "Sandiacre"
+    bride:
+      name: "Elizabeth Morris"
+      resident: resident/elizabeth-morris
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Morris"
+        resident: resident/mary-morris
+      - name: "John Goff"
+        resident: resident/john-goff
+    notes: "The bride's surname was first written Smedley, then crossed out."
+  - number: 28
+    register: "1813"
+    page: 10
+    date: "19 November 1822"
+    year: 1822
+    groom:
+      name: "Samuel Sisson"
+      resident: resident/samuel-sisson-2
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Barber"
+      resident: resident/mary-sisson-born-about-1800
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Luke Sisson"
+        resident: resident/luke-sisson-2
+      - name: "Hannah Scattergood"
+        resident: resident/hannah-scattergood
+  - number: 29
+    register: "1813"
+    page: 10
+    date: "25 November 1822"
+    year: 1822
+    groom:
+      name: "William Cotton"
+      resident: resident/william-cotton
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Bridget Barber"
+      resident: resident/bridget-cotton-born-about-1803
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Rachel Barber"
+        resident: resident/rachael-jarvis-born-about-1808
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-2
+  - number: 30
+    register: "1813"
+    page: 10
+    date: "21 January 1823"
+    year: 1823
+    groom:
+      name: "Joseph Cook"
+      resident: resident/joseph-cook-born-about-1799
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Betsy Riley"
+      resident: resident/elizabeth-cook-born-about-1799
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Martha Cook"
+        resident: resident/martha-cook
+      - name: "William Cook"
+        resident: resident/william-cook
+  - number: 31
+    register: "1813"
+    page: 11
+    date: "18 February 1823"
+    year: 1823
+    groom:
+      name: "Henry Waters"
+      resident: resident/henry-waters
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Lydia Pitchett"
+      resident: resident/lydia-pitchett
+      residence: "Stanton-by-Dale"
+      note: "Surname is unclear; the signature looks like Pritchet."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Sarah Canner"
+        resident: resident/sarah-canner
+      - name: "Thomas Waters"
+        resident: resident/thomas-waters-2
+      - name: "John Waters"
+        resident: resident/john-waters-2
+  - number: 32
+    register: "1813"
+    page: 11
+    date: "11 April 1823"
+    year: 1823
+    groom:
+      name: "Luke Sisson"
+      resident: resident/luke-sisson-2
+      residence: "Ilkeston"
+    bride:
+      name: "Hannah Scattergood"
+      resident: resident/hannah-scattergood
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Samuel Sisson"
+        resident: resident/samuel-sisson-2
+      - name: "Mary Sisson"
+        resident: resident/mary-sisson-born-about-1800
+  - number: 33
+    register: "1813"
+    page: 11
+    date: "25 August 1823"
+    year: 1823
+    groom:
+      name: "John Bates"
+      resident: resident/john-bates
+      residence: "Spondon"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Repton"
+      resident: resident/sarah-repton
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Lakin"
+        resident: resident/elizabeth-lakin-2
+      - name: "William Barlow"
+        resident: resident/william-barlow-2
+  - number: 34
+    register: "1813"
+    page: 12
+    date: "16 October 1823"
+    year: 1823
+    groom:
+      name: "George Phillips"
+      resident: resident/george-phillips-born-about-1804
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Lydia Clarke"
+      resident: resident/lydia-phillips-born-about-1804
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Mee"
+        resident: resident/elizabeth-mee
+      - name: "Thomas Whitehead"
+        resident: resident/thomas-whitehead-2
+  - number: 35
+    register: "1813"
+    page: 12
+    date: "29 December 1823"
+    year: 1823
+    groom:
+      name: "Robert Hunt"
+      resident: resident/robert-hunt
+      residence: "Ilkeston"
+      note: "Signed with a mark."
+    bride:
+      name: "Rachel Winfield"
+      resident: resident/rachel-winfield
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Hampson"
+        resident: resident/mary-hampson-3
+      - name: "John Smithurst"
+        resident: resident/john-smithurst
+  - number: 36
+    register: "1813"
+    page: 12
+    date: "20 January 1824"
+    year: 1824
+    groom:
+      name: "William Smedley"
+      resident: resident/william-smedley
+      residence: "Aston"
+    bride:
+      name: "Ann Winfield"
+      resident: resident/ann-winfield-3
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Hannah Winfield"
+        resident: resident/hannah-winfield
+      - name: "Francis Hallam"
+        resident: resident/francis-hallam-2
+  - number: 37
+    register: "1813"
+    page: 13
+    date: "31 May 1824"
+    year: 1824
+    groom:
+      name: "Thomas Winfield"
+      resident: resident/thomas-winfield-2
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Maria Grundy"
+      resident: resident/maria-grundy
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Winfield"
+        resident: resident/elizabeth-winfield-4
+      - name: "James Dawson"
+        resident: resident/james-dawson-2
+  - number: 38
+    register: "1813"
+    page: 13
+    date: "9 September 1824"
+    year: 1824
+    groom:
+      name: "Samuel Clay"
+      resident: resident/samuel-clay
+      residence: "Long Eaton"
+    bride:
+      name: "Lucy Whitehead"
+      resident: resident/lucy-whitehead
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Smedley"
+        resident: resident/mary-smedley-2
+      - name: "John Clay"
+        resident: resident/john-clay
+  - number: 39
+    register: "1813"
+    page: 13
+    date: "13 October 1824"
+    year: 1824
+    groom:
+      name: "William Handford"
+      resident: resident/william-handford-born-about-1803
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Morris"
+      resident: resident/mary-handford-born-about-1803
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "George Winfield"
+        resident: resident/george-winfield-2
+      - name: "Jane Hawksworth"
+        resident: resident/jane-hawksworth
+        note: "first name is unclear"
+  - number: 40
+    register: "1813"
+    page: 14
+    date: "14 February 1825"
+    year: 1825
+    groom:
+      name: "William Winfield"
+      resident: resident/william-winfield-7
+      residence: "Ockbrook"
+    bride:
+      name: "Elizabeth Winfield"
+      resident: resident/elizabeth-winfield
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "James Anthony"
+        resident: resident/james-anthony
+      - name: "Richard Winfield"
+        resident: resident/richard-winfield-2
+      - name: "Abigail Winfield"
+        resident: resident/abigail-winfield
+  - number: 41
+    register: "1813"
+    page: 14
+    date: "11 April 1825"
+    year: 1825
+    groom:
+      name: "James Dawson"
+      resident: resident/james-dawson
+      residence: "Sandiacre"
+    bride:
+      name: "Elizabeth Laikin"
+      resident: resident/elizabeth-laikin
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Ann Dawson"
+        resident: resident/ann-dawson
+      - name: "John Goff"
+        resident: resident/john-goff
+  - number: 42
+    register: "1813"
+    page: 14
+    date: "26 September 1825"
+    year: 1825
+    groom:
+      name: "John Terpin"
+      resident: resident/john-turpin-born-about-1804
+      residence: "Trowell"
+      note: "Signed with a mark."
+    bride:
+      name: "Hannah Jervis"
+      resident: resident/hannah-turpin-born-about-1803
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Richard Moxon"
+      title: "Curate of Ilkeston"
+      resident: resident/rev-richard-moxon
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Jarves"
+        resident: resident/joseph-jarves
+      - name: "Ann Jervis"
+        resident: resident/ann-jervis
+  - number: 43
+    register: "1813"
+    page: 15
+    date: "26 September 1825"
+    year: 1825
+    groom:
+      name: "Edward Berrisford"
+      resident: resident/edward-berresford
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Grundy"
+      resident: resident/elizabeth-grundy-2
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Richard Moxon"
+      title: "Curate of Ilkeston"
+      resident: resident/rev-richard-moxon
+    authority: "After banns"
+    witnesses:
+      - name: "Richard Mee"
+        resident: resident/richard-mee-2
+      - name: "Mary Grundy"
+        resident: resident/mary-grundy-3
+  - number: 44
+    register: "1813"
+    page: 15
+    date: "14 November 1825"
+    year: 1825
+    groom:
+      name: "Samuel Barber"
+      resident: resident/samuel-barber-born-about-1804
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Ellen Hallam"
+      resident: resident/ellen-barber-born-about-1804
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "John Barber"
+        resident: resident/john-barber
+      - name: "Henry Barber"
+        resident: resident/henry-barber
+  - number: 45
+    register: "1813"
+    page: 15
+    date: "26 December 1825"
+    year: 1825
+    groom:
+      name: "Richard Winfield"
+      resident: resident/richard-winfield
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Winfield"
+      resident: resident/elizabeth-winfield-2
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Rachel Hunt"
+        resident: resident/rachel-winfield
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 46
+    register: "1813"
+    page: 16
+    date: "6 February 1826"
+    year: 1826
+    groom:
+      name: "William Winfield"
+      resident: resident/william-winfield-8
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Martha Dilks"
+      resident: resident/martha-dilks
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Stafford"
+        resident: resident/joseph-stafford-2
+      - name: "Mary Jervis"
+        resident: resident/mary-jarvis
+  - number: 47
+    register: "1813"
+    page: 16
+    date: "28 March 1826"
+    year: 1826
+    groom:
+      name: "Thomas Poxon"
+      resident: resident/thomas-poxon
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Hampson"
+      resident: resident/mary-hampson
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 48
+    register: "1813"
+    page: 16
+    date: "16 May 1826"
+    year: 1826
+    groom:
+      name: "Joseph Kirkbey"
+      resident: resident/joseph-kirkbey
+      residence: "Stapleford"
+    bride:
+      name: "Elizabeth Jervis"
+      resident: resident/elizabeth-jervis
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Jervis"
+        resident: resident/mary-jarvis
+      - name: "Joseph Jarvis"
+        resident: resident/joseph-jarves
+      - name: "Ann Jervis"
+        resident: resident/ann-jervis
+  - number: 49
+    register: "1813"
+    page: 17
+    date: "19 May 1826"
+    year: 1826
+    groom:
+      name: "William Oldershaw"
+      resident: resident/william-oldershaw-2
+      residence: "Sandiacre"
+    bride:
+      name: "Abigail Winfield"
+      resident: resident/abigail-winfield
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Ouldershaw"
+        resident: resident/mary-ouldershaw
+      - name: "Robert Squires"
+        resident: resident/robert-squires
+      - name: "Rachel Barber"
+        resident: resident/rachael-jarvis-born-about-1808
+  - number: 50
+    register: "1813"
+    page: 17
+    date: "16 April 1827"
+    year: 1827
+    groom:
+      name: "William Dummelow"
+      resident: resident/william-dummelow
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Hannah Holmes"
+      resident: resident/hannah-dumelow-born-about-1791
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Richard Moxon"
+      title: "Curate"
+      resident: resident/rev-richard-moxon
+    authority: "After banns"
+    witnesses:
+      - name: "W. Thraves"
+        resident: resident/w-thraves
+      - name: "A. Scattergood"
+        resident: resident/a-scattergood
+      - name: "S. Scattergood"
+        resident: resident/s-scattergood
+        note: "first initial is unclear"
+  - number: 51
+    register: "1813"
+    page: 17
+    date: "23 October 1827"
+    year: 1827
+    groom:
+      name: "John Worner"
+      resident: resident/john-worner
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Elizabeth Clarke"
+      resident: resident/elizabeth-clarke
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Elizabeth Stevens"
+        resident: resident/elizabeth-stevens-2
+      - name: "Richard Mee"
+        resident: resident/richard-mee-2
+  - number: 52
+    register: "1813"
+    page: 18
+    date: "31 December 1827"
+    year: 1827
+    groom:
+      name: "William Thraves"
+      resident: resident/william-thraves
+      residence: "Sandiacre"
+    bride:
+      name: "Ann Scattergood"
+      resident: resident/ann-scattergood
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Sarah Scattergood"
+        resident: resident/sarah-scattergood
+      - name: "Joseph Thraves"
+        resident: resident/joseph-thraves
+  - number: 53
+    register: "1813"
+    page: 18
+    date: "12 February 1828"
+    year: 1828
+    groom:
+      name: "John Wheatley"
+      resident: resident/john-wheatley-2
+      residence: "Dale Abbey"
+    bride:
+      name: "Sarah Radford"
+      resident: resident/sarah-radford
+      residence: "Dale Abbey"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 54
+    register: "1813"
+    page: 18
+    date: "14 July 1828"
+    year: 1828
+    groom:
+      name: "Luke Smedley"
+      resident: resident/luke-smedley-born-about-1804
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Ann Jarvis"
+      resident: resident/ann-smedley-born-about-1804
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Robert Smedley"
+        resident: resident/robert-smedley-4
+      - name: "Martha Smedley"
+        resident: resident/martha-smedley
+      - name: "John Jervis"
+        resident: resident/john-jervis-born-about-1807
+      - name: "Mary Smedley"
+        resident: resident/mary-smedley-3
+  - number: 55
+    register: "1813"
+    page: 19
+    date: "29 September 1828"
+    year: 1828
+    groom:
+      name: "Robert Lacey"
+      resident: resident/robert-lacey
+      residence: "Morley"
+      note: "Signed with a mark."
+    bride:
+      name: "Mary Hall"
+      resident: resident/mary-hall
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Charles Halsted"
+      title: "Curate of Stapleford and Sandiacre"
+      resident: resident/rev-charles-halsted
+    authority: "After banns"
+    witnesses:
+      - name: "Elijah Jarvis"
+        resident: resident/elijah-jarvis-2
+        note: "signed with a mark"
+      - name: "Michael Whately"
+        resident: resident/michael-whately
+        note: "signed with a mark"
+  - number: 56
+    register: "1813"
+    page: 19
+    date: "3 November 1828"
+    year: 1828
+    groom:
+      name: "John Jarvis"
+      resident: resident/john-jervis-born-about-1807
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Rachel Barber"
+      resident: resident/rachael-jarvis-born-about-1808
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Stafford"
+        resident: resident/joseph-stafford-2
+      - name: "Mary Jervis"
+        resident: resident/mary-jarvis
+  - number: 57
+    register: "1813"
+    page: 19
+    date: "22 December 1828"
+    year: 1828
+    groom:
+      name: "Joseph Stafford"
+      resident: resident/joseph-stafford-2
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Jarvis"
+      resident: resident/mary-jarvis
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-4
+      - name: "Richard Scattergood"
+        resident: resident/richard-scattergood-2
+  - number: 58
+    register: "1813"
+    page: 20
+    date: "17 February 1829"
+    year: 1829
+    groom:
+      name: "Richard Mee"
+      resident: resident/richard-mee-2
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Sarah Spencer"
+      resident: resident/sarah-bull-born-about-1807
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Mary Spencer"
+        resident: resident/mary-spencer-2
+      - name: "Samuel Spencer"
+        resident: resident/samuel-spencer-2
+  - number: 59
+    register: "1813"
+    page: 20
+    date: "28 September 1829"
+    year: 1829
+    groom:
+      name: "Elijah Daykin"
+      resident: resident/elijah-daykin
+      residence: "Stapleford"
+      note: "Signed with a mark."
+    bride:
+      name: "Fanny Morris"
+      resident: resident/fanny-morris
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "John Beaighton"
+        resident: resident/john-beaighton
+        note: "surname is unclear"
+      - name: "Mary Handford"
+        resident: resident/mary-handford-born-about-1803
+  - number: 60
+    register: "1813"
+    page: 20
+    date: "9 August 1830"
+    year: 1830
+    groom:
+      name: "William Winfield"
+      resident: resident/william-winfield-born-about-1798
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Winfield"
+      resident: resident/mary-winfield-born-about-1808
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Fanney Winfield"
+        resident: resident/fanny-morrall-born-about-1810
+      - name: "John Winfield"
+        resident: resident/john-winfield-4
+  - number: 61
+    register: "1813"
+    page: 21
+    date: "15 November 1830"
+    year: 1830
+    groom:
+      name: "William Morral"
+      resident: resident/william-morrall-born-about-1811
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Fanny Winfield"
+      resident: resident/fanny-morrall-born-about-1810
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Winfield"
+        resident: resident/mary-winfield-3
+      - name: "Robert Marsh"
+        resident: resident/robert-marsh
+  - number: 62
+    register: "1813"
+    page: 21
+    date: "10 February 1831"
+    year: 1831
+    groom:
+      name: "Jeremiah Rushton"
+      resident: resident/jeremiah-rushton
+      residence: "St Mary's, Nottingham"
+    bride:
+      name: "Sarah Chadwick"
+      resident: resident/sarah-chadwick
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Sophia Lord"
+        resident: resident/sophia-lord
+        note: "surname is unclear"
+      - name: "Richard Chadwick"
+        resident: resident/richard-chadwick-2
+  - number: 63
+    register: "1813"
+    page: 21
+    date: "21 March 1831"
+    year: 1831
+    groom:
+      name: "Thomas Starbuck"
+      resident: resident/thomas-starbuck
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Godson"
+      resident: resident/elizabeth-godson
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Samuel Hey"
+      title: "Officiating Minister"
+      resident: resident/rev-samuel-hey
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Waters"
+        resident: resident/thomas-waters-3
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 64
+    register: "1813"
+    page: 22
+    date: "22 March 1831"
+    year: 1831
+    groom:
+      name: "Francis Wallis"
+      resident: resident/francis-wallis
+      residence: "Stapleford"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Smedley"
+      resident: resident/elizabeth-smedley
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "John Hancock Hall"
+      title: "Officiating Minister"
+      resident: resident/rev-john-hancock-hall
+    authority: "After banns"
+    witnesses:
+      - name: "John Daykin"
+        resident: resident/john-daykin-3
+      - name: "Sarah Wallis"
+        resident: resident/sarah-wallis
+        note: "signed with a mark"
+  - number: 65
+    register: "1813"
+    page: 22
+    date: "27 February 1832"
+    year: 1832
+    groom:
+      name: "Robert Stones"
+      resident: resident/robert-stones
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Harriet Stevens"
+      resident: resident/harriet-stevens
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Jane Morral"
+        resident: resident/jane-morrell
+      - name: "Mary Smedley"
+        resident: resident/mary-smedley-4
+      - name: "Peter Smith"
+        resident: resident/peter-smith-2
+      - name: "William Stafford"
+        resident: resident/william-stafford-born-about-1814
+  - number: 66
+    register: "1813"
+    page: 22
+    date: "19 November 1832"
+    year: 1832
+    groom:
+      name: "Robert Hallam"
+      resident: resident/robert-hallam
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Sarah Starbuck"
+      resident: resident/sarah-starbuck
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "John Starbuck"
+        resident: resident/john-starbuck-2
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 67
+    register: "1813"
+    page: 23
+    date: "10 September 1833"
+    year: 1833
+    groom:
+      name: "Robert Winfield"
+      resident: resident/robert-winfield-born-about-1810
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Sarah Riley"
+      resident: resident/sarah-winfield-born-about-1810
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "Richard Moxon"
+      title: "Curate of Ilkeston"
+      resident: resident/rev-richard-moxon
+    authority: "After banns"
+    witnesses:
+      - name: "Joseph Cook"
+        resident: resident/joseph-cook-born-about-1799
+      - name: "Ann Walley"
+        resident: resident/ann-walley
+        note: "surname is unclear"
+  - number: 68
+    register: "1813"
+    page: 23
+    date: "8 November 1833"
+    year: 1833
+    groom:
+      name: "George Williamson"
+      resident: resident/george-williamson-born-about-1812
+      residence: "Stanley"
+      note: "Signed with a mark."
+    bride:
+      name: "Elizabeth Phillips"
+      resident: resident/elizabeth-williamson-born-about-1814
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Ann Winfield"
+        resident: resident/ann-winfield-4
+      - name: "George Phillips"
+        resident: resident/george-phillips-born-about-1804
+  - number: 69
+    register: "1813"
+    page: 23
+    date: "4 February 1834"
+    year: 1834
+    groom:
+      name: "William Felton"
+      resident: resident/william-felton
+      residence: "Chilwell"
+      note: "Surname is unclear."
+    bride:
+      name: "Elizabeth Pickering"
+      resident: resident/elizabeth-pickering
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "John Hubbard"
+        resident: resident/john-hubbard
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-4
+  - number: 70
+    register: "1813"
+    page: 24
+    date: "11 February 1834"
+    year: 1834
+    groom:
+      name: "Samuel Stafford"
+      resident: resident/samuel-stafford-born-about-1814
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Ann Smedley"
+      resident: resident/ann-stafford-born-about-1811
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-4
+      - name: "Richard Scattergood"
+        resident: resident/richard-scattergood-2
+  - number: 71
+    register: "1813"
+    page: 24
+    date: "15 January 1835"
+    year: 1835
+    groom:
+      name: "Joseph Bacon"
+      resident: resident/joseph-bacon-born-about-1805
+      residence: "Dale Abbey"
+      note: "Signed as Bacon."
+    bride:
+      name: "Mary Grundy"
+      resident: resident/mary-grundy-2
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Bussford"
+        resident: resident/elizabeth-bussford
+        note: "surname is unclear"
+      - name: "Robert Backon"
+        resident: resident/robert-backon
+  - number: 72
+    register: "1813"
+    page: 24
+    date: "26 January 1835"
+    year: 1835
+    groom:
+      name: "William Stafford"
+      resident: resident/william-stafford-born-about-1814
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Riley"
+      resident: resident/mary-stafford-born-about-1818
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Elizabeth Stafford"
+        resident: resident/elizabeth-stafford-4
+      - name: "Thomas Mee"
+        resident: resident/thomas-mee-3
+  - number: 73
+    register: "1813"
+    page: 25
+    date: "20 April 1835"
+    year: 1835
+    groom:
+      name: "Thomas Seals"
+      resident: resident/thomas-seal-born-about-1814
+      residence: "Stanton-by-Dale"
+      note: "Signed as Seals; the curate wrote Seale."
+    bride:
+      name: "Martha Riley"
+      resident: resident/martha-seal-born-about-1814
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Thomas Waters"
+        resident: resident/thomas-waters-4
+      - name: "Ann Riley"
+        resident: resident/ann-riley-2
+  - number: 74
+    register: "1813"
+    page: 25
+    date: "8 June 1835"
+    year: 1835
+    groom:
+      name: "Robert Wallis"
+      resident: resident/robert-wallis
+      residence: "Stapleford"
+    bride:
+      name: "Jane Morrell"
+      resident: resident/jane-morrell
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Harriet Wallis"
+        resident: resident/harriet-wallis
+      - name: "Edward Morrall"
+        resident: resident/edward-morrall
+  - number: 75
+    register: "1813"
+    page: 25
+    date: "27 July 1835"
+    year: 1835
+    groom:
+      name: "Joseph Cotton"
+      resident: resident/joseph-cotton
+      condition: Bachelor
+      residence: "Ockbrook"
+    bride:
+      name: "Charlotte Winfield"
+      resident: resident/charlotte-winfield
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "Robert Jones"
+      title: "Officiating Minister"
+      resident: resident/rev-robert-jones
+    authority: "After banns"
+    witnesses:
+      - name: "Bet Bowman"
+        resident: resident/bet-bowman
+        note: "surname is unclear"
+      - name: "Rachel Hunt"
+        resident: resident/rachel-winfield
+  - number: 76
+    register: "1813"
+    page: 26
+    date: "3 August 1835"
+    year: 1835
+    groom:
+      name: "Aaron Rowland"
+      resident: resident/aaron-rowland
+      condition: Bachelor
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Alice Jarvis"
+      resident: resident/alice-jarvis
+      condition: Spinster
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "W. H. Cantrell"
+      title: "Officiating Minister"
+      resident: resident/rev-w-h-cantrell
+    authority: "After banns"
+    witnesses:
+      - name: "William Jervis"
+        resident: resident/william-jervis-2
+      - name: "Sabina Kirkby"
+        resident: resident/sabina-kirkby
+  - number: 77
+    register: "1813"
+    page: 26
+    date: "28 September 1835"
+    year: 1835
+    groom:
+      name: "Samuel Richardson"
+      resident: resident/samuel-richardson
+      residence: "Ockbrook"
+    bride:
+      name: "Ann Starbuck"
+      resident: resident/ann-starbuck
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Mary Starbuck"
+        resident: resident/mary-starbuck
+        note: "signed with a mark"
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 78
+    register: "1813"
+    page: 26
+    date: "19 October 1835"
+    year: 1835
+    groom:
+      name: "Thomas Draycott"
+      resident: resident/thomas-draycott
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Greasley"
+      resident: resident/mary-greasley
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Jane Grundy"
+        resident: resident/jane-greasley-born-about-1814
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 79
+    register: "1813"
+    page: 27
+    date: "15 February 1836"
+    year: 1836
+    groom:
+      name: "Benjamin Barber"
+      resident: resident/benjamin-barber-born-about-1814
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Mary Grundy"
+      resident: resident/mary-barber-born-about-1814
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "David Barber"
+        resident: resident/david-barber-born-about-1816
+      - name: "Jane Grundy"
+        resident: resident/jane-greasley-born-about-1814
+  - number: 80
+    register: "1813"
+    page: 27
+    date: "1 February 1837"
+    year: 1837
+    groom:
+      name: "William Tilford"
+      resident: resident/william-tilford
+      residence: "Sandiacre"
+      note: "Signed with a mark."
+    bride:
+      name: "Ann Barber"
+      resident: resident/ann-barber
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Luke Sisson"
+        resident: resident/luke-sisson-2
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
+  - number: 81
+    register: "1813"
+    page: 27
+    date: "6 February 1837"
+    year: 1837
+    groom:
+      name: "Peter Greasley"
+      resident: resident/peter-greasley-born-about-1815
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    bride:
+      name: "Jane Grundy"
+      resident: resident/jane-greasley-born-about-1814
+      residence: "Stanton-by-Dale"
+    officiant:
+      name: "J. D. Wawn"
+      resident: resident/rev-john-dale-wawn
+    authority: "After banns"
+    witnesses:
+      - name: "Eliza Grundy"
+        resident: resident/eliza-grundy
+      - name: "Eliza Seals"
+        resident: resident/eliza-seals
+  - number: 82
+    register: "1813"
+    page: 28
+    date: "28 February 1837"
+    year: 1837
+    groom:
+      name: "Joseph Chadwick"
+      resident: resident/joseph-chadwick-born-about-1804
+      residence: "Stanton-by-Dale"
+    bride:
+      name: "Ann Roper"
+      resident: resident/ann-chadwick-born-about-1802
+      residence: "Stanton-by-Dale"
+      note: "Signed with a mark."
+    officiant:
+      name: "J. D. Wawn"
+      title: "Curate"
+      resident: resident/rev-john-dale-wawn
+    authority: "By licence"
+    witnesses:
+      - name: "Charles Young"
+        resident: resident/charles-young
+      - name: "Richard Riley"
+        resident: resident/richard-riley-born-about-1786
   - number: 1
     page: 1
     date: "26 September 1837"
@@ -13311,10 +15343,10 @@ entries:
         resident: resident/walter-lewis
 ---
 
-These 400 marriages are from the register of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, their fathers, the clergyman who married them and the people who signed as witnesses.
+These 482 marriages are from two registers of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, the clergyman who married them and the people who signed as witnesses. The first register, from 1813 to February 1837, does not give ages, occupations or fathers.
 
 Names are spelled as they were written, so the same family can appear in different ways. Ages are the ages given on the day. A few signatures are hard to read, and those are marked as unclear.
 
-The register starts in September 1837. Entries 305 and 306, from 1910 or 1911, are still to come. Numbers 259 to 262 were never used.
+The second register starts in September 1837, and its numbers start again from 1. Entries 305 and 306, from 1910 or 1911, are still to come. Numbers 259 to 262 were never used.
 
 Each name links to that person's own page, which shows where else they appear. We matched people to the censuses by name, age and family.

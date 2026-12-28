@@ -4,6 +4,8 @@ roles: ["Shoemaker", "Wesleyan Church Member"]
 dates:
   birth: "1780"
   death: ""
+possibly_same:
+  - resident/thomas-mee-3
 ---
 
 Thomas Mee was a shoemaker master in Stanton-by-Dale who employed two men.

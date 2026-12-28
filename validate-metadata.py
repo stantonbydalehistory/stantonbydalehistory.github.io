@@ -565,9 +565,10 @@ def validate_marriages(file_path, content_dir, errors, warnings):
     numbers = set()
     for entry in frontmatter.get('entries') or []:
         where = f"{relative_path}: entry {entry.get('number')}"
-        if entry.get('number') in numbers:
+        key = (entry.get('register'), entry.get('number'))
+        if key in numbers:
             errors.append(f"{where} appears twice")
-        numbers.add(entry.get('number'))
+        numbers.add(key)
         for field in ('number', 'page', 'date', 'year', 'groom', 'bride', 'officiant', 'witnesses'):
             if not entry.get(field):
                 errors.append(f"{where}: Missing '{field}'")
