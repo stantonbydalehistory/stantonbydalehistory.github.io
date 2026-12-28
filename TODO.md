@@ -120,7 +120,7 @@ For each house: match it to a 1912 sale lot, then follow the household order thr
 - [ ] Dale Road: Nos. 32 and 34 are probably the two detached houses of Lot 63. Which was Job Shimwell's and which Frank Wallace's? Was No. 32 (Old Barn Cottage) a barn in 1912?
 - [ ] Dale Road: Lot 66, which of Nos. 52 to 60 are the old farmhouse and two cottages? Redo when the doubled plan there is repaired
 - [x] Dale Road: Nos. 48 and 50 were built in the 1950s (local knowledge), on the site of the Lot 65 cottages
-- [ ] Dale Road: Lot 67 (two cottages) has one unnumbered house on OpenStreetMap. Is it Bird Watchers Cottage, No. 64?
+- [ ] Dale Road: Lot 67 (two cottages) has one unnumbered house on OpenStreetMap. Is it Bird Watchers Cottage, No. 74 (local knowledge; the 1992 feature says 64)?
 - [ ] Where was the thatched cottage in Lot 60, let to Robert Brown in 1912?
 - [ ] Interactive map: line up the 1912 plans with a modern map and trace the lots, starting with Plan No. 5
 - [ ] 1939 households on Lots 78 and 79, deduced from register order and later addresses: 139 Sisson = 19 Dale Road (address in 1963 and 1973), 140 Kerry = 17?, 141 Churchill = 15 (address in 1963), 142 Joseph Henry Pickering, grocery branch manager = 23, the Co-op?, 143 Smith = 25 or 27?, 144 Daykin = 21 (address in 1953). Was Robert Churchill related to William Churchill, tenant of Lot 78 in 1912?
