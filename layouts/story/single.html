@@ -1,0 +1,14 @@
+{{ define "main" }}
+<style>
+  .story p { margin-bottom: 1rem; }
+  .story table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  .story th, .story td { padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #e5ddd3; }
+</style>
+<article class="story">
+  <h1>📖 {{ .Title }}</h1>
+  <div class="content-section">
+    {{ .Content }}
+  </div>
+  <p><a href="/story/">More stories →</a></p>
+</article>
+{{ end }}

@@ -33,6 +33,10 @@
   </div>
   {{ end }}
 
+  {{ range where site.RegularPages "Section" "story" }}
+    {{ if in .Params.residents $personID }}<p>📖 <strong>Part of a story:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
+  {{ end }}
+
   {{ with .Params.possibly_same }}
   <p><strong>Possibly the same person as</strong> {{ range $i, $r := . }}{{ if $i }}, {{ end }}{{ with site.GetPage $r }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ $d := .Params.dates | default dict }}{{ with .Params.birth | default $d.birth }} (born {{ . }}){{ end }}{{ end }}{{ end }}. <small>This has not been confirmed.</small></p>
   {{ end }}

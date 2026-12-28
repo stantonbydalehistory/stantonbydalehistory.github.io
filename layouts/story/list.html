@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>📖 {{ .Title }}</h1>
+<p style="font-style: italic; color: #7d6c5a; font-size: 1.1rem; margin-bottom: 2rem;">
+  Stories pieced together from several records, with links to the evidence.
+</p>
+{{ range .RegularPages }}
+<div class="content-section">
+  <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+  <p>{{ .Params.summary }}</p>
+</div>
+{{ end }}
+{{ end }}
