@@ -187,7 +187,7 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 
 - [x] Witnesses and fathers matched to the censuses. The register gives no ages for them, so a match needs the same household as the couple, a full name, or a resident page; the rest are marked possible
 - [ ] Witnesses with two people of the same name: Hannah Thornley (334), William Durose (356), Elizabeth Chattings (365)
-- [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet
+- [ ] Page 153 (entries 305 and 306, between June 1910 and April 1911) is missing. No image yet. Likely couples, from the banns: Alfred James Taylor and Estha Riste Newton (September 1910), and Arthur Haywood and Mary Ann Chattings (April 1911)
 - [x] First register, February 1813 to February 1837: all 82 entries published (image names suggest D2179 A/PI 3/1). A crossed-out entry from 1954 or 1958, written in the wrong book, was left out
 - [ ] Names to check in the first register, marked "unclear" on the page: 1 Frances Frost, 2 Sarah Beton, 5 Mary Cotton and the month, 7 William Kings, 8 Thomas Hirst, 17 Samuel May, 21 M. Geo. Breay (clergyman), 23 Mary Freeman, 24 B. James Smith, 31 Lydia Pitchett, Pritchet or Fitchett, 39 Jane Hawksworth, 50 S. Scattergood, 59 John Beaighton, 62 Sophia Lord, 67 Ann Walley, 69 William Felton, 71 Elizabeth Bussford, 75 Bet Bowman
 - [ ] First register, nos. 3 and 5 are signed A. D. Flamstead, and nos. 4 and 7 to 9 R. D. Flamsteed. Are they one clergyman?
@@ -205,22 +205,38 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 - [ ] Check the archive reference for the register, to add to the source line. The image names suggest D2179 A/PI 3/2
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)
 - [ ] Other doubtful names are marked "unclear" on the page: 307, 322, 323 and 329, 349 residence, 350, 358 father, 361, 365, 368, 384, 388, 389 and 396
-- [ ] Irene Peckworth (no. 355) is Irene Pickworth in the 1921 census. Check which spelling is right
+- [x] Irene Pickworth (no. 355): her signature, the banns and the 1921 census all agree, so "Peckworth" is corrected
 - [ ] 1901 census, schedule 124, New Stanton: the family is read as "Barker", but the names match the Barks family (George Newton, William Smith, Hilda and Lucy), who appear in the 1911 census and entry 335. Check the image and correct it
 - [ ] Eliza Salt (no. 401) was the daughter of James Batty, licensed victualler. Is he the James Batty of the Seven Oaks Inn? Linked as possible. Her first marriage (no. 208, 1885) also names him, and she is in his home in 1871
 - [ ] Date to check, 1857 to 1883: no. 138 (11 April 1871, written over)
 - [ ] Names to check, 1857 to 1883: 83 Hephzibah Raynor, 89 Hannah Egleshaw, 97 James Phin, 119 Th. S. Hancock (initials), 182 C. W. Groves (clergyman, initials)
 - [ ] Age to check: no. 155, Margaret Winfield, 23 or 28. If 28, she is probably the Margaret Winfield living with Robert Grundy in 1861 and 1871
-- [ ] No. 114 (1864): the witness is written Elizabeth Butler. She may be the Elizabeth Butter who married George Winfield in no. 129 (1868)
+- [ ] No. 114 (1864): the witness is written Elizabeth Butler. She may be the Elizabeth Butter who married George Winfield in no. 129 (1868). The banns (no. 52) look like Butler, so check no. 129 again
 - [ ] No. 132 (1869): the fathers' names were written the wrong way round in the register. The page keeps them as written, with a note
 - [ ] No. 155 (1873): David Zaccheus Bloor, son of Joseph, may be the David Jackson Bloor, son of Joseph, in the 1851 census. Check the middle name on the census image
 - [ ] Dates to check, 1883 to 1910: no. 205 (14 or 17 July 1884) and no. 290 (4 or 7 March 1905)
 - [ ] Names to check, 1883 to 1910, marked "unclear" on the page: 206 Annie Mary Moorley, 207 Mary Bertha Green and M. C. Shaw, 208 A. R. Goodman, 220 Jesse Brett (clergyman), 230 John H. Godber (clergyman), M. Longden and G. N. Charlton, 245 R. G. H. Barlow, 249 Lottie Goodwin, 271 Gertrude Dacy McGill, 299 John Alge Knighton, 301 Elizabeth Ann Cooke
-- [ ] Hugh E. Kewley signs as Rector on 27 December 1904 (no. 288), but his page says he was rector from 15 November 1905. Which is right?
+- [ ] Hugh E. Kewley signs as Rector on 27 December 1904 (no. 288), but his page says he was rector from 15 November 1905. He first reads banns here on 4 December 1904; W. Fox last reads them on 3 July 1904. Which is right?
 - [ ] 1901 census, schedule 96: "Jane Tapworth" is Jane Lapworth in the register (no. 269). Check the image
 - [ ] 1881 census, schedule 103: the "Hunt" family of Station Road are Hurt in the register (nos. 215 and 231). Check the image
 - [ ] 1881 census, schedule 13: Charles Riley's age makes him born about 1877, but his wife and daughters show he was born about 1833. Check the image
 - [ ] Witnesses who could be either of two people in one family (father or son, mother or daughter) have their own page marked "possibly the same person": John Sisson, John Crichley, Thomas Ankers, William Frost, Rachael Frost, William Matchett, Henry Adams, Edward Cross, Louisa Jane Cross, John Hickson, Betsey Hopwell, Elizabeth Riley
+
+### Banns, 1857 to 1932
+
+All 435 entries are on the Marriages page, and 294 of them link to a wedding here. The rest are not in our registers. The image names suggest D2179 A/PI 5/1.
+
+- [ ] Doubtful names: 40 Mary Horton or Norton, 99 Fowler or Fosler, 193 Bradden or Bradder, 235 Hensbergh, 269 Newcombe, 280 Soutter, 282 Higham, 287 Blanchin (Blanchon in the 1901 census), 290 Babbs
+- [ ] Doubtful names, second numbering from 1910: 61 Estha Riste Newton, 63 Chattings or Chattin, 88 Mary Tharrett Timperley, 109 Bele or Bell, 116 Braed or Broad, 124 Emmens and Keightley, 143 Jarah or Zarah Towle, 170 Sumter
+- [ ] No. 148 (second numbering) looks like "Jannie" May Adams, and so does her wedding (no. 373). The 1921 census has Fannie May Adams, daughter of George, so she is kept as Fannie
+- [ ] Doubtful parishes: 213 Brode, Staffordshire (Brewood?), 84 Haslam or Hoslam, 161 Bircotes (both second numbering)
+- [ ] Visiting clergy whose signatures are hard to read: Godber, Kilpack, Segger, Glasspool, Loxton, Leeper, Boughton, Yeakin, Rogerson, Minta
+- [ ] Look for the weddings that are not in our registers in the bride's parish
+- [ ] Handford C. Stevenson of the censuses is probably the Handford Walter Stevenson of no. 256
+
+### Gravestones
+
+- [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. There are no baptism or burial registers to work from
 
 ## A page for everyone in the censuses and marriage register
 

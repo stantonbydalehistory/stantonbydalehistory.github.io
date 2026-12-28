@@ -10,6 +10,9 @@ Things that only show up when several records are read side by side. Each one sa
 ## People
 
 - **The rector's daughter and a colonial governor (sure).** Mary Jane Howard, daughter of the rector, married the Rev. Frederick Grueber Lugard here in 1855. Their son became Lord Lugard, the colonial governor. *Register no. 67; Wikipedia, "Frederick Lugard, 1st Baron Lugard".*
+- **From curate here to a fjord in Norway (sure).** Claude Augustus Lillingston was a curate here in the 1860s. His banns with Edith Pares were read in 1863. He had farmed 2,500 acres on Skye, and later moved to Norway. His house at Tysse, near Dale in Fjaler, is now a museum. *Banns no. 27; register nos. 111 and 114; isbuc.co.uk; kringom.no; fortidsminneforeningen.no.*
+- **The rector married a Lillingston too (sure; family link likely).** The rector, John Minet Freshfield, had banns read with Harriette Louisa Lillingston in 1865. Her sister Barbara Julia, born in Ipswich, was living with them in 1871. Claude was also born near Ipswich, so they were probably related. *Banns nos. 27 and 38; 1871 census.*
+- **Two Cromptons, two Dennises (sure; family link open).** Charles Robert Crompton's banns were with Helena Dennis of Woodchurch, Cheshire, in 1897. George Andrew Crompton's were with Hilary Mary Dennis of Barrow, Cheshire, in 1924. *Banns nos. 212 and 136 (second numbering).*
 - **Rev. W. Fox married at 54 (sure).** The vicar of 31 years was still a bachelor in 1894, when he married Edith Marian Longden, aged 22, a mining engineer's daughter. *Register no. 230.*
 - **Elizabeth Johnson, married three times (likely).** She married Thomas Winfield in 1838, when he was about 60 and she was in her twenties. She was later the widow Elizabeth Grundy, and in 1873 she married Henry Andrews, aged 42, when she was nearly 60. He may be the beerhouse keeper fined in 1874. *Register nos. 3 and 152; censuses; report of 13 May 1874.*
 - **Joseph Bacon, married three times (likely).** Mary Grundy in 1835, Fanny Mee in 1846 and Mary Belfield in 1865. *First register no. 71; register nos. 33 and 116.*
@@ -29,6 +32,11 @@ Things that only show up when several records are read side by side. Each one sa
 - **Learning to write (sure).** From 1813 to 1836, 29 of 79 grooms and 36 of 79 brides signed with a mark instead of their name. The last person to do so was Charles Bush in 1884. *Both registers.*
 - **A wedding in the wrong book (sure).** In the 1950s someone began an entry in the old 1837 register, then crossed it out and wrote "wrong register". The couple's names are left out here. *First register, page 28.*
 
+- **"Given up" (sure).** Levi Slater, a widower, and Ann Ward, a widow, had their banns read twice in 1871. In place of the third reading it says "Given up". *Banns no. 64.*
+- **Called off (sure).** The 1928 banns of Wilfred Fisher and Grace Ethel Bush are crossed out and marked "Cancelled". *Banns no. 157 (second numbering).*
+- **Two witnesses who paired up (likely).** John Sisson and Kate Abell signed as witnesses at Marian Sisson's wedding in 1890. In 1892 banns were read for John Sisson and Kate Abel. *Register no. 217; banns no. 178.*
+- **A lead on the missing page (likely).** Page 153 of the register, with weddings 305 and 306, is missing. Two couples whose brides lived here have banns from the right months and no wedding: Alfred James Taylor and Estha Newton (1910), and Arthur Haywood and Mary Ann Chattings (1911). *Banns nos. 61 and 63 (second numbering).*
+
 ## Good stories from the newspapers
 
 - **Ralph Oakley, the great eater.** In 1777 he ate thirty eggs, two pounds of custard and much more at the Red Lion in Stanton in one hour, "and said he had not had enough". *Report of 8 June 1877.*
@@ -39,3 +47,6 @@ Things that only show up when several records are read side by side. Each one sa
 
 - **1841 census.** Elizabeth Smith had been linked to William Smith's wife Eliza, but they did not marry until 1842. *Register no. 18.*
 - **The curate's initials.** The 1860 newspaper calls a former clergyman "J. H. Pugh". The register and the papers of 1842 and 1844 show he was James B. Pugh. *Register nos. 10 to 27.*
+- **Wives' maiden names.** The banns gave a previous surname for about 40 wives known only from the censuses. One example is Mabel Sarah Pheasant, who was Mabel Sarah Braed, or Broad, of Norwich. *Banns register, 1857 to 1932.*
+- **Two pages, one person.** Edith Thompson, a servant born at Aby, and Edith Adams, a wife born at Aby, are the same woman. The banns of 1912 join them. *1911 census schedule 79; 1921 census schedule 49; banns no. 73 (second numbering).*
+- **The curate's surname.** Our wedding page called him "Lillington". His own banns show it was Lillingston. *Banns no. 27.*

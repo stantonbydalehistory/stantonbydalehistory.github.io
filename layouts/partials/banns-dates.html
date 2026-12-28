@@ -1,0 +1,12 @@
+{{- /* The Sundays the banns were read, for example "17, 24 and 31 May 1857" */ -}}
+{{- $n := len . -}}
+{{- range $i, $d := . -}}
+  {{- $t := time $d -}}
+  {{- $last := eq (add $i 1) $n -}}
+  {{- $f := "2 January 2006" -}}
+  {{- if not $last -}}
+    {{- $next := time (index $ (add $i 1)) -}}
+    {{- if eq ($t.Format "January 2006") ($next.Format "January 2006") }}{{ $f = "2" }}{{ else if eq $t.Year $next.Year }}{{ $f = "2 January" }}{{ end -}}
+  {{- end -}}
+  {{- if $i }}{{ if $last }} and {{ else }}, {{ end }}{{ end }}{{ $t.Format $f -}}
+{{- end -}}

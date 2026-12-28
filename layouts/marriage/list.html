@@ -24,7 +24,12 @@
   {{ end }}
   {{ $years = $years | uniq }}
 
-  <div class="content-section">
+  {{ $banns := .Params.banns }}
+  {{ $wed := dict }}{{ range where .Params.entries "register" "eq" nil }}{{ $wed = merge $wed (dict (printf "%v" .number) .) }}{{ end }}
+  {{ $read := dict }}{{ range $banns }}{{ $b := . }}{{ with .marriage }}{{ $read = merge $read (dict (printf "%v" .) $b) }}{{ end }}{{ end }}
+  <p><strong>On this page:</strong> <a href="#weddings">{{ len .Params.entries }} weddings</a> · <a href="#banns">{{ len $banns }} banns</a></p>
+
+  <div class="content-section" id="weddings">
     <h2>⛪ Who married them</h2>
     <ul>
       {{ range sort $clergy "count" "desc" }}
@@ -65,10 +70,42 @@
       <p><strong>Married by:</strong> {{ partial "marriage-name.html" (dict "name" .officiant.name "resident" .officiant.resident "note" .officiant.note) }}{{ with .officiant.title }}, {{ . }}{{ end }}{{ with .authority }} <small>({{ . | lower }})</small>{{ end }}</p>
       <p><strong>Witnesses:</strong> {{ range $i, $w := .witnesses }}{{ if $i }}, {{ end }}{{ partial "marriage-name.html" (dict "name" $w.name "resident" $w.resident "note" $w.note) }}{{ end }}</p>
       {{ with .record }}{{ with site.GetPage . }}<p><strong>📰 In the newspaper:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="date">({{ .Date.Format "2 January 2006" }})</span></p>{{ end }}{{ end }}
+      {{ if not $early }}{{ with index $read (printf "%v" .number) }}<p><strong>📣 Banns read:</strong> <a href="#banns-{{ with .series }}{{ . }}-{{ end }}{{ .number }}">{{ partial "banns-dates.html" .dates }}</a></p>{{ end }}{{ end }}
       {{ with .notes }}<p class="marriage-note"><strong>📝 Note:</strong> {{ . }}</p>{{ end }}
     </div>
   {{ end }}
   {{ end }}
+
+  <h2 id="banns">📣 Banns 1857 to 1932</h2>
+  <div class="content-section">
+    <p>Banns are read out in church on three Sundays before a wedding, so that anyone can object. They show that a couple planned to marry, not that they did.</p>
+    <p>If the wedding is in our registers, the last column links to it. If it is not, they may have married elsewhere: banns were read in both parishes when the couple lived in different ones. Where no parish is shown, the person was "of this parish", Stanton-by-Dale, unless a note says otherwise.</p>
+    <p><small>Source: {{ .Params.banns_source }}. The numbers start again at 61 in 1910.</small></p>
+  </div>
+  {{ $byears := slice }}{{ range $banns }}{{ $byears = $byears | append .year }}{{ end }}{{ $byears = $byears | uniq }}
+  <p><strong>Jump to:</strong> {{ range $i, $y := $byears }}{{ if $i }} · {{ end }}<a href="#banns-year-{{ $y }}">{{ $y }}</a>{{ end }}</p>
+  <div style="overflow-x: auto;">
+    <table class="banns">
+      <thead><tr><th>No.</th><th>Couple</th><th>Read on</th><th>Read by</th><th>Wedding</th></tr></thead>
+      {{ range $y := $byears }}
+      <tbody id="banns-year-{{ $y }}">
+        <tr><th colspan="5" class="banns-year">{{ $y }}</th></tr>
+        {{ range where $banns "year" $y }}
+        <tr id="banns-{{ with .series }}{{ . }}-{{ end }}{{ .number }}">
+          <td>{{ .number }}</td>
+          <td>
+            {{ range $i, $p := slice .groom .bride }}{{ if $i }}<br>and {{ end }}<strong>{{ partial "marriage-name.html" (dict "name" .name "resident" .resident) }}</strong>{{ $bits := slice }}{{ with .condition }}{{ $bits = $bits | append (lower .) }}{{ end }}{{ with .parish }}{{ $bits = $bits | append (printf "of %s" .) }}{{ end }}{{ with $bits }}, <small>{{ delimit . ", " }}</small>{{ end }}{{ end }}
+            {{ with .notes }}<br><small><em>Note: {{ . }}</em></small>{{ end }}
+          </td>
+          <td>{{ partial "banns-dates.html" .dates }}</td>
+          <td>{{ range $i, $r := .readers }}{{ if $i }}, {{ end }}{{ partial "marriage-name.html" (dict "name" .name "resident" .resident "note" .note) }}{{ end }}</td>
+          <td>{{ with .marriage }}{{ with index $wed (printf "%v" .) }}<a href="#marriage-{{ .number }}">{{ .date }}</a>{{ end }}{{ else }}<small>Not in our registers</small>{{ end }}</td>
+        </tr>
+        {{ end }}
+      </tbody>
+      {{ end }}
+    </table>
+  </div>
 </article>
 
 <style>
@@ -79,6 +116,11 @@
   .marriage th { background: #5d4e37; color: white; padding: 0.5rem; text-align: left; font-size: 0.85rem; border: 1px solid #d4c4b0; }
   .marriage td { padding: 0.5rem; vertical-align: top; border: 1px solid #e5ddd3; }
   .marriage-note { padding: 0.5rem 0.75rem; background: #fff9e6; border-left: 3px solid #f0c808; border-radius: 4px; }
+  .banns { width: 100%; border-collapse: collapse; background: white; }
+  .banns th { background: #5d4e37; color: white; padding: 0.5rem; text-align: left; font-size: 0.85rem; border: 1px solid #d4c4b0; }
+  .banns .banns-year { background: #f0e9dc; color: #5d4e37; font-size: 1rem; }
+  .banns td { padding: 0.5rem; vertical-align: top; border: 1px solid #e5ddd3; font-size: 0.9rem; }
+  .banns tr:target td, .marriage:target { background: #fff9e6; }
   @media (max-width: 768px) { .marriage { padding: 1rem 0.75rem; } .marriage table { font-size: 0.85rem; } }
 </style>
 {{ end }}

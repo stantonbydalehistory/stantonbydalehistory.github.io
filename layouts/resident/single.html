@@ -95,6 +95,32 @@
   </div>
   {{ end }}
 
+  {{/* Banns register */}}
+  {{ $banns := $people.Get (printf "banns:%s" $personID) | default slice }}
+  {{ $read := $people.Get (printf "read:%s" $personID) | default slice }}
+  {{ if or $banns $read }}
+  <hr>
+
+  <div class="content-section">
+    <h2>📣 In the Banns Register</h2>
+    <ul>
+      {{ range $banns }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#banns-{{ with .b.series }}{{ . }}-{{ end }}{{ .b.number }}" style="border: none; font-weight: bold;">{{ .b.groom.name }} and {{ .b.bride.name }}</a>
+          <br><span class="date">Read on {{ partial "banns-dates.html" .b.dates }}</span>
+          <br><small style="color: #7d6c5a;">Banns show a plan to marry.{{ if not .b.marriage }} The wedding is not in our registers.{{ end }}</small>
+        </li>
+      {{ end }}
+      {{ with $read }}
+        {{ $from := (index . 0).b.year }}{{ $to := (index (last 1 .) 0).b.year }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #b5838d; border-radius: 4px;">
+          Read banns for {{ if gt (len .) 10 }}{{ len . }} couples, {{ $from }} to {{ $to }}{{ else }}{{ range $i, $o := . }}{{ if $i }}; {{ end }}<a href="{{ .page.RelPermalink }}#banns-{{ with .b.series }}{{ . }}-{{ end }}{{ .b.number }}">{{ .b.groom.name }} and {{ .b.bride.name }}</a> ({{ .b.year }}){{ end }}{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
   {{/* Lots of the 1912 estate sale, from the census entries for this person */}}
   {{ $map := site.GetPage "map/1912-estate" }}
   {{ $lots := .Params.lots | default slice }}{{ $maybeLots := .Params.lots_possible | default slice }}

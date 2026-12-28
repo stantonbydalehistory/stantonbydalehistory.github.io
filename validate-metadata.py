@@ -589,6 +589,28 @@ def validate_marriages(file_path, content_dir, errors, warnings):
         if entry.get('record') and not file_exists(content_dir, entry['record']):
             errors.append(f"{where}: record not found: {entry['record']}")
 
+    banns = set()
+    weddings = {number for register, number in numbers if not register}
+    for entry in frontmatter.get('banns') or []:
+        where = f"{relative_path}: banns {entry.get('series', 1)}-{entry.get('number')}"
+        key = (entry.get('series'), entry.get('number'))
+        if key in banns:
+            errors.append(f"{where} appears twice")
+        banns.add(key)
+        for field in ('number', 'page', 'year', 'groom', 'bride', 'dates', 'readers'):
+            if not entry.get(field):
+                errors.append(f"{where}: Missing '{field}'")
+        for person in [entry.get('groom') or {}, entry.get('bride') or {}] + (entry.get('readers') or []):
+            if not person.get('name') or not person.get('resident'):
+                errors.append(f"{where}: person without a name or resident")
+            elif not file_exists(content_dir, person['resident']):
+                errors.append(f"{where}: resident not found: {person['resident']}")
+        for day in entry.get('dates') or []:
+            if day.weekday() != 6:
+                errors.append(f"{where}: {day} is not a Sunday")
+        if entry.get('marriage') and entry['marriage'] not in weddings:
+            errors.append(f"{where}: marriage not found: {entry['marriage']}")
+
 def main():
     """Main validation routine."""
     # Get content directory

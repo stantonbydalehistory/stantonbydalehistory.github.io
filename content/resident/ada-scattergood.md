@@ -1,5 +1,6 @@
 ---
 title: "Ada Scattergood"
+maiden_name: "Post"
 roles: []
 dates:
   birth: "about 1859"

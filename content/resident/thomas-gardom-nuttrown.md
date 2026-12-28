@@ -1,3 +1,0 @@
----
-title: "Thomas Gardom Nuttrown"
----

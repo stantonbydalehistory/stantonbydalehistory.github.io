@@ -1,5 +1,5 @@
 ---
-title: "Marriages 1813 to 1932"
+title: "Marriages and Banns 1813 to 1932"
 date: 1813-02-23
 period: "23 February 1813 to 10 September 1932"
 source: "Stanton-by-Dale parish church, registers of marriages: 1813 to 1837 (entries 1 to 82) and 1837 to 1932 (entries 1 to 304 and 307 to 406)"
@@ -5820,9 +5820,9 @@ entries:
       father_resident: resident/thomas-lister
       father_occupation: "Shoemaker"
     officiant:
-      name: "Claude A. Lillington"
+      name: "Claude A. Lillingston"
       title: "Curate"
-      resident: resident/claude-a-lillington
+      resident: resident/claude-augustus-lillingston
     witnesses:
       - name: "William Doughty"
         resident: resident/william-doughty-born-about-1796
@@ -5921,9 +5921,9 @@ entries:
       father_occupation: "Engineer"
       note: "Signed with a mark."
     officiant:
-      name: "Claude A. Lillington"
+      name: "Claude A. Lillingston"
       title: "Curate"
-      resident: resident/claude-a-lillington
+      resident: resident/claude-augustus-lillingston
     witnesses:
       - name: "George Winfield"
         resident: resident/george-winfield-born-about-1844
@@ -8507,14 +8507,14 @@ entries:
     date: "5 September 1881"
     year: 1881
     groom:
-      name: "Nathan Nuttrown"
-      resident: resident/nathan-nuttrown-born-about-1858
+      name: "Nathan Nuttbrown"
+      resident: resident/nathan-nuttbrown-born-about-1858
       age: 23
       condition: Bachelor
       occupation: "File cutter"
       residence: "St Mary's, Sheffield"
-      father: "Thomas Gardom Nuttrown"
-      father_resident: resident/thomas-gardom-nuttrown
+      father: "Thomas Gardom Nuttbrown"
+      father_resident: resident/thomas-gardom-nuttbrown
       father_occupation: "File cutter"
     bride:
       name: "Fanny Mariah Barker"
@@ -8792,7 +8792,7 @@ entries:
       resident: resident/rev-w-fox
     witnesses:
       - name: "Mary Carter"
-        resident: resident/mary-carter-born-about-1852
+        resident: resident/mary-hall-born-about-1852
       - name: "Thomas Carter"
         resident: resident/thomas-carter
   - number: 202
@@ -13615,15 +13615,14 @@ entries:
       father_resident: resident/thomas-woods
       father_occupation: "Bricklayer"
     bride:
-      name: "Irene Peckworth"
-      resident: resident/irene-peckworth-born-about-1902
+      name: "Irene Pickworth"
+      resident: resident/irene-pickworth-born-about-1902
       age: 21
       condition: Spinster
       residence: "Stanton-by-Dale"
-      father: "Charles Peckworth"
-      father_resident: resident/charles-peckworth
+      father: "Charles Pickworth"
+      father_resident: resident/charles-pickworth
       father_occupation: "Miner"
-      note: "Surname could be Peckworth or Pickworth."
     officiant:
       name: "Rev. Hugh E. Kewley"
       resident: resident/rev-h-e-kewley
@@ -14366,7 +14365,7 @@ entries:
       - name: "Harry Clifford Machin"
         resident: resident/harry-clifford-machin
       - name: "Beatrice Miriam Shipley"
-        resident: resident/beatrice-miriam-shipley-born-about-1902
+        resident: resident/beatrice-miriam-smith-born-about-1902
   - number: 378
     page: 189
     date: "26 December 1927"
@@ -15342,6 +15341,8743 @@ entries:
         resident: resident/kate-wilkinson-born-about-1908
       - name: "Walter Lewis"
         resident: resident/walter-lewis
+banns_source: "Stanton-by-Dale parish church, register of banns, 1857 to 1932"
+banns:
+  - number: "1"
+    page: "1"
+    year: 1857
+    groom:
+      name: "John Morrell"
+      resident: resident/john-morrall-born-about-1831
+    bride:
+      name: "Sarah Tilford"
+      resident: resident/sarah-tilford-born-about-1834
+    dates:
+      - 1857-05-17
+      - 1857-05-24
+      - 1857-05-31
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st and 2nd"
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "3rd"
+    marriage: 78
+  - number: "2"
+    page: "1"
+    year: 1857
+    groom:
+      name: "John Tucker"
+      resident: resident/john-tucker-born-about-1837
+    bride:
+      name: "Sarah Judith Sissons"
+      resident: resident/sarah-judith-tucker-born-about-1838
+    dates:
+      - 1857-06-14
+      - 1857-06-21
+      - 1857-06-28
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st and 2nd"
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "3rd"
+    marriage: 79
+  - number: "3"
+    page: "1"
+    year: 1857
+    groom:
+      name: "John Seals"
+      resident: resident/john-seals-born-about-1839
+    bride:
+      name: "Matilda Kirk"
+      resident: resident/matilda-kirk-born-about-1836
+      parish: "Breaston"
+    dates:
+      - 1857-11-29
+      - 1857-12-06
+      - 1857-12-13
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st and 3rd"
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "2nd"
+    marriage: 82
+  - number: "4"
+    page: "1"
+    year: 1858
+    groom:
+      name: "Richard Doar"
+      resident: resident/richard-doar-born-about-1834
+    bride:
+      name: "Maryann Shipley"
+      resident: resident/mary-ann-shipley-born-about-1834
+    dates:
+      - 1858-03-28
+      - 1858-04-04
+      - 1858-04-11
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st and 2nd"
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "3rd"
+    marriage: 84
+  - number: "5"
+    page: "1"
+    year: 1858
+    groom:
+      name: "Samuel Smedley"
+      resident: resident/samuel-smedley
+      condition: Bachelor
+    bride:
+      name: "Jane Riley"
+      resident: resident/jane-smedley-born-about-1837
+      condition: Spinster
+    dates:
+      - 1858-05-30
+      - 1858-06-06
+      - 1858-06-13
+    readers:
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "1st"
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "2nd and 3rd"
+    marriage: 85
+  - number: "6"
+    page: "2"
+    year: 1858
+    groom:
+      name: "Richard Davies"
+      resident: resident/richard-davis-born-about-1836
+      parish: "Lenton"
+    bride:
+      name: "Mary Handford"
+      resident: resident/mary-handford-born-about-1837
+    dates:
+      - 1858-11-21
+      - 1858-11-28
+      - 1858-12-05
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st"
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "2nd and 3rd"
+    marriage: 86
+  - number: "7"
+    page: "2"
+    year: 1859
+    groom:
+      name: "Henery Hall"
+      resident: resident/henry-hall
+    bride:
+      name: "Fanney Shipley"
+      resident: resident/fanny-hall-born-about-1833
+    dates:
+      - 1859-04-24
+      - 1859-05-01
+      - 1859-05-08
+    readers:
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "1st"
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "2nd and 3rd"
+    marriage: 89
+  - number: "8"
+    page: "2"
+    year: 1859
+    groom:
+      name: "Walter Oldershaw"
+      resident: resident/walter-oldershaw-born-about-1834
+      parish: "Sandiacre"
+    bride:
+      name: "Hanah Hancock"
+      resident: resident/hannah-hancock-born-about-1836
+    dates:
+      - 1859-05-29
+      - 1859-06-05
+      - 1859-06-12
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 90
+  - number: "9"
+    page: "2"
+    year: 1859
+    groom:
+      name: "Ishmael Lacey"
+      resident: resident/ishmael-lacey-born-about-1837
+      parish: "Cotmanhay"
+    bride:
+      name: "Harriott Cooper"
+      resident: resident/harriott-cooper-born-about-1836
+    dates:
+      - 1859-09-11
+      - 1859-09-18
+      - 1859-09-25
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 91
+  - number: "10"
+    page: "2"
+    year: 1859
+    groom:
+      name: "Elijah Stevenson"
+      resident: resident/elijah-stevenson
+    bride:
+      name: "Eliza Handford"
+      resident: resident/eliza-stevenson-born-about-1841
+    dates:
+      - 1859-11-06
+      - 1859-11-13
+      - 1859-11-20
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 93
+  - number: "11"
+    page: "3"
+    year: 1859
+    groom:
+      name: "Alfred Spriggs"
+      resident: resident/alfred-sprigs-born-about-1833
+    bride:
+      name: "Ann Barber"
+      resident: resident/ann-sprigs-born-about-1839
+    dates:
+      - 1859-11-27
+      - 1859-12-04
+      - 1859-12-11
+    readers:
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "1st and 3rd"
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "2nd"
+    marriage: 94
+  - number: "12"
+    page: "3"
+    year: 1860
+    groom:
+      name: "Thomas Goodson"
+      resident: resident/thomas-goodson-born-about-1837
+      parish: "Harby, Leicestershire"
+    bride:
+      name: "Elizabeth Grundy"
+      resident: resident/elizabeth-grundy-born-about-1840
+    dates:
+      - 1860-01-29
+      - 1860-02-05
+      - 1860-02-12
+    readers:
+      - name: "J. G. Howard"
+        resident: resident/rev-j-g-howard
+        note: "1st and 3rd"
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "2nd"
+    marriage: 95
+  - number: "13"
+    page: "3"
+    year: 1860
+    groom:
+      name: "Fredrick Stafford"
+      resident: resident/frederic-stafford-born-about-1835
+    bride:
+      name: "Rebecca Atkin"
+      resident: resident/rebecca-atkin-born-about-1839
+    dates:
+      - 1860-09-09
+      - 1860-09-16
+      - 1860-09-23
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 96
+  - number: "14"
+    page: "3"
+    year: 1860
+    groom:
+      name: "William Marshall"
+      resident: resident/william-marshall-born-about-1837
+    bride:
+      name: "Ann Higgett"
+      resident: resident/ann-marshal-born-about-1839
+    dates:
+      - 1860-09-09
+      - 1860-09-16
+      - 1860-09-23
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 97
+  - number: "15"
+    page: "3"
+    year: 1860
+    groom:
+      name: "William Eaton"
+      resident: resident/william-eaton-born-about-1838
+    bride:
+      name: "Eliza Tompson"
+      resident: resident/eliza-thompson-born-about-1838
+    dates:
+      - 1860-11-25
+      - 1860-12-02
+      - 1860-12-09
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 98
+  - number: "16"
+    page: "4"
+    year: 1860
+    groom:
+      name: "Michael Handcock"
+      resident: resident/michael-hancock-born-about-1839
+    bride:
+      name: "Hannah Winfield"
+      resident: resident/hannah-thornley
+    dates:
+      - 1860-11-25
+      - 1860-12-02
+      - 1860-12-09
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 99
+  - number: "17"
+    page: "4"
+    year: 1861
+    groom:
+      name: "James Plumb"
+      resident: resident/james-plumb-born-about-1834
+    bride:
+      name: "Mary Ann Bates"
+      resident: resident/mary-ann-bates
+      parish: "Mugginton"
+    dates:
+      - 1861-03-31
+      - 1861-04-07
+      - 1861-04-14
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+  - number: "18"
+    page: "4"
+    year: 1861
+    groom:
+      name: "Henry Hurt"
+      resident: resident/henry-hurt-born-about-1835
+    bride:
+      name: "Hannah Bull"
+      resident: resident/hannah-hurt-born-about-1842
+    dates:
+      - 1861-10-27
+      - 1861-11-03
+      - 1861-11-10
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 100
+  - number: "19"
+    page: "4"
+    year: 1862
+    groom:
+      name: "Edward Scattergood"
+      resident: resident/edward-scattergood-born-about-1838
+      parish: "Rowley, Staffordshire"
+    bride:
+      name: "Hannah Mary Pearson"
+      resident: resident/hannah-pearson-born-about-1838
+    dates:
+      - 1862-04-06
+      - 1862-04-13
+      - 1862-04-20
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 101
+  - number: "20"
+    page: "4"
+    year: 1862
+    groom:
+      name: "Edward Berriesford"
+      resident: resident/edward-berresford-born-about-1834
+      parish: "Long Eaton"
+    bride:
+      name: "Mary Rowsell"
+      resident: resident/mary-rowsell-born-about-1838
+    dates:
+      - 1862-09-14
+      - 1862-09-21
+      - 1862-09-28
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 102
+  - number: "21"
+    page: "5"
+    year: 1862
+    groom:
+      name: "Henry Adams"
+      resident: resident/henry-adams
+      parish: "Morley"
+    bride:
+      name: "Mary Woolley"
+      resident: resident/mary-adams-born-about-1842
+    dates:
+      - 1862-11-02
+      - 1862-11-09
+      - 1862-11-16
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+    marriage: 103
+  - number: "22"
+    page: "5"
+    year: 1862
+    groom:
+      name: "Thomas Winfield"
+      resident: resident/thomas-winfield-born-about-1842
+    bride:
+      name: "Maryann Barber"
+      resident: resident/mary-ann-winfield-born-about-1843
+    dates:
+      - 1862-11-09
+      - 1862-11-16
+      - 1862-11-23
+    readers:
+      - name: "Stephen Eversfield"
+        resident: resident/rev-s-eversfield
+        note: "1st and 2nd"
+      - name: "C. Fletcher Allen"
+        resident: resident/c-fletcher-allen
+        note: "3rd"
+    marriage: 104
+  - number: "23"
+    page: "5"
+    year: 1862
+    groom:
+      name: "Edward Grundy"
+      resident: resident/edward-grundy-born-about-1844
+    bride:
+      name: "Sarah Ann Attenborough"
+      resident: resident/sarah-ann-attenborough-born-about-1842
+    dates:
+      - 1862-12-07
+      - 1862-12-14
+      - 1862-12-21
+    readers:
+      - name: "C. Fletcher Allen"
+        resident: resident/c-fletcher-allen
+        note: "1st"
+      - name: "J. H. Roberts"
+        resident: resident/john-henry-roberts
+        note: "2nd and 3rd"
+    marriage: 105
+  - number: "24"
+    page: "5"
+    year: 1863
+    groom:
+      name: "John Bexton"
+      resident: resident/john-bexton
+    bride:
+      name: "Ann Stafford"
+      resident: resident/ann-stafford-born-about-1843
+    dates:
+      - 1863-03-15
+      - 1863-03-22
+      - 1863-03-29
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+  - number: "25"
+    page: "5"
+    year: 1863
+    groom:
+      name: "Henry Hallam"
+      resident: resident/henry-hallam-born-about-1836
+      parish: "Papplewick"
+    bride:
+      name: "Robina Morrall"
+      resident: resident/robina-morrall-born-about-1841
+    dates:
+      - 1863-03-22
+      - 1863-03-29
+      - 1863-04-05
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 106
+  - number: "26"
+    page: "6"
+    year: 1863
+    groom:
+      name: "James Winfield"
+      resident: resident/james-winfield
+      condition: Bachelor
+    bride:
+      name: "Hannah Derbyshire"
+      resident: resident/hannah-derbyshire-born-about-1846
+      condition: Spinster
+    dates:
+      - 1863-08-30
+      - 1863-09-06
+      - 1863-09-13
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Benj. Gibbon"
+        resident: resident/rev-benj-gibbon
+        note: "2nd"
+    marriage: 107
+    notes: "Gibbon signs \"Incumbent of Lower Mitton\"."
+  - number: "27"
+    page: "6"
+    year: 1863
+    groom:
+      name: "Claude Augustus Lillingston"
+      resident: resident/claude-augustus-lillingston
+      condition: Bachelor
+    bride:
+      name: "Edith Pares"
+      resident: resident/edith-pares
+      condition: Spinster
+      parish: "Ockbrook"
+    dates:
+      - 1863-08-30
+      - 1863-09-06
+      - 1863-09-13
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Benj. Gibbon"
+        resident: resident/rev-benj-gibbon
+        note: "2nd"
+  - number: "28"
+    page: "6"
+    year: 1863
+    groom:
+      name: "James Batty"
+      resident: resident/james-batty
+      condition: Widower
+    bride:
+      name: "Matilda Hunt"
+      resident: resident/matilda-batty-born-about-1837
+      condition: Spinster
+      parish: "Turnditch"
+    dates:
+      - 1863-09-27
+      - 1863-10-04
+      - 1863-10-11
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+  - number: "29"
+    page: "6"
+    year: 1863
+    groom:
+      name: "Jesse Thompson"
+      resident: resident/jesse-tomson-born-about-1814
+      condition: Widower
+    bride:
+      name: "Martha Harrison"
+      resident: resident/martha-harrison
+      condition: Widow
+      parish: "Ilkeston"
+    dates:
+      - 1863-11-29
+      - 1863-12-06
+      - 1863-12-13
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "2nd"
+    marriage: 108
+  - number: "30"
+    page: "6"
+    year: 1863
+    groom:
+      name: "Henry Morley"
+      resident: resident/henry-moorley
+    bride:
+      name: "Penelope Godwin"
+      resident: resident/penelope-morley-born-about-1844
+    dates:
+      - 1863-12-06
+      - 1863-12-13
+      - 1863-12-20
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "1st and 3rd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 109
+  - number: "31"
+    page: "7"
+    year: 1864
+    groom:
+      name: "John Tucker"
+      resident: resident/john-tucker-born-about-1837
+    bride:
+      name: "Hannah Morral"
+      resident: resident/hannah-morral-born-about-1844
+    dates:
+      - 1864-04-10
+      - 1864-04-17
+      - 1864-04-24
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+    marriage: 110
+  - number: "32"
+    page: "7"
+    year: 1864
+    groom:
+      name: "Lemuell Holmes"
+      resident: resident/lemuel-holmes-born-about-1798
+    bride:
+      name: "Elizabeth Preece"
+      resident: resident/elizabeth-preece
+    dates:
+      - 1864-06-19
+      - 1864-06-26
+      - 1864-07-03
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "1st and 2nd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "3rd"
+    marriage: 111
+  - number: "32b"
+    page: "7"
+    year: 1864
+    groom:
+      name: "John Critchley"
+      resident: resident/john-crichley-born-about-1841
+    bride:
+      name: "Ellen Riley"
+      resident: resident/ellen-crichley-born-about-1844
+    dates:
+      - 1864-07-10
+      - 1864-07-17
+      - 1864-07-24
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+    marriage: 112
+    notes: "Number 32 used twice."
+  - number: "33"
+    page: "7"
+    year: 1864
+    groom:
+      name: "Thomas Winfield"
+      resident: resident/thomas-winfield-born-about-1843
+    bride:
+      name: "Sarah Hall"
+      resident: resident/sarah-hall-born-about-1844
+    dates:
+      - 1864-07-10
+      - 1864-07-17
+      - 1864-07-24
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+    marriage: 113
+  - number: "34"
+    page: "7"
+    year: 1864
+    groom:
+      name: "William Winfield"
+      resident: resident/william-winfield-born-about-1846
+    bride:
+      name: "Charlotte Williamson"
+      resident: resident/charlotte-williamson-born-about-1846
+    dates:
+      - 1864-08-21
+      - 1864-08-28
+      - 1864-09-04
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+    marriage: 114
+  - number: "35"
+    page: "8"
+    year: 1865
+    groom:
+      name: "John Daykin"
+      resident: resident/john-daykin
+    bride:
+      name: "Emma Jarvis"
+      resident: resident/emma-jarvis
+    dates:
+      - 1865-01-01
+      - 1865-01-08
+      - 1865-01-15
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "2nd"
+    marriage: 115
+  - number: "36"
+    page: "8"
+    year: 1865
+    groom:
+      name: "Joseph Bacon"
+      resident: resident/joseph-bacon-born-about-1805
+    bride:
+      name: "Mary Belfield"
+      resident: resident/mary-bacon-born-about-1820
+    dates:
+      - 1865-01-08
+      - 1865-01-15
+      - 1865-01-22
+    readers:
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "1st and 3rd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 116
+  - number: "37"
+    page: "8"
+    year: 1865
+    groom:
+      name: "William Griffin"
+      resident: resident/william-griffin
+      parish: "Snodland, Kent"
+    bride:
+      name: "Annie Barber"
+      resident: resident/ann-barber-born-about-1843
+    dates:
+      - 1865-03-19
+      - 1865-03-26
+      - 1865-04-02
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "Claude A. Lillingston"
+        resident: resident/claude-augustus-lillingston
+        note: "3rd"
+    marriage: 117
+  - number: "38"
+    page: "8"
+    year: 1865
+    groom:
+      name: "John Minet Freshfield"
+      resident: resident/rev-j-m-freshfield
+      condition: Bachelor
+    bride:
+      name: "Harriette Louisa Lillingston"
+      resident: resident/harriet-louisa-freshfield-born-about-1840
+      condition: Spinster
+      parish: "Bournemouth, Hampshire"
+    dates:
+      - 1865-05-28
+      - 1865-06-04
+      - 1865-06-11
+    readers:
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+  - number: "39"
+    page: "8"
+    year: 1865
+    groom:
+      name: "Thomas James Riley"
+      resident: resident/thomas-james-riley-born-about-1847
+    bride:
+      name: "Hannah Chadwick"
+      resident: resident/hannah-riley-born-about-1848
+    dates:
+      - 1865-09-03
+      - 1865-09-10
+      - 1865-09-17
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "2nd"
+    marriage: 119
+  - number: "40"
+    page: "9"
+    year: 1865
+    groom:
+      name: "Frank Barber"
+      resident: resident/frank-barber-born-about-1842
+    bride:
+      name: "Mary Horton"
+      resident: resident/mary-barber-born-about-1846
+      parish: "Dale Abbey"
+    dates:
+      - 1865-12-03
+      - 1865-12-10
+      - 1865-12-17
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    notes: "The bride's surname could be Horton or Norton."
+  - number: "41"
+    page: "9"
+    year: 1866
+    groom:
+      name: "Henry Stevenson"
+      resident: resident/henry-stevenson-born-about-1845
+    bride:
+      name: "Ann Winfield"
+      resident: resident/ann-stevenson-born-about-1847
+    dates:
+      - 1866-01-07
+      - 1866-01-14
+      - 1866-01-21
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "2nd"
+    marriage: 120
+  - number: "42"
+    page: "9"
+    year: 1866
+    groom:
+      name: "Lamech Grundy Cockayne"
+      resident: resident/lamech-grundy-cockayne-born-about-1842
+      parish: "Sandiacre"
+    bride:
+      name: "Emily Winfield"
+      resident: resident/emily-winfield-born-about-1848
+    dates:
+      - 1866-07-29
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 122
+    notes: "Second and third dates left blank."
+  - number: "43"
+    page: "9"
+    year: 1866
+    groom:
+      name: "Thomas Barber"
+      resident: resident/thomas-barber-born-about-1845
+    bride:
+      name: "Lydia Hall"
+      resident: resident/lydia-barber-born-about-1847
+    dates:
+      - 1866-07-29
+      - 1866-08-05
+      - 1866-08-12
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "James Horsburgh"
+        resident: resident/rev-james-horsburgh
+        note: "3rd"
+    marriage: 121
+  - number: "44"
+    page: "9"
+    year: 1866
+    groom:
+      name: "Peter Parks"
+      resident: resident/peter-parks-born-about-1841
+    bride:
+      name: "Mehetabal Atkin"
+      resident: resident/mehetabal-atkin
+      parish: "Stapleford"
+    dates:
+      - 1866-12-09
+      - 1866-12-16
+      - 1866-12-23
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "3rd"
+  - number: "45"
+    page: "10"
+    year: 1867
+    groom:
+      name: "Thomas Towle"
+      resident: resident/thomas-towle-born-about-1839
+    bride:
+      name: "Sarah Newton"
+      resident: resident/sarah-towle-born-about-1843
+      parish: "St Alkmund's, Derby"
+    dates:
+      - 1867-01-06
+      - 1867-01-13
+      - 1867-01-20
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st"
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "2nd and 3rd"
+  - number: "46"
+    page: "10"
+    year: 1867
+    groom:
+      name: "Moses Rigley"
+      resident: resident/moses-rigley
+    bride:
+      name: "Sarah Greg"
+      resident: resident/sarah-greg
+      parish: "Harby, Leicestershire"
+    dates:
+      - 1867-02-17
+      - 1867-02-24
+      - 1867-03-03
+    readers:
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+  - number: "47"
+    page: "10"
+    year: 1867
+    groom:
+      name: "Levi Slater"
+      resident: resident/levi-slater-born-about-1816
+    bride:
+      name: "Sarah Lebeter"
+      resident: resident/sarah-lebeter
+    dates:
+      - 1867-03-31
+      - 1867-04-07
+      - 1867-04-14
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st"
+      - name: "Arthur Geo. Berry"
+        resident: resident/arthur-geo-berry
+        note: "2nd and 3rd"
+    marriage: 123
+  - number: "48"
+    page: "10"
+    year: 1867
+    groom:
+      name: "John Ufton"
+      resident: resident/john-ufton-born-about-1843
+      parish: "Spondon"
+    bride:
+      name: "Ruth Jarvis"
+      resident: resident/ruth-jarvis-born-about-1846
+    dates:
+      - 1867-09-29
+      - 1867-10-06
+      - 1867-10-13
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 125
+  - number: "49"
+    page: "10"
+    year: 1867
+    groom:
+      name: "John Oldham"
+      resident: resident/john-oldham
+      parish: "Chilwell, parish of Attenborough"
+    bride:
+      name: "Ann Winfield"
+      resident: resident/ann-winfield
+    dates:
+      - 1867-12-08
+      - 1867-12-15
+      - 1867-12-22
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 126
+  - number: "50"
+    page: "11"
+    year: 1867
+    groom:
+      name: "William Glazebrook"
+      resident: resident/william-glazebrook-born-about-1848
+    bride:
+      name: "Mary Ann Fisher"
+      resident: resident/mary-ann-fisher-born-about-1848
+    dates:
+      - 1867-12-08
+      - 1867-12-15
+      - 1867-12-22
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 127
+  - number: "51"
+    page: "11"
+    year: 1867
+    groom:
+      name: "John Henry Barber"
+      resident: resident/john-henry-barber-born-about-1847
+    bride:
+      name: "Hannah Lee"
+      resident: resident/hannah-barber-born-about-1847
+      parish: "Sandiacre"
+    dates:
+      - 1867-12-15
+      - 1867-12-22
+      - 1867-12-29
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 128
+  - number: "52"
+    page: "11"
+    year: 1868
+    groom:
+      name: "George Winfield"
+      resident: resident/george-winfield-born-about-1844
+    bride:
+      name: "Elizabeth Butler"
+      resident: resident/elizabeth-winfield-born-about-1845
+    dates:
+      - 1868-03-29
+      - 1868-04-05
+      - 1868-04-12
+    readers:
+      - name: "William Butcher"
+        resident: resident/rev-william-butcher
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+    marriage: 129
+  - number: "53"
+    page: "11"
+    year: 1868
+    groom:
+      name: "Richard Wallis"
+      resident: resident/richard-wallis-born-about-1845
+    bride:
+      name: "Emma Smith"
+      resident: resident/emma-smith-born-about-1848
+    dates:
+      - 1868-10-04
+      - 1868-10-11
+      - 1868-10-18
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "Henry Homer Page"
+        resident: resident/rev-henry-homer-page
+        note: "2nd"
+    marriage: 130
+  - number: "54"
+    page: "11"
+    year: 1868
+    groom:
+      name: "William Dalley"
+      resident: resident/william-dalley-born-about-1848
+    bride:
+      name: "Catharine Grundy"
+      resident: resident/catherine-dalley-born-about-1847
+    dates:
+      - 1868-11-29
+      - 1868-12-06
+      - 1868-12-13
+    readers:
+      - name: "H. K. Hope"
+        resident: resident/h-k-hope
+    marriage: 131
+    notes: "Bride's surname smudged."
+  - number: "55"
+    page: "12"
+    year: 1869
+    groom:
+      name: "George Parnham"
+      resident: resident/george-parnham-born-about-1848
+    bride:
+      name: "Sarah Ann Seals"
+      resident: resident/sarah-ann-seals-born-about-1849
+    dates:
+      - 1869-04-25
+      - 1869-05-02
+      - 1869-05-09
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 132
+  - number: "56"
+    page: "12"
+    year: 1869
+    groom:
+      name: "John Barkes"
+      resident: resident/john-barkes-2
+    bride:
+      name: "Sarah Garton"
+      resident: resident/sarah-garton
+      parish: "Normanton-on-Soar"
+    dates:
+      - 1869-07-04
+      - 1869-07-11
+      - 1869-07-18
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+  - number: "57"
+    page: "12"
+    year: 1869
+    groom:
+      name: "Joseph Chadwick"
+      resident: resident/joseph-chadwick
+    bride:
+      name: "Ann Smith"
+      resident: resident/ann-smith
+    dates:
+      - 1869-09-12
+      - 1869-09-19
+      - 1869-09-26
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    notes: "Whole entry crossed out."
+  - number: "58"
+    page: "12"
+    year: 1869
+    groom:
+      name: "James Wood"
+      resident: resident/james-wood-born-about-1846
+      parish: "Sandiacre"
+    bride:
+      name: "Annie Barber"
+      resident: resident/ann-barber-born-about-1845
+    dates:
+      - 1869-11-07
+      - 1869-11-14
+      - 1869-11-21
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 133
+  - number: "59"
+    page: "12"
+    year: 1870
+    groom:
+      name: "Eben Barber"
+      resident: resident/eben-barber-born-about-1819
+      condition: Widower
+    bride:
+      name: "Sarah Buzwell"
+      resident: resident/sarah-barber-born-about-1828
+      condition: Widow
+      parish: "St Werburgh's, Derby"
+    dates:
+      - 1870-01-23
+      - 1870-01-30
+      - 1870-02-06
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "60"
+    page: "13"
+    year: 1870
+    groom:
+      name: "Thomas Burrows"
+      resident: resident/thomas-burrows-born-about-1849
+      condition: Bachelor
+    bride:
+      name: "Elizabeth Cowell"
+      resident: resident/elizabeth-cowell-born-about-1849
+    dates:
+      - 1870-05-22
+      - 1870-05-29
+      - 1870-06-05
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 134
+  - number: "61"
+    page: "13"
+    year: 1870
+    groom:
+      name: "Joseph Thompson"
+      resident: resident/joseph-thompson-born-about-1845
+      condition: Bachelor
+    bride:
+      name: "Emma Smith"
+      resident: resident/emma-thompson-born-about-1843
+      condition: Spinster
+    dates:
+      - 1870-12-04
+      - 1870-12-11
+      - 1870-12-18
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 135
+  - number: "62"
+    page: "13"
+    year: 1871
+    groom:
+      name: "Charles Smith"
+      resident: resident/charles-smith-born-about-1839
+      condition: Bachelor
+      parish: "Old Basford, Nottinghamshire"
+    bride:
+      name: "Emma Lee"
+      resident: resident/emma-lee-born-about-1839
+      condition: Spinster
+    dates:
+      - 1870-12-25
+      - 1871-01-01
+      - 1871-01-08
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+    marriage: 136
+  - number: "63"
+    page: "13"
+    year: 1871
+    groom:
+      name: "John Winfield"
+      resident: resident/john-winfield-born-about-1845-2
+      condition: Bachelor
+    bride:
+      name: "Ann Smith"
+      resident: resident/ann-winfield-born-about-1844
+      condition: Spinster
+    dates:
+      - 1871-02-05
+      - 1871-02-12
+      - 1871-02-19
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    marriage: 137
+  - number: "64"
+    page: "13"
+    year: 1871
+    groom:
+      name: "Levi Slater"
+      resident: resident/levi-slater-born-about-1816
+      condition: Widower
+    bride:
+      name: "Ann Ward"
+      resident: resident/ann-ward
+      condition: Widow
+    dates:
+      - 1871-03-05
+      - 1871-03-12
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+    notes: "\"Given up\" is written in place of the third reading."
+  - number: "65"
+    page: "14"
+    year: 1871
+    groom:
+      name: "James Winfield"
+      resident: resident/james-winfield
+      condition: Widower
+    bride:
+      name: "Betsie Overton"
+      resident: resident/betsey-winfield-born-about-1841
+      condition: Spinster
+    dates:
+      - 1871-03-05
+      - 1871-03-12
+      - 1871-03-19
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 138
+    notes: "Bride's first name corrected from Elizabeth."
+  - number: "66"
+    page: "14"
+    year: 1871
+    groom:
+      name: "William Hall"
+      resident: resident/william-hall-born-about-1849
+      condition: Bachelor
+    bride:
+      name: "Martha Barber"
+      resident: resident/martha-barber-born-about-1850
+      condition: Spinster
+    dates:
+      - 1871-04-09
+      - 1871-04-16
+      - 1871-04-23
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 139
+  - number: "67"
+    page: "14"
+    year: 1871
+    groom:
+      name: "George Matchett"
+      resident: resident/george-matchett-born-about-1852
+    bride:
+      name: "Betsy Riley"
+      resident: resident/betsey-matchett-born-about-1852
+    dates:
+      - 1871-09-03
+      - 1871-09-10
+      - 1871-09-17
+    readers:
+      - name: "J. H. Godber"
+        resident: resident/john-h-godber
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 142
+  - number: "68"
+    page: "14"
+    year: 1871
+    groom:
+      name: "William Henry Bloore"
+      resident: resident/william-henry-bloor-born-about-1851
+      parish: "Bulwell"
+    bride:
+      name: "Mary Ann Morrall"
+      resident: resident/mary-ann-morral-born-about-1851
+    dates:
+      - 1871-09-10
+      - 1871-09-17
+      - 1871-09-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "H. K. Hope"
+        resident: resident/h-k-hope
+        note: "3rd"
+    marriage: 143
+  - number: "69"
+    page: "14"
+    year: 1871
+    groom:
+      name: "William Kinnings"
+      resident: resident/william-kinnings-born-about-1848
+    bride:
+      name: "Sarah Boon"
+      resident: resident/sarah-boon-born-about-1850
+    dates:
+      - 1871-11-26
+      - 1871-12-03
+      - 1871-12-10
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 144
+  - number: "70"
+    page: "15"
+    year: 1872
+    groom:
+      name: "Thomas Baker"
+      resident: resident/thomas-baker-born-about-1844
+      parish: "Berkswich, Staffordshire"
+    bride:
+      name: "Mary Rigley"
+      resident: resident/mary-rigley-born-about-1851
+    dates:
+      - 1872-03-10
+      - 1872-03-17
+      - 1872-03-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 147
+  - number: "71"
+    page: "15"
+    year: 1872
+    groom:
+      name: "Joseph Stevenson"
+      resident: resident/joseph-stevenson-born-about-1848
+    bride:
+      name: "Elizabeth Fisher"
+      resident: resident/elizabeth-fisher-born-about-1848
+    dates:
+      - 1872-03-10
+      - 1872-03-17
+      - 1872-03-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 146
+  - number: "72"
+    page: "15"
+    year: 1872
+    groom:
+      name: "Frederick Barber"
+      resident: resident/frederick-barber-born-about-1852
+    bride:
+      name: "Eliza Ann Watson"
+      resident: resident/eliza-anne-barber-born-about-1856
+      parish: "Stapleford"
+    dates:
+      - 1872-04-07
+      - 1872-04-14
+      - 1872-04-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "3rd"
+  - number: "73"
+    page: "15"
+    year: 1872
+    groom:
+      name: "John Slater"
+      resident: resident/john-slater-born-about-1850
+    bride:
+      name: "Elizabeth Woodall"
+      resident: resident/elizabeth-slater-born-about-1853
+    dates:
+      - 1872-04-28
+      - 1872-05-05
+      - 1872-05-12
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 148
+  - number: "74"
+    page: "15"
+    year: 1872
+    groom:
+      name: "Joseph Carrington"
+      resident: resident/joseph-carrington
+      parish: "Stanley"
+    bride:
+      name: "Ann Riley"
+      resident: resident/ann-riley-3
+    dates:
+      - 1872-06-02
+      - 1872-06-09
+      - 1872-06-16
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd and 3rd"
+  - number: "75"
+    page: "16"
+    year: 1872
+    groom:
+      name: "William Smith"
+      resident: resident/william-smith-born-about-1821
+      condition: Widower
+    bride:
+      name: "Kittie Smith"
+      resident: resident/kitty-smith-born-about-1842
+      condition: Spinster
+    dates:
+      - 1872-09-01
+      - 1872-09-08
+      - 1872-09-15
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "S. Goldney"
+        resident: resident/rev-s-goldney
+        note: "3rd"
+    marriage: 149
+  - number: "76"
+    page: "16"
+    year: 1872
+    groom:
+      name: "John Winfield"
+      resident: resident/john-winfield-born-about-1850
+    bride:
+      name: "Ann Daft"
+      resident: resident/anne-winfield-born-about-1852
+      parish: "Breaston"
+    dates:
+      - 1872-09-22
+      - 1872-09-29
+      - 1872-10-06
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+  - number: "77"
+    page: "16"
+    year: 1872
+    groom:
+      name: "Samuel Calladine"
+      resident: resident/samuel-calladine
+    bride:
+      name: "Mary Cross"
+      resident: resident/mary-cross
+      parish: "Ilkeston"
+    dates:
+      - 1872-09-22
+      - 1872-09-29
+      - 1872-10-06
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+  - number: "78"
+    page: "16"
+    year: 1872
+    groom:
+      name: "Thomas Botham"
+      resident: resident/thomas-botham-born-about-1848
+    bride:
+      name: "Jane Grundy"
+      resident: resident/jane-grundy-born-about-1854
+    dates:
+      - 1872-12-08
+      - 1872-12-15
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st"
+      - name: "S. Pratt"
+        resident: resident/samuel-pratt
+        note: "2nd"
+    marriage: 150
+  - number: "79"
+    page: "16"
+    year: 1872
+    groom:
+      name: "Levi Slater"
+      resident: resident/levi-slater-born-about-1853
+    bride:
+      name: "Sarah Jane Barber"
+      resident: resident/sarah-jane-slater-born-about-1853
+    dates:
+      - 1872-12-08
+      - 1872-12-15
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st"
+      - name: "S. Pratt"
+        resident: resident/samuel-pratt
+        note: "2nd"
+    marriage: 151
+  - number: "80"
+    page: "17"
+    year: 1873
+    groom:
+      name: "Henry Andrews"
+      resident: resident/henry-andrews-born-about-1831
+      condition: Bachelor
+    bride:
+      name: "Elizabeth Grundy"
+      resident: resident/elizabeth-grundy-born-about-1814
+      condition: Widow
+    dates:
+      - 1873-01-19
+      - 1873-01-26
+      - 1873-02-02
+    readers:
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "1st and 3rd"
+      - name: "S. Pratt"
+        resident: resident/samuel-pratt
+        note: "2nd"
+    marriage: 152
+  - number: "81"
+    page: "17"
+    year: 1873
+    groom:
+      name: "Henry Hall"
+      resident: resident/henry-hall-born-about-1850
+    bride:
+      name: "Elizabeth Stafford"
+      resident: resident/elizabeth-stafford-born-about-1851
+    dates:
+      - 1873-01-26
+      - 1873-02-02
+    readers:
+      - name: "S. Pratt"
+        resident: resident/samuel-pratt
+        note: "1st"
+      - name: "John M. Freshfield"
+        resident: resident/rev-j-m-freshfield
+        note: "2nd"
+    marriage: 153
+    notes: "No parish given."
+  - number: "82"
+    page: "17"
+    year: 1873
+    groom:
+      name: "William Perkins"
+      resident: resident/william-perkins-born-about-1849
+    bride:
+      name: "Mary Ann Batty"
+      resident: resident/mary-ann-batty-born-about-1854
+    dates:
+      - 1873-05-04
+      - 1873-05-11
+      - 1873-05-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 154
+  - number: "83"
+    page: "17"
+    year: 1873
+    groom:
+      name: "Joseph Lowe"
+      resident: resident/joseph-lowe-born-about-1831
+      condition: Widower
+    bride:
+      name: "Emma Wollas"
+      resident: resident/emma-lowe-born-about-1837
+      condition: Spinster
+      parish: "Risley"
+    dates:
+      - 1873-05-25
+      - 1873-06-01
+      - 1873-06-08
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "84"
+    page: "17"
+    year: 1873
+    groom:
+      name: "David Zaccheus Bloor"
+      resident: resident/david-zaccheus-bloor-born-about-1848
+    bride:
+      name: "Margaret Winfield"
+      resident: resident/margaret-winfield-born-about-1850
+    dates:
+      - 1873-08-31
+      - 1873-09-07
+      - 1873-09-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "S. Goldney"
+        resident: resident/rev-s-goldney
+        note: "2nd"
+    marriage: 155
+  - number: "85"
+    page: "18"
+    year: 1873
+    groom:
+      name: "William Saville"
+      resident: resident/william-saville
+    bride:
+      name: "Mary Higgett"
+      resident: resident/mary-saville-born-about-1841
+    dates:
+      - 1873-10-05
+      - 1873-10-12
+      - 1873-10-19
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 156
+  - number: "86"
+    page: "18"
+    year: 1873
+    groom:
+      name: "John Portington"
+      resident: resident/john-portington-born-about-1840
+      parish: "Carrington"
+    bride:
+      name: "Mary Ann Bradshaw"
+      resident: resident/mary-ann-bradshaw-born-about-1849
+    dates:
+      - 1873-11-30
+      - 1873-12-07
+      - 1873-12-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 157
+  - number: "87"
+    page: "18"
+    year: 1873
+    groom:
+      name: "Robert Pollard"
+      resident: resident/robert-pollard
+    bride:
+      name: "Ann Fletcher"
+      resident: resident/ann-fletcher-2
+      parish: "Risley"
+    dates:
+      - 1873-12-07
+      - 1873-12-14
+      - 1873-12-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "88"
+    page: "18"
+    year: 1874
+    groom:
+      name: "William Bower"
+      resident: resident/william-bower
+    bride:
+      name: "Lucy Smith"
+      resident: resident/lucy-bower-born-about-1852
+    dates:
+      - 1873-12-21
+      - 1873-12-28
+      - 1874-01-04
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 158
+  - number: "89"
+    page: "18"
+    year: 1874
+    groom:
+      name: "John Moorley"
+      resident: resident/john-moorley-born-about-1851
+      parish: "Sandiacre"
+    bride:
+      name: "Mellicent Pheasant"
+      resident: resident/milicent-pheasant-born-about-1850
+    dates:
+      - 1874-02-01
+      - 1874-02-08
+      - 1874-02-15
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 159
+  - number: "90"
+    page: "19"
+    year: 1874
+    groom:
+      name: "John Kirkland Hazzledine"
+      resident: resident/john-kirkland-hazledine-born-about-1822
+      condition: Widower
+    bride:
+      name: "Elizabeth Wheatly"
+      resident: resident/elizabeth-wheatly
+      condition: Spinster
+      parish: "Kirk Hallam"
+    dates:
+      - 1874-02-22
+      - 1874-03-01
+      - 1874-03-08
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "91"
+    page: "19"
+    year: 1874
+    groom:
+      name: "Charles William Hudson"
+      resident: resident/charles-william-hudson-born-about-1848
+    bride:
+      name: "Mary Ann Winfield"
+      resident: resident/mary-ann-winfield-born-about-1858
+    dates:
+      - 1874-05-10
+      - 1874-05-17
+      - 1874-05-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 160
+  - number: "92"
+    page: "19"
+    year: 1874
+    groom:
+      name: "Joseph Doar"
+      resident: resident/joseph-doar-born-about-1841
+      parish: "Long Clawson, Leicestershire"
+    bride:
+      name: "Jane Jarvis"
+      resident: resident/jane-jarvis-born-about-1844
+    dates:
+      - 1874-06-14
+      - 1874-06-21
+      - 1874-06-28
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 161
+  - number: "93"
+    page: "19"
+    year: 1874
+    groom:
+      name: "William Williamson"
+      resident: resident/william-williamson-born-about-1857
+    bride:
+      name: "Emily Wheeler"
+      resident: resident/emily-wheeler-born-about-1851
+    dates:
+      - 1874-09-27
+      - 1874-10-04
+      - 1874-10-11
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 162
+  - number: "94"
+    page: "19"
+    year: 1874
+    groom:
+      name: "John West"
+      resident: resident/john-west-born-about-1850
+    bride:
+      name: "Annie Teacy"
+      resident: resident/annie-tacey-born-about-1852
+    dates:
+      - 1874-11-08
+      - 1874-11-15
+      - 1874-11-22
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 164
+  - number: "95"
+    page: "20"
+    year: 1874
+    groom:
+      name: "William Minshall Hallam"
+      resident: resident/william-minshull-hallam-born-about-1854
+      parish: "Sandiacre"
+    bride:
+      name: "Martha Barber"
+      resident: resident/martha-barber-born-about-1856
+    dates:
+      - 1874-11-08
+      - 1874-11-15
+      - 1874-11-22
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 163
+  - number: "96"
+    page: "20"
+    year: 1875
+    groom:
+      name: "John Coddington"
+      resident: resident/john-coddington
+    bride:
+      name: "Mary Winfield"
+      resident: resident/mary-coddington-born-about-1855
+    dates:
+      - 1875-01-10
+      - 1875-01-17
+      - 1875-01-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 165
+  - number: "97"
+    page: "20"
+    year: 1875
+    groom:
+      name: "James Hand"
+      resident: resident/james-hand
+      parish: "Sutton Bonington, Nottinghamshire"
+    bride:
+      name: "Mary Jane Hopewell"
+      resident: resident/mary-jane-hopewell
+    dates:
+      - 1875-02-07
+      - 1875-02-14
+      - 1875-02-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "98"
+    page: "20"
+    year: 1875
+    groom:
+      name: "Samuel Willoughby"
+      resident: resident/samuel-willoughby-born-about-1850
+      parish: "Bramcote, Nottinghamshire"
+    bride:
+      name: "Eliza Greaves Severn"
+      resident: resident/eliza-severn-born-about-1855
+    dates:
+      - 1875-03-21
+      - 1875-03-28
+      - 1875-04-04
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 166
+  - number: "99"
+    page: "20"
+    year: 1875
+    groom:
+      name: "Walter Carrington Fowler"
+      resident: resident/walter-carrington-fowler
+    bride:
+      name: "Isabel Innocent Marsh"
+      resident: resident/isabel-innocent-marsh
+      parish: "St Saviour's, Nottingham"
+    dates:
+      - 1875-04-11
+      - 1875-04-18
+      - 1875-04-25
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    notes: "The groom's surname could be Fowler or Fosler."
+  - number: "100"
+    page: "21"
+    year: 1875
+    groom:
+      name: "John Priestley"
+      resident: resident/john-priestley
+    bride:
+      name: "Elizabeth Whiteman"
+      resident: resident/elizabeth-whiteman
+      parish: "Denby"
+    dates:
+      - 1875-04-25
+      - 1875-05-02
+      - 1875-05-09
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "101"
+    page: "21"
+    year: 1875
+    groom:
+      name: "James Bacon"
+      resident: resident/james-bacon-born-about-1852
+    bride:
+      name: "Elizabeth Morrall"
+      resident: resident/elizabeth-morrall-born-about-1855
+    dates:
+      - 1875-06-13
+      - 1875-06-20
+      - 1875-06-27
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 167
+  - number: "102"
+    page: "21"
+    year: 1875
+    groom:
+      name: "George Baines"
+      resident: resident/george-baines
+    bride:
+      name: "Elizabeth Stamper"
+      resident: resident/elizabeth-stamper
+      parish: "Malton, Yorkshire"
+    dates:
+      - 1875-08-01
+      - 1875-08-08
+      - 1875-08-15
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "103"
+    page: "21"
+    year: 1876
+    groom:
+      name: "Thomas Smith"
+      resident: resident/thomas-smith-born-about-1852
+    bride:
+      name: "Fanny Morrall"
+      resident: resident/fanny-smith-born-about-1855
+    dates:
+      - 1876-01-30
+      - 1876-02-06
+      - 1876-02-13
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 169
+  - number: "104"
+    page: "21"
+    year: 1876
+    groom:
+      name: "William Mansfield"
+      resident: resident/william-mansfield-born-about-1855
+    bride:
+      name: "Louisa Boon"
+      resident: resident/louisa-boon-born-about-1855
+    dates:
+      - 1876-02-06
+      - 1876-02-13
+      - 1876-02-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 170
+  - number: "105"
+    page: "22"
+    year: 1876
+    groom:
+      name: "Isaac Attenborough Evans"
+      resident: resident/isaac-attenborough-evans
+      parish: "Ockbrook"
+    bride:
+      name: "Ann Fletcher"
+      resident: resident/ann-fletcher
+    dates:
+      - 1876-07-23
+      - 1876-07-30
+      - 1876-08-06
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 171
+  - number: "106"
+    page: "22"
+    year: 1876
+    groom:
+      name: "William Thomas Millership"
+      resident: resident/william-thomas-millership-born-about-1849
+    bride:
+      name: "Ann Dickens"
+      resident: resident/ann-dickens-born-about-1849
+    dates:
+      - 1876-09-17
+      - 1876-09-24
+      - 1876-10-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 172
+  - number: "107"
+    page: "22"
+    year: 1876
+    groom:
+      name: "John Blackwell"
+      resident: resident/john-blackwell
+    bride:
+      name: "Ann Johnson"
+      resident: resident/ann-johnson
+      parish: "Bramcote, Nottinghamshire"
+    dates:
+      - 1876-09-24
+      - 1876-10-01
+      - 1876-10-08
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "108"
+    page: "22"
+    year: 1876
+    groom:
+      name: "William Newton"
+      resident: resident/william-newton-born-about-1850
+    bride:
+      name: "Mary Ann Bannister"
+      resident: resident/mary-ann-bannister-born-about-1856
+      parish: "Gainsborough, Lincolnshire"
+    dates:
+      - 1876-11-05
+      - 1876-11-12
+      - 1876-11-19
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 173
+  - number: "109"
+    page: "22"
+    year: 1876
+    groom:
+      name: "Arthur Scattergood"
+      resident: resident/arthur-scattergood-born-about-1856
+    bride:
+      name: "Ada Post"
+      resident: resident/ada-scattergood
+      parish: "Kibworth Harcourt, Leicestershire"
+    dates:
+      - 1876-12-03
+      - 1876-12-10
+      - 1876-12-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "110"
+    page: "23"
+    year: 1876
+    groom:
+      name: "George Newton Barkes"
+      resident: resident/george-newton-barks
+    bride:
+      name: "Ruth Smith"
+      resident: resident/edith-ruth-barks-born-about-1854
+    dates:
+      - 1876-12-10
+      - 1876-12-17
+      - 1876-12-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 174
+  - number: "111"
+    page: "23"
+    year: 1877
+    groom:
+      name: "Thomas Barber"
+      resident: resident/thomas-barber
+    bride:
+      name: "Jane Wilson"
+      resident: resident/jane-barber-born-about-1859
+    dates:
+      - 1877-01-28
+      - 1877-02-04
+      - 1877-02-11
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 175
+  - number: "112"
+    page: "23"
+    year: 1877
+    groom:
+      name: "Samuel Sisson"
+      resident: resident/samuel-sisson-born-about-1856
+    bride:
+      name: "Mary Ann Gadd"
+      resident: resident/mary-ann-gadd-born-about-1852
+      parish: "Bramcote, Nottinghamshire"
+    dates:
+      - 1877-03-18
+      - 1877-03-25
+      - 1877-04-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 176
+  - number: "113"
+    page: "23"
+    year: 1877
+    groom:
+      name: "Richard Jarvis"
+      resident: resident/richard-jarvis-born-about-1853
+    bride:
+      name: "Eliza Sutton"
+      resident: resident/eliza-jarvis-born-about-1879
+      parish: "Duffield"
+    dates:
+      - 1877-05-06
+      - 1877-05-13
+      - 1877-05-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "2nd"
+  - number: "114"
+    page: "23"
+    year: 1877
+    groom:
+      name: "William Grainger"
+      resident: resident/william-grainger-born-about-1856
+      parish: "Selston, Nottinghamshire"
+    bride:
+      name: "Louisa Pearson"
+      resident: resident/louisa-pearson-born-about-1855
+    dates:
+      - 1877-06-03
+      - 1877-06-10
+      - 1877-06-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 177
+  - number: "115"
+    page: "24"
+    year: 1877
+    groom:
+      name: "Thomas Skillin"
+      resident: resident/thomas-skillin-born-about-1851
+      parish: "St George's, Hanover Square, London"
+    bride:
+      name: "Katherine Mee"
+      resident: resident/catherine-mee-born-about-1850
+    dates:
+      - 1877-06-10
+      - 1877-06-17
+      - 1877-06-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 178
+  - number: "116"
+    page: "24"
+    year: 1878
+    groom:
+      name: "John Pheasant"
+      resident: resident/john-pheasant-2
+    bride:
+      name: "Ann Barker"
+      resident: resident/ann-barker
+      parish: "St James's, Litchurch, Derby"
+    dates:
+      - 1878-03-24
+      - 1878-03-31
+      - 1878-04-07
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "117"
+    page: "24"
+    year: 1878
+    groom:
+      name: "George York"
+      resident: resident/george-york-born-about-1854
+      parish: "Stapleford"
+    bride:
+      name: "Mary Ann Frost"
+      resident: resident/mary-ann-frost-born-about-1858
+    dates:
+      - 1878-04-07
+      - 1878-04-14
+      - 1878-04-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 179
+  - number: "118"
+    page: "24"
+    year: 1878
+    groom:
+      name: "Frederick Coe"
+      resident: resident/frederick-coe-born-about-1857
+    bride:
+      name: "Alice Ellen Bradshaw"
+      resident: resident/alice-coe
+    dates:
+      - 1878-04-21
+      - 1878-04-28
+      - 1878-05-05
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 180
+  - number: "119"
+    page: "24"
+    year: 1878
+    groom:
+      name: "James Bush"
+      resident: resident/james-bush-born-about-1858
+      parish: "Ilkeston"
+    bride:
+      name: "Harriot Frost"
+      resident: resident/harriet-bush-born-about-1860
+    dates:
+      - 1878-06-02
+      - 1878-06-09
+      - 1878-06-16
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 182
+  - number: "120"
+    page: "25"
+    year: 1878
+    groom:
+      name: "Paul Houghton"
+      resident: resident/paul-houghton-born-about-1853
+      parish: "Pinxton"
+    bride:
+      name: "Sarah Riley"
+      resident: resident/sarah-riley-born-about-1851
+    dates:
+      - 1878-06-16
+      - 1878-06-23
+      - 1878-06-30
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 181
+  - number: "121"
+    page: "25"
+    year: 1878
+    groom:
+      name: "Arthur Seals"
+      resident: resident/arthur-seals-born-about-1856
+    bride:
+      name: "Mary Smith"
+      resident: resident/mary-smith-born-about-1857
+      parish: "Stapleford"
+    dates:
+      - 1878-10-13
+      - 1878-10-20
+      - 1878-10-27
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 183
+  - number: "122"
+    page: "25"
+    year: 1879
+    groom:
+      name: "John Smith"
+      resident: resident/john-smith-seven-oaks
+    bride:
+      name: "Elizabeth Perkins"
+      resident: resident/elizabeth-smith-born-about-1854
+    dates:
+      - 1879-08-31
+      - 1879-09-07
+      - 1879-09-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 184
+  - number: "123"
+    page: "25"
+    year: 1880
+    groom:
+      name: "William Thornley"
+      resident: resident/william-thornley-born-about-1837
+      condition: Widower
+    bride:
+      name: "Hannah Hancock"
+      resident: resident/hannah-thornley
+      condition: Widow
+    dates:
+      - 1880-01-25
+      - 1880-02-01
+      - 1880-02-08
+    readers:
+      - name: "John Adams"
+        resident: resident/rev-john-adams
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 186
+  - number: "124"
+    page: "25"
+    year: 1880
+    groom:
+      name: "Tom Fisher"
+      resident: resident/tom-fisher-born-about-1820
+    bride:
+      name: "Ann Green"
+      resident: resident/ann-green-born-about-1814
+    dates:
+      - 1880-03-14
+      - 1880-03-21
+      - 1880-03-28
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 187
+  - number: "125"
+    page: "26"
+    year: 1880
+    groom:
+      name: "Thomas Henry Broad"
+      resident: resident/thomas-henry-broad-born-about-1855
+    bride:
+      name: "Sarah Bryon Pearson"
+      resident: resident/sarah-b-broad-born-about-1859
+    dates:
+      - 1880-04-25
+      - 1880-05-02
+      - 1880-05-09
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 188
+  - number: "126"
+    page: "26"
+    year: 1880
+    groom:
+      name: "Henry Smith"
+      resident: resident/henry-smith-born-about-1859
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Mary Jane Buzwell"
+      resident: resident/mary-jane-buzwell-born-about-1860
+    dates:
+      - 1880-09-12
+      - 1880-09-19
+      - 1880-09-26
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 189
+  - number: "127"
+    page: "26"
+    year: 1880
+    groom:
+      name: "John Albert Clulow"
+      resident: resident/john-albert-clulow-born-about-1858
+    bride:
+      name: "Alice Elizabeth Hancock"
+      resident: resident/alice-elizth-hancock-born-about-1864
+    dates:
+      - 1880-10-31
+      - 1880-11-07
+      - 1880-11-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 190
+  - number: "128"
+    page: "26"
+    year: 1880
+    groom:
+      name: "Joseph Wilson"
+      resident: resident/joseph-wilson
+    bride:
+      name: "Julia Tomlinson"
+      resident: resident/julia-tomlinson
+      parish: "West Hallam"
+    dates:
+      - 1880-11-07
+      - 1880-11-14
+      - 1880-11-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "129"
+    page: "26"
+    year: 1881
+    groom:
+      name: "George Oliver"
+      resident: resident/george-oliver-born-about-1849
+    bride:
+      name: "Catharine Margaret Whitehouse"
+      resident: resident/catharine-margaret-whitehouse
+      parish: "St Mary the Virgin, Sedgley, Staffordshire"
+    dates:
+      - 1881-05-22
+      - 1881-05-29
+      - 1881-06-05
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "130"
+    page: "27"
+    year: 1881
+    groom:
+      name: "Frederick John George Osborne"
+      resident: resident/frederick-john-george-osborne-born-about-1862
+    bride:
+      name: "Mary Stevenson"
+      resident: resident/mary-stevenson-born-about-1862
+    dates:
+      - 1881-05-22
+      - 1881-05-29
+      - 1881-06-05
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 191
+  - number: "131"
+    page: "27"
+    year: 1881
+    groom:
+      name: "Amos Smith"
+      resident: resident/amos-smith
+    bride:
+      name: "Hannah Morrall"
+      resident: resident/hannah-smith-born-about-1861
+    dates:
+      - 1881-07-03
+      - 1881-07-10
+      - 1881-07-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 192
+  - number: "132"
+    page: "27"
+    year: 1881
+    groom:
+      name: "Nathan Nutbrown"
+      resident: resident/nathan-nuttbrown-born-about-1858
+      parish: "St Mary's, Sheffield"
+    bride:
+      name: "Fanney Mariah Barker"
+      resident: resident/fanny-mariah-barker-born-about-1856
+    dates:
+      - 1881-07-10
+      - 1881-07-17
+      - 1881-07-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 193
+  - number: "133"
+    page: "27"
+    year: 1881
+    groom:
+      name: "John William Thompson"
+      resident: resident/john-william-thompson-born-about-1857
+    bride:
+      name: "Mary Alice Paling"
+      resident: resident/mary-alice-paling
+      parish: "Trowell"
+    dates:
+      - 1881-08-21
+      - 1881-08-28
+      - 1881-09-04
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "134"
+    page: "27"
+    year: 1881
+    groom:
+      name: "Joseph Thompson Smith"
+      resident: resident/joseph-thompson-smith-born-about-1847
+      condition: Widower
+    bride:
+      name: "Clara Barber"
+      resident: resident/clara-smith-born-about-1851
+      condition: Spinster
+    dates:
+      - 1881-09-04
+      - 1881-09-11
+      - 1881-09-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 194
+  - number: "135"
+    page: "28"
+    year: 1881
+    groom:
+      name: "Arthur Stafford"
+      resident: resident/arthur-stafford-born-about-1853
+      parish: "New Wortley, Leeds"
+    bride:
+      name: "Sarah Jane Fawcett"
+      resident: resident/sarah-jane-fawcett-born-about-1860
+    dates:
+      - 1881-09-11
+      - 1881-09-18
+      - 1881-09-25
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 195
+  - number: "136"
+    page: "28"
+    year: 1881
+    groom:
+      name: "Frederic Green"
+      resident: resident/frederick-green-born-about-1854
+      parish: "Ilkeston"
+    bride:
+      name: "Mary Jane Pheasant"
+      resident: resident/mary-j-pheasant-born-about-1855
+    dates:
+      - 1881-10-16
+      - 1881-10-23
+      - 1881-10-30
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 196
+  - number: "137"
+    page: "28"
+    year: 1882
+    groom:
+      name: "John Thomas Hancock"
+      resident: resident/john-thomas-hancock-born-about-1861
+    bride:
+      name: "Martha Thornley"
+      resident: resident/martha-hancock-born-about-1862
+    dates:
+      - 1882-09-10
+      - 1882-09-17
+      - 1882-09-24
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 197
+  - number: "138"
+    page: "28"
+    year: 1882
+    groom:
+      name: "John Hazzledine"
+      resident: resident/john-hazledine-born-about-1858
+    bride:
+      name: "Elizabeth Ann Gertrude Kirk"
+      resident: resident/elizabeth-ann-gertrude-kirk
+      parish: "Loughborough"
+    dates:
+      - 1882-10-15
+      - 1882-10-22
+      - 1882-10-29
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "2nd"
+  - number: "139"
+    page: "28"
+    year: 1882
+    groom:
+      name: "Joseph Hall"
+      resident: resident/joseph-hall-born-about-1857
+    bride:
+      name: "Hannah Botham"
+      resident: resident/hannah-hall-born-about-1858
+      parish: "Sandiacre"
+    dates:
+      - 1882-11-12
+      - 1882-11-19
+      - 1882-11-26
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "140"
+    page: "29"
+    year: 1882
+    groom:
+      name: "Francis Parnham"
+      resident: resident/frank-parnham-born-about-1858
+      parish: "Colston Bassett, Nottinghamshire"
+    bride:
+      name: "Elizabeth Ann Sisson"
+      resident: resident/elizth-ann-sisson-born-about-1862
+    dates:
+      - 1882-11-26
+      - 1882-12-03
+      - 1882-12-10
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 198
+  - number: "141"
+    page: "29"
+    year: 1883
+    groom:
+      name: "Edward Stevenson"
+      resident: resident/edward-stevenson-born-about-1861
+    bride:
+      name: "Elizabeth Sadler"
+      resident: resident/sarah-elizabeth-stevenson-born-about-1862
+    dates:
+      - 1882-12-31
+      - 1883-01-07
+      - 1883-01-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "3rd"
+    marriage: 199
+  - number: "142"
+    page: "29"
+    year: 1883
+    groom:
+      name: "Alfred John Balmforth"
+      resident: resident/alfred-john-balmforth
+      condition: Widower
+    bride:
+      name: "Elizabeth Gill"
+      resident: resident/elizabeth-gill
+      parish: "St Ann's, Nottingham"
+    dates:
+      - 1883-02-11
+      - 1883-02-18
+      - 1883-02-25
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "143"
+    page: "29"
+    year: 1883
+    groom:
+      name: "Samuel Wilson"
+      resident: resident/samuel-wilson-born-about-1859
+      parish: "Radcliffe-on-Trent"
+    bride:
+      name: "Mary Fletcher"
+      resident: resident/mary-fletcher-born-about-1859
+    dates:
+      - 1883-03-25
+      - 1883-04-01
+      - 1883-04-08
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "3rd"
+    marriage: 200
+  - number: "144"
+    page: "29"
+    year: 1883
+    groom:
+      name: "Amos Edward Riley"
+      resident: resident/amos-edward-riley
+    bride:
+      name: "Selina Riley"
+      resident: resident/selina-riley-born-about-1861-2
+    dates:
+      - 1883-04-22
+      - 1883-04-29
+      - 1883-05-06
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 202
+  - number: "145"
+    page: "29a"
+    year: 1883
+    groom:
+      name: "George Hall"
+      resident: resident/george-hall
+    bride:
+      name: "Ann Sopiah Carter"
+      resident: resident/ann-sophia-hall-born-about-1861
+    dates:
+      - 1883-04-29
+      - 1883-05-06
+      - 1883-05-13
+    readers:
+      - name: "A. H. C. Trewman"
+        resident: resident/rev-trewman
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 201
+  - number: "146"
+    page: "29a"
+    year: 1884
+    groom:
+      name: "Charles Bush"
+      resident: resident/charles-bush-born-about-1865
+    bride:
+      name: "Sarah Ann Winfield"
+      resident: resident/sarah-a-winfield-born-about-1865
+    dates:
+      - 1884-02-10
+      - 1884-02-17
+      - 1884-02-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 203
+  - number: "147"
+    page: "29a"
+    year: 1884
+    groom:
+      name: "Joseph Proctor"
+      resident: resident/joseph-proctor
+    bride:
+      name: "Clara Page"
+      resident: resident/clara-page
+    dates:
+      - 1884-05-04
+      - 1884-05-11
+      - 1884-05-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "2nd"
+  - number: "148"
+    page: "29a"
+    year: 1884
+    groom:
+      name: "Henry Clifford"
+      resident: resident/henry-clifford-born-about-1861
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Sarah Hopewell"
+      resident: resident/sarah-hopewell-born-about-1867
+    dates:
+      - 1884-06-08
+      - 1884-06-15
+      - 1884-06-22
+    readers:
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 204
+  - number: "149"
+    page: "29a"
+    year: 1884
+    groom:
+      name: "Louis Sisson"
+      resident: resident/louis-sisson
+    bride:
+      name: "Ellen Seals Pass"
+      resident: resident/ellen-sisson-born-about-1859
+    dates:
+      - 1884-06-29
+      - 1884-07-06
+      - 1884-07-13
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "3rd"
+    marriage: 205
+  - number: "150"
+    page: "30"
+    year: 1884
+    groom:
+      name: "Charles Arbon"
+      resident: resident/charles-arbon
+      parish: "Ilkeston"
+    bride:
+      name: "Mary Ann Redgate"
+      resident: resident/mary-arbon-born-about-1862
+    dates:
+      - 1884-08-03
+      - 1884-08-10
+      - 1884-08-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "2nd"
+  - number: "151"
+    page: "30"
+    year: 1884
+    groom:
+      name: "Arthur Herbert Barber"
+      resident: resident/arthur-herbert-barber
+    bride:
+      name: "Louisa Moss"
+      resident: resident/louisa-barber-born-about-1863
+      parish: "Ilkeston"
+    dates:
+      - 1884-10-26
+      - 1884-11-02
+      - 1884-11-09
+    readers:
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "152"
+    page: "30"
+    year: 1884
+    groom:
+      name: "Samuel Greenhough"
+      resident: resident/samuel-greenhough-born-about-1862
+      parish: "Ilkeston"
+    bride:
+      name: "Emma Jane Moorley"
+      resident: resident/emma-jane-morley-born-about-1866
+    dates:
+      - 1884-11-30
+      - 1884-12-07
+      - 1884-12-14
+    readers:
+      - name: "Nigel Madan"
+        resident: resident/rev-nigel-madan
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "3rd"
+    marriage: 206
+    notes: "Third date is written as 13 December, which was a Saturday."
+  - number: "153"
+    page: "30"
+    year: 1885
+    groom:
+      name: "John Chambers"
+      resident: resident/john-chambers-born-about-1860
+    bride:
+      name: "Sarah Elizabeth Repton"
+      resident: resident/sarah-elizabeth-chambers-born-about-1862
+    dates:
+      - 1885-04-12
+      - 1885-04-19
+      - 1885-04-26
+    readers:
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "1st and 3rd"
+      - name: "John H. Godber"
+        resident: resident/john-h-godber
+        note: "2nd"
+    marriage: 207
+  - number: "154"
+    page: "30"
+    year: 1885
+    groom:
+      name: "David Morral"
+      resident: resident/david-morral
+    bride:
+      name: "Sarah Elizabeth Brooks"
+      resident: resident/sarah-elizabeth-morral-born-about-1860
+      parish: "Calverton, Nottinghamshire"
+    dates:
+      - 1885-04-12
+      - 1885-04-19
+      - 1885-04-26
+    readers:
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "1st and 3rd"
+      - name: "John H. Godber"
+        resident: resident/john-h-godber
+        note: "2nd"
+  - number: "155"
+    page: "31"
+    year: 1885
+    groom:
+      name: "John Arthur Salt"
+      resident: resident/john-arthur-salt
+    bride:
+      name: "Eliza Batty"
+      resident: resident/eliza-roome-born-about-1867
+    dates:
+      - 1885-10-18
+      - 1885-10-25
+      - 1885-11-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "E. H. Kinder"
+        resident: resident/rev-e-h-kinder
+        note: "2nd"
+    marriage: 208
+  - number: "156"
+    page: "31"
+    year: 1886
+    groom:
+      name: "William Batty"
+      resident: resident/william-batty-born-about-1865
+    bride:
+      name: "Elizabeth Lowe"
+      resident: resident/elizabeth-batty-born-about-1865
+      parish: "Newtown, Shropshire"
+    dates:
+      - 1886-01-31
+      - 1886-02-07
+      - 1886-02-14
+    readers:
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "157"
+    page: "31"
+    year: 1886
+    groom:
+      name: "John Smith"
+      resident: resident/john-smith-gamekeeper
+    bride:
+      name: "Mary Ann Seales Mee"
+      resident: resident/mary-ann-seals-smith-born-about-1866
+    dates:
+      - 1886-04-25
+      - 1886-05-02
+      - 1886-05-09
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "F. W. Dickenson"
+        resident: resident/f-w-dickenson
+        note: "3rd"
+    marriage: 209
+  - number: "158"
+    page: "31"
+    year: 1886
+    groom:
+      name: "Finlay Hamilton"
+      resident: resident/finlay-hamilton-born-about-1858
+      parish: "Shepton Mallet, Somerset"
+    bride:
+      name: "Katherine Murchie"
+      resident: resident/catherine-murchie-born-about-1856
+    dates:
+      - 1886-09-19
+      - 1886-09-26
+      - 1886-10-03
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 210
+  - number: "159"
+    page: "31"
+    year: 1886
+    groom:
+      name: "George Henry Pheasant"
+      resident: resident/george-henry-pheasant
+    bride:
+      name: "Ruth Everley"
+      resident: resident/ruth-pheasant-born-about-1866
+      parish: "Dale Abbey"
+    dates:
+      - 1886-11-28
+      - 1886-12-05
+      - 1886-12-12
+    readers:
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "160"
+    page: "32"
+    year: 1887
+    groom:
+      name: "Thomas Meakin"
+      resident: resident/thomas-meakin-born-about-1860
+      parish: "Kimberley, parish of Greasley, Nottinghamshire"
+    bride:
+      name: "Emma Smith Hawkins"
+      resident: resident/emma-smith-hawkins-born-about-1866
+    dates:
+      - 1887-01-16
+      - 1887-01-23
+      - 1887-01-30
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "J. E. Philipps"
+        resident: resident/rev-j-e-philipps
+        note: "2nd"
+    marriage: 211
+  - number: "161"
+    page: "32"
+    year: 1887
+    groom:
+      name: "Julius Newton"
+      resident: resident/julius-newton
+    bride:
+      name: "Mary Ann Mee"
+      resident: resident/mary-ann-newton-born-about-1857
+    dates:
+      - 1887-09-11
+      - 1887-09-18
+      - 1887-09-25
+    readers:
+      - name: "J. E. Philipps"
+        resident: resident/rev-j-e-philipps
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 212
+  - number: "162"
+    page: "32"
+    year: 1888
+    groom:
+      name: "Thomas Boughton"
+      resident: resident/thomas-boughton
+      condition: Widower
+      parish: "Holy Trinity, Leicester"
+    bride:
+      name: "Mary Elizabeth Thompson"
+      resident: resident/mary-elizabeth-thompson
+      condition: Spinster
+    dates:
+      - 1888-04-22
+      - 1888-04-29
+      - 1888-05-06
+    readers:
+      - name: "John H. Godber"
+        resident: resident/john-h-godber
+        note: "1st"
+      - name: "J. E. Philipps"
+        resident: resident/rev-j-e-philipps
+        note: "2nd and 3rd"
+  - number: "163"
+    page: "32"
+    year: 1888
+    groom:
+      name: "Joseph Rufus Hawkins"
+      resident: resident/joseph-rufus-hawkins
+    bride:
+      name: "Isabella Raynor"
+      resident: resident/isabella-raynor
+      parish: "Sandiacre"
+    dates:
+      - 1888-04-29
+      - 1888-05-06
+      - 1888-05-13
+    readers:
+      - name: "J. E. Philipps"
+        resident: resident/rev-j-e-philipps
+  - number: "164"
+    page: "32"
+    year: 1888
+    groom:
+      name: "Samuel Mee"
+      resident: resident/samuel-mee
+    bride:
+      name: "Ann Ellen Sampson"
+      resident: resident/ann-ellen-sampson
+      parish: "Sandiacre"
+    dates:
+      - 1888-11-25
+      - 1888-12-02
+      - 1888-12-09
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "165"
+    page: "33"
+    year: 1889
+    groom:
+      name: "Joseph Smith"
+      resident: resident/joseph-smith-born-about-1867
+    bride:
+      name: "Sarah Smith"
+      resident: resident/sarah-smith-born-about-1868
+    dates:
+      - 1889-03-17
+      - 1889-03-24
+      - 1889-03-31
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 213
+  - number: "166"
+    page: "33"
+    year: 1889
+    groom:
+      name: "Thomas Tomlinson"
+      resident: resident/thomas-tomlinson-born-about-1865
+      parish: "Elsham, Lincolnshire"
+    bride:
+      name: "Elizabeth Ann Crampton"
+      resident: resident/elizabeth-ann-tomlinson-born-about-1867
+    dates:
+      - 1889-06-02
+      - 1889-06-09
+      - 1889-06-16
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 214
+  - number: "167"
+    page: "33"
+    year: 1889
+    groom:
+      name: "John William Carrington"
+      resident: resident/john-william-carrington-born-about-1864
+      parish: "Sandiacre"
+    bride:
+      name: "Sarah Ann Hurt"
+      resident: resident/sarah-ann-hurt-born-about-1863
+    dates:
+      - 1889-06-30
+      - 1889-07-07
+      - 1889-07-14
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 215
+  - number: "168"
+    page: "33"
+    year: 1889
+    groom:
+      name: "George Draper"
+      resident: resident/george-draper
+      parish: "St Peter's, Derby"
+    bride:
+      name: "Mary Ann Lowe"
+      resident: resident/mary-a-lowe-born-about-1868
+    dates:
+      - 1889-08-25
+      - 1889-09-01
+      - 1889-09-08
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "169"
+    page: "33"
+    year: 1889
+    groom:
+      name: "John Thornley"
+      resident: resident/john-thornley
+    bride:
+      name: "Sarah Purdy"
+      resident: resident/sarah-anne-thornley-born-about-1865
+    dates:
+      - 1889-12-15
+      - 1889-12-22
+      - 1889-12-29
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 216
+  - number: "170"
+    page: "34"
+    year: 1890
+    groom:
+      name: "William Henry Hunt"
+      resident: resident/william-henry-hunt-born-about-1868
+      parish: "Riddings, parish of Alfreton"
+    bride:
+      name: "Marion Sisson"
+      resident: resident/marian-sisson-born-about-1869
+    dates:
+      - 1890-02-09
+      - 1890-02-16
+      - 1890-02-23
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 217
+  - number: "171"
+    page: "34"
+    year: 1890
+    groom:
+      name: "Luke Marshall"
+      resident: resident/luke-marshall-born-about-1867
+    bride:
+      name: "Elizabeth Ann Winfield"
+      resident: resident/elizth-ann-marshall-born-about-1871
+    dates:
+      - 1890-06-22
+      - 1890-06-29
+      - 1890-07-06
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 218
+  - number: "172"
+    page: "34"
+    year: 1891
+    groom:
+      name: "George Richard Smith"
+      resident: resident/george-richard-smith-born-about-1868
+    bride:
+      name: "Hannah Lilley"
+      resident: resident/hannah-lilley-born-about-1871
+    dates:
+      - 1891-01-04
+      - 1891-01-11
+      - 1891-01-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 219
+  - number: "173"
+    page: "34"
+    year: 1891
+    groom:
+      name: "Thomas David Hanson"
+      resident: resident/thomas-david-hanson-born-about-1868
+    bride:
+      name: "Elizabeth Dakin"
+      resident: resident/elizabeth-dakin
+      parish: "Stapleford"
+    dates:
+      - 1891-02-08
+      - 1891-02-15
+      - 1891-02-22
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+  - number: "174"
+    page: "34"
+    year: 1891
+    groom:
+      name: "David Thompson"
+      resident: resident/david-thompson-born-about-1864
+    bride:
+      name: "Elizabeth Helen Hind"
+      resident: resident/elizabeth-helen-hind
+      parish: "Cossall"
+    dates:
+      - 1891-03-01
+      - 1891-03-08
+      - 1891-03-15
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+  - number: "175"
+    page: "35"
+    year: 1891
+    groom:
+      name: "Samuel Crichley"
+      resident: resident/samuel-clarke-crichley-born-about-1869
+    bride:
+      name: "Emily Dodd"
+      resident: resident/emily-dodd-born-about-1869
+      parish: "All Saints, Knightsbridge, London"
+    dates:
+      - 1891-10-18
+      - 1891-10-25
+      - 1891-11-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd and 3rd"
+    marriage: 220
+  - number: "176"
+    page: "35"
+    year: 1891
+    groom:
+      name: "William Hollingsworth"
+      resident: resident/mr-hollingworth
+      condition: Widower
+    bride:
+      name: "Sarah Ann Kyte"
+      resident: resident/sarah-ann-kyte
+      condition: Widow
+      parish: "Stanley"
+    dates:
+      - 1891-11-15
+      - 1891-11-22
+      - 1891-11-29
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 221
+  - number: "177"
+    page: "35"
+    year: 1892
+    groom:
+      name: "Robert Hall"
+      resident: resident/robert-hall-2
+      condition: Widower
+      parish: "Ilkeston"
+    bride:
+      name: "Mary Carter"
+      resident: resident/mary-carter
+    dates:
+      - 1892-01-17
+      - 1892-01-24
+      - 1892-01-31
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+  - number: "178"
+    page: "35"
+    year: 1892
+    groom:
+      name: "John Sisson"
+      resident: resident/john-sisson-2
+    bride:
+      name: "Kate Abel"
+      resident: resident/kate-abell
+      parish: "Beeston, Nottinghamshire"
+    dates:
+      - 1892-02-07
+      - 1892-02-14
+      - 1892-02-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+  - number: "179"
+    page: "35"
+    year: 1892
+    groom:
+      name: "George Adams"
+      resident: resident/george-adams
+    bride:
+      name: "Mary Maria Hall"
+      resident: resident/mary-maria-adams-born-about-1867
+    dates:
+      - 1892-04-03
+      - 1892-04-10
+      - 1892-04-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 224
+  - number: "180"
+    page: "36"
+    year: 1892
+    groom:
+      name: "Frederick Goodman"
+      resident: resident/fred-goodman-born-about-1870
+    bride:
+      name: "Sarah Jane Barber"
+      resident: resident/sarah-jane-goodman-born-about-1870
+    dates:
+      - 1892-04-03
+      - 1892-04-10
+      - 1892-04-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 223
+  - number: "181"
+    page: "36"
+    year: 1892
+    groom:
+      name: "Charles Alfred Blatherwick"
+      resident: resident/charles-alfred-blatherwick
+    bride:
+      name: "Lizzie Ann Foster"
+      resident: resident/lizzie-ann-foster
+      parish: "Thurgarton, Nottinghamshire"
+    dates:
+      - 1892-04-10
+      - 1892-04-17
+      - 1892-04-24
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+  - number: "182"
+    page: "36"
+    year: 1892
+    groom:
+      name: "Samuel Seals"
+      resident: resident/samuel-seals-born-about-1864
+    bride:
+      name: "Sarah Ann Hart"
+      resident: resident/sarah-ann-hart
+      parish: "Knipton, Leicestershire"
+    dates:
+      - 1892-07-24
+      - 1892-07-31
+      - 1892-08-07
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+  - number: "183"
+    page: "36"
+    year: 1892
+    groom:
+      name: "George Augustus Repton"
+      resident: resident/george-augustus-repton-born-about-1867
+    bride:
+      name: "Mary Elizabeth Severn"
+      resident: resident/mary-elizabeth-repton-born-about-1868
+      parish: "Hallam Fields, parish of Ilkeston"
+    dates:
+      - 1892-10-02
+      - 1892-10-09
+      - 1892-10-16
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+    marriage: 225
+  - number: "184"
+    page: "36"
+    year: 1892
+    groom:
+      name: "Alfred James Dyke"
+      resident: resident/alfred-james-dyke-born-about-1852
+      parish: "St Mary, Islington"
+    bride:
+      name: "Mary Diana Smith"
+      resident: resident/mary-smith-born-about-1865
+    dates:
+      - 1892-12-11
+      - 1892-12-18
+      - 1892-12-25
+    readers:
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 226
+  - number: "185"
+    page: "37"
+    year: 1893
+    groom:
+      name: "Christopher Cullen"
+      resident: resident/christopher-cullen-born-about-1868
+      parish: "Sandiacre"
+    bride:
+      name: "Hannah Stevenson"
+      resident: resident/hannah-stevenson-born-about-1869
+    dates:
+      - 1893-04-23
+      - 1893-04-30
+      - 1893-05-07
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 227
+  - number: "186"
+    page: "37"
+    year: 1893
+    groom:
+      name: "John Bland"
+      resident: resident/john-bland
+      parish: "Felley, Nottinghamshire"
+    bride:
+      name: "Ann Sarah Stafford"
+      resident: resident/ann-sarah-stafford
+    dates:
+      - 1893-06-04
+      - 1893-06-11
+      - 1893-06-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Jesse Brett"
+        resident: resident/jesse-brett
+        note: "2nd"
+  - number: "187"
+    page: "37"
+    year: 1893
+    groom:
+      name: "Henry Adams"
+      resident: resident/henry-adams-3
+    bride:
+      name: "Mary Moorley"
+      resident: resident/mary-moorley
+      parish: "Sandiacre"
+    dates:
+      - 1893-10-22
+      - 1893-10-29
+      - 1893-11-05
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "188"
+    page: "37"
+    year: 1894
+    groom:
+      name: "Jabez Hopewell"
+      resident: resident/jabez-hopwell-born-about-1872
+    bride:
+      name: "Ruth Clifford"
+      resident: resident/ruth-hopwell-born-about-1873
+      parish: "Stapleford, Nottinghamshire"
+    dates:
+      - 1894-04-29
+      - 1894-05-06
+      - 1894-05-13
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "3rd"
+    marriage: 228
+  - number: "189"
+    page: "37"
+    year: 1894
+    groom:
+      name: "John Edward Tunstall"
+      resident: resident/john-edward-tunstall-born-about-1870
+      parish: "Pear Tree, Derby"
+    bride:
+      name: "Ruth Ellen Hancock"
+      resident: resident/ruth-ellen-tunstall-born-about-1875
+    dates:
+      - 1894-05-06
+      - 1894-05-13
+      - 1894-05-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd"
+    marriage: 229
+  - number: "190"
+    page: "38"
+    year: 1894
+    groom:
+      name: "William Fox"
+      resident: resident/rev-w-fox
+    bride:
+      name: "Edith Marian Longden"
+      resident: resident/edith-marian-longden-born-about-1872
+    dates:
+      - 1894-05-27
+      - 1894-06-03
+      - 1894-06-10
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 3rd"
+      - name: "John S. Massey"
+        resident: resident/rev-john-s-massey
+        note: "2nd"
+    marriage: 230
+  - number: "191"
+    page: "38"
+    year: 1894
+    groom:
+      name: "William Henry Repton"
+      resident: resident/william-henry-repton-born-about-1871
+    bride:
+      name: "Florence Ada Hurt"
+      resident: resident/florance-hunt-born-about-1872
+    dates:
+      - 1894-06-10
+      - 1894-06-17
+      - 1894-06-24
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 231
+  - number: "192"
+    page: "38"
+    year: 1894
+    groom:
+      name: "Thomas Ankers"
+      resident: resident/thomas-ankers
+    bride:
+      name: "Eliza Fletcher"
+      resident: resident/eliza-ankers-born-about-1874
+    dates:
+      - 1894-07-15
+      - 1894-07-22
+      - 1894-07-29
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 232
+  - number: "193"
+    page: "38"
+    year: 1894
+    groom:
+      name: "John Arthur Dalley"
+      resident: resident/john-arthur-dalley
+    bride:
+      name: "Mary Bradden"
+      resident: resident/mary-bradden
+      parish: "Clay Cross"
+    dates:
+      - 1894-07-29
+      - 1894-08-05
+      - 1894-08-12
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "3rd"
+  - number: "194"
+    page: "38"
+    year: 1894
+    groom:
+      name: "Allen Hall"
+      resident: resident/allan-hall-born-about-1870
+      parish: "Stapleford"
+    bride:
+      name: "Betsy Ankers"
+      resident: resident/betsey-ankers-born-about-1874
+    dates:
+      - 1894-08-19
+      - 1894-08-26
+      - 1894-09-02
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd"
+    marriage: 233
+  - number: "194b"
+    page: "39"
+    year: 1894
+    groom:
+      name: "James William Shimwell"
+      resident: resident/james-william-shimwell-born-about-1868
+    bride:
+      name: "Annie Elizabeth Sadler"
+      resident: resident/annie-elizabeth-sadler-born-about-1869
+      parish: "Sandiacre"
+    dates:
+      - 1894-10-28
+      - 1894-11-04
+      - 1894-11-11
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 234
+    notes: "Number 194 used twice."
+  - number: "195"
+    page: "39"
+    year: 1895
+    groom:
+      name: "William Marshall George"
+      resident: resident/william-marshall-george
+    bride:
+      name: "Annie Greensmith"
+      resident: resident/annie-greensmith
+      parish: "Fulbeck, Lincolnshire"
+    dates:
+      - 1895-04-28
+      - 1895-05-05
+      - 1895-05-12
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "196"
+    page: "39"
+    year: 1895
+    groom:
+      name: "Mark Stevenson"
+      resident: resident/mark-stevenson-born-about-1867
+    bride:
+      name: "Kate Alice Bingham"
+      resident: resident/kate-alice-bingham
+      parish: "Halam Lane, near Southwell"
+    dates:
+      - 1895-05-19
+      - 1895-05-26
+      - 1895-06-02
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd"
+  - number: "197"
+    page: "39"
+    year: 1895
+    groom:
+      name: "Rufus Sisson"
+      resident: resident/rufus-sisson
+    bride:
+      name: "Elizabeth Eleanor Martin"
+      resident: resident/elizabeth-eleanor-sisson-born-about-1872
+      parish: "Hallam Fields, Ilkeston"
+    dates:
+      - 1895-06-09
+      - 1895-06-16
+      - 1895-06-23
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd and 3rd"
+    marriage: 235
+  - number: "198"
+    page: "39"
+    year: 1895
+    groom:
+      name: "William George Chapman Evans"
+      resident: resident/william-george-chapman-evans-born-about-1873
+      parish: "Kirk Hallam"
+    bride:
+      name: "Mary Caroline Gertrude Riley"
+      resident: resident/mary-c-g-riley-born-about-1872
+    dates:
+      - 1895-07-07
+      - 1895-07-14
+      - 1895-07-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd"
+    marriage: 236
+  - number: "199"
+    page: "40"
+    year: 1895
+    groom:
+      name: "Joseph Peach"
+      resident: resident/joseph-peach-born-about-1869
+      parish: "Sandiacre"
+    bride:
+      name: "Emma Hickson"
+      resident: resident/emma-hickson-born-about-1865
+    dates:
+      - 1895-10-06
+      - 1895-10-13
+      - 1895-10-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "2nd"
+    marriage: 237
+  - number: "200"
+    page: "40"
+    year: 1895
+    groom:
+      name: "James Martin"
+      resident: resident/james-martin
+    bride:
+      name: "Annie Elizabeth Raven"
+      resident: resident/annie-elizabeth-martin-born-about-1871
+    dates:
+      - 1895-10-27
+      - 1895-11-03
+      - 1895-11-10
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 238
+  - number: "201"
+    page: "40"
+    year: 1896
+    groom:
+      name: "Henry Walter Wilde"
+      resident: resident/henry-walter-wilde-born-about-1870
+      parish: "St Mary-without-the-Walls, Chester"
+    bride:
+      name: "Clara Agnes Lowe"
+      resident: resident/clara-agnes-lowe-born-about-1870
+    dates:
+      - 1896-01-19
+      - 1896-01-26
+      - 1896-02-02
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 239
+  - number: "202"
+    page: "40"
+    year: 1896
+    groom:
+      name: "Henry Adams"
+      resident: resident/henry-adams-born-about-1868
+    bride:
+      name: "Eunice Tatham"
+      resident: resident/eunice-tatham-born-about-1870
+      parish: "Ilkeston"
+    dates:
+      - 1896-05-03
+      - 1896-05-10
+      - 1896-05-17
+    readers:
+      - name: "Lockhart W. Greenshields"
+        resident: resident/lockhart-w-greenshields
+        note: "1st and 2nd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "3rd"
+    marriage: 240
+  - number: "203"
+    page: "40"
+    year: 1896
+    groom:
+      name: "Albert Bailey Hardy"
+      resident: resident/albert-baily-hardy-born-about-1877
+      parish: "Moorgate, Rotherham"
+    bride:
+      name: "Elizabeth Tansley"
+      resident: resident/elizabeth-hardy-born-about-1875
+    dates:
+      - 1896-09-20
+      - 1896-09-27
+      - 1896-10-04
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 241
+  - number: "204"
+    page: "41"
+    year: 1896
+    groom:
+      name: "John Charles Read"
+      resident: resident/john-charles-read-born-about-1872
+      parish: "Carrington, Nottinghamshire"
+    bride:
+      name: "Esther Hopewell"
+      resident: resident/esther-hopewell-born-about-1864
+    dates:
+      - 1896-11-22
+      - 1896-11-29
+      - 1896-12-06
+    readers:
+      - name: "Edward W. Poore"
+        resident: resident/rev-edward-w-poore
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 242
+  - number: "205"
+    page: "41"
+    year: 1896
+    groom:
+      name: "John Raven"
+      resident: resident/john-raven-born-about-1874
+    bride:
+      name: "Harriet Crooks"
+      resident: resident/harriet-crooks
+      parish: "Sandiacre"
+    dates:
+      - 1896-11-29
+      - 1896-12-06
+      - 1896-12-13
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "Edward W. Poore"
+        resident: resident/rev-edward-w-poore
+        note: "3rd"
+  - number: "206"
+    page: "41"
+    year: 1897
+    groom:
+      name: "Thomas Edward Dally"
+      resident: resident/thomas-edward-dally
+    bride:
+      name: "Elizabeth Jane Creed"
+      resident: resident/elizabeth-jane-creed
+      parish: "Stapleford"
+    dates:
+      - 1897-03-21
+      - 1897-03-28
+      - 1897-04-04
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "2nd"
+  - number: "207"
+    page: "41"
+    year: 1897
+    groom:
+      name: "Walter Shimwell"
+      resident: resident/walter-shimwell-born-about-1870
+    bride:
+      name: "Eleanor Reed"
+      resident: resident/eleanor-reed
+      parish: "Bramcote, Nottinghamshire"
+    dates:
+      - 1897-03-28
+      - 1897-04-04
+      - 1897-04-11
+    readers:
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+  - number: "208"
+    page: "41"
+    year: 1897
+    groom:
+      name: "Samuel Parker"
+      resident: resident/samuel-parker-2
+      parish: "Hallam Fields, Ilkeston"
+    bride:
+      name: "Harriet Matilda Slater"
+      resident: resident/harriet-matilda-slater-born-about-1875
+    dates:
+      - 1897-03-28
+      - 1897-04-04
+      - 1897-04-11
+    readers:
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+  - number: "209"
+    page: "42"
+    year: 1897
+    groom:
+      name: "Joseph Giles"
+      resident: resident/joseph-giles-born-about-1874
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Louisa Stevenson"
+      resident: resident/louisa-stevenson-born-about-1873
+    dates:
+      - 1897-04-11
+      - 1897-04-18
+      - 1897-04-25
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 243
+  - number: "210"
+    page: "42"
+    year: 1897
+    groom:
+      name: "Herbert Henry Stevenson"
+      resident: resident/herbert-henry-stevenson-born-about-1871
+    bride:
+      name: "Annie Matilda Crooks"
+      resident: resident/annie-matilda-crooks
+      parish: "Sandiacre"
+    dates:
+      - 1897-05-16
+      - 1897-05-23
+      - 1897-05-30
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "2nd and 3rd"
+  - number: "211"
+    page: "42"
+    year: 1897
+    groom:
+      name: "Archibald Campbell Harris"
+      resident: resident/archibald-campbell-harris-born-about-1869
+      parish: "Long Eaton"
+    bride:
+      name: "Sarah Elizabeth Barlow"
+      resident: resident/sarah-elizabeth-barlow-born-about-1868
+    dates:
+      - 1897-07-11
+      - 1897-07-18
+      - 1897-07-25
+    readers:
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 245
+  - number: "212"
+    page: "42"
+    year: 1897
+    groom:
+      name: "Charles Robert Crompton"
+      resident: resident/c-r-crompton
+    bride:
+      name: "Helena Dennis"
+      resident: resident/helena-crompton-born-about-1874
+      parish: "Woodchurch, Cheshire"
+    dates:
+      - 1897-07-18
+      - 1897-07-25
+      - 1897-08-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "213"
+    page: "42"
+    year: 1897
+    groom:
+      name: "David Stokes"
+      resident: resident/david-stokes
+    bride:
+      name: "Florence Barrett"
+      resident: resident/florence-barrett
+      parish: "Brode, Staffordshire"
+    dates:
+      - 1897-10-03
+      - 1897-10-10
+      - 1897-10-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "2nd"
+    notes: "The parish is written Brode, possibly Brewood."
+  - number: "214"
+    page: "43"
+    year: 1897
+    groom:
+      name: "John Thomas Barber"
+      resident: resident/john-thomas-barber
+    bride:
+      name: "Louisa Atkin"
+      resident: resident/louisa-barber-born-about-1878
+    dates:
+      - 1897-10-31
+      - 1897-11-07
+      - 1897-11-14
+    readers:
+      - name: "F. L. Wilkins"
+        resident: resident/rev-f-l-wilkins
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 246
+  - number: "215"
+    page: "43"
+    year: 1898
+    groom:
+      name: "William Bower"
+      resident: resident/william-bower
+      condition: Widower
+    bride:
+      name: "Sarah Ann Hanson"
+      resident: resident/sarah-ann-bower-born-about-1874
+    dates:
+      - 1898-01-16
+      - 1898-01-23
+      - 1898-01-30
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 247
+  - number: "216"
+    page: "43"
+    year: 1898
+    groom:
+      name: "Harold Robinson Pinder"
+      resident: resident/harold-robinson-pinder-born-about-1871
+      parish: "Sandiacre"
+    bride:
+      name: "Sarah Jane Frost"
+      resident: resident/sarah-frost-born-about-1870
+    dates:
+      - 1898-01-30
+      - 1898-02-06
+      - 1898-02-13
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "3rd"
+    marriage: 248
+  - number: "217"
+    page: "43"
+    year: 1898
+    groom:
+      name: "Enoch Faulkner"
+      resident: resident/enoch-faulkner
+    bride:
+      name: "Alice Walters"
+      resident: resident/alice-walters
+      parish: "Christ Church, Cinderhill, parish of Basford, Nottinghamshire"
+    dates:
+      - 1898-02-13
+      - 1898-02-20
+      - 1898-02-27
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "218"
+    page: "43"
+    year: 1898
+    groom:
+      name: "Luther John Barber"
+      resident: resident/luther-john-barber
+    bride:
+      name: "Matilda Stapleford"
+      resident: resident/matilda-barber-born-about-1857
+      parish: "Ab Kettleby, Leicestershire"
+    dates:
+      - 1898-07-17
+      - 1898-07-24
+      - 1898-07-31
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "219"
+    page: "44"
+    year: 1898
+    groom:
+      name: "John Ankers"
+      resident: resident/john-ankers-born-about-1868
+    bride:
+      name: "Emma Priestnall"
+      resident: resident/emma-priestnall
+      parish: "Clay Cross"
+    dates:
+      - 1898-07-24
+      - 1898-07-31
+      - 1898-08-07
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "220"
+    page: "44"
+    year: 1898
+    groom:
+      name: "Samuel Taylor"
+      resident: resident/samuel-taylor-born-about-1875
+    bride:
+      name: "Lottie Broughton Godwin"
+      resident: resident/lottie-broughton-taylor-born-about-1880
+    dates:
+      - 1898-07-24
+      - 1898-07-31
+      - 1898-08-07
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 249
+  - number: "221"
+    page: "44"
+    year: 1898
+    groom:
+      name: "Charles Talbot"
+      resident: resident/charles-talbot-born-about-1875
+      parish: "Draycott, Staffordshire"
+    bride:
+      name: "Ruth Handford Stevenson"
+      resident: resident/ruth-handford-stevenson-born-about-1875
+    dates:
+      - 1898-08-14
+      - 1898-08-21
+      - 1898-08-28
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd and 3rd"
+    marriage: 250
+  - number: "222"
+    page: "44"
+    year: 1898
+    groom:
+      name: "Charles Caleb Pearson"
+      resident: resident/charles-caleb-pearson-born-about-1874
+    bride:
+      name: "Eliza Ann Ward"
+      resident: resident/eliza-ann-ward-born-about-1874
+    dates:
+      - 1898-09-18
+      - 1898-09-25
+      - 1898-10-02
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 251
+  - number: "223"
+    page: "44"
+    year: 1898
+    groom:
+      name: "Joseph Adams"
+      resident: resident/joseph-thomas-adams-born-about-1872
+    bride:
+      name: "Eliza Foster"
+      resident: resident/eliza-adams-born-about-1875
+      parish: "Scarrington, Nottinghamshire"
+    dates:
+      - 1898-10-23
+      - 1898-10-30
+      - 1898-11-06
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+  - number: "224"
+    page: "45"
+    year: 1899
+    groom:
+      name: "William Fred Scattergood"
+      resident: resident/william-fred-scattergood-born-about-1879
+    bride:
+      name: "Florrie Barber"
+      resident: resident/florence-barber-born-about-1880
+    dates:
+      - 1899-06-04
+      - 1899-06-11
+      - 1899-06-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd and 3rd"
+    marriage: 252
+  - number: "225"
+    page: "45"
+    year: 1899
+    groom:
+      name: "James Weight Tatlow"
+      resident: resident/james-wright-tatlow-born-about-1876
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Eliza Emma Repton"
+      resident: resident/eliza-emma-tatlow-born-about-1873
+    dates:
+      - 1899-06-25
+      - 1899-07-02
+      - 1899-07-09
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+    marriage: 253
+  - number: "226"
+    page: "45"
+    year: 1899
+    groom:
+      name: "Albert Shimwell"
+      resident: resident/albert-shimwell-born-about-1872
+    bride:
+      name: "Fanny Hunt"
+      resident: resident/fanny-hunt
+      parish: "Sandiacre"
+    dates:
+      - 1899-08-20
+      - 1899-08-27
+      - 1899-09-03
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+  - number: "227"
+    page: "45"
+    year: 1899
+    groom:
+      name: "Ernest Martin"
+      resident: resident/ernest-martin-born-about-1878
+    bride:
+      name: "Emily Tilson"
+      resident: resident/emily-martin-born-about-1878
+      parish: "Ilkeston"
+    dates:
+      - 1899-11-26
+      - 1899-12-03
+      - 1899-12-10
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "228"
+    page: "45"
+    year: 1899
+    groom:
+      name: "James Cross"
+      resident: resident/james-cross-born-about-1874
+    bride:
+      name: "Eleanor Mary Shimwell"
+      resident: resident/eleanor-m-shimwell-born-about-1876
+    dates:
+      - 1899-12-03
+      - 1899-12-10
+      - 1899-12-17
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 254
+  - number: "229"
+    page: "46"
+    year: 1900
+    groom:
+      name: "Amos Burrows"
+      resident: resident/amos-barrow-born-about-1871
+    bride:
+      name: "Eliza Jane Coddington"
+      resident: resident/eliza-jane-coddington-born-about-1878
+    dates:
+      - 1900-01-07
+      - 1900-01-14
+      - 1900-01-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd and 3rd"
+    marriage: 255
+  - number: "230"
+    page: "46"
+    year: 1900
+    groom:
+      name: "David Law"
+      resident: resident/david-law-born-about-1872
+      parish: "Greenwich, London"
+    bride:
+      name: "Ellen Elizabeth Thompson"
+      resident: resident/ellen-e-thompson-born-about-1872
+    dates:
+      - 1900-02-11
+      - 1900-02-18
+      - 1900-02-25
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 256
+  - number: "231"
+    page: "46"
+    year: 1900
+    groom:
+      name: "Edward Cross"
+      resident: resident/edward-cross-born-about-1877-2
+    bride:
+      name: "Clara Upton"
+      resident: resident/clara-cross-born-about-1881
+      parish: "Radford, Nottinghamshire"
+    dates:
+      - 1900-03-04
+      - 1900-03-11
+      - 1900-03-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+  - number: "232"
+    page: "46"
+    year: 1900
+    groom:
+      name: "James Edward Terry"
+      resident: resident/james-terry-born-about-1874
+    bride:
+      name: "Eliza Ann Cooper"
+      resident: resident/eliza-ann-terry-born-about-1883
+    dates:
+      - 1900-03-25
+      - 1900-04-01
+      - 1900-04-08
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 257
+  - number: "233"
+    page: "46"
+    year: 1900
+    groom:
+      name: "Arthur Hopewell"
+      resident: resident/arthur-hopewell-born-about-1877
+    bride:
+      name: "Lily Winfield"
+      resident: resident/lily-hopewell-born-about-1877
+    dates:
+      - 1900-04-08
+      - 1900-04-15
+      - 1900-04-22
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 258
+  - number: "234"
+    page: "47"
+    year: 1900
+    groom:
+      name: "Robert Sisson"
+      resident: resident/robert-sisson-born-about-1876
+    bride:
+      name: "Annie Newton"
+      resident: resident/anne-sisson-born-about-1876
+      parish: "Dale Abbey"
+    dates:
+      - 1900-06-10
+      - 1900-06-17
+      - 1900-06-24
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "235"
+    page: "47"
+    year: 1900
+    groom:
+      name: "Francis Matthew Hensbergh Andrew"
+      resident: resident/francis-matthew-hensbergh-andrew-born-about-1873
+      parish: "Sandiacre"
+    bride:
+      name: "Charlotte Elizabeth Dewick"
+      resident: resident/charlotte-elizabeth-dewick-born-about-1875
+    dates:
+      - 1900-08-12
+      - 1900-08-19
+      - 1900-08-26
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "3rd"
+    marriage: 264
+  - number: "236"
+    page: "47"
+    year: 1900
+    groom:
+      name: "Thomas Spencer"
+      resident: resident/thomas-spencer-born-about-1875
+      parish: "Hallam Fields, Ilkeston"
+    bride:
+      name: "Emily Emma Matchet"
+      resident: resident/emily-emma-matchatt-born-about-1877
+    dates:
+      - 1900-10-14
+      - 1900-10-21
+      - 1900-10-28
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 265
+  - number: "237"
+    page: "47"
+    year: 1900
+    groom:
+      name: "William Robert Collins"
+      resident: resident/william-m-collins
+      parish: "Rolleston, Staffordshire"
+    bride:
+      name: "Ann Maria Winfield"
+      resident: resident/ann-maria-collins-born-about-1876
+    dates:
+      - 1900-12-09
+      - 1900-12-16
+      - 1900-12-23
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 266
+  - number: "238"
+    page: "47"
+    year: 1901
+    groom:
+      name: "George Bush"
+      resident: resident/george-bush-born-about-1872-2
+    bride:
+      name: "Sarah Larkin"
+      resident: resident/sarah-larkin-born-about-1867
+    dates:
+      - 1901-04-07
+      - 1901-04-14
+      - 1901-04-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 267
+  - number: "239"
+    page: "48"
+    year: 1901
+    groom:
+      name: "Joseph Shipley"
+      resident: resident/joseph-shipley-born-about-1876
+    bride:
+      name: "Florence Jane Creed"
+      resident: resident/florence-jane-shipley-born-about-1877
+      parish: "Stapleford"
+    dates:
+      - 1901-04-14
+      - 1901-04-21
+      - 1901-04-28
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "3rd"
+  - number: "240"
+    page: "48"
+    year: 1901
+    groom:
+      name: "Frank Marlow"
+      resident: resident/frank-marlow-born-about-1877
+      parish: "Bulwell, Nottinghamshire"
+    bride:
+      name: "Rachel Frost"
+      resident: resident/rachael-frost-born-about-1879
+    dates:
+      - 1901-05-05
+      - 1901-05-12
+      - 1901-05-19
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 268
+  - number: "241"
+    page: "48"
+    year: 1901
+    groom:
+      name: "Herbert Edward Harrison"
+      resident: resident/herbert-ed-harrison-born-about-1880
+    bride:
+      name: "Jane Lapworth"
+      resident: resident/jane-tapworth-born-about-1870
+    dates:
+      - 1901-05-05
+      - 1901-05-12
+      - 1901-05-19
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 269
+  - number: "242"
+    page: "48"
+    year: 1901
+    groom:
+      name: "Harold Barks"
+      resident: resident/harold-barkes-born-about-1880
+    bride:
+      name: "Sarah Matchett"
+      resident: resident/sarah-matchett-born-about-1879
+    dates:
+      - 1901-06-09
+      - 1901-06-16
+      - 1901-06-23
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+    marriage: 270
+  - number: "243"
+    page: "48"
+    year: 1901
+    groom:
+      name: "Edward Barber"
+      resident: resident/edwin-barber
+    bride:
+      name: "Mary Ann Lacey"
+      resident: resident/mary-ann-barber-born-about-1878
+      parish: "Ilkeston"
+    dates:
+      - 1901-08-04
+      - 1901-08-11
+      - 1901-08-18
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 272
+  - number: "244"
+    page: "49"
+    year: 1901
+    groom:
+      name: "Joseph Henry Hanson"
+      resident: resident/joseph-henry-hanson
+    bride:
+      name: "Eliza Ann Scattergood"
+      resident: resident/eliza-ann-hanson-born-about-1878
+    dates:
+      - 1901-09-01
+      - 1901-09-08
+      - 1901-09-15
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 273
+  - number: "245"
+    page: "49"
+    year: 1901
+    groom:
+      name: "Walter Towle"
+      resident: resident/walter-towle-born-about-1871
+    bride:
+      name: "Alice Richards"
+      resident: resident/alice-richards-born-about-1880
+      parish: "Trowell, Nottinghamshire"
+    dates:
+      - 1901-11-17
+      - 1901-11-24
+      - 1901-12-01
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 274
+  - number: "246"
+    page: "49"
+    year: 1902
+    groom:
+      name: "John Figg"
+      resident: resident/john-figg-born-about-1880
+      parish: "Risley"
+    bride:
+      name: "Hannah Purdy"
+      resident: resident/hannah-purdey-born-about-1881
+    dates:
+      - 1902-04-06
+      - 1902-04-13
+      - 1902-04-20
+    readers:
+      - name: "Charles Kirsopp"
+        resident: resident/rev-charles-kirsopp
+        note: "1st"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd and 3rd"
+    marriage: 275
+  - number: "247"
+    page: "49"
+    year: 1902
+    groom:
+      name: "Percy Kerry Jackson"
+      resident: resident/percy-kerry-jackson-born-about-1874
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Maud Elizabeth Riley"
+      resident: resident/maud-elizabeth-riley-born-about-1879
+    dates:
+      - 1902-07-06
+      - 1902-07-13
+      - 1902-07-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 276
+  - number: "248"
+    page: "49"
+    year: 1902
+    groom:
+      name: "William Edward Tomlinson"
+      resident: resident/william-edward-tomlinson-born-about-1869
+      parish: "Hallam Fields, Ilkeston"
+    bride:
+      name: "Sarah Ann Dalley"
+      resident: resident/sarah-dally-born-about-1875
+    dates:
+      - 1902-08-10
+      - 1902-08-17
+      - 1902-08-24
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 277
+  - number: "249"
+    page: "50"
+    year: 1902
+    groom:
+      name: "Arthur Saville"
+      resident: resident/arthur-saville-born-about-1882
+    bride:
+      name: "Bertha Carter"
+      resident: resident/bertha-saville-born-about-1882
+    dates:
+      - 1902-09-07
+      - 1902-09-14
+      - 1902-09-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 278
+  - number: "250"
+    page: "50"
+    year: 1902
+    groom:
+      name: "Joseph Chattings"
+      resident: resident/joseph-chattin-born-about-1877
+    bride:
+      name: "Sarah Jane Taylor"
+      resident: resident/sarah-jane-taylor-born-about-1880
+      parish: "Ilkeston"
+    dates:
+      - 1902-11-30
+      - 1902-12-07
+      - 1902-12-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 2nd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "3rd"
+    marriage: 279
+  - number: "251"
+    page: "50"
+    year: 1902
+    groom:
+      name: "Amos Edward Matchett"
+      resident: resident/amos-ed-matchett-born-about-1879
+    bride:
+      name: "Ellen Jane Smith"
+      resident: resident/ellen-jane-smith
+      parish: "Stapleford"
+    dates:
+      - 1902-12-07
+      - 1902-12-14
+      - 1902-12-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+  - number: "252"
+    page: "50"
+    year: 1902
+    groom:
+      name: "William Coddington"
+      resident: resident/william-coddington-born-about-1881
+    bride:
+      name: "Maud Beatrice Buckley"
+      resident: resident/maud-beatrice-buckley
+      parish: "Stapleford"
+    dates:
+      - 1902-12-07
+      - 1902-12-14
+      - 1902-12-21
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+  - number: "253"
+    page: "50"
+    year: 1903
+    groom:
+      name: "John Henry Bower"
+      resident: resident/john-henry-bower-born-about-1877
+      parish: "Hallam Fields, parish of Ilkeston"
+    bride:
+      name: "Caroline Smith"
+      resident: resident/caroline-smith-born-about-1880
+    dates:
+      - 1903-04-26
+      - 1903-05-03
+      - 1903-05-10
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd and 3rd"
+    marriage: 280
+  - number: "254"
+    page: "51"
+    year: 1903
+    groom:
+      name: "William Henry Bacon"
+      resident: resident/william-henry-bacon-born-about-1881
+    bride:
+      name: "Edith Annie Barber"
+      resident: resident/edith-annie-barber-born-about-1880
+    dates:
+      - 1903-05-17
+      - 1903-05-24
+      - 1903-05-31
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 281
+  - number: "255"
+    page: "51"
+    year: 1903
+    groom:
+      name: "Alfred Duke"
+      resident: resident/alfred-duke-born-about-1878
+      parish: "St Martin's, Scarborough"
+    bride:
+      name: "Emma Towle"
+      resident: resident/emma-towle-born-about-1880
+    dates:
+      - 1903-07-26
+      - 1903-08-02
+      - 1903-08-09
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+    marriage: 282
+  - number: "256"
+    page: "51"
+    year: 1903
+    groom:
+      name: "Handford Walter Stevenson"
+      resident: resident/handford-walter-stevenson
+    bride:
+      name: "Sarah Ellen Dumelow"
+      resident: resident/sarah-ellen-dumelow
+      parish: "Sandiacre"
+    dates:
+      - 1903-10-25
+      - 1903-11-01
+      - 1903-11-08
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+  - number: "257"
+    page: "51"
+    year: 1903
+    groom:
+      name: "James Edward Wright"
+      resident: resident/james-edward-wright-born-about-1872
+      parish: "North Shields, Northumberland"
+    bride:
+      name: "Louisa Jane Cross"
+      resident: resident/louisa-jane-cross-born-about-1873
+    dates:
+      - 1903-12-06
+      - 1903-12-13
+      - 1903-12-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 283
+  - number: "258"
+    page: "51"
+    year: 1903
+    groom:
+      name: "Richard Hindson"
+      resident: resident/richard-hindson
+    bride:
+      name: "Sarah Ann Wardle"
+      resident: resident/sarah-ann-wardle
+      parish: "Southwell, Nottinghamshire"
+    dates:
+      - 1903-12-06
+      - 1903-12-13
+      - 1903-12-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+  - number: "259"
+    page: "52"
+    year: 1903
+    groom:
+      name: "William Hall"
+      resident: resident/william-hall-born-about-1877
+    bride:
+      name: "Emma Elizabeth White"
+      resident: resident/emma-elizabeth-hall-born-about-1882
+    dates:
+      - 1903-12-06
+      - 1903-12-13
+      - 1903-12-20
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 284
+  - number: "260"
+    page: "52"
+    year: 1904
+    groom:
+      name: "William Matchett"
+      resident: resident/william-matchett-born-about-1875
+    bride:
+      name: "May Ellen Hanson"
+      resident: resident/mary-ellen-hanson-born-about-1879
+    dates:
+      - 1904-01-31
+      - 1904-02-07
+      - 1904-02-14
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 285
+  - number: "261"
+    page: "52"
+    year: 1904
+    groom:
+      name: "Frank Wallace"
+      resident: resident/frank-wallace
+    bride:
+      name: "Charlotte Churchill"
+      resident: resident/charlotte-wallace-born-about-1883
+    dates:
+      - 1904-05-08
+      - 1904-05-15
+      - 1904-05-22
+    readers:
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "1st and 3rd"
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "2nd"
+    marriage: 286
+  - number: "262"
+    page: "52"
+    year: 1904
+    groom:
+      name: "George Clift"
+      resident: resident/george-clift
+    bride:
+      name: "Ellen Augusta Adams"
+      resident: resident/ellen-augusta-clift-born-about-1877
+    dates:
+      - 1904-06-19
+      - 1904-06-26
+      - 1904-07-03
+    readers:
+      - name: "W. Fox"
+        resident: resident/rev-w-fox
+        note: "1st and 3rd"
+      - name: "R. J. Burton"
+        resident: resident/r-jowett-burton
+        note: "2nd"
+    marriage: 287
+  - number: "263"
+    page: "52"
+    year: 1904
+    groom:
+      name: "Herbert Hornby"
+      resident: resident/herbert-hornby-born-about-1878
+      parish: "Ilkeston"
+    bride:
+      name: "Florence Charlotte Coddington"
+      resident: resident/florrie-coddington-born-about-1877
+    dates:
+      - 1904-12-04
+      - 1904-12-11
+      - 1904-12-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 288
+  - number: "264"
+    page: "53"
+    year: 1904
+    groom:
+      name: "Fredrick Matchett"
+      resident: resident/frederick-matchett-born-about-1881
+    bride:
+      name: "Emma Barkes"
+      resident: resident/emma-matchett-born-about-1883
+    dates:
+      - 1904-12-04
+      - 1904-12-11
+      - 1904-12-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 289
+  - number: "265"
+    page: "53"
+    year: 1905
+    groom:
+      name: "William Edward Hendey"
+      resident: resident/william-edward-hendey-born-about-1874
+      parish: "Widnes, Lancashire"
+    bride:
+      name: "Annie Eliza Smith"
+      resident: resident/annie-e-smith-born-about-1877
+    dates:
+      - 1905-02-05
+      - 1905-02-12
+      - 1905-02-19
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 290
+  - number: "266"
+    page: "53"
+    year: 1905
+    groom:
+      name: "Fredrick John Pickering"
+      resident: resident/frederick-john-pickering
+    bride:
+      name: "Martha Mary Adams"
+      resident: resident/martha-mary-pickering-born-about-1879
+    dates:
+      - 1905-04-09
+      - 1905-04-16
+      - 1905-04-23
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 291
+  - number: "267"
+    page: "53"
+    year: 1905
+    groom:
+      name: "Arthur Ernest Hadfield"
+      resident: resident/arthur-ernest-hadfield
+    bride:
+      name: "Selina Berrisford"
+      resident: resident/selina-berrisford
+      parish: "Youlgrave"
+    dates:
+      - 1905-06-25
+      - 1905-07-02
+      - 1905-07-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "Geo. H. Webster"
+        resident: resident/rev-geo-h-webster
+        note: "3rd"
+  - number: "268"
+    page: "53"
+    year: 1905
+    groom:
+      name: "Henry Winfield"
+      resident: resident/henry-winfield
+    bride:
+      name: "Ellen Chambers"
+      resident: resident/ellen-winfield-born-about-1882
+      parish: "Sandiacre"
+    dates:
+      - 1905-07-30
+      - 1905-08-06
+      - 1905-08-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "269"
+    page: "54"
+    year: 1905
+    groom:
+      name: "Joseph Thompson"
+      resident: resident/joseph-thompson
+      condition: Bachelor
+    bride:
+      name: "Helena Kate Newcombe"
+      resident: resident/helena-kate-newcombe
+      condition: Widow
+      parish: "Broughton, Lincolnshire"
+    dates:
+      - 1905-08-13
+      - 1905-08-20
+      - 1905-08-27
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "270"
+    page: "54"
+    year: 1906
+    groom:
+      name: "Joseph William Harris"
+      resident: resident/joseph-william-harris
+      condition: Bachelor
+    bride:
+      name: "Hannah Hollingsworth"
+      resident: resident/hannah-hollingsworth
+      parish: "Breadsall"
+    dates:
+      - 1906-02-11
+      - 1906-02-18
+      - 1906-02-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "271"
+    page: "54"
+    year: 1906
+    groom:
+      name: "John Longmore"
+      resident: resident/john-longmore-born-about-1886
+    bride:
+      name: "Alice Rebekah Broad"
+      resident: resident/alice-longmore-born-about-1885
+    dates:
+      - 1906-03-11
+      - 1906-03-18
+      - 1906-03-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 293
+  - number: "272"
+    page: "54"
+    year: 1906
+    groom:
+      name: "John Henry Fogg"
+      resident: resident/john-henry-fogg-born-about-1885
+    bride:
+      name: "Millicent Ann Barber"
+      resident: resident/millicent-ann-barber-born-about-1885
+    dates:
+      - 1906-03-18
+      - 1906-03-25
+      - 1906-04-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 292
+  - number: "273"
+    page: "54"
+    year: 1906
+    groom:
+      name: "Walter Jackson"
+      resident: resident/walter-jackson-born-about-1876
+    bride:
+      name: "Mary Robinson"
+      resident: resident/mary-robinson
+      parish: "Smalley"
+    dates:
+      - 1906-05-20
+      - 1906-05-27
+      - 1906-06-03
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "274"
+    page: "55"
+    year: 1906
+    groom:
+      name: "Robert Stanford"
+      resident: resident/robert-stanford
+      condition: Bachelor
+      parish: "St Chad's, Derby"
+    bride:
+      name: "Eva Mary Coddington"
+      resident: resident/eva-mary-coddington-born-about-1883
+      condition: Spinster
+    dates:
+      - 1906-06-17
+      - 1906-06-24
+      - 1906-07-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "275"
+    page: "55"
+    year: 1906
+    groom:
+      name: "Harry Hall"
+      resident: resident/harry-hall
+    bride:
+      name: "Sarah Ann Witham"
+      resident: resident/sarah-ann-witham
+      parish: "Stapleford, Nottinghamshire"
+    dates:
+      - 1906-07-08
+      - 1906-07-15
+      - 1906-07-22
+    readers:
+      - name: "J. S. Tucker"
+        resident: resident/rev-j-s-tucker
+        note: "1st"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "2nd and 3rd"
+  - number: "276"
+    page: "55"
+    year: 1906
+    groom:
+      name: "Arthur George Percy Joyce"
+      resident: resident/arthur-george-percy-joyce-born-about-1884
+      parish: "Olney, Buckinghamshire"
+    bride:
+      name: "Mary Ellen West"
+      resident: resident/mary-ellen-west-born-about-1876
+    dates:
+      - 1906-07-22
+      - 1906-07-29
+      - 1906-08-05
+    readers:
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+    marriage: 294
+  - number: "277"
+    page: "55"
+    year: 1906
+    groom:
+      name: "John Richard Blackbourn"
+      resident: resident/john-richard-blackbourn-born-about-1883
+      parish: "Clee Holy Trinity, Grimsby"
+    bride:
+      name: "Hilda Mary Barber"
+      resident: resident/hilda-mary-barber-born-about-1886
+    dates:
+      - 1906-10-21
+      - 1906-10-28
+      - 1906-11-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "3rd"
+    marriage: 295
+  - number: "278"
+    page: "55"
+    year: 1906
+    groom:
+      name: "Arthur Henry Fawcett"
+      resident: resident/arthur-henry-fawcett-born-about-1882
+    bride:
+      name: "Emmie Willitts"
+      resident: resident/emmie-willitts
+      parish: "Sandiacre"
+    dates:
+      - 1906-12-09
+      - 1906-12-16
+      - 1906-12-23
+    readers:
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd"
+      - name: "E. H. Samwell"
+        resident: resident/rev-e-h-samwell
+        note: "3rd"
+  - number: "279"
+    page: "56"
+    year: 1907
+    groom:
+      name: "Edwin Botham"
+      resident: resident/edwin-botham-born-about-1882
+      condition: Bachelor
+      parish: "Sandiacre"
+    bride:
+      name: "Sylvia Taylor"
+      resident: resident/sylvia-taylor-born-about-1887
+      condition: Spinster
+    dates:
+      - 1907-03-10
+      - 1907-03-17
+      - 1907-03-24
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "E. H. Samwell"
+        resident: resident/rev-e-h-samwell
+        note: "2nd"
+    marriage: 296
+  - number: "280"
+    page: "56"
+    year: 1907
+    groom:
+      name: "George Hamilton Morgan"
+      resident: resident/george-hamilton-morgan
+    bride:
+      name: "Silvia Louisa Johnson Soutter"
+      resident: resident/silvia-louisa-johnson-soutter
+      parish: "St Paul's, Onslow Square, London"
+    dates:
+      - 1907-06-16
+      - 1907-06-23
+      - 1907-06-30
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "281"
+    page: "56"
+    year: 1907
+    groom:
+      name: "James Start"
+      resident: resident/james-start-born-about-1880
+      parish: "Long Eaton"
+    bride:
+      name: "Edith Annie Arbon"
+      resident: resident/edith-annie-arbon-born-about-1886
+    dates:
+      - 1907-11-17
+      - 1907-11-24
+      - 1907-12-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "E. H. Samwell"
+        resident: resident/rev-e-h-samwell
+        note: "2nd"
+    marriage: 297
+  - number: "282"
+    page: "56"
+    year: 1908
+    groom:
+      name: "George Winfield"
+      resident: resident/george-winfield-3
+    bride:
+      name: "Ada Elizabeth Higham"
+      resident: resident/ada-elizabeth-higham
+      parish: "Sandiacre"
+    dates:
+      - 1908-05-10
+      - 1908-05-17
+      - 1908-05-24
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "283"
+    page: "56"
+    year: 1908
+    groom:
+      name: "William Edward Tansley"
+      resident: resident/william-ed-tansley-born-about-1878
+    bride:
+      name: "Alice Gertrude Atkin"
+      resident: resident/alice-gertrude-atkin
+      parish: "Sandiacre"
+    dates:
+      - 1908-07-19
+      - 1908-07-26
+      - 1908-08-02
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "2nd"
+  - number: "284"
+    page: "57"
+    year: 1908
+    groom:
+      name: "Charles Riley"
+      resident: resident/charles-riley-born-about-1886
+    bride:
+      name: "Alice Smith"
+      resident: resident/alice-smith-2
+      parish: "Hallam Fields, Ilkeston"
+    dates:
+      - 1908-09-20
+      - 1908-09-27
+      - 1908-10-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "E. E. Machell Cox"
+        resident: resident/rev-e-e-machell-cox
+        note: "3rd"
+  - number: "284b"
+    page: "57"
+    year: 1908
+    groom:
+      name: "Edward Hall"
+      resident: resident/edward-hall-born-about-1889
+    bride:
+      name: "Annie Maria Barton"
+      resident: resident/annie-maria-barton-born-about-1891
+      parish: "Stanley"
+    dates:
+      - 1908-12-13
+      - 1908-12-20
+      - 1908-12-27
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 299
+  - number: "285"
+    page: "57"
+    year: 1909
+    groom:
+      name: "Alfred Cross"
+      resident: resident/alfred-cross-born-about-1879
+    bride:
+      name: "Jessie Margaret Waller"
+      resident: resident/jessie-margaret-waller-born-about-1884
+    dates:
+      - 1909-01-03
+      - 1909-01-10
+      - 1909-01-17
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 300
+  - number: "286"
+    page: "57"
+    year: 1909
+    groom:
+      name: "Joseph Hallam"
+      resident: resident/joseph-hallam-born-about-1881
+    bride:
+      name: "Sarah Gertrude Bush"
+      resident: resident/sarah-gertrude-bush-born-about-1885
+    dates:
+      - 1909-04-25
+      - 1909-05-02
+      - 1909-05-09
+    readers:
+      - name: "W. F. Bullerton"
+        resident: resident/rev-w-f-bullerton
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+    marriage: 301
+  - number: "286b"
+    page: "57"
+    year: 1909
+    groom:
+      name: "John George Hadfield"
+      resident: resident/john-george-hadfield-born-about-1883
+    bride:
+      name: "Sarah Ann White"
+      resident: resident/sarah-ann-hadfield-born-about-1889
+    dates:
+      - 1909-05-09
+      - 1909-05-16
+      - 1909-05-23
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 302
+  - number: "287"
+    page: "58"
+    year: 1909
+    groom:
+      name: "William Samuel Martin"
+      resident: resident/william-samuel-martin
+    bride:
+      name: "Mary Eliza Blanchin"
+      resident: resident/mary-eliza-martin-born-about-1880
+      parish: "Turnditch"
+    dates:
+      - 1909-05-16
+      - 1909-05-23
+      - 1909-05-30
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "288"
+    page: "58"
+    year: 1909
+    groom:
+      name: "Edward Riley"
+      resident: resident/edward-riley-born-about-1884
+    bride:
+      name: "Martha Willetts"
+      resident: resident/martha-willetts
+      parish: "Sandiacre"
+    dates:
+      - 1909-05-16
+      - 1909-05-23
+      - 1909-05-30
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "289"
+    page: "58"
+    year: 1909
+    groom:
+      name: "William Smith"
+      resident: resident/william-smith-5
+    bride:
+      name: "Minnie Peel"
+      resident: resident/minnie-peel
+      parish: "Hallam Fields, Ilkeston"
+    dates:
+      - 1909-06-20
+      - 1909-06-27
+      - 1909-07-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "2nd"
+  - number: "290"
+    page: "58"
+    year: 1909
+    groom:
+      name: "Elijah Stevenson"
+      resident: resident/elijah-stevenson-born-about-1885
+    bride:
+      name: "Ellen Louisa Babbs"
+      resident: resident/ellen-louisa-babbs
+      parish: "St Barnabas, Derby"
+    dates:
+      - 1909-07-11
+      - 1909-07-18
+      - 1909-07-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "The third date is written as 26 July, but the Sunday was the 25th."
+  - number: "291"
+    page: "58"
+    year: 1909
+    groom:
+      name: "John Coe"
+      resident: resident/john-coe
+    bride:
+      name: "Hannah Smith"
+      resident: resident/hannah-coe-born-about-1888
+      parish: "Sandiacre"
+    dates:
+      - 1909-08-01
+      - 1909-08-08
+      - 1909-08-15
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "292"
+    page: "59"
+    year: 1909
+    groom:
+      name: "Thomas Dunn Thompson"
+      resident: resident/thomas-dunn-thompson
+      condition: Bachelor
+    bride:
+      name: "Florence Cooper"
+      resident: resident/florence-thompson-born-about-1876
+      parish: "Long Eaton"
+    dates:
+      - 1909-08-15
+      - 1909-08-22
+      - 1909-08-29
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "E. Priestland"
+        resident: resident/rev-e-priestland
+        note: "3rd"
+  - number: "293"
+    page: "59"
+    year: 1909
+    groom:
+      name: "Matthew Reed Scott"
+      resident: resident/mathew-reed-scott-born-about-1868
+    bride:
+      name: "Kate Saxton"
+      resident: resident/kate-saxton
+      parish: "Beeston"
+    dates:
+      - 1909-09-05
+      - 1909-09-12
+      - 1909-09-19
+    readers:
+      - name: "E. Priestland"
+        resident: resident/rev-e-priestland
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+  - number: "294"
+    page: "59"
+    year: 1909
+    groom:
+      name: "Lawrence Arbon"
+      resident: resident/laurance-arbon-born-about-1888
+    bride:
+      name: "Mary Agnes Austin"
+      resident: resident/mary-agnes-austin
+      parish: "Hulme, Manchester"
+    dates:
+      - 1909-11-21
+      - 1909-11-28
+      - 1909-12-05
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "295"
+    page: "59"
+    year: 1909
+    groom:
+      name: "William Bush"
+      resident: resident/william-bush
+    bride:
+      name: "Elizabeth Ann Cook"
+      resident: resident/elizabeth-ann-cook
+      parish: "Hallam Fields"
+    dates:
+      - 1909-11-28
+      - 1909-12-05
+      - 1909-12-12
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "296"
+    page: "59"
+    year: 1910
+    groom:
+      name: "William Blake Pegge"
+      resident: resident/william-b-pegge-born-about-1883
+    bride:
+      name: "Emma Jane Pickering"
+      resident: resident/emma-jane-pickering-born-about-1884
+    dates:
+      - 1910-02-27
+      - 1910-03-06
+      - 1910-03-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "E. Priestland"
+        resident: resident/rev-e-priestland
+        note: "3rd"
+    marriage: 303
+  - number: "297"
+    page: "60"
+    year: 1910
+    groom:
+      name: "Arthur Ernest Williams"
+      resident: resident/arthur-ernest-williams-born-about-1882
+      parish: "Bolsover"
+    bride:
+      name: "Alice Pearson"
+      resident: resident/alice-pearson-born-about-1888
+    dates:
+      - 1910-05-22
+      - 1910-05-29
+      - 1910-06-05
+    readers:
+      - name: "W. L. Kewley"
+        resident: resident/rev-w-l-kewley
+        note: "1st"
+      - name: "C. W. Groves"
+        resident: resident/c-w-groves
+        note: "2nd and 3rd"
+    marriage: 304
+    notes: "W. L. Kewley signs as Rector of Presteigne, Radnorshire."
+  - number: "61"
+    series: 2
+    page: "60"
+    year: 1910
+    groom:
+      name: "Alfred James Taylor"
+      resident: resident/alfred-james-taylor
+      parish: "Darley Dale"
+    bride:
+      name: "Estha Riste Newton"
+      resident: resident/estha-riste-newton
+    dates:
+      - 1910-09-11
+      - 1910-09-18
+      - 1910-09-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "Numbering restarts at 61. The bride's second name is unclear."
+  - number: "62"
+    series: 2
+    page: "60"
+    year: 1911
+    groom:
+      name: "George Patrick Hutchinson"
+      resident: resident/george-patrick-hutchieson-born-about-1882
+      parish: "St Cuthbert's, Wells, Somerset"
+    bride:
+      name: "Beatrice Adelaide Chambers"
+      resident: resident/beatrice-adelaide-chambers-born-about-1883
+    dates:
+      - 1911-03-26
+      - 1911-04-02
+      - 1911-04-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "W. S. Kilpack"
+        resident: resident/rev-w-s-kilpack
+        note: "3rd"
+    marriage: 307
+  - number: "63"
+    series: 2
+    page: "60"
+    year: 1911
+    groom:
+      name: "Arthur Haywood"
+      resident: resident/arthur-haywood-born-about-1884
+    bride:
+      name: "Mary Ann Chattings"
+      resident: resident/mary-ann-haywood-born-about-1886
+    dates:
+      - 1911-03-26
+      - 1911-04-02
+      - 1911-04-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "W. S. Kilpack"
+        resident: resident/rev-w-s-kilpack
+        note: "3rd"
+    notes: "The first date is written as 28 March, which was a Tuesday; the Sunday was the 26th."
+  - number: "64"
+    series: 2
+    page: "60"
+    year: 1911
+    groom:
+      name: "Herbert Morley"
+      resident: resident/herbert-morley-born-about-1880
+      condition: Bachelor
+    bride:
+      name: "Kate Coe"
+      resident: resident/kate-morley-born-about-1891
+      condition: Spinster
+    dates:
+      - 1911-04-16
+      - 1911-04-23
+      - 1911-04-30
+    readers:
+      - name: "Chas. J. Hamilton"
+        resident: resident/rev-chas-j-hamilton
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+    marriage: 308
+  - number: "65"
+    series: 2
+    page: "60a"
+    year: 1911
+    groom:
+      name: "Cecil Thomas Tansley"
+      resident: resident/cecil-thomas-tansley-born-about-1885
+      condition: Bachelor
+    bride:
+      name: "Sarah Emma Mountain"
+      resident: resident/sarah-emma-mountain
+      parish: "Riddings"
+    dates:
+      - 1911-05-28
+      - 1911-06-04
+      - 1911-06-11
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "Arthur T. Segger"
+        resident: resident/rev-arthur-t-segger
+        note: "2nd"
+  - number: "66"
+    series: 2
+    page: "60a"
+    year: 1911
+    groom:
+      name: "Walter Knight"
+      resident: resident/walter-knight-born-about-1888
+    bride:
+      name: "Edith Annie Street"
+      resident: resident/edith-annie-street-born-about-1890
+    dates:
+      - 1911-05-28
+      - 1911-06-04
+      - 1911-06-11
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "Arthur T. Segger"
+        resident: resident/rev-arthur-t-segger
+        note: "2nd"
+    marriage: 309
+  - number: "67"
+    series: 2
+    page: "60a"
+    year: 1911
+    groom:
+      name: "Albert William Burgess"
+      resident: resident/albert-william-burgess
+      parish: "Stapleford"
+    bride:
+      name: "Ida Chambers"
+      resident: resident/ida-chambers-born-about-1890
+    dates:
+      - 1911-09-10
+      - 1911-09-17
+      - 1911-09-24
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "68"
+    series: 2
+    page: "60a"
+    year: 1911
+    groom:
+      name: "George Bramwell"
+      resident: resident/george-bramwell-born-about-1888
+      parish: "Tideswell"
+    bride:
+      name: "Effie Coddington"
+      resident: resident/effie-coddington-born-about-1890
+    dates:
+      - 1911-09-10
+      - 1911-09-17
+      - 1911-09-24
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 310
+  - number: "69"
+    series: 2
+    page: "60a"
+    year: 1911
+    groom:
+      name: "George Bown"
+      resident: resident/george-bown-born-about-1888
+    bride:
+      name: "Jane Wimbush"
+      resident: resident/jane-wimbush
+      parish: "Dale Abbey"
+    dates:
+      - 1911-11-26
+      - 1911-12-03
+      - 1911-12-10
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "70"
+    series: 2
+    page: "61"
+    year: 1911
+    groom:
+      name: "James Alfred Collins"
+      resident: resident/james-alfred-collins-born-about-1885
+    bride:
+      name: "Margaret Scattergood"
+      resident: resident/margaret-scattergood
+      parish: "Ilkeston"
+    dates:
+      - 1911-12-03
+      - 1911-12-10
+      - 1911-12-17
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "71"
+    series: 2
+    page: "61"
+    year: 1912
+    groom:
+      name: "Frederic Alic Tansley"
+      resident: resident/frederick-tansley
+    bride:
+      name: "Lucy Smith"
+      resident: resident/lucy-tansley-born-about-1884
+    dates:
+      - 1912-03-31
+      - 1912-04-07
+      - 1912-04-14
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 311
+  - number: "72"
+    series: 2
+    page: "61"
+    year: 1912
+    groom:
+      name: "William Hull"
+      resident: resident/william-hull-born-about-1880
+      parish: "All Saints, Nottingham"
+    bride:
+      name: "Susan Coddington"
+      resident: resident/susan-coddington-born-about-1886
+    dates:
+      - 1912-07-14
+      - 1912-07-21
+      - 1912-07-28
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 312
+  - number: "73"
+    series: 2
+    page: "61"
+    year: 1912
+    groom:
+      name: "Harry Adams"
+      resident: resident/harry-adams-born-about-1887
+      parish: "Hallam Fields, Ilkeston"
+    bride:
+      name: "Edith Thompson"
+      resident: resident/edith-adams-born-about-1889
+    dates:
+      - 1912-08-25
+      - 1912-09-01
+      - 1912-09-08
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 3rd"
+      - name: "D. T. Glasspool"
+        resident: resident/rev-d-t-glasspool
+        note: "2nd"
+  - number: "74"
+    series: 2
+    page: "61"
+    year: 1912
+    groom:
+      name: "Thomas Edwin Winfield"
+      resident: resident/thomas-ed-winfield-born-about-1888
+    bride:
+      name: "Annie Elizabeth Wilson"
+      resident: resident/annie-elizabeth-wilson-born-about-1882
+    dates:
+      - 1912-09-22
+      - 1912-09-29
+      - 1912-10-06
+    readers:
+      - name: "John E. Dallimore"
+        resident: resident/john-e-dallimore
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+    marriage: 313
+  - number: "75"
+    series: 2
+    page: "62"
+    year: 1912
+    groom:
+      name: "Douglas Alexander King"
+      resident: resident/douglas-alexander-king-born-about-1888
+      parish: "St Mary's, Ilkeston"
+    bride:
+      name: "Minnie Matchett"
+      resident: resident/minnie-king-born-about-1892
+    dates:
+      - 1912-10-13
+      - 1912-10-20
+      - 1912-10-27
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 314
+  - number: "76"
+    series: 2
+    page: "62"
+    year: 1912
+    groom:
+      name: "Sam Victor Blount Bostock"
+      resident: resident/sam-victor-blount-bostock-born-about-1892
+      parish: "Ilkeston"
+    bride:
+      name: "Esther Scattergood"
+      resident: resident/estha-scattergood-born-about-1894
+    dates:
+      - 1912-10-20
+      - 1912-10-27
+      - 1912-11-03
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 315
+  - number: "77"
+    series: 2
+    page: "62"
+    year: 1912
+    groom:
+      name: "John Thomas Smith"
+      resident: resident/john-t-smith
+    bride:
+      name: "Margaret May Pegge"
+      resident: resident/margaret-may-smith-born-about-1885
+    dates:
+      - 1912-12-15
+      - 1912-12-22
+      - 1912-12-29
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 316
+  - number: "78"
+    series: 2
+    page: "62"
+    year: 1913
+    groom:
+      name: "Vernon Henry Greenhough"
+      resident: resident/vernon-henry-greenhough-born-about-1885
+    bride:
+      name: "Harriett Causer"
+      resident: resident/harriet-greenhough-born-about-1880
+      parish: "St Mary's, Ilkeston"
+    dates:
+      - 1913-01-05
+      - 1913-01-12
+      - 1913-01-19
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "79"
+    series: 2
+    page: "62"
+    year: 1913
+    groom:
+      name: "Herbert White"
+      resident: resident/herbert-white-born-about-1890
+      parish: "Ruddington, Nottinghamshire"
+    bride:
+      name: "Mary Ellen Pearson"
+      resident: resident/mary-ellen-pearson-born-about-1884
+    dates:
+      - 1913-06-08
+      - 1913-06-15
+      - 1913-06-22
+    readers:
+      - name: "Arthur T. Segger"
+        resident: resident/rev-arthur-t-segger
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd"
+      - name: "George J. S. Warner"
+        resident: resident/rev-george-j-s-warner
+        note: "3rd"
+    marriage: 318
+  - number: "80"
+    series: 2
+    page: "63"
+    year: 1913
+    groom:
+      name: "David William Morral"
+      resident: resident/david-william-morral-born-about-1888
+    bride:
+      name: "Hannah Mabel Churchill"
+      resident: resident/hannah-mabel-churchill-born-about-1889
+    dates:
+      - 1913-06-15
+      - 1913-06-22
+      - 1913-06-29
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st"
+      - name: "George J. S. Warner"
+        resident: resident/rev-george-j-s-warner
+        note: "2nd"
+      - name: "H. R. Loxton"
+        resident: resident/rev-h-r-loxton
+        note: "3rd"
+    marriage: 319
+  - number: "81"
+    series: 2
+    page: "63"
+    year: 1913
+    groom:
+      name: "Ronald Steward Baker"
+      resident: resident/ronald-stewart-baker-born-about-1886
+      parish: "Ruddington"
+    bride:
+      name: "Mabel Julia Brown"
+      resident: resident/mabel-julia-brown-born-about-1891
+    dates:
+      - 1913-07-27
+      - 1913-08-03
+      - 1913-08-10
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 320
+  - number: "82"
+    series: 2
+    page: "63"
+    year: 1913
+    groom:
+      name: "George Henry Wilkinson"
+      resident: resident/george-henry-wilkinson
+    bride:
+      name: "Lily Amelia Elmer"
+      resident: resident/lily-amelia-elmer
+      parish: "Welborne"
+    dates:
+      - 1913-10-19
+      - 1913-10-26
+      - 1913-11-02
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "83"
+    series: 2
+    page: "63"
+    year: 1913
+    groom:
+      name: "George Emmerson"
+      resident: resident/george-emmerson
+    bride:
+      name: "Jane Ellen Smith"
+      resident: resident/jane-ellen-smith
+      parish: "Raskelf, Yorkshire"
+    dates:
+      - 1913-12-07
+      - 1913-12-14
+      - 1913-12-21
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "84"
+    series: 2
+    page: "63"
+    year: 1914
+    groom:
+      name: "George Henry Symonds"
+      resident: resident/george-henry-symonds
+    bride:
+      name: "Beatrice Annie England"
+      resident: resident/beatrice-annie-england
+      parish: "Haslam"
+    dates:
+      - 1914-01-04
+      - 1914-01-11
+      - 1914-01-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "The parish could be Haslam or Hoslam."
+  - number: "85"
+    series: 2
+    page: "64"
+    year: 1915
+    groom:
+      name: "Ernest Fawcett"
+      resident: resident/ernest-fawcett-born-about-1889
+      condition: Bachelor
+    bride:
+      name: "Frances Maud Lillian Corner"
+      resident: resident/frances-maud-lillian-corner
+    dates:
+      - 1915-02-14
+      - 1915-02-21
+      - 1915-02-28
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "No parish given for the bride."
+  - number: "86"
+    series: 2
+    page: "64"
+    year: 1915
+    groom:
+      name: "John William North"
+      resident: resident/john-william-north-born-about-1890
+      condition: Bachelor
+      parish: "Shirehampton, Gloucestershire"
+    bride:
+      name: "Mable Alice Bull"
+      resident: resident/mabel-alice-bull-born-about-1886
+      condition: Spinster
+    dates:
+      - 1915-03-07
+      - 1915-03-14
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 321
+  - number: "86b"
+    series: 2
+    page: "64"
+    year: 1915
+    groom:
+      name: "Herbert Fawcett"
+      resident: resident/herbert-fawcett-born-about-1884
+    bride:
+      name: "Catherine Emily Yates"
+      resident: resident/catherine-emily-fawcett-born-about-1889
+    dates:
+      - 1915-03-14
+      - 1915-03-21
+      - 1915-03-28
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 322
+    notes: "Number 86 used twice."
+  - number: "87"
+    series: 2
+    page: "64"
+    year: 1915
+    groom:
+      name: "Frank William Scattergood"
+      resident: resident/frank-william-scattergood-born-about-1883
+      condition: Bachelor
+    bride:
+      name: "Kathleen Lineker"
+      resident: resident/kathleen-scattergood-born-about-1885
+      condition: Spinster
+      parish: "Trowell"
+    dates:
+      - 1915-04-04
+      - 1915-04-11
+      - 1915-04-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "88"
+    series: 2
+    page: "64"
+    year: 1915
+    groom:
+      name: "William Greatorex"
+      resident: resident/william-greatorex-2
+    bride:
+      name: "Mary Tharrett Timperley"
+      resident: resident/mary-tharrett-timperley
+      parish: "Morley"
+    dates:
+      - 1915-05-09
+      - 1915-05-16
+      - 1915-05-23
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "Arthur T. Segger"
+        resident: resident/rev-arthur-t-segger
+        note: "3rd"
+    notes: "The bride's middle name is unclear."
+  - number: "89"
+    series: 2
+    page: "65"
+    year: 1915
+    groom:
+      name: "George Bush"
+      resident: resident/george-bush-born-about-1893
+      condition: Bachelor
+    bride:
+      name: "Florence Harriman"
+      resident: resident/florence-bush-born-about-1894
+      condition: Spinster
+      parish: "Cotmanhay"
+    dates:
+      - 1915-05-02
+      - 1915-05-09
+      - 1915-05-16
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "90"
+    series: 2
+    page: "65"
+    year: 1915
+    groom:
+      name: "George William Barber"
+      resident: resident/george-william-barber-born-about-1889-2
+      condition: Bachelor
+    bride:
+      name: "Elsie May Mellows"
+      resident: resident/elsie-may-barber-born-about-1890
+      condition: Spinster
+      parish: "Stapleford, Nottinghamshire"
+    dates:
+      - 1915-06-27
+      - 1915-07-04
+      - 1915-07-11
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "91"
+    series: 2
+    page: "65"
+    year: 1915
+    groom:
+      name: "Harold Henry Crooks"
+      resident: resident/harold-henry-crooks-born-about-1885
+      condition: Bachelor
+      parish: "Swaffham"
+    bride:
+      name: "Mabel Agnes Pegge"
+      resident: resident/mabel-agnes-crooks-born-about-1888
+    dates:
+      - 1915-08-08
+      - 1915-08-15
+      - 1915-08-22
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 323
+    notes: "The third reader is unclear."
+  - number: "92"
+    series: 2
+    page: "65"
+    year: 1916
+    groom:
+      name: "Frank Mann"
+      resident: resident/frank-mann-born-about-1881
+      condition: Widower
+    bride:
+      name: "Alice Smith"
+      resident: resident/alice-mann-born-about-1886
+      condition: Spinster
+    dates:
+      - 1916-01-16
+      - 1916-01-23
+      - 1916-01-30
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 324
+  - number: "93"
+    series: 2
+    page: "65"
+    year: 1916
+    groom:
+      name: "Walter Arthur Pegge"
+      resident: resident/walter-arthur-pegge-born-about-1880
+      condition: Bachelor
+    bride:
+      name: "Alice Ann Pickering"
+      resident: resident/alice-ann-pegge-born-about-1888
+    dates:
+      - 1916-01-30
+      - 1916-02-06
+      - 1916-02-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 325
+    notes: "Second date is written as 5 February, which was a Saturday."
+  - number: "94"
+    series: 2
+    page: "66"
+    year: 1916
+    groom:
+      name: "Fred Chambers"
+      resident: resident/fred-chambers-born-about-1888
+      condition: Bachelor
+      parish: "Eastwood"
+    bride:
+      name: "Nellie Jane Salt"
+      resident: resident/nellie-jane-chambers-born-about-1887
+      condition: Spinster
+    dates:
+      - 1916-02-06
+      - 1916-02-13
+      - 1916-02-20
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 326
+  - number: "95"
+    series: 2
+    page: "66"
+    year: 1916
+    groom:
+      name: "George Frith Brackenbury"
+      resident: resident/george-frith-brackenbury-born-about-1887
+      condition: Bachelor
+    bride:
+      name: "Sarah Ann Adams"
+      resident: resident/sarah-ann-frith-brackenbury-born-about-1885
+    dates:
+      - 1916-05-28
+      - 1916-06-04
+      - 1916-06-11
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "B. Stewart Jackson"
+        resident: resident/rev-b-stewart-jackson
+        note: "3rd"
+    marriage: 327
+  - number: "96"
+    series: 2
+    page: "66"
+    year: 1916
+    groom:
+      name: "Frank Gates"
+      resident: resident/frank-gates-born-about-1879
+      condition: Bachelor
+    bride:
+      name: "Lilian Ravensdale"
+      resident: resident/lilian-gates-born-about-1879
+      condition: Widow
+    dates:
+      - 1916-07-23
+      - 1916-07-30
+      - 1916-08-06
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "E. E. Machell Cox"
+        resident: resident/rev-e-e-machell-cox
+        note: "3rd"
+    marriage: 328
+    notes: "Third date is written as 7 August, which was a Monday."
+  - number: "97"
+    series: 2
+    page: "66"
+    year: 1917
+    groom:
+      name: "Harold Benjamin Turner"
+      resident: resident/harold-benjamin-turner-born-about-1892
+      parish: "Balby, Doncaster"
+    bride:
+      name: "Dorothy Adams"
+      resident: resident/dorothy-adams-born-about-1893
+    dates:
+      - 1917-03-18
+      - 1917-03-25
+      - 1917-04-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 331
+  - number: "98"
+    series: 2
+    page: "66"
+    year: 1917
+    groom:
+      name: "William Thornley"
+      resident: resident/william-thornley-born-about-1891
+    bride:
+      name: "Gertrude Norah Barber"
+      resident: resident/gertrude-norah-barber
+      parish: "St Mary's, Ilkeston"
+    dates:
+      - 1917-10-21
+      - 1917-10-28
+      - 1917-11-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "99"
+    series: 2
+    page: "67"
+    year: 1918
+    groom:
+      name: "James Barker"
+      resident: resident/james-barker-born-about-1863
+      condition: Bachelor
+    bride:
+      name: "Harriett Eliza Stevenson"
+      resident: resident/harriett-eliza-barker-born-about-1865
+      condition: Spinster
+    dates:
+      - 1917-12-23
+      - 1917-12-30
+      - 1918-01-06
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 332
+  - number: "100"
+    series: 2
+    page: "67"
+    year: 1918
+    groom:
+      name: "John Saunders"
+      resident: resident/john-saunders-born-about-1895
+      condition: Bachelor
+      parish: "Hallam Fields"
+    bride:
+      name: "Sarah Jane Hall"
+      resident: resident/sarah-jane-saunders-born-about-1896
+      condition: Spinster
+    dates:
+      - 1918-03-03
+      - 1918-03-10
+      - 1918-03-17
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 334
+  - number: "101"
+    series: 2
+    page: "67"
+    year: 1918
+    groom:
+      name: "William Vincent Adams Bradley"
+      resident: resident/william-vincent-adams-bradley-born-about-1872
+      condition: Widower
+      parish: "Belvedere, Kent"
+    bride:
+      name: "Eva Jane Smith"
+      resident: resident/eva-jane-smith-born-about-1877
+      condition: Spinster
+    dates:
+      - 1918-07-07
+      - 1918-07-14
+      - 1918-07-21
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 336
+  - number: "102"
+    series: 2
+    page: "67"
+    year: 1918
+    groom:
+      name: "Joseph Arthur Bush"
+      resident: resident/joseph-arthur-bush
+      condition: Bachelor
+    bride:
+      name: "Hilda Barnes"
+      resident: resident/hilda-barnes
+      parish: "All Saints, Lincoln"
+    dates:
+      - 1918-12-01
+      - 1918-12-08
+      - 1918-12-15
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "103"
+    series: 2
+    page: "67"
+    year: 1919
+    groom:
+      name: "Edwin Thompson Pegge"
+      resident: resident/edwin-t-pegge-born-about-1892
+      condition: Bachelor
+    bride:
+      name: "Mabel Maud Chappell"
+      resident: resident/mabel-maud-chappell
+      condition: Spinster
+      parish: "Breaston"
+    dates:
+      - 1919-02-02
+      - 1919-02-09
+      - 1919-02-16
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "104"
+    series: 2
+    page: "68"
+    year: 1919
+    groom:
+      name: "John William Machin"
+      resident: resident/john-william-machin-born-about-1898
+      condition: Bachelor
+      parish: "St Andrew's, Tudhoe Grange, Spennymoor, County Durham"
+    bride:
+      name: "Daisy Gaskill"
+      resident: resident/daisy-machin-born-about-1894
+      condition: Spinster
+    dates:
+      - 1919-03-30
+      - 1919-04-06
+      - 1919-04-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 337
+  - number: "105"
+    series: 2
+    page: "68"
+    year: 1919
+    groom:
+      name: "Walter Emmerson"
+      resident: resident/walter-emmerson-born-about-1892
+      condition: Bachelor
+    bride:
+      name: "Annie Bush"
+      resident: resident/annie-emmerson-born-about-1882
+      condition: Spinster
+    dates:
+      - 1919-04-13
+      - 1919-04-20
+      - 1919-04-27
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 338
+  - number: "105b"
+    series: 2
+    page: "68"
+    year: 1919
+    groom:
+      name: "Samuel Greatorex"
+      resident: resident/samuel-greatorex-born-about-1876
+      condition: Widower
+    bride:
+      name: "Mary Elizabeth Richards"
+      resident: resident/mary-elizabeth-richards
+      condition: Spinster
+      parish: "St Mary's, Stafford"
+    dates:
+      - 1919-05-25
+      - 1919-06-01
+      - 1919-06-08
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "B. Stewart Jackson"
+        resident: resident/rev-b-stewart-jackson
+        note: "3rd"
+    notes: "Number 105 used twice."
+  - number: "106"
+    series: 2
+    page: "68"
+    year: 1919
+    groom:
+      name: "Harold Victor Hibbert"
+      resident: resident/harold-victor-hibbert-born-about-1891
+      condition: Bachelor
+      parish: "All Saints, Peterborough"
+    bride:
+      name: "Catherine Maud Doar"
+      resident: resident/catherine-maud-doar-born-about-1892
+      condition: Spinster
+    dates:
+      - 1919-09-21
+      - 1919-09-28
+      - 1919-10-05
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 339
+  - number: "107"
+    series: 2
+    page: "68"
+    year: 1920
+    groom:
+      name: "William Henry Bacon"
+      resident: resident/william-henry-bacon-2
+      condition: Widower
+    bride:
+      name: "Elizabeth Ann Kirkham"
+      resident: resident/elizabeth-ann-kirkham
+      condition: Widow
+      parish: "St Mary's, Ilkeston"
+    dates:
+      - 1920-01-04
+      - 1920-01-11
+      - 1920-01-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "108"
+    series: 2
+    page: "69"
+    year: 1920
+    groom:
+      name: "Horace Arthur Gilling"
+      resident: resident/horace-arthur-gilling-born-about-1896
+      condition: Bachelor
+      parish: "Stapleford"
+    bride:
+      name: "Kitty Severn Repton"
+      resident: resident/kitty-severn-repton-born-about-1898
+      condition: Spinster
+    dates:
+      - 1920-03-07
+      - 1920-03-14
+      - 1920-03-21
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 341
+  - number: "109"
+    series: 2
+    page: "69"
+    year: 1920
+    groom:
+      name: "Charles David Fawcett"
+      resident: resident/charles-david-fawcett-born-about-1886
+      condition: Bachelor
+    bride:
+      name: "Florie Bele"
+      resident: resident/florrie-fawcett-born-about-1887
+      condition: Spinster
+      parish: "Carlton-on-Trent, Nottinghamshire"
+    dates:
+      - 1920-03-28
+      - 1920-04-04
+      - 1920-04-11
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "110"
+    series: 2
+    page: "69"
+    year: 1920
+    groom:
+      name: "Henry Stevenson"
+      resident: resident/henry-stevenson
+      condition: Bachelor
+      parish: "Hallam Fields, Ilkeston"
+    bride:
+      name: "Ellen Elizabeth Gilman"
+      resident: resident/ellen-elizabeth-gilman
+      condition: Spinster
+    dates:
+      - 1920-04-11
+      - 1920-04-18
+      - 1920-04-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "111"
+    series: 2
+    page: "69"
+    year: 1920
+    groom:
+      name: "William Parker"
+      resident: resident/william-parker-born-about-1897
+      condition: Bachelor
+    bride:
+      name: "Emma Churchill"
+      resident: resident/emma-parker-born-about-1894
+      condition: Spinster
+    dates:
+      - 1920-06-20
+      - 1920-06-27
+      - 1920-07-04
+    readers:
+      - name: "A. G. Seymour"
+        resident: resident/rev-a-g-seymour
+        note: "1st"
+      - name: "C. Leeper"
+        resident: resident/rev-c-leeper
+        note: "2nd"
+      - name: "F. A. Page"
+        resident: resident/rev-f-a-page
+        note: "3rd"
+    marriage: 342
+  - number: "112"
+    series: 2
+    page: "69"
+    year: 1920
+    groom:
+      name: "Ernest Charles Redhead"
+      resident: resident/ernest-charles-redhead-born-about-1892
+    bride:
+      name: "Catherine Mary Wesson"
+      resident: resident/catherine-mary-redhead-born-about-1899
+    dates:
+      - 1920-09-12
+      - 1920-09-19
+      - 1920-09-26
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 343
+  - number: "113"
+    series: 2
+    page: "70"
+    year: 1920
+    groom:
+      name: "Horace Henry Stevenson"
+      resident: resident/horace-henry-stevenson-born-about-1898
+      condition: Bachelor
+      parish: "Sandiacre"
+    bride:
+      name: "Harriet Pearson"
+      resident: resident/harriett-stevenson-born-about-1898
+      condition: Spinster
+    dates:
+      - 1920-12-05
+      - 1920-12-12
+      - 1920-12-19
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 345
+  - number: "114"
+    series: 2
+    page: "70"
+    year: 1920
+    groom:
+      name: "John Martin Sisson"
+      resident: resident/john-martin-sisson-born-about-1896
+    bride:
+      name: "Eliza Blatherwick"
+      resident: resident/eliza-sisson-born-about-1896
+    dates:
+      - 1920-12-05
+      - 1920-12-12
+      - 1920-12-19
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 344
+  - number: "115"
+    series: 2
+    page: "70"
+    year: 1921
+    groom:
+      name: "Reginald Victor Greatorex"
+      resident: resident/reginald-victor-greatorex-born-about-1901
+      parish: "Stapleford, Nottinghamshire"
+    bride:
+      name: "Agnes Arbon"
+      resident: resident/agnes-greatorex-born-about-1895
+    dates:
+      - 1921-02-20
+      - 1921-02-27
+      - 1921-03-06
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 346
+    notes: "Second date is written as 28 February, which was a Monday."
+  - number: "116"
+    series: 2
+    page: "70"
+    year: 1921
+    groom:
+      name: "William Pheasant"
+      resident: resident/william-pheasant-born-about-1893
+    bride:
+      name: "Mable Sarah Braed"
+      resident: resident/mabel-sarah-pheasant-born-about-1898
+      parish: "St Luke's, New Catton, Norwich"
+    dates:
+      - 1921-04-03
+      - 1921-04-10
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "The third date was left blank. The bride's surname could be Braed or Broad."
+  - number: "117"
+    series: 2
+    page: "70"
+    year: 1921
+    groom:
+      name: "Harry Dudeney"
+      resident: resident/harry-dudeney-born-about-1894
+      parish: "Bingham"
+    bride:
+      name: "Hilda Agnes Tanner"
+      resident: resident/hilda-agnes-tanner-born-about-1894
+    dates:
+      - 1921-10-16
+      - 1921-10-23
+      - 1921-10-30
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 347
+  - number: "118"
+    series: 2
+    page: "71"
+    year: 1921
+    groom:
+      name: "Fredrick James Potts"
+      resident: resident/fredrick-james-potts
+      condition: Bachelor
+    bride:
+      name: "Beatrice Simpson"
+      resident: resident/beatrice-simpson
+      condition: Spinster
+      parish: "St Martin's, Leeds"
+    dates:
+      - 1921-11-20
+      - 1921-11-27
+      - 1921-12-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "119"
+    series: 2
+    page: "71"
+    year: 1922
+    groom:
+      name: "Joseph Hodgson"
+      resident: resident/joseph-hodgson-born-about-1898
+      condition: Bachelor
+      parish: "St John's, Ilkeston"
+    bride:
+      name: "Mary Jane White"
+      resident: resident/mary-jane-white-born-about-1901
+      condition: Spinster
+    dates:
+      - 1922-03-26
+      - 1922-04-02
+      - 1922-04-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 348
+  - number: "120"
+    series: 2
+    page: "71"
+    year: 1922
+    groom:
+      name: "Wallace Harold Kelley"
+      resident: resident/wallace-harold-kelley-born-about-1894
+      condition: Bachelor
+      parish: "Bassingham, Lincolnshire"
+    bride:
+      name: "Lois Gwindolin Sisson"
+      resident: resident/lois-gwendolene-sisson-born-about-1899
+    dates:
+      - 1922-04-23
+      - 1922-04-30
+      - 1922-05-07
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 349
+    notes: "Third date is written as 1 May, which was a Monday."
+  - number: "121"
+    series: 2
+    page: "71"
+    year: 1922
+    groom:
+      name: "Jesse Arbon"
+      resident: resident/jesse-arbon-born-about-1900
+      condition: Bachelor
+    bride:
+      name: "Lily Clifford"
+      resident: resident/lily-clifford
+      condition: Spinster
+      parish: "Sandiacre"
+    dates:
+      - 1922-05-07
+      - 1922-05-14
+      - 1922-05-21
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "122"
+    series: 2
+    page: "71"
+    year: 1922
+    groom:
+      name: "Walter Lewis"
+      resident: resident/walter-lewis-born-about-1902
+      condition: Bachelor
+      parish: "Hallam Fields, parish of Ilkeston"
+    bride:
+      name: "Hilda May Wilkinson"
+      resident: resident/hilda-may-wilkinson-born-about-1902
+      condition: Spinster
+    dates:
+      - 1922-06-04
+      - 1922-06-11
+      - 1922-06-18
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 350
+  - number: "123"
+    series: 2
+    page: "72"
+    year: 1922
+    groom:
+      name: "Arthur Widdowson"
+      resident: resident/arthur-widdowson-born-about-1901
+      condition: Bachelor
+    bride:
+      name: "Gladys Shepperd"
+      resident: resident/gladys-shepherd-born-about-1904
+      condition: Spinster
+    dates:
+      - 1922-06-25
+      - 1922-07-02
+      - 1922-07-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 351
+  - number: "123b"
+    series: 2
+    page: "72"
+    year: 1922
+    groom:
+      name: "Arthur White"
+      resident: resident/arthur-white-born-about-1898
+      condition: Bachelor
+    bride:
+      name: "Annie Rice"
+      resident: resident/annie-rice-born-about-1894
+      condition: Spinster
+      parish: "St John's, Ilkeston"
+    dates:
+      - 1922-08-06
+      - 1922-08-13
+      - 1922-08-20
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 352
+  - number: "124"
+    series: 2
+    page: "72"
+    year: 1922
+    groom:
+      name: "Walter Samuel Emmens"
+      resident: resident/walter-samuel-emmens
+      condition: Bachelor
+    bride:
+      name: "Bertha Keightley"
+      resident: resident/bertha-keightley
+      parish: "Cotmanhay"
+    dates:
+      - 1922-07-23
+      - 1922-07-30
+      - 1922-08-06
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    notes: "The groom's surname is unclear."
+  - number: "125"
+    series: 2
+    page: "72"
+    year: 1923
+    groom:
+      name: "James Woolley"
+      resident: resident/james-woolley-born-about-1903
+      condition: Bachelor
+    bride:
+      name: "Mary Ann Kerry"
+      resident: resident/mary-ann-kerry-born-about-1902
+      condition: Spinster
+    dates:
+      - 1923-04-01
+      - 1923-04-08
+      - 1923-04-15
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 354
+  - number: "126"
+    series: 2
+    page: "72"
+    year: 1923
+    groom:
+      name: "Stephen Edward Woods"
+      resident: resident/stephen-edward-woods-born-about-1894
+    bride:
+      name: "Irene Pickworth"
+      resident: resident/irene-pickworth-born-about-1902
+    dates:
+      - 1923-11-25
+      - 1923-12-02
+      - 1923-12-09
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st and 2nd"
+      - name: "John E. Dallimore"
+        resident: resident/john-e-dallimore
+        note: "3rd"
+    marriage: 355
+  - number: "127"
+    series: 2
+    page: "73"
+    year: 1923
+    groom:
+      name: "Thomas Draycott"
+      resident: resident/thomas-draycott-born-about-1890
+      condition: Bachelor
+      parish: "St John's, Ilkeston"
+    bride:
+      name: "Laura Jane Birch"
+      resident: resident/laura-jane-birch-born-about-1893
+    dates:
+      - 1923-12-09
+      - 1923-12-16
+      - 1923-12-23
+    readers:
+      - name: "John E. Dallimore"
+        resident: resident/john-e-dallimore
+        note: "1st"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd and 3rd"
+    marriage: 356
+  - number: "128"
+    series: 2
+    page: "73"
+    year: 1924
+    groom:
+      name: "John Henry Barber"
+      resident: resident/john-henry-barber-born-about-1887
+    bride:
+      name: "Margaret Collins"
+      resident: resident/margaret-collins-born-about-1889
+    dates:
+      - 1924-01-20
+      - 1924-01-27
+      - 1924-02-03
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 357
+  - number: "129"
+    series: 2
+    page: "73"
+    year: 1924
+    groom:
+      name: "Thomas James Hickinbotham"
+      resident: resident/thomas-james-hickinbotham-born-about-1892
+      condition: Bachelor
+      parish: "Castle Donington, Leicestershire"
+    bride:
+      name: "Ethel Maud Whiting"
+      resident: resident/ethel-may-whiting-born-about-1898
+      condition: Spinster
+    dates:
+      - 1924-03-23
+      - 1924-03-30
+      - 1924-04-06
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 360
+    notes: "No parish given for the bride."
+  - number: "130"
+    series: 2
+    page: "73"
+    year: 1924
+    groom:
+      name: "Lawrence William Derry"
+      resident: resident/lawrence-william-derry-born-about-1898
+      parish: "Stapleford"
+    bride:
+      name: "Lilian Bower"
+      resident: resident/lilian-bower-born-about-1897
+    dates:
+      - 1924-03-30
+      - 1924-04-06
+      - 1924-04-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 359
+  - number: "131"
+    series: 2
+    page: "73"
+    year: 1924
+    groom:
+      name: "Edward Scattergood"
+      resident: resident/edward-scattergood-born-about-1881
+      condition: Bachelor
+    bride:
+      name: "Leanora Ball"
+      resident: resident/leanora-scattergood-born-about-1893
+      condition: Spinster
+      parish: "Stapleford, Nottinghamshire"
+    dates:
+      - 1924-05-18
+      - 1924-05-25
+      - 1924-06-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 362
+  - number: "132"
+    series: 2
+    page: "74"
+    year: 1924
+    groom:
+      name: "John Cyril Parnham"
+      resident: resident/john-cyril-parnham-born-about-1902
+      condition: Bachelor
+      parish: "All Saints, Burton-on-Trent"
+    bride:
+      name: "Ethel Wesson"
+      resident: resident/ethel-wesson-born-about-1898
+      condition: Spinster
+    dates:
+      - 1924-05-18
+      - 1924-05-25
+      - 1924-06-01
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 361
+  - number: "133"
+    series: 2
+    page: "74"
+    year: 1924
+    groom:
+      name: "William Stafford"
+      resident: resident/william-stafford-born-about-1888
+      condition: Bachelor
+    bride:
+      name: "Lizzie Harrison"
+      resident: resident/lizzie-stafford-born-about-1898
+      condition: Spinster
+    dates:
+      - 1924-08-03
+      - 1924-08-10
+      - 1924-08-17
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "1st"
+      - name: "J. L. Evans"
+        resident: resident/j-l-evans-m-a
+        note: "2nd and 3rd"
+    marriage: 363
+  - number: "134"
+    series: 2
+    page: "74"
+    year: 1924
+    groom:
+      name: "George Thornley"
+      resident: resident/george-thornley-born-about-1901
+      condition: Bachelor
+    bride:
+      name: "Lily Sutton"
+      resident: resident/lily-sutton
+      condition: Spinster
+      parish: "Sandiacre"
+    dates:
+      - 1924-11-23
+      - 1924-11-30
+      - 1924-12-07
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "135"
+    series: 2
+    page: "74"
+    year: 1924
+    groom:
+      name: "Ernest Lawrence Barber"
+      resident: resident/earnest-lawrence-barber-born-about-1902
+      condition: Bachelor
+    bride:
+      name: "Rose Helen Clifford"
+      resident: resident/rose-helen-clifford
+      condition: Spinster
+      parish: "Stapleford"
+    dates:
+      - 1924-11-23
+      - 1924-11-30
+      - 1924-12-07
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "136"
+    series: 2
+    page: "74"
+    year: 1924
+    groom:
+      name: "George Andrew Crompton"
+      resident: resident/george-andrew-crompton-born-about-1903
+      condition: Bachelor
+    bride:
+      name: "Hilary Mary Dennis"
+      resident: resident/hilary-mary-dennis
+      condition: Spinster
+      parish: "Barrow, Cheshire"
+    dates:
+      - 1924-12-07
+      - 1924-12-14
+      - 1924-12-21
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "137"
+    series: 2
+    page: "75"
+    year: 1925
+    groom:
+      name: "Thomas William Bower"
+      resident: resident/thomas-william-bower-born-about-1898
+    bride:
+      name: "Lily Vardy"
+      resident: resident/lily-vardy-born-about-1904
+    dates:
+      - 1925-08-02
+      - 1925-08-09
+      - 1925-08-16
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 364
+  - number: "138"
+    series: 2
+    page: "75"
+    year: 1925
+    groom:
+      name: "Vivian Harry Teate"
+      resident: resident/vivian-harry-teate-born-about-1904
+      condition: Bachelor
+    bride:
+      name: "Ellen Wright"
+      resident: resident/ellen-wright
+      condition: Spinster
+      parish: "Sandiacre"
+    dates:
+      - 1925-11-01
+      - 1925-11-08
+      - 1925-11-15
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "139"
+    series: 2
+    page: "75"
+    year: 1925
+    groom:
+      name: "Thomas Richard Betts"
+      resident: resident/thomas-richard-betts-born-about-1904
+      condition: Bachelor
+    bride:
+      name: "Doris May Thornley"
+      resident: resident/doris-may-thornley-born-about-1903
+    dates:
+      - 1925-11-29
+      - 1925-12-06
+      - 1925-12-13
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 366
+  - number: "140"
+    series: 2
+    page: "75"
+    year: 1926
+    groom:
+      name: "Charles Eric Freeman"
+      resident: resident/charles-eric-freeman-born-about-1900
+      condition: Bachelor
+      parish: "Sandiacre"
+    bride:
+      name: "Henrietta Alice Maud Avery"
+      resident: resident/henrietta-alice-maud-avery-born-about-1896
+      condition: Spinster
+    dates:
+      - 1926-03-21
+      - 1926-03-28
+      - 1926-04-04
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 367
+  - number: "141"
+    series: 2
+    page: "75"
+    year: 1926
+    groom:
+      name: "Brian Grattan Holt"
+      resident: resident/brian-grattan-holt-born-about-1894
+      condition: Bachelor
+    bride:
+      name: "Mary Cecelia Crompton"
+      resident: resident/mary-cecilia-crompton-born-about-1900
+      condition: Spinster
+    dates:
+      - 1926-04-11
+      - 1926-04-18
+      - 1926-04-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 368
+    notes: "Third date is written as 15 April, a mistake for 25 April."
+  - number: "142"
+    series: 2
+    page: "76"
+    year: 1926
+    groom:
+      name: "Oliver Blount"
+      resident: resident/oliver-blount-born-about-1896
+      condition: Bachelor
+      parish: "Hallam Fields"
+    bride:
+      name: "Edith Orchard Cross"
+      resident: resident/edith-orchard-blount-born-about-1903
+    dates:
+      - 1926-07-11
+      - 1926-07-18
+      - 1926-07-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 370
+  - number: "143"
+    series: 2
+    page: "76"
+    year: 1926
+    groom:
+      name: "Jarah Charles Towle"
+      resident: resident/zarah-charles-towle-born-about-1902
+      condition: Bachelor
+      parish: "Sandiacre"
+    bride:
+      name: "Beryl Pretoria Robinson"
+      resident: resident/beryl-pretoria-robinson-born-about-1901
+    dates:
+      - 1926-07-11
+      - 1926-07-18
+      - 1926-07-25
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 369
+    notes: "The groom's first name looks like Jarah here and Zarah at the wedding."
+  - number: "144"
+    series: 2
+    page: "76"
+    year: 1926
+    groom:
+      name: "Frank Sisson"
+      resident: resident/frank-sisson-born-about-1900
+      condition: Bachelor
+    bride:
+      name: "Margaret May Bower"
+      resident: resident/margaret-may-sisson-born-about-1899
+      condition: Spinster
+    dates:
+      - 1926-07-25
+      - 1926-08-01
+      - 1926-08-08
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+    marriage: 371
+  - number: "145"
+    series: 2
+    page: "76"
+    year: 1926
+    groom:
+      name: "George William Barber"
+      resident: resident/george-william-barber-born-about-1889-2
+      condition: Widower
+    bride:
+      name: "Gertrude May Mellor"
+      resident: resident/gertrude-may-barber-born-about-1895
+      condition: Widow
+      parish: "Sandiacre"
+    dates:
+      - 1926-08-08
+      - 1926-08-15
+      - 1926-08-22
+    readers:
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+  - number: "146"
+    series: 2
+    page: "76"
+    year: 1927
+    groom:
+      name: "Francis Bennett"
+      resident: resident/francis-bennett
+      condition: Bachelor
+      parish: "Belper"
+    bride:
+      name: "Margaret Kezia Ward"
+      resident: resident/margaret-kezia-ward
+      condition: Spinster
+    dates:
+      - 1927-03-27
+      - 1927-04-03
+      - 1927-04-10
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 2nd"
+      - name: "H. W. Bathurst"
+        resident: resident/rev-h-w-bathurst
+        note: "3rd"
+  - number: "147"
+    series: 2
+    page: "77"
+    year: 1927
+    groom:
+      name: "Percy John Morrall"
+      resident: resident/percy-john-morral-born-about-1895
+      condition: Bachelor
+    bride:
+      name: "Edith Mary Cook"
+      resident: resident/edith-mary-morral-born-about-1896
+      condition: Spinster
+    dates:
+      - 1927-03-27
+      - 1927-04-03
+      - 1927-04-10
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 2nd"
+      - name: "H. W. Bathurst"
+        resident: resident/rev-h-w-bathurst
+        note: "3rd"
+    marriage: 372
+  - number: "148"
+    series: 2
+    page: "77"
+    year: 1927
+    groom:
+      name: "Frederick John Emmerson"
+      resident: resident/frederick-john-emmerson-born-about-1903
+      condition: Bachelor
+    bride:
+      name: "Fannie May Adams"
+      resident: resident/fannie-may-emmerson-born-about-1905
+      condition: Spinster
+    dates:
+      - 1927-07-10
+      - 1927-07-17
+      - 1927-07-24
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 373
+    notes: "No parishes given. The bride's first name looks like Jannie here. She is Fannie in the 1921 census."
+  - number: "149"
+    series: 2
+    page: "77"
+    year: 1927
+    groom:
+      name: "John Barrows"
+      resident: resident/john-barrows-born-about-1900
+      condition: Bachelor
+    bride:
+      name: "Elsie Warner"
+      resident: resident/elsie-warner
+      condition: Spinster
+      parish: "Sandiacre"
+    dates:
+      - 1927-07-31
+      - 1927-08-07
+      - 1927-08-14
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "150"
+    series: 2
+    page: "77"
+    year: 1927
+    groom:
+      name: "Edward Walker"
+      resident: resident/edward-walker-born-about-1898
+      condition: Bachelor
+    bride:
+      name: "Dorothy Cross"
+      resident: resident/dorothy-cross-born-about-1902
+      condition: Spinster
+    dates:
+      - 1927-08-14
+      - 1927-08-21
+      - 1927-08-28
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 374
+  - number: "151"
+    series: 2
+    page: "77"
+    year: 1927
+    groom:
+      name: "William Henry Betts"
+      resident: resident/william-henry-betts-born-about-1900
+      condition: Bachelor
+    bride:
+      name: "Eva Collins"
+      resident: resident/eva-betts-born-about-1901
+      condition: Spinster
+    dates:
+      - 1927-09-04
+      - 1927-09-11
+      - 1927-09-18
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 376
+  - number: "152"
+    series: 2
+    page: "78"
+    year: 1927
+    groom:
+      name: "William Amos Riley"
+      resident: resident/william-amos-riley-born-about-1902
+      condition: Bachelor
+    bride:
+      name: "Beatrice Alice Towle"
+      resident: resident/beatrice-alice-riley-born-about-1906
+      condition: Spinster
+    dates:
+      - 1927-09-11
+      - 1927-09-18
+      - 1927-09-25
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 375
+  - number: "153"
+    series: 2
+    page: "78"
+    year: 1927
+    groom:
+      name: "Harry Atkinson"
+      resident: resident/harry-atkinson
+      condition: Bachelor
+      parish: "Candlesby, Lincolnshire"
+    bride:
+      name: "Esther Mary Bown"
+      resident: resident/esther-mary-bown
+    dates:
+      - 1927-09-18
+      - 1927-09-25
+      - 1927-10-02
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    notes: "Third date is written as 1 October, which was a Saturday."
+  - number: "154"
+    series: 2
+    page: "78"
+    year: 1927
+    groom:
+      name: "Wilfred Goodman"
+      resident: resident/wilfred-goodman-born-about-1902
+      condition: Bachelor
+    bride:
+      name: "Annie Elizabeth Smedley"
+      resident: resident/annie-elizabeth-smedley
+      condition: Spinster
+      parish: "Stapleford"
+    dates:
+      - 1927-10-09
+      - 1927-10-16
+      - 1927-10-23
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "155"
+    series: 2
+    page: "78"
+    year: 1927
+    groom:
+      name: "Horace Edward Rex Machin"
+      resident: resident/horace-edward-rex-machin-born-about-1902
+      condition: Bachelor
+      parish: "Stapleford"
+    bride:
+      name: "Florence Hilda Shipley"
+      resident: resident/florence-hilda-shipley-born-about-1904
+      condition: Spinster
+    dates:
+      - 1927-11-27
+      - 1927-12-04
+      - 1927-12-11
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 377
+  - number: "156"
+    series: 2
+    page: "78"
+    year: 1927
+    groom:
+      name: "Henry Thomas Wilson"
+      resident: resident/henry-thomas-wilson-born-about-1900
+      condition: Bachelor
+      parish: "St Jude's, Peckham"
+    bride:
+      name: "Amy Sisson"
+      resident: resident/amy-sisson-born-about-1904
+      condition: Spinster
+    dates:
+      - 1927-12-04
+      - 1927-12-11
+      - 1927-12-18
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 378
+  - number: "157"
+    series: 2
+    page: "79"
+    year: 1928
+    groom:
+      name: "Wilfred Fisher"
+      resident: resident/wilfred-fisher
+      condition: Bachelor
+    bride:
+      name: "Grace Ethel Bush"
+      resident: resident/grace-ethel-bush
+      condition: Spinster
+      parish: "Hallam Fields"
+    dates:
+      - 1928-03-04
+      - 1928-03-11
+      - 1928-03-18
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    notes: "Entry crossed through and marked \"Cancelled\", called at Hallam Fields. No parish given for the groom."
+  - number: "158"
+    series: 2
+    page: "79"
+    year: 1928
+    groom:
+      name: "James William Barber"
+      resident: resident/james-william-barber-born-about-1880-2
+      condition: Bachelor
+    bride:
+      name: "Florence Esther Scattergood"
+      resident: resident/florence-esther-barber-born-about-1882
+      condition: Spinster
+    dates:
+      - 1928-06-10
+      - 1928-06-17
+      - 1928-06-24
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 3rd"
+      - name: "C. H. W. Boughton"
+        resident: resident/rev-c-h-w-boughton
+        note: "2nd"
+    marriage: 379
+  - number: "159"
+    series: 2
+    page: "79"
+    year: 1928
+    groom:
+      name: "Thomas George Morley"
+      resident: resident/thomas-george-morley
+      condition: Bachelor
+    bride:
+      name: "Ivy Carrington"
+      resident: resident/ivy-carrington
+      condition: Spinster
+      parish: "Sandiacre"
+    dates:
+      - 1928-07-08
+      - 1928-07-15
+      - 1928-07-22
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "160"
+    series: 2
+    page: "79"
+    year: 1928
+    groom:
+      name: "Humphrey George Seviour"
+      resident: resident/humphrey-george-seviour-born-about-1904
+      condition: Bachelor
+      parish: "Stapleford"
+    bride:
+      name: "Constance Edna Seals"
+      resident: resident/constance-edna-seals-born-about-1906
+      condition: Spinster
+    dates:
+      - 1928-07-15
+      - 1928-07-22
+      - 1928-07-29
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 380
+  - number: "161"
+    series: 2
+    page: "79"
+    year: 1928
+    groom:
+      name: "Arthur Roberts"
+      resident: resident/arthur-roberts-born-about-1902
+      condition: Bachelor
+      parish: "Bircotes"
+    bride:
+      name: "Beryl Pretoria Towle"
+      resident: resident/beryl-pretoria-towle-born-about-1900
+      condition: Widow
+    dates:
+      - 1928-08-12
+      - 1928-08-19
+      - 1928-08-26
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 383
+  - number: "162"
+    series: 2
+    page: "80"
+    year: 1928
+    groom:
+      name: "Samuel Joseph Wheatley"
+      resident: resident/samuel-joseph-wheatley-born-about-1895
+      condition: Bachelor
+    bride:
+      name: "Lucy Anne Cook"
+      resident: resident/lucy-ann-wheatley-born-about-1892
+      condition: Spinster
+    dates:
+      - 1928-08-12
+      - 1928-08-19
+      - 1928-08-26
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 382
+  - number: "163"
+    series: 2
+    page: "80"
+    year: 1928
+    groom:
+      name: "Sam Bown"
+      resident: resident/sam-bown-born-about-1903
+      condition: Bachelor
+    bride:
+      name: "Hannah Olive Massey"
+      resident: resident/hannah-olive-massey-born-about-1902
+      condition: Spinster
+    dates:
+      - 1928-08-12
+      - 1928-08-19
+      - 1928-08-26
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 381
+  - number: "164"
+    series: 2
+    page: "80"
+    year: 1928
+    groom:
+      name: "Joseph William Smith"
+      resident: resident/joseph-william-smith-born-about-1901
+      condition: Bachelor
+    bride:
+      name: "Beatrice Miriam Shipley"
+      resident: resident/beatrice-miriam-smith-born-about-1902
+      condition: Spinster
+    dates:
+      - 1928-11-25
+      - 1928-12-02
+      - 1928-12-09
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "165"
+    series: 2
+    page: "80"
+    year: 1928
+    groom:
+      name: "Archie Wheatley"
+      resident: resident/archie-wheatley-born-about-1900
+      condition: Bachelor
+      parish: "Dale Abbey"
+    bride:
+      name: "Elsie Bower"
+      resident: resident/elsie-wheatley-born-about-1900
+      condition: Spinster
+    dates:
+      - 1928-12-09
+      - 1928-12-16
+      - 1928-12-23
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 2nd"
+      - name: "L. Yeakin"
+        resident: resident/rev-l-yeakin
+        note: "3rd"
+    marriage: 384
+  - number: "166"
+    series: 2
+    page: "80"
+    year: 1929
+    groom:
+      name: "William Henry Wood"
+      resident: resident/william-henry-wood-born-about-1894
+      condition: Bachelor
+      parish: "St John's, Ilkeston"
+    bride:
+      name: "Margaret Sisson"
+      resident: resident/margaret-sisson-born-about-1900
+      condition: Spinster
+    dates:
+      - 1929-01-27
+      - 1929-02-03
+      - 1929-02-10
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 386
+  - number: "167"
+    series: 2
+    page: "81"
+    year: 1929
+    groom:
+      name: "Sidney Harold Hawthorne"
+      resident: resident/sidney-harold-hawthorne-born-about-1902
+      condition: Bachelor
+    bride:
+      name: "Lois Cross"
+      resident: resident/lois-cross-born-about-1907
+      condition: Spinster
+    dates:
+      - 1929-03-31
+      - 1929-04-07
+      - 1929-04-14
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 387
+    notes: "The first Sunday is marked \"Easter\". A note gives the wedding as Saturday 18 May."
+  - number: "168"
+    series: 2
+    page: "81"
+    year: 1929
+    groom:
+      name: "Clarence John Hackett"
+      resident: resident/clarence-john-hackett-born-about-1900
+      condition: Bachelor
+      parish: "St Helen's, Stapleford"
+    bride:
+      name: "Louie Agnes Stevenson"
+      resident: resident/louie-agnes-stevenson-born-about-1900
+      condition: Spinster
+    dates:
+      - 1929-05-19
+      - 1929-05-26
+      - 1929-06-02
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 389
+    notes: "A note gives the wedding as 15 June, 2pm."
+  - number: "169"
+    series: 2
+    page: "81"
+    year: 1929
+    groom:
+      name: "Walter Henry Thompson"
+      resident: resident/walter-henry-thompson-born-about-1902
+      condition: Bachelor
+      parish: "St John's, Ilkeston"
+    bride:
+      name: "Constance Beatrice Bacon"
+      resident: resident/constance-beatrice-bacon-born-about-1908
+      condition: Spinster
+    dates:
+      - 1929-05-19
+      - 1929-05-26
+      - 1929-06-02
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 388
+    notes: "A note reads \"8 June\"."
+  - number: "170"
+    series: 2
+    page: "81"
+    year: 1929
+    groom:
+      name: "Thomas Leslie Spencer"
+      resident: resident/thomas-leslie-spencer
+      condition: Bachelor
+    bride:
+      name: "Hilda Sumter"
+      resident: resident/hilda-sumter
+      condition: Spinster
+      parish: "All Saints, Risley"
+    dates:
+      - 1929-05-19
+      - 1929-05-26
+      - 1929-06-02
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    notes: "The bride's surname is unclear."
+  - number: "171"
+    series: 2
+    page: "81"
+    year: 1929
+    groom:
+      name: "Harold Winfield"
+      resident: resident/harold-winfield-born-about-1908
+      condition: Bachelor
+    bride:
+      name: "Constance Maria Saxton"
+      resident: resident/constance-maria-saxton-born-about-1908
+      condition: Spinster
+      parish: "St John's, Ilkeston"
+    dates:
+      - 1929-06-23
+      - 1929-06-30
+      - 1929-07-07
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 390
+  - number: "172"
+    series: 2
+    page: "82"
+    year: 1929
+    groom:
+      name: "Christopher Lionel Hawthorne"
+      resident: resident/christopher-lionel-hawthorne-born-about-1900
+      condition: Bachelor
+    bride:
+      name: "Elizabeth Ellen Sisson"
+      resident: resident/elizabeth-ellen-sisson-born-about-1906
+      condition: Spinster
+    dates:
+      - 1929-08-18
+      - 1929-08-25
+      - 1929-09-01
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st"
+      - name: "C. Rogerson"
+        resident: resident/rev-c-rogerson
+        note: "2nd"
+      - name: "C. J. Thompson"
+        resident: resident/rev-c-j-thompson
+        note: "3rd"
+    marriage: 391
+  - number: "173"
+    series: 2
+    page: "82"
+    year: 1929
+    groom:
+      name: "Percy Parsons"
+      resident: resident/percy-parsons-born-about-1903
+      condition: Bachelor
+    bride:
+      name: "Gwendoline Barks Matchett"
+      resident: resident/gwendoline-barks-parsons-born-about-1904
+      condition: Spinster
+    dates:
+      - 1929-09-01
+      - 1929-09-08
+      - 1929-09-15
+    readers:
+      - name: "C. J. Thompson"
+        resident: resident/rev-c-j-thompson
+        note: "1st"
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "2nd and 3rd"
+    marriage: 392
+  - number: "174"
+    series: 2
+    page: "82"
+    year: 1929
+    groom:
+      name: "Herbert Frank Teate"
+      resident: resident/herbert-frank-teate-born-about-1902
+      condition: Bachelor
+    bride:
+      name: "Olive Dancer"
+      resident: resident/olive-dancer-born-about-1906
+      condition: Spinster
+      parish: "St John's, Ilkeston"
+    dates:
+      - 1929-09-01
+      - 1929-09-08
+      - 1929-09-15
+    readers:
+      - name: "C. J. Thompson"
+        resident: resident/rev-c-j-thompson
+        note: "1st"
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "2nd and 3rd"
+    marriage: 393
+  - number: "175"
+    series: 2
+    page: "82"
+    year: 1929
+    groom:
+      name: "Alec Sisson"
+      resident: resident/alec-sisson
+      condition: Bachelor
+    bride:
+      name: "Sarah Elizabeth Shenton"
+      resident: resident/sarah-elizabeth-shenton
+      condition: Spinster
+      parish: "Dale Abbey"
+    dates:
+      - 1929-09-08
+      - 1929-09-15
+      - 1929-09-22
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "176"
+    series: 2
+    page: "82"
+    year: 1929
+    groom:
+      name: "William Hall"
+      resident: resident/william-hall-born-about-1906-2
+      condition: Bachelor
+    bride:
+      name: "Margaret Ellen O'Brien"
+      resident: resident/margaret-ellen-hall-born-about-1902
+      condition: Spinster
+      parish: "St John's, Ilkeston"
+    dates:
+      - 1929-11-24
+      - 1929-12-01
+      - 1929-12-08
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "177"
+    series: 2
+    page: "83"
+    year: 1930
+    groom:
+      name: "Edward Henry Victor Marshall"
+      resident: resident/edward-henry-victor-marshall-born-about-1888
+      condition: Widower
+    bride:
+      name: "Hilda Sisson"
+      resident: resident/hilda-sisson-born-about-1909
+      condition: Spinster
+    dates:
+      - 1930-03-23
+      - 1930-03-30
+      - 1930-04-06
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 394
+  - number: "178"
+    series: 2
+    page: "83"
+    year: 1930
+    groom:
+      name: "Harry Cooke"
+      resident: resident/harry-cooke-born-about-1902
+      condition: Bachelor
+      parish: "Ripley"
+    bride:
+      name: "Norah Irene Teate"
+      resident: resident/norah-irene-teate-born-about-1907
+      condition: Spinster
+    dates:
+      - 1930-03-30
+      - 1930-04-06
+      - 1930-04-13
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 395
+  - number: "179"
+    series: 2
+    page: "83"
+    year: 1930
+    groom:
+      name: "William Henry Bown"
+      resident: resident/william-henry-bown-born-about-1901
+      condition: Bachelor
+    bride:
+      name: "Dorothy Alice Steeples"
+      resident: resident/dorothy-alice-steeples
+      condition: Spinster
+      parish: "Greasley, Nottinghamshire"
+    dates:
+      - 1930-05-11
+      - 1930-05-18
+      - 1930-05-25
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 2nd"
+      - name: "F. L. Grant"
+        resident: resident/rev-f-l-grant
+        note: "3rd"
+  - number: "180"
+    series: 2
+    page: "83"
+    year: 1930
+    groom:
+      name: "George Cecil Wilson"
+      resident: resident/george-cecil-wilson-born-about-1902
+      condition: Bachelor
+      parish: "Stapleford"
+    bride:
+      name: "Frances Julia Saville"
+      resident: resident/frances-julia-saville-born-about-1906
+      condition: Spinster
+    dates:
+      - 1930-05-18
+      - 1930-05-25
+      - 1930-06-01
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st"
+      - name: "F. L. Grant"
+        resident: resident/rev-f-l-grant
+        note: "2nd"
+      - name: "A. W. Bell"
+        resident: resident/a-w-bell
+        note: "3rd"
+    marriage: 396
+  - number: "181"
+    series: 2
+    page: "83"
+    year: 1930
+    groom:
+      name: "Ernest William Colson"
+      resident: resident/ernest-william-colson-born-about-1908
+      condition: Bachelor
+      parish: "Emmanuel, Nottingham"
+    bride:
+      name: "Phyllis Ivy Daykin"
+      resident: resident/phylliss-irene-daykin-born-about-1911
+      condition: Spinster
+    dates:
+      - 1930-08-17
+      - 1930-08-24
+      - 1930-08-31
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 397
+  - number: "182"
+    series: 2
+    page: "84"
+    year: 1931
+    groom:
+      name: "George Onyett Hurry"
+      resident: resident/george-onyett-hurry-born-about-1908
+      condition: Bachelor
+      parish: "Hallam Fields"
+    bride:
+      name: "Phyllis Emily Neave"
+      resident: resident/phyllis-emma-neave-born-about-1910
+      condition: Spinster
+    dates:
+      - 1931-03-15
+      - 1931-03-22
+      - 1931-03-29
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 398
+  - number: "183"
+    series: 2
+    page: "84"
+    year: 1931
+    groom:
+      name: "Henry Robert Cross"
+      resident: resident/henry-robert-cross-born-about-1904
+      condition: Bachelor
+      parish: "St Giles, Sandiacre"
+    bride:
+      name: "Alice Scattergood"
+      resident: resident/alice-scattergood-born-about-1906
+      condition: Spinster
+    dates:
+      - 1931-05-03
+      - 1931-05-17
+      - 1931-05-24
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 3rd"
+      - name: "Hugh E. Kewley"
+        resident: resident/rev-h-e-kewley
+        note: "2nd"
+    marriage: 399
+    notes: "The bride is described as \"of this Congregation\"."
+  - number: "184"
+    series: 2
+    page: "84"
+    year: 1931
+    groom:
+      name: "Albert Edward Ash"
+      resident: resident/albert-edward-ash-born-about-1906
+      condition: Bachelor
+    bride:
+      name: "Florence Bessie Morley"
+      resident: resident/florence-bessie-morley-born-about-1913
+      condition: Spinster
+    dates:
+      - 1931-05-24
+      - 1931-05-31
+      - 1931-06-07
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 400
+  - number: "185"
+    series: 2
+    page: "84"
+    year: 1931
+    groom:
+      name: "Leslie Vincent Williams"
+      resident: resident/leslie-vincent-williams
+      condition: Bachelor
+    bride:
+      name: "Martha Beryl Fearnley Wright"
+      resident: resident/martha-beryl-fearnley-wright
+      condition: Spinster
+      parish: "St Mary's, Ilkeston"
+    dates:
+      - 1931-05-31
+      - 1931-06-07
+      - 1931-06-14
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "186"
+    series: 2
+    page: "84"
+    year: 1931
+    groom:
+      name: "Arthur Henry Roome"
+      resident: resident/arthur-henry-roome-born-about-1865
+      condition: Widower
+      parish: "St Bartholomew's, Ilkeston"
+    bride:
+      name: "Eliza Salt"
+      resident: resident/eliza-roome-born-about-1867
+      condition: Widow
+    dates:
+      - 1931-08-09
+      - 1931-08-16
+      - 1931-08-23
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 401
+  - number: "187"
+    series: 2
+    page: "85"
+    year: 1931
+    groom:
+      name: "Walter Bramley"
+      resident: resident/walter-bramley
+      condition: Bachelor
+      parish: "Holy Trinity, Ilkeston"
+    bride:
+      name: "Edna Bywater"
+      resident: resident/edna-bywater
+      condition: Spinster
+    dates:
+      - 1931-08-23
+      - 1931-08-30
+      - 1931-09-06
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+  - number: "188"
+    series: 2
+    page: "85"
+    year: 1931
+    groom:
+      name: "George Ashby"
+      resident: resident/george-ashby-born-about-1898
+      condition: Bachelor
+      parish: "St John Baptist, Clowne"
+    bride:
+      name: "Gladys Bower"
+      resident: resident/gladys-bower-born-about-1899
+      condition: Spinster
+    dates:
+      - 1931-10-04
+      - 1931-10-11
+      - 1931-10-18
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+        note: "1st and 3rd"
+      - name: "W. R. Minta"
+        resident: resident/rev-w-r-minta
+        note: "2nd"
+    marriage: 402
+  - number: "189"
+    series: 2
+    page: "85"
+    year: 1931
+    groom:
+      name: "John Edward Newton"
+      resident: resident/john-edward-newton-born-about-1904
+      condition: Bachelor
+      parish: "St John's, Long Eaton"
+    bride:
+      name: "Frances Joan Taylor"
+      resident: resident/frances-joan-taylor-born-about-1904
+      condition: Spinster
+    dates:
+      - 1931-11-01
+      - 1931-11-08
+      - 1931-11-15
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 403
+  - number: "190"
+    series: 2
+    page: "85"
+    year: 1932
+    groom:
+      name: "Robert Morbery Churchill"
+      resident: resident/robert-morbery-churchill-born-about-1886
+      condition: Bachelor
+    bride:
+      name: "Mabel Plackett"
+      resident: resident/mabel-churchill-born-about-1886
+      condition: Spinster
+      parish: "St John's, Worcester"
+    dates:
+      - 1932-02-07
+      - 1932-02-14
+      - 1932-02-21
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 404
+  - number: "191"
+    series: 2
+    page: "85"
+    year: 1932
+    groom:
+      name: "Tom Kenneth Brook"
+      resident: resident/tom-kenneth-brook-born-about-1902
+      condition: Bachelor
+      parish: "St Giles, Sandiacre"
+    bride:
+      name: "Muriel Ada Wilkinson"
+      resident: resident/miriam-ada-wilkinson-born-about-1903
+      condition: Spinster
+    dates:
+      - 1932-07-31
+      - 1932-08-07
+      - 1932-08-14
+    readers:
+      - name: "F. Sanderson"
+        resident: resident/rev-finlay-sanderson
+    marriage: 405
+    notes: "A note reads \"20 August\"."
 ---
 
 These 482 marriages are from two registers of St Michael and All Angels, the parish church of Stanton-by-Dale, copied from the original pages. Each entry gives the couple, the clergyman who married them and the people who signed as witnesses. The first register, from 1813 to February 1837, does not give ages, occupations or fathers.

@@ -1,0 +1,3 @@
+---
+title: "Rev. S. Goldney"
+---

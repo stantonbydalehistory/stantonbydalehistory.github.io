@@ -1,5 +1,5 @@
 {{- /* Everything known about each resident, gathered once for the whole site.
-Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with partialCached. */ -}}
+Keys: "census:resident/x", "marriage:resident/x", "record:resident/x", "banns:resident/x", "read:resident/x". Use with partialCached. */ -}}
 {{- $s := newScratch -}}
 {{- range sort (where site.RegularPages "Section" "census") "Date" -}}
   {{- $page := . -}}
@@ -22,6 +22,13 @@ Keys: "census:resident/x", "marriage:resident/x", "record:resident/x". Use with 
     {{- range $roles -}}{{- $as := .as -}}{{- $to := .to -}}{{- with .r -}}
       {{- $s.Add (printf "marriage:%s" .) (slice (dict "page" $page "m" $m "as" $as "to" $to)) -}}
     {{- end -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with site.GetPage "/marriage" -}}{{- $page := . -}}
+  {{- range $b := .Params.banns -}}
+    {{- $s.Add (printf "banns:%s" .groom.resident) (slice (dict "page" $page "b" $b)) -}}
+    {{- $s.Add (printf "banns:%s" .bride.resident) (slice (dict "page" $page "b" $b)) -}}
+    {{- range .readers -}}{{- $s.Add (printf "read:%s" .resident) (slice (dict "page" $page "b" $b)) -}}{{- end -}}
   {{- end -}}
 {{- end -}}
 {{- range $page := site.RegularPages -}}
