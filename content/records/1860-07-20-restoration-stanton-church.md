@@ -8,7 +8,7 @@ institutions:
 residents:
   - resident/rev-s-eversfield
   - resident/rev-j-g-howard
-  - resident/rev-j-h-pugh
+  - resident/rev-james-b-pugh
 buildings:
   - building/stanhope-street/st-michaels
 person_institution_links:

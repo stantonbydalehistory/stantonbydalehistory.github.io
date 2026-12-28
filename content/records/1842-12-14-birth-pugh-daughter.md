@@ -6,7 +6,7 @@ themes: ["birth", "death"]
 buildings:
   - building/stanhope-street/rectory
 residents:
-  - resident/rev-j-h-pugh
+  - resident/rev-james-b-pugh
 record_type: "announcement"
 announcement_type: "birth"
 sources:

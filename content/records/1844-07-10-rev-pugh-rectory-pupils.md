@@ -6,7 +6,7 @@ themes: ["education", "clergy"]
 buildings:
   - building/stanhope-street/rectory
 residents:
-  - resident/rev-j-h-pugh
+  - resident/rev-james-b-pugh
 sources:
   - type: "newspaper"
     title: "Derby Mercury"

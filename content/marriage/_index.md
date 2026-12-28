@@ -4782,6 +4782,7 @@ entries:
         resident: resident/humphrey-whitehead
       - name: "Mary Severn"
         resident: resident/mary-severn
+    record: records/1857-09-25-marriage-yeomans-blunston
   - number: 81
     page: 41
     date: "16 November 1857"

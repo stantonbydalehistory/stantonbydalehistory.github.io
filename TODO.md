@@ -6,6 +6,8 @@
 | Census | 1861 done: 453 of 499 people (2 pages have no image). 1841 published: 441 of 480 people. 1851 published: all 667 people. 1871 published: 512 people (3 pages have no image). 1891 published: all 649 people. 1881 published: all 623 people on 27 pages. 1901 published: all 655 people. 1911 published: all 661 people. 1939 Register published: all 512 open records. 1921 published: all 672 people | [TRANSCRIPTION-CENSUS.md](TRANSCRIPTION-CENSUS.md) |
 | Marriage register | Pages 1 to 152 and 154 to 203 of the second register published, and all of the first (1813 to 1837): 482 marriages. Page 153 has no image yet | Below |
 
+Interesting things found along the way are kept in `FINDS.md`.
+
 ## Needs a decision or manual review
 
 Drafts are not published. To publish one, remove `draft: true` and the `# REVIEW:` line. Drafts are kept, not deleted, even the sad ones.
@@ -198,7 +200,7 @@ Published on one page, `content/marriage/_index.md`: entries 1 to 304, September
 - [ ] No. 37 names Jesse Thompson's father as John Mee, but no. 108 names him as John Thompson
 - [ ] No. 43 names Philip Smith's father as William Walker, a farmer
 - [ ] No. 53 names William Roper's father as Joseph Chadwick. Joseph Chadwick married Ann Roper in February 1837, so he was probably the stepfather
-- [ ] The register signs James B. Pugh as curate, 1840 to 1844. Is he the Rev. J. H. Pugh in the 1860 newspaper report?
+- [x] James B. Pugh in the register is the Rev. J. B. Pugh in the 1842 and 1844 papers, and the "J. H. Pugh" of the 1860 report. One page now
 - [x] No. 67: Frederick Grueber Lugard and Mary Jane Howard were the parents of Lord Lugard, the colonial governor. Source: Wikipedia, "Frederick Lugard, 1st Baron Lugard"
 - [ ] Check the archive reference for the register, to add to the source line. The image names suggest D2179 A/PI 3/2
 - [ ] Clergy signatures to check: J. H. Lewis, Rector of South Normanton (no. 364), S. Hosgood of Lockington (391), A. W. Bell of Ilkeston (386), A. E. Wicks of West Hallam (381), J. L. Evans (363), John C. Massey of Risley (317 to 319), Walter S. Smith (339)

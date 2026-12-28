@@ -11,7 +11,7 @@ residents:
   - resident/john-dale-wawn
   - resident/rev-s-eversfield
   - resident/rev-j-g-howard
-  - resident/rev-j-h-pugh
+  - resident/rev-james-b-pugh
   - resident/rev-j-m-freshfield
   - resident/rev-w-fox
   - resident/rev-trewman
