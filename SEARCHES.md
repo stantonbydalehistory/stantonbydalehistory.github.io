@@ -18,6 +18,20 @@ Search the name in quotation marks **without** "Stanton". Most articles that nam
 | "Johnson Soutter" | June to August 1907 | Silvia Louisa Johnson Soutter of Onslow Square, London, had banns read with George Hamilton Morgan of Stanton | Society wedding notice, and who he was |
 | Lillingston | 1860 to 1905 | Claude Lillingston, curate here, later in Norway | Wedding at Ockbrook, 1863 |
 
+## From abroad, and other surprises
+
+| Search for | Years | What we know |
+|---|---|---|
+| "James Slater" with Utah, or "Vials" with Utah | 1860 to 1885 | James and Sarah Slater of New Stanton had sons born in Sanpete, Utah, in about 1865 and 1869, and were back in England by about 1873. Sanpete was settled by Mormons, so they may have been converts who came home. Sarah's parents were probably James and Sarah Vials |
+| "Sonley" | 1910 to 1935 | Winton Henry Sonley ran the concrete pipe works in 1921. His wife and daughters were born in South Australia. A [wedding notice of 1913](https://trove.nla.gov.au/newspaper/article/88822672) needs checking by eye |
+| "Dr. Futers" or "Frances Futers" | 1925 to 1965 | Frances Teresa Futers, the rector's wife in 1939, was a doctor |
+| "Rev. S. R. Futers" | 1925 to 1965 | Rector here in 1939 |
+| "John Orr" pipe inspector | 1880 to 1910 | From County Down. Boarding at the Seven Oaks in 1901. A common name, so add "pipe" |
+| "Harold Curwen" | 1860 to 1890 | From Exeter. A lodger and ironworks labourer in 1881 |
+| "Laura Edith Cole" | 1888 to 1910 | Governess at the Hall in 1891, from London |
+
+Trove (Australia) is free to search, so start there for Sonley.
+
 ## Teachers, police and professions
 
 | Search for | Years | What we know |
