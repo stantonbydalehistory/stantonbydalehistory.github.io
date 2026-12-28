@@ -330,7 +330,8 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Was Charles George De Clercq (264), who lived 30 minutes in May 1916, the child of Belgian refugees at the ironworks? 
   - [x] Birth: registered at Shardlow, June quarter 1916, vol. 7b page 1008, mother's maiden name Peeters (indexed as "Declerg" by the GRO and "Decleroq" on Ancestry). Death registered at Shardlow the same quarter. Peeters is also a Belgian name
   - [ ] The birth certificate would give the parents' names, the father's job and the address
-  - [ ] "Certified by" in the register may mean a burial without the Church of England service, under the 1880 burials act. Was L. Simon a Catholic priest, perhaps a Belgian one? Not checked
+  - [x] "Certified by" is the wording of the Burial Laws Amendment Act 1880, section 10, for a churchyard burial without the Church of England service. The name is the person in charge of the burial, who might be a priest, a relative or a friend
+  - [ ] Who was L. Simon? No Ilkeston priest of 1916 found online by name. Try the Catholic Directory for 1916 and the Nottingham diocesan archives. Canon McCarthy of Ilkeston died in 1908, so is too early
   - [ ] No sister or brother found in the GRO index for Shardlow, 1914 to 1918
   - [ ] Another family in the district with Belgian-looking names: Franscois D'Haese, born December quarter 1916, Shardlow, vol. 7b page 874, mother Vanden Brock. Where did they live?
   - [ ] Amandus Lifibori (Nottingham Evening Post, 6 January 1916): the surname looks like a reporter's guess. Nothing found for "Lefebure"
