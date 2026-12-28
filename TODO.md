@@ -327,7 +327,15 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Burials section (`content/burial/_index.md`): pages 30 to 43 of the 1891 register are done (nos. 233 to 344, August 1913 to June 1926). Still to download from Ancestry, "Derbyshire, England, Church of England Deaths and Burials, 1813-1991" (collection 61410), Stanton by Dale, 1891 to 1988 (99 images, D2179 A/PI/4/2): images 1 to 30 and 45 to 99. Look for an earlier book, probably A/PI/4/1. Include the whole book to 1988: the 1970 cut-off is for newspapers, not burials
 - [ ] Unclear in the burials: the names in no. 301 ("Henry Searson Jepson"?), the ministers for no. 251 ("F. Mellows"?), no. 257 ("F. Hurst"?) and no. 264 ("L. Simon"?), the house number in no. 286, the clergymen for no. 318 ("R. Hughes Smith"?) and no. 319 ("C. E. Brian Cowburn"?), the house number in no. 334, and the blotted day in no. 336 (Harriet Greenhough, 10 to 19 June 1925)
 - [ ] Shown as "possibly" in the burials: Elizabeth Saville (245), Martha Whitby (248), Mary Martin (250), Mary Sophia Smith (256), Thomas Morrall (278), Fred Barber (283), Samuel Mee (307), Walter Towle (329), Eliza Ann Hanson (338), William Marshall (340)
-- [ ] Was Charles George De Clercq (264), who lived 30 minutes in May 1916, the child of Belgian refugees at the ironworks? His birth and death registrations, June quarter 1916, would give the mother's name
+- [ ] Was Charles George De Clercq (264), who lived 30 minutes in May 1916, the child of Belgian refugees at the ironworks? 
+  - [x] Birth: registered at Shardlow, June quarter 1916, vol. 7b page 1008, mother's maiden name Peeters (indexed as "Declerg" by the GRO and "Decleroq" on Ancestry). Death registered at Shardlow the same quarter. Peeters is also a Belgian name
+  - [ ] The birth certificate would give the parents' names, the father's job and the address
+  - [ ] "Certified by" in the register may mean a burial without the Church of England service, under the 1880 burials act. Was L. Simon a Catholic priest, perhaps a Belgian one? Not checked
+  - [ ] No sister or brother found in the GRO index for Shardlow, 1914 to 1918
+  - [ ] Another family in the district with Belgian-looking names: Franscois D'Haese, born December quarter 1916, Shardlow, vol. 7b page 874, mother Vanden Brock. Where did they live?
+  - [ ] Amandus Lifibori (Nottingham Evening Post, 6 January 1916): the surname looks like a reporter's guess. Nothing found for "Lefebure"
+  - [ ] National Archives MH 8 history cards for Belgian refugees are filed by surname, on paper at Kew: De Clercq, Peeters, D'Haese
+  - [ ] Newspapers, 1914 to 1919: "Belgian" with Stanton, Ilkeston, Sandiacre
 - [ ] Who was Catherine Crompton of 22 Albert Road, Regent's Park, buried here 16 October 1919 aged 82? How was she related to the Cromptons of Stanton Hall?
 - [ ] Was Frances Arbon (281) a son or a daughter? The 1901 census has Francis, the 1911 census has Frances, and both say son
 - [ ] Was Miranda Iris Barber (2, buried 11 June 1924) the daughter of Elsie May Barber (34, buried 14 June 1924)? A birth registration of about 1922 with mother's maiden name Mellows would show it
