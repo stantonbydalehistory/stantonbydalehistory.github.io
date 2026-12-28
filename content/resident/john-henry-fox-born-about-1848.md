@@ -10,4 +10,6 @@ He managed a large estate in Russia for its owner, Mr. Norishkin. On 29 June 189
 
 The man who shot him, a former constable named Ovchinnikov, was tried at Šiauliai on 21 March 1893 and sentenced to twelve years' hard labour. One newspaper said John Henry had first gone to Russia as a private tutor.
 
+In 1901 his widow Rose was living at 31 The Crescent, Maidenhead, on her own means, with two servants. With her were their daughters Esther, 23, and Doris, 15, both born at Kovno in Russia (1901 census, RG 13/1161, page 26). Kovno is now Kaunas, in Lithuania.
+
 His son Edmund John Fox became managing director of the Stanton Ironworks.
