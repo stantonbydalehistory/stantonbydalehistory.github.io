@@ -5,6 +5,8 @@ dateAdded: 2026-12-27
 themes: ["death", "accident", "inquest", "industry", "health"]
 institutions:
   - institution/stanton-ironworks
+residents:
+  - resident/william-thomas-durose-born-about-1875
 sources:
   - type: "newspaper"
     title: "Nottingham Journal"

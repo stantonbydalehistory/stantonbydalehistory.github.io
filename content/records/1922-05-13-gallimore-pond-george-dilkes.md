@@ -8,6 +8,7 @@ buildings:
 institutions:
   - institution/derbyshire-constabulary
 residents:
+  - resident/george-dilks-born-about-1851
   - resident/pc-parfitt
 sources:
   - type: "newspaper"
