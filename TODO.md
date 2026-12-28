@@ -282,6 +282,26 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Move the references in the three older stories into the Sources section
 - [ ] Did the Civil War send the Slaters west? Cohoes in July 1860, Utah by about 1862. The 1910 US census asked men whether they were Civil War veterans
 - [ ] Who was Mattie Slater, 6, born in New York, in the Cohoes house in 1860? If she was family, some of them were there by about 1854
+- [ ] Possible story: Hugh Peter de Lancey Samwell (1911 to 1945), son of the curate E. H. Samwell. Found so far:
+  - [x] Father: Edmund Hugh Samwell (some records say Edward), born at Derby about 1879, reading banns here December 1906 to November 1907
+  - [x] Alvaston marriage register, 7 July 1908, no. 365: Edmund Hugh Samwell, 28, clerk in holy orders, of Stamford Street, Manchester, and Florence Nelly Kate Hairs, 23, of Alvaston Vicarage, daughter of the vicar, Thomas Charles Hairs. Alvaston banns, June 1908: he was "of the parish of St Bride, Old Trafford, Manchester"
+  - [x] St Saviour's, Great Moor, Stockport, baptism no. 792, 13 August 1911: Hugh de Lancey, born 8 July, 11 Heath Crescent, Davenport; baptised by his father. So Hugh was born after his father left Stanton
+  - [x] Book: "An Infantry Officer with the Eighth Army" (William Blackwood, 1945, foreword by Sir Philip Gibbs); reissued as "Fighting with the Desert Rats"
+  - [ ] Death: 13 January 1945 at Hives, Belgium (Find a Grave, quoting the war graves commission's stories, says he was hit while using the telephone on a Sherman tank); the ebook publisher says 12 January, in an ambush. Check against the battalion war diary or a regimental history
+  - [ ] Newspapers to read: Derby Evening Telegraph 2 and 5 March 1936 (father's death at Falkirk) and 29 September 1937 (engagement?); Callander Advertiser 20 January 1945 (Hugh's death)
+  - [ ] 1911 census, Stockport: Edmund and Florence Samwell
+  - [ ] What became of Lieselotte? Take care over any living family
+- [ ] Possible story: the Coes, from Wimbish to 195 years at the ironworks
+- [ ] Possible story: "The Captain", Cyril Edward John Hammond (about 1872 to 1924), who died at the Rectory. Found so far:
+  - [x] Born at Bathurst, New South Wales (1921 census), son of Henry Allen Hammond, schoolmaster. In Newcastle-under-Lyme in 1881 and Stoke Damerel, Devon, in 1891 (index only)
+  - [x] St Michael, Chester Square, Pimlico, 1 June 1907, no. 89: Cyril Edward John Hammond, 35, Engineer Lieutenant, Royal Navy, HMS Syren, and Eleanor Mary St John Annesley, 37, widow, of 46 Eaton Square, daughter of Stephen Henry Kenneth Wilson, inspector of prisons
+  - [x] Divorce file 4986 of 1914 (earlier case 4224 of 1913): petition 13 March 1914, decree nisi 3 July 1914, final 19 April 1915, for adultery and desertion. The Portsmouth Evening News of 4 July 1914 is quoted at https://eehe.org.uk/25464/annesleys/ (Epsom and Ewell History Explorer)
+  - [x] Married Kate E. Cooper, March quarter 1916, Gateshead (index only)
+  - [x] 1921 census, Blandford, Dorset, schedule 78: Cyril Hammond, 49, alone, "Lodger but not Boarder", married, no children, Engineer-Commander, Royal Navy, retired 30 September 1920
+  - [x] Died 18 February 1924 at the Rectory. Administration, London, 3 May, to Kate Elizabeth Hammond, widow, £1,207 18s. 1d. (probate calendar)
+  - [x] Buried at Stanton 21 February 1924, aged 52, by J. F. Durrans, rector of Sandiacre (burial register page 41, no. 326 as corrected). Another name was written first and crossed out
+  - [ ] His naval service record (National Archives, ADM 196), and what he did in the First World War
+  - [ ] Why the Rectory? Any link with Mr Kewley? Where was Kate? Is there a headstone?
 - [ ] When did James Slater become an engine fitter? Labourer in Iowa in August 1870, engine fitter in April 1881. Birth certificates should give his job: John Harrold (September quarter 1872, Ashton-under-Lyne, 8D 448), then Joseph (about 1875, Dale Abbey) and Sarah E. (about 1876, Stanton)
 - [x] The family's return to America: Sarah and seven children on the Persian Monarch, London to New York, 21 June 1882, passenger 317 (Ancestry collection 7488, image NYM237_453-0772). James and Eber not with them
 - [ ] Is James the "Jas Slater", 40, labourer, alone, City of Chester, Liverpool to New York, 2 May 1881? (NYM237_436-0159). Age is four years out, and it is a common name. Where was Eber?
@@ -304,8 +324,10 @@ Names worth looking up in newspapers and online are in [SEARCHES.md](SEARCHES.md
 - [ ] Baptisms section (`content/baptism/_index.md`): started with pages 42 and 43 of the 1867 to 1905 register (nos. 329 to 344, March to May 1881). Still to download from Ancestry, "Derbyshire, England, Church of England Births and Baptisms, 1813-1916" (collection 61408): 1813-1866, the rest of 1867-1905 (101 images, D2179 A/PI/2/2) and 1906-1916. The index also has eight children of Levi and Sarah Jane Slater, 1873 to 1892: Joseph, Henry, Sarah Ann (as Salter), Thomas, Anna Mary, Lucy Hannah, Arthur and John William
 - [ ] Hard to read: no. 332 "William Bridger" Carter; the age beside no. 337, William Vials; the day of no. 343, Ada Matchett (21 or 22 May 1881)
 - [ ] Families in the baptisms with no page yet, because they lived at Sandiacre: Hall of Barbados (no. 330) and Carter, licensed victualler (no. 332)
-- [ ] Look for Stanton burials in the matching Derbyshire burials collection on Ancestry
-- [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. Burial registers have not been found yet
+- [ ] Burials section (`content/burial/_index.md`): started with page 41 of the 1891 register (nos. 321 to 328, January to May 1924). Still to download from Ancestry, "Derbyshire, England, Church of England Deaths and Burials, 1813-1991" (collection 61410), Stanton by Dale, 1891 to 1988 (99 images, D2179 A/PI/4/2; image number is page number plus one here). Look for an earlier book, probably A/PI/4/1. Leave out 1970 onwards
+- [ ] Is Harriet Bush of Hallam Fields, buried 20 February 1924 aged 65, the Harriet Bush (née Frost) at Hawthorne Cottage in 1911, aged 51? Shown on the site as "possibly"
+- [ ] Burial no. 326: is the crossed-out name "John Hales"?
+- [ ] Photograph the gravestones in the churchyard, then transcribe them and link them to residents. Match them to the burial registers
 
 ## A page for everyone in the censuses and marriage register
 

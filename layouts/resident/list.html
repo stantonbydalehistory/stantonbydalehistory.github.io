@@ -24,7 +24,9 @@
       {{- $p := .page -}}{{- $d := $p.Params.dates | default dict -}}{{- $bits := slice -}}
       {{- with $p.Params.birth | default $d.birth -}}{{- $bits = $bits | append (printf "born %v" .) -}}{{- end -}}
       {{- range where ($people.Get (printf "marriage:resident/%s" $p.File.BaseFileName) | default slice) "to" "ne" nil -}}{{- $bits = $bits | append (printf "married %v" .m.year) -}}{{- end -}}
-      {{- with $p.Params.death | default $d.death -}}{{- $bits = $bits | append (printf "died %v" .) -}}{{- end -}}
+      {{- with $p.Params.death | default $d.death -}}{{- $bits = $bits | append (printf "died %v" .) -}}{{- else -}}
+        {{- range where ($people.Get (printf "burial:resident/%s" $p.File.BaseFileName) | default slice) "as" "Buried" -}}{{- $bits = $bits | append (printf "buried %v" .b.year) -}}{{- end -}}
+      {{- end -}}
       <li><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ if $p.RawContent }} ✍️{{ end }}{{ with $p.Params.maiden_name }} <small>née {{ . }}</small>{{ end }}{{ with $bits }} <small>{{ delimit . ", " }}</small>{{ end }}</li>
     {{- end -}}
   </ul>

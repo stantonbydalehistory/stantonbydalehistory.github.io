@@ -6,6 +6,7 @@ themes: ["death", "inquest", "health", "clergy", "navy"]
 buildings:
   - building/stanhope-street/rectory
 residents:
+  - resident/cyril-edward-john-hammond
   - resident/rev-h-e-kewley
 sources:
   - type: "newspaper"

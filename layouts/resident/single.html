@@ -8,13 +8,15 @@
 
   {{ $dates := .Params.dates | default dict }}
   {{ $weddings := where ($people.Get (printf "marriage:%s" $personID) | default slice) "to" "ne" nil }}
-  {{ if or $weddings .Params.maiden_name .Params.former_name .Params.birth .Params.death $dates.birth $dates.death .Params.roles .Params.aliases .Params.notes }}
+  {{ $buried := where ($people.Get (printf "burial:%s" $personID) | default slice) "as" "Buried" }}
+  {{ if or $weddings $buried .Params.maiden_name .Params.former_name .Params.birth .Params.death $dates.birth $dates.death .Params.roles .Params.aliases .Params.notes }}
   <div class="metadata">
     {{ with .Params.birth | default $dates.birth }}<p><strong>📅 Born:</strong> {{ . }}</p>{{ end }}
     {{ with .Params.maiden_name }}<p><strong>Maiden name:</strong> {{ . }}</p>{{ end }}
     {{ with .Params.former_name }}<p><strong>Previous surname:</strong> {{ . }}</p>{{ end }}
     {{ range $weddings }}<p><strong>💍 Married:</strong> {{ .m.date }}, to {{ partial "marriage-name.html" (dict "name" .to.name "resident" .to.resident) }}</p>{{ end }}
     {{ with .Params.death | default $dates.death }}<p><strong>⚰️ Died:</strong> {{ . }}</p>{{ end }}
+    {{ range $buried }}<p><strong>🪦 Buried:</strong> {{ .b.date }}</p>{{ end }}
     {{ with .Params.roles }}<p><strong>💼 Roles:</strong> {{ delimit . ", " }}</p>{{ end }}
     
     {{ with .Params.aliases }}
@@ -93,6 +95,34 @@
         <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #5b7a8c; border-radius: 4px;">
           {{ $from := (index . 0).b.year }}{{ $to := (index (last 1 .) 0).b.year }}
           Performed <a href="{{ (index . 0).page.RelPermalink }}">{{ len . }} baptism{{ if gt (len .) 1 }}s{{ end }}</a> in the pages we have, {{ if eq $from $to }}{{ $from }}{{ else }}{{ $from }} to {{ $to }}{{ end }}
+        </li>
+      {{ end }}
+    </ul>
+  </div>
+  {{ end }}
+
+  {{/* Burial register */}}
+  {{ $burials := slice }}{{ $burialsTaken := slice }}
+  {{ range $people.Get (printf "burial:%s" $personID) | default slice }}
+    {{ if eq .as "officiant" }}{{ $burialsTaken = $burialsTaken | append . }}{{ else }}{{ $burials = $burials | append . }}{{ end }}
+  {{ end }}
+  {{ if or $burials $burialsTaken }}
+  <hr>
+
+  <div class="content-section">
+    <h2>🪦 In the Burial Register</h2>
+    <ul>
+      {{ range $burials }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #6b6b6b; border-radius: 4px;">
+          <a href="{{ .page.RelPermalink }}#burial-{{ .b.register }}-{{ .b.number }}" style="border: none; font-weight: bold;">{{ .b.person.name }}</a>
+          <br><span class="date">{{ .b.date }}</span>
+          <br><small style="color: #7d6c5a;">{{ if eq .as "possibly" }}Possibly this person. This has not been confirmed. {{ end }}Aged {{ .b.age }}, {{ .b.abode }}</small>
+        </li>
+      {{ end }}
+      {{ with $burialsTaken }}
+        <li style="padding: 0.5rem; margin-bottom: 0.5rem; background: #f9f7f4; border-left: 3px solid #6b6b6b; border-radius: 4px;">
+          {{ $from := (index . 0).b.year }}{{ $to := (index (last 1 .) 0).b.year }}
+          Performed <a href="{{ (index . 0).page.RelPermalink }}">{{ len . }} burial{{ if gt (len .) 1 }}s{{ end }}</a> in the pages we have, {{ if eq $from $to }}{{ $from }}{{ else }}{{ $from }} to {{ $to }}{{ end }}
         </li>
       {{ end }}
     </ul>

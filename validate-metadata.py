@@ -655,6 +655,29 @@ def validate_baptisms(file_path, content_dir, errors, warnings):
             if resident and not (resident.startswith('resident/') and file_exists(content_dir, resident)):
                 errors.append(f"{here}: resident not found: {resident}")
 
+def validate_burials(file_path, content_dir, errors, warnings):
+    """Validate the burial register page."""
+    where = file_path.relative_to(content_dir)
+    data = extract_frontmatter(file_path) or {}
+    seen = set()
+    for entry in data.get('entries') or []:
+        key = (entry.get('register'), entry.get('number'))
+        here = f"{where}: burial {key[0]}-{key[1]}"
+        if key in seen:
+            errors.append(f"{here}: number used twice")
+        seen.add(key)
+        for field in ('number', 'register', 'page', 'date', 'year', 'person', 'abode', 'age', 'officiant'):
+            if not entry.get(field):
+                errors.append(f"{here}: missing '{field}'")
+        if str(entry.get('year')) not in str(entry.get('date')):
+            errors.append(f"{here}: year does not match date")
+        if (entry.get('year') or 0) >= 1970:
+            errors.append(f"{here}: burials from 1970 onwards are left out")
+        person, officiant = entry.get('person') or {}, entry.get('officiant') or {}
+        for resident in (person.get('resident'), person.get('possibly'), officiant.get('resident')):
+            if resident and not (resident.startswith('resident/') and file_exists(content_dir, resident)):
+                errors.append(f"{here}: resident not found: {resident}")
+
 def main():
     """Main validation routine."""
     # Get content directory
@@ -727,6 +750,10 @@ def main():
     # Validate the baptism register
     for baptism_file in (content_dir / 'baptism').glob('*.md'):
         validate_baptisms(baptism_file, content_dir, errors, warnings)
+
+    # Validate the burial register
+    for burial_file in (content_dir / 'burial').glob('*.md'):
+        validate_burials(burial_file, content_dir, errors, warnings)
 
     # Validate each record from elsewhere
     source_files = [f for f in (content_dir / 'source').glob('*.md') if f.name != '_index.md']

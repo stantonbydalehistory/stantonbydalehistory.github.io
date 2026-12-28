@@ -1,6 +1,7 @@
 {{- /* Shows one record as a card inside a story. The details come from the record's own page.
   {{< record baptism="1867-342" >}}            register and number; several with commas
   {{< record marriage="170" >}}                or marriage="1813-5" for the first register
+  {{< record burial="1891-326" >}}             register and number
   {{< record census="1881" schedule="134" >}}
   {{< record source="1867-utah-militia-james-slater" >}}
 */ -}}
@@ -40,6 +41,21 @@
 {{- end }}
 </tbody></table></div>
 <p><small>Married by {{ .officiant.name }}. Witnesses: {{ range $i, $w := .witnesses }}{{ if $i }}, {{ end }}{{ $w.name }}{{ end }}</small></p>
+</figure>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Get "burial" -}}
+  {{- $id := . -}}{{- $page := site.GetPage "/burial" -}}
+  {{- range $page.Params.entries -}}
+    {{- if eq (printf "%s-%v" .register .number) $id -}}{{- $done = true -}}
+<figure class="record-card">
+<figcaption>🪦 <a href="{{ $page.RelPermalink }}#burial-{{ $id }}">Stanton-by-Dale burial register, no. {{ .number }}</a></figcaption>
+<div class="record-scroll"><table>
+<thead><tr><th>Name</th><th>Living at</th><th>Buried</th><th>Age</th><th>Buried by</th></tr></thead>
+<tbody>
+<tr><td>{{ partial "marriage-name.html" (dict "name" .person.name "resident" .person.resident) }}</td><td>{{ .abode }}</td><td>{{ .date }}</td><td>{{ .age }}</td><td>{{ .officiant.name }}</td></tr>
+</tbody></table></div>
 </figure>
     {{- end -}}
   {{- end -}}
