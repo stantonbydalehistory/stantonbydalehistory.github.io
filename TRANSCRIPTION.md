@@ -28,7 +28,7 @@ Transcribed: 586 of 669 (23 awaiting review)
 
 ## 1810s
 
-- [x] 1811-11-07 derbymercury → `1811-11-07-colliery-auction-stanton-heath` (**draft, needs review**)
+- [x] 1811-11-07 derbymercury → `1811-11-07-colliery-auction-stanton-heath`
 - [x] 1812-01-30 derbymercury → `1812-01-30-stanton-dale-abbey-association`
 - [x] 1813-02-19 nottinghamreview → `1813-02-19-clergy-petition-catholic-claims` (**draft, needs review**)
 - [x] 1818-09-18 nottinghamreview → `1818-09-18-wawn-sermons-radford`
@@ -541,8 +541,8 @@ Transcribed: 586 of 669 (23 awaiting review)
 - [x] 1952-07-23 derbydailytelegraph → `1952-07-23-west-hallam-no-mergers`
 - [x] 1952-09-17 derbydailytelegraph → `1952-09-17-abbey-ruins-play-stage`
 - [x] 1952-11-22 longeatonadvertiser → `1952-11-22-heifer-impaled-trap-gate`
-- [x] 1952-12-20 southnottsecho → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
-- [x] 1952-12-20 staplefordsandiacrenews → `1952-12-20-john-ash-dale-road` (**draft, needs review**)
+- [x] 1952-12-20 southnottsecho → transcribed, kept off the site and out of this repository
+- [x] 1952-12-20 staplefordsandiacrenews → transcribed, kept off the site and out of this repository
 - [x] 1953-01-03 staplefordsandiacrenews → `1953-01-03-w-daykin-co-op-fifty-years`
 - [x] 1953-05-09 southnottsecho → `1953-05-09-robert-lacey-power-house`
 - [x] 1953-06-25 derbydailytelegraph → `1953-06-25-dale-abbey-pilgrimage-photographs`

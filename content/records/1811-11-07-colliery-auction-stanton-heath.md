@@ -2,8 +2,6 @@
 title: "Auction of Colliery Equipment and Bricks at Stanton Heath"
 date: 1811-11-07
 dateAdded: 2026-12-27
-draft: true
-# REVIEW: The right-hand edge of the clipping is lost in the page fold. Text in square brackets is a guess at the missing words; check against the original page.
 themes: ["auction", "mining", "canal"]
 sources:
   - type: "newspaper"
@@ -34,3 +32,7 @@ Two Horse Barrels, two Trunks, Cabin, Quantity [of Fag]got Clay, Side Oven, Ashe
 For Particulars enquire of Mr. GREAVES, Solicitor, [illegible] or of the Auctioneer.
 
 Catalogues to be had of the Auctioneer. [illegible]
+
+---
+
+*The right-hand edge of the clipping is lost in the fold of the page. Words in square brackets are a guess at what is missing.*
