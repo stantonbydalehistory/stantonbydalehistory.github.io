@@ -1,5 +1,6 @@
 ---
 title: "Alice Coe"
+maiden_name: "Bradshaw"
 roles: []
 dates:
   birth: "about 1854"

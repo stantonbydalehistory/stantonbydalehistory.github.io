@@ -1,5 +1,7 @@
 ---
 title: "Hannah Thornley"
+former_name: "Hancock"
+maiden_name: "Winfield"
 roles: ["Publican"]
 dates:
   birth: "about 1841"
