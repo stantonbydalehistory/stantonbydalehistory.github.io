@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Interview with John Smith"
 date: 2025-01-15
 dateAdded: 2026-01-14
