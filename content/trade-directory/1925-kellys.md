@@ -65,6 +65,7 @@ groups:
         name: "Paul James"
         detail: "The Moorings"
         resident: resident/james-muir-paul-born-about-1876
+        building: building/quarry-hill/the-moorings
       - number: 14
         name: "Salt John Arthur"
         resident: resident/john-arthur-salt

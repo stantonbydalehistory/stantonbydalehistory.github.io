@@ -66,6 +66,7 @@ groups:
         name: "Sharp Richard"
         detail: "The Moorings"
         resident: resident/richard-sharp
+        building: building/quarry-hill/the-moorings
       - number: 13
         name: "Smith John Thomas"
         detail: "The Spinney"
