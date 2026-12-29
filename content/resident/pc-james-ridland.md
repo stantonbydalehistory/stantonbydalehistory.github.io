@@ -4,6 +4,8 @@ aliases:
   - "James Ridland"
   - "James Thompson Ridland"
   - "Jim Ridland"
+  - "Jimmy Ridland"
+  - "Jamie Ridland"
   - "P.c. Ridland"
   - "P.c. Redland"
 roles: ["Police constable"]
@@ -20,3 +22,5 @@ By 1939 he was a policeman at Swadlincote (1939 Register, RG 101/5928I). He [mar
 He also served [in the merchant navy during the war](/source/1939-1945-merchant-seamen-medals-ridland/), and was very probably the James Ridland who sailed from Manchester to New York in the Lornaston [in July 1944](/source/1932-1944-crew-lists-ridland/).
 
 The family later lived in Ilkeston. Their son [died in 1974](/records/1974-08-02-death-of-lerston-ridland/), aged 26. James and Dorothy moved to Shetland, where [she died in June 1989](/records/1989-06-23-death-of-dorothy-mary-ridland/). He [died in Lerwick](/records/1995-06-09-death-of-james-ridland/) on 7 June 1995, aged 80.
+
+He was known as [Jim](/records/1976-12-11-jim-ridland-letters/), [Jimmy](/records/1974-08-02-death-of-lerston-ridland/) and [Jamie](/records/1989-06-23-death-of-dorothy-mary-ridland/).
