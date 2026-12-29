@@ -10,6 +10,7 @@ built: null
 aliases:
   - "The Stanhope"
 lots: ["50"]
+position: [52.93754, -1.30935]
 ---
 The Stanhope Arms is a public house on Stanhope Street in Stanton-by-Dale.
 

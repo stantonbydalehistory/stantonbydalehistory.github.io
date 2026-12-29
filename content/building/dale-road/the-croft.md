@@ -3,6 +3,7 @@ title: "The Croft"
 street: "Dale Road"
 building_type: "residence"
 lots: ["80"]
+position: [52.93763, -1.31423]
 ---
 
 The Croft was offered for sale in July 1912 as part of Lot 80 of the Earl Stanhope's estate: a residence standing in its own grounds on the edge of the village, sold with grass land and two gardens. It was held on a 99-year lease running to March 1987, and Arthur Herbert Barber was living there.

@@ -3,6 +3,7 @@ title: "Manor Farm"
 street: "Dale Road"
 building_type: "farm"
 lots: ["76"]
+position: [52.93634, -1.31124]
 ---
 
 Manor Farm was offered for sale in July 1912 as Lot 76 of the Earl Stanhope's estate: a dwelling-house with farm buildings, garden and orchards, and about 88 acres. Robert Frederick Brown was the tenant, at £116 18s. a year.

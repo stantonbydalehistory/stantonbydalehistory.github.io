@@ -11,6 +11,7 @@ institutions: []
 residents: []
 built: null
 aliases: []
+position: [52.93637, -1.30625]
 ---
 Originally the 'National School', the building today is owned and used by the local Parish church as a community center with various youth groups and parish events held there.
 

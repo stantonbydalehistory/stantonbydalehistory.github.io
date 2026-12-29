@@ -10,7 +10,7 @@ places:
   - {place: Ripley, when: "1920", what: "Stationed here", source: "Ripley and Heanor News, 18 October 1946"}
   - {place: Sandiacre, when: "1921", what: "Lodging here, a police constable", source: "1921 census"}
   - {place: Doe Lea, what: "Stationed here before Stanton", source: "Long Eaton Advertiser, 1 November 1941"}
-  - {place: Stanton-by-Dale, when: "1923 to 1927", what: "Village constable", source: "Stapleford and Sandiacre News, 1 December 1923", link: "/records/1923-12-01-juvenile-traders/"}
+  - {place: Stanton-by-Dale, building: building/dale-road/42-dale-road, when: "1923 to 1927", what: "Village constable. The police house was 42 Dale Road", source: "Stapleford and Sandiacre News, 1 December 1923", link: "/records/1923-12-01-juvenile-traders/"}
   - {place: Darley Abbey, when: "by June 1929", what: "Constable", source: "Derby Daily Telegraph, 7 June 1929"}
   - {place: Belper, when: "1929", what: "Promoted to sergeant", source: "Derby Daily Telegraph, 7 June 1929"}
   - {place: Melbourne, when: "about 1933 to 1941", what: "Sergeant", source: "Long Eaton Advertiser, 1 November 1941"}

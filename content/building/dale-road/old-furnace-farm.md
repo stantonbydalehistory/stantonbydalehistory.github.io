@@ -3,6 +3,7 @@ title: "Old Furnace Farm"
 street: "Dale Road"
 building_type: "farm"
 lots: ["70"]
+position: [52.94626, -1.32508]
 ---
 
 Old Furnace Farm was offered for sale in July 1912 as Lot 70 of the Earl Stanhope's estate: a small holding of nearly 49 acres on the northern edge of the estate. George Henry Pheasant was the tenant, at £45 a year.

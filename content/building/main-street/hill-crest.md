@@ -3,6 +3,7 @@ title: "Hill Crest"
 street: "Main Street"
 building_type: "residence"
 lots: ["27"]
+position: [52.93635, -1.30561]
 ---
 
 Hill Crest was offered for sale in July 1912 as Lot 27 of the Earl Stanhope's estate: "a most desirable residence with outbuildings, grounds and garden" on the main road near the village. It was held on a 99-year lease running to September 1990, and George William Turner was living there.

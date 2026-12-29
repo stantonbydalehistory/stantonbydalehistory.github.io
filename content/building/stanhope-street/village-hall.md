@@ -5,6 +5,7 @@ institutions:
   - institution/oddfellows-lodge
   - institution/womens-institute
 lots: ["36"]
+position: [52.93732, -1.30917]
 ---
 
 The Village Hall is on Stanhope Street in Stanton-by-Dale.

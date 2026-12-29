@@ -3,6 +3,7 @@ title: "Chapel Row"
 street: "Dale Road"
 building_type: "residence"
 lots: ["58"]
+position: [52.93689, -1.31091]
 ---
 
 Chapel Row was offered for sale in July 1912 as Lot 58 of the Earl Stanhope's estate: "a compact row of five well built brick and slated cottages, with gardens and outbuildings, known as Chapel Row". The tenants were Arthur Haywood, George Hall, Henry Winfield, Frank Teate and Edwin Barber, all paying by the month.

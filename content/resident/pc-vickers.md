@@ -14,7 +14,7 @@ places:
   - {place: Medway, when: "1916", what: "Married Jeannette Marriott in this district of Kent", source: "marriage index, April to June 1916"}
   - {place: Newbold, when: "until July 1920", what: "Constable", source: "Derbyshire Courier, 10 July 1920"}
   - {place: Clowne, when: "from July 1920", what: "Constable", source: "Derbyshire Courier, 10 July 1920; 1921 census"}
-  - {place: Stanton-by-Dale, when: "1934 to 1943", what: "Village constable", source: "1939 Register", link: "/census/1939/"}
+  - {place: Stanton-by-Dale, building: building/dale-road/42-dale-road, when: "1934 to 1943", what: "Village constable, living at the police house, 42 Dale Road", source: "1939 Register", link: "/census/1939/#schedule-153"}
   - {place: Sandiacre, when: "9 July 1938", what: "Saved a girl from the canal", source: "newspaper reports, 1938", link: "/records/1938-07-16-canal-rescue-vickers/"}
   - {place: Ilkeston, when: "18 June 1968", what: "Living in the town when he died", source: "probate calendar, 1968"}
 ---

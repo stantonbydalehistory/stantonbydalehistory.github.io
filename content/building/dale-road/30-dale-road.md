@@ -3,6 +3,7 @@ title: "30 Dale Road"
 street: "Dale Road"
 building_type: "residence"
 lots: ["62"]
+position: [52.93728, -1.31259]
 ---
 
 No. 30, now called New Arbury Farm, stands where the 1912 sale plan shows the house in Lot 62 of the Earl Stanhope's estate: "a very desirable and pleasantly situated well built dwelling-house with outbuildings and garden". James Martin was the tenant, at £10 18s. 6d. a year. Job Shimwell, next door in Lot 63, rented part of the outbuildings.

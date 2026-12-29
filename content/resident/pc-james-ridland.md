@@ -21,7 +21,7 @@ places:
   - {place: Cotmanhay, when: "20 September 1941", what: "Married Dorothy Mary Simpson", source: "Shetland Times, 1 November 1941", link: "/records/1941-11-01-ridland-simpson-wedding/"}
   - {place: Manchester, when: "17 July 1944", what: "Very probably sailed from here to New York in the Lornaston", source: "crew list", link: "/source/1932-1944-crew-lists-ridland/"}
   - {place: New York, when: "2 August 1944", what: "Very probably arrived in the Lornaston", source: "crew list", link: "/source/1932-1944-crew-lists-ridland/"}
-  - {place: Stanton-by-Dale, when: "1947", what: "Village constable, living at the police house", source: "Shetland Times, 31 October 1947", link: "/records/1947-10-31-birth-at-the-police-house-ridland/"}
+  - {place: Stanton-by-Dale, building: building/dale-road/42-dale-road, when: "1947", what: "Village constable, living at the police house, 42 Dale Road", source: "Shetland Times, 31 October 1947", link: "/records/1947-10-31-birth-at-the-police-house-ridland/"}
   - {place: Ilkeston, when: "1974", what: "Living here when Lerston died", source: "Shetland Times, 2 August 1974", link: "/records/1974-08-02-death-of-lerston-ridland/"}
   - {place: Sandwick, when: "June 1989", what: "Dorothy died at home here", source: "Shetland Times, 23 June 1989", link: "/records/1989-06-23-death-of-dorothy-mary-ridland/"}
   - {place: Lerwick, when: "7 June 1995", what: "Died here", source: "Shetland Times, 9 June 1995", link: "/records/1995-06-09-death-of-james-ridland/"}

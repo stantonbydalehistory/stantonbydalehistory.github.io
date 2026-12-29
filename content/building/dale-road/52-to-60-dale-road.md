@@ -3,6 +3,7 @@ title: "52, 56, 58 and 60 Dale Road"
 street: "Dale Road"
 building_type: "residence"
 lots: ["66"]
+position: [52.93814, -1.31437]
 ---
 
 This group of houses was offered for sale in July 1912 as part of Lot 66 of the Earl Stanhope's estate: a farmhouse with buildings, yard, garden and grass land, and two cottages next to it. Henry Morley had the farmhouse, on a lease for his life at £6 5s. a year. Mary Barber and Richard Stafford had the cottages. The houses are of similar age and have modern extensions (local knowledge).

@@ -13,6 +13,7 @@ residents:
   - resident/mary-eellen-white-born-about-1916
   - resident/francis-edward-radford-born-about-1883
   - resident/jane-elizabeth-radford-born-about-1887
+position: [52.93759, -1.31323]
 ---
 
 36 Dale Road is one of a row of four, with [No. 38](/building/dale-road/38-dale-road/), [No. 40](/building/dale-road/40-dale-road/) and [No. 42](/building/dale-road/42-dale-road/). The row was built between 1912 and 1921 on the garden and orchard of Rose Cottage.

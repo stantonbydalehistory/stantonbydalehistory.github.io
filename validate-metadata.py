@@ -330,6 +330,10 @@ def validate_resident(file_path, content_dir, errors, warnings):
     for spot in frontmatter.get('places') or []:
         if spot.get('place') not in known_places(content_dir):
             errors.append(f"{relative_path}: place '{spot.get('place')}' is not in data/places.yaml")
+        if spot.get('building') and not (
+                file_exists(content_dir, spot['building'])
+                and (extract_frontmatter(content_dir / (spot['building'] + '.md')) or {}).get('position')):
+            errors.append(f"{relative_path}: building '{spot['building']}' has no page with a 'position'")
         for key in ('what', 'source'):
             if not spot.get(key):
                 errors.append(f"{relative_path}: place '{spot.get('place')}' has no '{key}'")

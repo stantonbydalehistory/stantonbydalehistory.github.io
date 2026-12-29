@@ -35,7 +35,9 @@
   </div>
   {{ end }}
 
-  {{ with .Params.places }}{{ partial "person-map.html" . }}{{ end }}
+  {{ $places := .Params.places | default slice }}
+  {{ if not $places }}{{ $places = partial "person-homes.html" ($people.Get (printf "census:%s" $personID) | default slice) }}{{ end }}
+  {{ with $places }}{{ partial "person-map.html" . }}{{ end }}
 
   {{ range where site.RegularPages "Section" "story" }}
     {{ if in .Params.residents $personID }}<p>📖 <strong>Part of a story:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}

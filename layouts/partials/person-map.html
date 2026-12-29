@@ -1,9 +1,12 @@
-{{/* Map of the places in a person's life, from `places` in their front matter. Each needs a source. */}}
-{{ $pins := slice }}
+{{/* Map of the places in a person's life, from `places` in their front matter, or from person-homes.html.
+A place in the village can name a `building`, and the pin then goes on the house. */}}
+{{ $pins := slice }}{{ $inVillage := false }}
 {{ range $i, $p := . }}
-  {{ $at := index site.Data.places $p.place }}
+  {{ $at := .at | default (index site.Data.places $p.place) }}{{ $name := $p.place }}
+  {{ with $p.building }}{{ with site.GetPage . }}{{ with .Params.position }}{{ $at = . }}{{ $inVillage = true }}{{ end }}{{ end }}{{ end }}
+  {{ if .at }}{{ $inVillage = true }}{{ end }}
   {{ if not $at }}{{ errorf "No position for %q in data/places.yaml" $p.place }}{{ else }}
-  {{ $pins = $pins | append (dict "n" (add $i 1) "place" $p.place "when" (string $p.when) "what" $p.what "lat" (index $at 0) "lon" (index $at 1)) }}
+  {{ $pins = $pins | append (dict "n" (add $i 1) "place" $name "when" (string $p.when) "what" $p.what "lat" (index $at 0) "lon" (index $at 1)) }}
   {{ end }}
 {{ end }}
 <hr>
@@ -16,15 +19,16 @@
   </style>
   <div id="lifemap" role="img" aria-label="Map of the places listed below"></div>
   <ol>
-    {{ range . }}<li><strong>{{ .place }}</strong>{{ with .when }}, {{ . }}{{ end }}: {{ .what }} <small style="color:#7d6c5a">({{ with .link }}<a href="{{ . }}">{{ end }}{{ .source }}{{ with .link }}</a>{{ end }})</small></li>
+    {{ range . }}<li><strong>{{ with .building | default .page }}<a href="{{ with site.GetPage . }}{{ .RelPermalink }}{{ else }}{{ . }}{{ end }}">{{ end }}{{ .place }}{{ with .building | default .page }}</a>{{ end }}</strong>{{ with .when }}, {{ . }}{{ end }}: {{ .what }} <small style="color:#7d6c5a">({{ with .link }}<a href="{{ . }}">{{ end }}{{ .source }}{{ with .link }}</a>{{ end }})</small></li>
     {{ end }}
   </ol>
-  <p><small>Pins show the village or town, not the house.</small></p>
+  <p><small>{{ if $inVillage }}In Stanton the pins show the house, or the row or plot it was in. {{ if not (index . 0).at }}Elsewhere they show the middle of the village or town. {{ end }}Tick the box on the map to see the 1912 estate plan.{{ else }}Pins show the middle of the village or town, not the house.{{ end }}</small></p>
   <script src="/map-1912/leaflet.js"></script>
   <script>
   (()=>{
-    const pins={{ $pins }},map=L.map('lifemap',{scrollWheelZoom:false,maxZoom:15,zoomSnap:.25});
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:15,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+    const pins={{ $pins }},map=L.map('lifemap',{scrollWheelZoom:false,maxZoom:19,zoomSnap:.25});
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+    {{ if $inVillage }}L.control.layers(null,{'1912 plan':L.tileLayer('/map-1912/tiles/{z}/{x}/{y}.webp',{opacity:.75,minZoom:12,maxNativeZoom:18,maxZoom:19,bounds:[[52.9285,-1.3801],[52.959,-1.2794]]})},{collapsed:false}).addTo(map);{{ end }}
     const all=pins.map(p=>[p.lat,p.lon]),layer=L.layerGroup().addTo(map);
     // "1, 2, 3, 7" becomes "1–3, 7"
     const label=ns=>ns.reduce((r,n)=>{const l=r[r.length-1];l&&n==l[1]+1?l[1]=n:r.push([n,n]);return r},[]).map(([a,b])=>a==b?a:a+(b==a+1?', ':'–')+b).join(', ');
@@ -44,7 +48,7 @@
         L.marker([g.pins[0].lat,g.pins[0].lon],{title:name,alt:name,icon:L.divIcon({className:'lifepin',html:label(g.pins.map(p=>p.n)),iconAnchor:[13,13]})}).bindPopup(box,{maxHeight:260}).addTo(layer);
       }
     }
-    all.length>1?map.fitBounds(all,{padding:[22,22]}):map.setView(all[0],12);
+    all.length>1?map.fitBounds(all,{padding:[30,30],maxZoom:17}):map.setView(all[0],{{ if $inVillage }}17{{ else }}12{{ end }});
     draw();map.on('zoomend',draw);
   })();
   </script>

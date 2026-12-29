@@ -14,5 +14,6 @@ built: null
 aliases:
   - "St Michael and All Angels"
   - "Parish Church"
+position: [52.93867, -1.30986]
 ---
 Placeholder for the parish church building.

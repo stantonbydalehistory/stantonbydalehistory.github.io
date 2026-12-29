@@ -3,6 +3,7 @@ title: "21, 23, 25 and 27 Dale Road"
 street: "Dale Road"
 building_type: "residence"
 lots: ["79"]
+position: [52.93694, -1.31246]
 ---
 
 Nos. 21 to 27 are the block at the corner of Bowling Close. It was offered for sale in July 1912 as part of Lot 79 of the Earl Stanhope's estate: "a well built block of four cottages, with saleshop and gardens". The block was held on a 99-year lease running to March 1988, and the occupiers were the Stapleford and Sandiacre Co-operative Society, Thomas Carter and others.

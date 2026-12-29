@@ -1,0 +1,17 @@
+{{- /* Homes in the village from a person's census entries, as places for person-map.html.
+Only confirmed matches: a building page with a `position`, or a 1912 lot in data/lot_homes.yaml. */ -}}
+{{- $homes := slice -}}
+{{- range . -}}
+  {{- if not (findRE `(?i)visitor|guest` (string .person.relation)) -}}
+    {{- $e := .entry -}}{{- $at := "" -}}{{- $name := "" -}}{{- $url := "" -}}
+    {{- with $e.building -}}{{- with site.GetPage . -}}{{- with .Params.position -}}{{- $at = . -}}{{- end -}}{{- $name = .Title -}}{{- $url = .RelPermalink -}}{{- end -}}{{- end -}}
+    {{- if not $at -}}{{- with $e.home_lot -}}{{- with index site.Data.lot_homes (string .) -}}
+      {{- $at = . -}}{{- $name = printf "%s (Lot %v in the 1912 sale)" $e.street $e.home_lot -}}{{- $url = printf "/map/1912-estate/#lot-%v" $e.home_lot -}}
+    {{- end -}}{{- end -}}{{- end -}}
+    {{- if $at -}}
+      {{- $year := string .census.Params.census_year -}}
+      {{- $homes = $homes | append (dict "place" $name "at" $at "page" $url "when" $year "what" "Home" "source" .census.Title "link" (printf "%s#schedule-%v" .census.RelPermalink $e.schedule)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $homes -}}

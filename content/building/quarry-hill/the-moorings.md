@@ -5,6 +5,7 @@ building_type: "residence"
 aliases:
   - "The Eyrie"
 lots: ["32"]
+position: [52.93637, -1.30332]
 ---
 
 The Moorings is a detached house at the bottom of Quarry Hill, below a row of six semi-detached houses. It was once called The Eyrie, and was home to several people from the ironworks.

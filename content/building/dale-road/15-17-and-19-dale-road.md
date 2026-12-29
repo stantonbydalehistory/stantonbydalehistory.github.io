@@ -3,6 +3,7 @@ title: "15, 17 and 19 Dale Road"
 street: "Dale Road"
 building_type: "residence"
 lots: ["78"]
+position: [52.93679, -1.31218]
 ---
 
 Nos. 15, 17 and 19 are the row offered for sale in July 1912 as Lot 78 of the Earl Stanhope's estate: "three well built cottages, with outbuildings, gardens and grass yard". The tenants were Thomas Bower, Joseph Hanson and William Churchill.

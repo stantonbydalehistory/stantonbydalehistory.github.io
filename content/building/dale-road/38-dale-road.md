@@ -11,6 +11,7 @@ residents:
   - resident/kathleen-tansley-born-about-1914
   - resident/william-henry-betts-born-about-1899
   - resident/eva-betts-born-about-1901
+position: [52.93763, -1.31329]
 ---
 
 38 Dale Road is one of a row of four, with [No. 36](/building/dale-road/36-dale-road/), [No. 40](/building/dale-road/40-dale-road/) and [No. 42](/building/dale-road/42-dale-road/). The row was built between 1912 and 1921 on the garden and orchard of Rose Cottage.

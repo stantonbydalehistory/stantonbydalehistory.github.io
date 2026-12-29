@@ -3,6 +3,7 @@ title: "Primrose Bank"
 street: "Dale Road"
 building_type: "residence"
 lots: ["77"]
+position: [52.9367, -1.31182]
 ---
 
 Primrose Bank was offered for sale in July 1912 as Lot 77 of the Earl Stanhope's estate: "a charming villa residence" on Dale Road. It was held on a 99-year lease running to March 1987, and John Arthur Salt was living there.

@@ -5,6 +5,7 @@ number: 6
 building_type: "residence"
 aliases:
   - "6 Dale Road"
+position: [52.93686, -1.31083]
 ---
 
 Lilock Cottage is a semi-detached cottage at 6 Dale Road. According to a newspaper property feature in 1998, it takes its name from Lilock Road, the original name for Dale Road.

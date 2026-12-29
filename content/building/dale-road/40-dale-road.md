@@ -10,6 +10,7 @@ residents:
   - resident/john-frederick-coe-born-about-1910
   - resident/doris-coe-born-about-1914
   - resident/gordon-dennis-coe-born-about-1921
+position: [52.93767, -1.31335]
 ---
 
 40 Dale Road is one of a row of four, with [No. 36](/building/dale-road/36-dale-road/), [No. 38](/building/dale-road/38-dale-road/) and [No. 42](/building/dale-road/42-dale-road/). The row was built between 1912 and 1921 on the garden and orchard of Rose Cottage.

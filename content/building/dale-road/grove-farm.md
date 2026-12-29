@@ -4,6 +4,7 @@ street: "Dale Road"
 residents:
   - resident/mr-hollingworth
 lots: ["69"]
+position: [52.9425, -1.32681]
 ---
 
 Grove Farm was a farm in Stanton-by-Dale operated by Mr. Hollingworth in the 1870s.
