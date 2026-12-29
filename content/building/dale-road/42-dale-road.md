@@ -15,8 +15,17 @@ notes: "End of a row of four, nos. 36-42. Police house in 1921 and 1939, deduced
 
 The row stands on what was the garden and orchard of [Rose Cottage](/building/dale-road/rose-cottage/), offered for sale as Lot 64 of the Earl Stanhope's estate in July 1912. The sale particulars describe a single cottage on the plot, so the row was built later. A [1978 newspaper article](/records/1978-08-10-unsmirched-village-no-pipe-dream/) says the Earl sold most of the village to the Stanton Ironworks Company in 1912. At that time the Derbyshire Police were renting a cottage next to the Stanhope Arms.
 
-The order of households in the 1921 census and the 1939 Register indicates that no. 42 was the police house, occupied by P.c. Arthur Ernest Parfitt in 1921 and by P.c. Harry Vickers in 1939. This is a deduction, as neither source gives house numbers. In 1939 the Police Station is the fourth household after Rose Cottage, the home of Hannah Waller. In 1921 the constable is the fourth household after Hannah Waller's, and the next is Slater, and a Slater was a tenant of the neighbouring Lot 65 in 1912.
+The [1921 census](/census/1921/#schedule-140) and the [1939 Register](/census/1939/#schedule-153) don't give house numbers, but the order of households indicates that no. 42 was the police house. In 1921 the four households after Hannah Waller's, each with six rooms, were:
 
-In 1967, it was the home of Thomas James Laurie, a blacksmith.
+1. William Ewart Waller, estate bricklayer
+2. Frederic Tansley, marker off
+3. John Coe, electrical fitter
+4. P.c. Arthur Ernest Parfitt, with his wife Ethel and their daughter Sybil, aged 2
 
-*Sources: particulars of sale of the Stanhope estate, 1912, Lots 49, 64 and 65 and Plan No. 5; 1921 census; 1939 Register; Stapleford and Sandiacre News, 10 August 1978. The position of the row on the plan is from local knowledge.*
+In 1939 [John Coe](/census/1939/#schedule-152) was still there, and the next household was "Police Station, Dale Road". P.c. Harry Vickers, his wife Jeanette and their daughters Betty and Jean lived there. [Kelly's Directory of 1941](/trade-directory/1941-kellys/) also lists a police station in the village.
+
+In 1938 P.c. Vickers [jumped into the canal at Sandiacre](/records/1938-07-16-canal-rescue-vickers/) and saved a four-year-old girl, for which the Royal Humane Society gave him a testimonial. He was [still the Stanton constable in April 1943](/records/1943-04-15-bailey-retirement-tribute/).
+
+In 1967, it was [the home of Thomas James Laurie](/records/1967-04-14-peeping-youths/), a blacksmith.
+
+*Sources: particulars of sale of the Stanhope estate, 1912, Lots 49, 64 and 65 and Plan No. 5; 1921 census; 1939 Register; Kelly's Directory, 1941; Stapleford and Sandiacre News, 10 August 1978. The position of the row on the plan is from local knowledge.*
