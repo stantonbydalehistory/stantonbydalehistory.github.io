@@ -35,6 +35,8 @@
   </div>
   {{ end }}
 
+  {{ with .Params.places }}{{ partial "person-map.html" . }}{{ end }}
+
   {{ range where site.RegularPages "Section" "story" }}
     {{ if in .Params.residents $personID }}<p>📖 <strong>Part of a story:</strong> <a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}
   {{ end }}

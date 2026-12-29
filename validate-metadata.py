@@ -66,6 +66,7 @@ EXPECTED_INSTITUTION_FIELDS = {
 
 # Expected fields for residents
 EXPECTED_RESIDENT_FIELDS = {
+    'places',
     'title', 'role', 'roles', 'dates', 'birth', 'death',
     'aliases', 'draft',
     'maiden_name', 'former_name',
@@ -326,6 +327,13 @@ def validate_resident(file_path, content_dir, errors, warnings):
         if not other.startswith('resident/') or not file_exists(content_dir, other):
             errors.append(f"{relative_path}: possibly_same '{other}' does not exist")
 
+    for spot in frontmatter.get('places') or []:
+        if spot.get('place') not in known_places(content_dir):
+            errors.append(f"{relative_path}: place '{spot.get('place')}' is not in data/places.yaml")
+        for key in ('what', 'source'):
+            if not spot.get(key):
+                errors.append(f"{relative_path}: place '{spot.get('place')}' has no '{key}'")
+
     # Check for deprecated 'notes' field
     if 'notes' in frontmatter:
         errors.append(
@@ -349,6 +357,17 @@ def validate_resident(file_path, content_dir, errors, warnings):
         warnings.append(
             f"{relative_path}: Resident should not have 'institutions' field. Institutions are derived from records"
         )
+
+_places = None
+
+
+def known_places(content_dir):
+    """Places that have a position in data/places.yaml."""
+    global _places
+    if _places is None:
+        _places = set(yaml.safe_load((content_dir.parent / 'data' / 'places.yaml').read_text()))
+    return _places
+
 
 _sale_lots = None
 
