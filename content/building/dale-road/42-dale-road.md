@@ -31,7 +31,11 @@ In 1939 [John Coe](/census/1939/#schedule-152) was still there, and the next hou
 
 P.c. Parfitt had been a marine and a naval stoker before he [joined the police in 1910](/records/1935-09-27-pc-parfitt-retires/). In December 1921 he [caught a runaway prisoner](/records/1922-01-07-missing-gun-theft/) who told him, "Fancy you catching me, and I am a sprinter."
 
+P.c. John Jess, who was the constable here by 1928, also [lived on Dale Road](/records/1928-12-05-pc-john-jess-motorcycle-claim/), though the newspaper doesn't say which house.
+
 In 1938 P.c. Vickers [jumped into the canal at Sandiacre](/records/1938-07-16-canal-rescue-vickers/) and saved a four-year-old girl, for which the Royal Humane Society gave him a testimonial. He was [still the Stanton constable in April 1943](/records/1943-04-15-bailey-retirement-tribute/).
+
+The last constable we know of at Stanton is P.c. John Furniss, who [left for Littleover in January 1959](/records/1959-01-09-pc-john-furniss-leaving/). By February 1964 the village had been [without a resident policeman for several years](/records/1964-02-28-parish-misses-its-policeman/).
 
 In 1967, it was [the home of Thomas James Laurie](/records/1967-04-14-peeping-youths/), a blacksmith.
 
