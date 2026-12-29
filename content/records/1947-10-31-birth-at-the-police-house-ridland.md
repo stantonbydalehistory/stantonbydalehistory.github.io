@@ -5,6 +5,8 @@ dateAdded: 2026-12-29
 themes: ["police", "family"]
 residents:
   - resident/pc-james-ridland
+  - resident/dorothy-mary-ridland
+  - resident/charles-lerston-ridland
 sources:
   - type: "newspaper"
     title: "Shetland Times"

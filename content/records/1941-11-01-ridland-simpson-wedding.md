@@ -5,6 +5,7 @@ dateAdded: 2026-12-29
 themes: ["marriage", "family"]
 residents:
   - resident/pc-james-ridland
+  - resident/dorothy-mary-ridland
 sources:
   - type: "newspaper"
     title: "Shetland Times"
