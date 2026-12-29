@@ -16,6 +16,7 @@ residents:
   - resident/betty-vickers-born-about-1918
   - resident/jean-vickers-born-about-1921
   - resident/pc-james-ridland
+  - resident/pc-john-furniss
 notes: "End of a row of four, nos. 36-42. Police house from at least 1921. Home of Thomas James Laurie, blacksmith, in 1967."
 position: [52.93771, -1.31342]
 ---
@@ -41,7 +42,7 @@ In 1938 P.c. Vickers [jumped into the canal at Sandiacre](/records/1938-07-16-ca
 
 In October 1947 [a son was born at the police house](/records/1947-10-31-birth-at-the-police-house-ridland/) to James Ridland and his wife.
 
-The last constable we know of at Stanton is P.c. John Furniss, who [left for Littleover in January 1959](/records/1959-01-09-pc-john-furniss-leaving/). By February 1964 the village had been [without a resident policeman for several years](/records/1964-02-28-parish-misses-its-policeman/).
+The last constable we know of at Stanton is [P.c. John Furniss](/resident/pc-john-furniss/), who lived here in the 1950s (local memory) and [left for Littleover in January 1959](/records/1959-01-09-pc-john-furniss-leaving/). By February 1964 the village had been [without a resident policeman for several years](/records/1964-02-28-parish-misses-its-policeman/).
 
 In 1967, it was [the home of Thomas James Laurie](/records/1967-04-14-peeping-youths/), a blacksmith.
 
