@@ -35,6 +35,8 @@ P.c. John Jess, who was the constable here by 1928, also [lived on Dale Road](/r
 
 In 1938 P.c. Vickers [jumped into the canal at Sandiacre](/records/1938-07-16-canal-rescue-vickers/) and saved a four-year-old girl, for which the Royal Humane Society gave him a testimonial. He was [still the Stanton constable in April 1943](/records/1943-04-15-bailey-retirement-tribute/).
 
+In October 1947 [a son was born at the police house](/records/1947-10-31-birth-at-the-police-house-ridland/) to James Ridland and his wife. The notice, in the Shetland Times, doesn't give the address.
+
 The last constable we know of at Stanton is P.c. John Furniss, who [left for Littleover in January 1959](/records/1959-01-09-pc-john-furniss-leaving/). By February 1964 the village had been [without a resident policeman for several years](/records/1964-02-28-parish-misses-its-policeman/).
 
 In 1967, it was [the home of Thomas James Laurie](/records/1967-04-14-peeping-youths/), a blacksmith.

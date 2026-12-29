@@ -1,0 +1,9 @@
+---
+title: "Police Constable James Ridland"
+aliases:
+  - "P.c. Ridland"
+  - "P.c. Redland"
+roles: ["Police constable"]
+---
+
+James Ridland and his wife were living at the [police house at Stanton-by-Dale](/records/1947-10-31-birth-at-the-police-house-ridland/) in October 1947, when their son was born. In August that year he and a sergeant dealt with [a car parked on the wrong side of the road](/records/1947-09-06-parked-on-wrong-side/) in the village.
