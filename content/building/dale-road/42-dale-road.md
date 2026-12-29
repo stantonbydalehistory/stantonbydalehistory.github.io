@@ -7,7 +7,12 @@ aliases:
   - "42 Dale Road, Stanton-by-Dale"
 residents:
   - resident/pc-parfitt
+  - resident/ethel-parfitt-born-about-1885
+  - resident/sybil-dora-parfitt-born-about-1919
   - resident/pc-vickers
+  - resident/jeanette-vickers-born-about-1887
+  - resident/betty-vickers-born-about-1918
+  - resident/jean-vickers-born-about-1921
 notes: "End of a row of four, nos. 36-42. Police house in 1921 and 1939, deduced from the order of households. Home of Thomas James Laurie, blacksmith, in 1967."
 ---
 
@@ -17,9 +22,9 @@ The row stands on what was the garden and orchard of [Rose Cottage](/building/da
 
 The [1921 census](/census/1921/#schedule-140) and the [1939 Register](/census/1939/#schedule-153) don't give house numbers, but the order of households indicates that no. 42 was the police house. In 1921 the four households after Hannah Waller's, each with six rooms, were:
 
-1. William Ewart Waller, estate bricklayer
-2. Frederic Tansley, marker off
-3. John Coe, electrical fitter
+1. William Ewart Waller, estate bricklayer ([No. 36](/building/dale-road/36-dale-road/))
+2. Frederic Tansley, marker off ([No. 38](/building/dale-road/38-dale-road/))
+3. John Coe, electrical fitter ([No. 40](/building/dale-road/40-dale-road/))
 4. P.c. Arthur Ernest Parfitt, with his wife Ethel and their daughter Sybil, aged 2
 
 In 1939 [John Coe](/census/1939/#schedule-152) was still there, and the next household was "Police Station, Dale Road". P.c. Harry Vickers, his wife Jeanette and their daughters Betty and Jean lived there. [Kelly's Directory of 1941](/trade-directory/1941-kellys/) also lists a police station in the village.

@@ -11,7 +11,7 @@ notes: "Lot 64 in the 1912 Stanhope estate sale. Later home of Ernest and Violet
 lots: ["64"]
 ---
 
-Rose Cottage is next door to No. 36 Dale Road and set back from the road (local knowledge). It was offered for sale as Lot 64 of the Earl Stanhope's estate in July 1912. It was described as "a substantial cottage, with garden and orchard", in an area of 1 rood and 34 perches, and was let to William Waller on a monthly tenancy at £6 4s. a year. Nos. 36–42 Dale Road were later built on the garden and orchard.
+Rose Cottage is next door to No. 36 Dale Road and set back from the road (local knowledge). It was offered for sale as Lot 64 of the Earl Stanhope's estate in July 1912. It was described as "a substantial cottage, with garden and orchard", in an area of 1 rood and 34 perches, and was let to William Waller on a monthly tenancy at £6 4s. a year. Nos. [36](/building/dale-road/36-dale-road/), [38](/building/dale-road/38-dale-road/), [40](/building/dale-road/40-dale-road/) and [42](/building/dale-road/42-dale-road/) Dale Road were later built on the garden and orchard.
 
 In the 1939 Register it was the home of Hannah Waller, a widow, and her household.
 
